@@ -124,6 +124,9 @@ function cellVal(col, v) {
 }
 const PGAPPS = { "zakatcalculator": "zakat", "sleepsounds.whitenoise": "sleep", "invoice": "invoice", "cdlprep": "cdl", "citizenshiptest": "citizen", "savingscircle.organizer": "jamiya", "agecalculator.hijri": "hijri", "quitvaping.vapefree": "vape" };
 const pgid = k => PGAPPS[String(k).replace(/^com\.roidnet\./, "")] || "";
+const cardTasks = key => { const g = pgid(key); if (!g) return ""; const tp = "app-" + g, tl = (state.tasks || {})[tp] || [], op = tl.filter(x => !x.done), dn = tl.filter(x => x.done);
+  const row = t => `<div class="ctask ${t.done ? "isdone" : ""}"><button class="tchk ${t.done ? "on" : ""}" data-p="${tp}" data-id="${esc(t.id)}" data-done="${t.done ? 0 : 1}" role="checkbox" aria-checked="${!!t.done}" aria-label="تمت"></button><div class="ctm"><span class="ttext">${esc(t.text)}</span>${t.assignee === "user" ? `<span class="pill st-waiting ctpill"><i></i>عليك</span>` : ""}${t.value ? `<div class="tval"><textarea class="tvin" readonly dir="ltr" rows="${Math.min(7, t.value.split("\n").length)}">${esc(t.value)}</textarea><button type="button" class="btn sm primary tvcp">نسخ</button></div>` : ""}${(t.notes || []).map(n => `<div class="noteline">${esc(n.text)}</div>`).join("")}</div><button class="ctdel" data-p="${tp}" data-id="${esc(t.id)}" aria-label="حذف المهمة">✕</button></div>`;
+  return `<div class="ctasks"><h4>المهام (${op.length})</h4>${op.map(row).join("") || `<div class="muted small">لا مهام مفتوحة.</div>`}${dn.length ? `<details class="donearea"><summary>خلصت (${dn.length})</summary>${dn.map(row).join("")}</details>` : ""}<form class="ctadd" data-p="${tp}"><input class="search" maxlength="300" placeholder="مهمة جديدة على هذا التطبيق..." autocomplete="off" required><button class="btn sm" type="submit">إضافة</button></form></div>`; };
 function itemCard(c, r, pid) {
   const tc = cTitle(c), sc = cStage(c), lc = c.columns.find(x => x.type === "list"), key = String(r[tc.key]);
   const smax = sc ? Object.keys(sc.options || {}).length || 5 : 0, sv = sc ? +r[sc.key] || 0 : 0;
@@ -139,6 +142,7 @@ function itemCard(c, r, pid) {
     ${tryrow ? `<div class="tryrow">${tryrow}</div>` : ""}
     ${pgid(key) ? `<a class="pgbtn" href="apps/#${pgid(key)}" onclick="event.stopPropagation()">صفحة التطبيق ‹</a>` : ""}
     <dl class="detail">${rest.map(x => `<dt>${esc(x.label)}</dt><dd>${cellVal(x, r[x.key])}</dd>`).join("")}</dl>
+    ${cardTasks(key)}
     <div class="appnotes">${noteLines(nt.type, nt.id)}<div class="row2"><button class="btn sm addnote" data-type="${nt.type}" data-id="${esc(nt.id)}" data-label="${esc(key)}">أضف ملاحظة أو مهمة</button><button class="btn sm boxbtn" data-scope="app:${esc(key)}" data-label="${esc(key)}">الملاحظات والملفات</button></div></div></article>`;
 }
 function collRows(c) {
@@ -277,7 +281,6 @@ function renderProj() {
     ${p.next ? `<div class="pnext"><span class="who ${p.owner === "you" ? "you" : "agents"}">${p.owner === "you" ? "عليك" : "الوكلاء"}</span><span>${esc(p.next)}</span></div>` : ""}
     <div class="pp-actions"><button class="btn sm pedit" data-id="${esc(p.id)}">تعديل المشروع</button></div>
   </article>
-  ${APPPG[p.id] ? `<a class="btn primary" style="display:block;text-align:center;margin:0 0 12px" href="apps/#${APPPG[p.id]}">صفحة التطبيق ‹</a>` : ""}
   <article class="card">
     <h3 class="sect">المهام</h3>
     <p class="muted small">اسحب مهمة من مقبضها لإعادة ترتيبها. تعديلاتك تصل الوكلاء خلال 15 دقيقة.</p>
@@ -529,3 +532,6 @@ setInterval(() => { if ($("#app").hidden || document.hidden) return; if (documen
 })();
 
 document.addEventListener("click", e => { const b = e.target.closest(".tvcp"); if (!b) return; const i = b.parentNode.querySelector(".tvin"); try { navigator.clipboard.writeText(i.value); } catch (er) { i.select(); document.execCommand("copy"); } b.textContent = "نُسخ ✓"; setTimeout(() => b.textContent = "نسخ", 1500); });
+
+document.addEventListener("click", async e => { const d = e.target.closest(".ctdel"); if (!d) return; const p = d.dataset.p, id = d.dataset.id; try { await api("/api/tasks/delete", { method: "POST", body: JSON.stringify({ project: p, id }) }); state.tasks[p] = (state.tasks[p] || []).filter(x => x.id !== id); if (typeof collList === "function") collList(); onyou(); toast("حُذفت المهمة."); } catch (er) { toast("تعذر الحذف."); } });
+document.addEventListener("submit", async e => { const f = e.target.closest(".ctadd"); if (!f) return; e.preventDefault(); const inp = f.querySelector("input"), text = inp.value.trim(); if (!text) return; try { const r = await api("/api/tasks", { method: "POST", body: JSON.stringify({ project: f.dataset.p, text, assignee: space === "agent2" ? "agent2" : "agent1" }) }); (state.tasks[f.dataset.p] = state.tasks[f.dataset.p] || []).push(r.task); if (typeof collList === "function") collList(); toast("أُضيفت المهمة."); } catch (er) { toast("تعذر الإضافة."); } });
