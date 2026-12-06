@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#141416">
+<title>RoidNet Control</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<header class="top">
+  <div class="brand"><span class="logo"><i></i><i></i></span><b>RoidNet</b><span class="sub">Control</span></div>
+  <nav id="tabs" class="tabs" aria-label="Sections">
+    <button data-tab="overview" class="on">Overview</button>
+    <button data-tab="work">In work</button>
+    <button data-tab="warehouse">Warehouse</button>
+  </nav>
+  <div class="sync"><span id="syncdot" class="dot"></span><span id="synctxt">connecting</span></div>
+</header>
+
+<main id="app" hidden>
+  <section id="tab-overview" class="tab">
+    <div class="grid stats" id="stats"></div>
+    <div class="row-head"><h2>Projects</h2><p>Your switches. On means your agents keep working it until it is finished.</p></div>
+    <div class="grid projects" id="projects"></div>
+  </section>
+
+  <section id="tab-work" class="tab" hidden>
+    <div class="row-head"><h2>In work</h2><p id="workcap"></p></div>
+    <div class="grid apps" id="work"></div>
+  </section>
+
+  <section id="tab-warehouse" class="tab" hidden>
+    <div class="grid wh-top">
+      <div class="card donutcard"><div id="donut"></div><ul id="legend" class="legend"></ul></div>
+      <div class="card filtercard">
+        <h3>Warehouse</h3>
+        <p id="whcap" class="muted"></p>
+        <input id="q" class="search" type="search" placeholder="Search apps" autocomplete="off">
+        <div id="chips" class="chips"></div>
+      </div>
+    </div>
+    <div class="grid apps" id="wh"></div>
+    <div class="more"><button id="more" class="btn" hidden>Show more</button></div>
+  </section>
+</main>
+
+<div id="lock" class="lock">
+  <form id="lockform" class="card lockcard" autocomplete="off">
+    <span class="logo big"><i></i><i></i></span>
+    <h1>RoidNet Control</h1>
+    <p class="muted">Enter your passcode. It stays in this browser.</p>
+    <input id="pass" type="password" placeholder="Passcode" autocomplete="current-password" required>
+    <button class="btn primary" type="submit">Open</button>
+    <p id="lockerr" class="err" hidden></p>
+  </form>
+</div>
+<div id="toast" class="toast" hidden></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
