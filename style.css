@@ -99,7 +99,7 @@ button.sitem:hover{border-color:var(--acc)}
 .pcard.on{border-color:rgba(207,169,242,.4);background:linear-gradient(180deg,rgba(139,92,246,.09),var(--card) 55%)}
 .pc-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .pcard h3{margin:0;font-size:18px;font-weight:800;line-height:1.45}
-.pcard .pd{margin:0;color:var(--mut);font-size:14px;line-height:1.7}
+.pcard .pd{margin:0;color:var(--mut);font-size:14px;line-height:1.7;white-space:pre-line;overflow-wrap:anywhere}
 .pprog{display:flex;align-items:center;gap:10px}
 .ppbar{flex:1;height:6px;border-radius:3px;background:#232329;overflow:hidden}
 .ppbar span{display:block;height:100%;border-radius:3px;background:var(--acc);transition:width .3s}
