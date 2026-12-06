@@ -211,9 +211,16 @@ function taskItem(t) {
   const a = t.assignee || "agent1", ns = t.notes || [];
   return `<div class="titem ${t.done ? "isdone" : ""}" data-id="${esc(t.id)}">${t.every ? `<span class="recicon" title="مهمة متكررة لا تُغلق">🔁</span>` : `<button class="tchk ${t.done ? "on" : ""}" data-id="${esc(t.id)}" data-done="${t.done ? 0 : 1}" role="checkbox" aria-checked="${!!t.done}" aria-label="تمت"></button>`}${t.done ? "" : `<span class="dhandle" title="اسحب لإعادة الترتيب">⠿</span>`}<div class="tmain">${editT === t.id ? `<form class="teditform" data-id="${esc(t.id)}"><input class="search" maxlength="300" value="${esc(t.text)}" required autocomplete="off"><button type="submit" class="btn sm primary">حفظ</button><button type="button" class="btn sm tcancel">إلغاء</button></form>` : `<span class="ttext">${esc(t.text)}</span>`}${t.every ? recLine(t) : ""}<span class="meta">كتبها: ${esc(WRL[t.by] || "عمر 1")}${t.done ? " · تمت " + ago(t.doneAt) : ""}</span>
     ${ns.length ? `<div class="oynotes">${ns.map(n => `<div class="noteline">${esc(n.text)}<div class="meta">${esc(WRL[n.by] || n.by)} · ${when(n.ts)}</div></div>`).join("")}</div>` : ""}
-    <form class="tnoteform" data-id="${esc(t.id)}"><input class="search" maxlength="1500" placeholder="ملاحظة على المهمة..." autocomplete="off" required><button class="btn sm" type="submit">إضافة</button></form></div><span class="asg a-${esc(a)}"><label>مسندة إلى</label>${asgSel("tasg", a, `data-id="${esc(t.id)}"`)}</span><button class="tedit" data-id="${esc(t.id)}" aria-label="تعديل المهمة">✎</button><button class="tdel" data-id="${esc(t.id)}" aria-label="حذف المهمة">✕</button></div>`;
+    <form class="tnoteform" data-id="${esc(t.id)}"><input class="search" maxlength="1500" placeholder="ملاحظة على المهمة..." autocomplete="off" required><button class="btn sm" type="submit">إضافة</button></form></div><span class="asg a-${esc(a)}"><label>مسندة إلى</label>${asgSel("tasg", a, `data-id="${esc(t.id)}"`)}</span><button class="tedit" data-id="${esc(t.id)}" aria-label="تعديل المهمة">✎</button>${t.every || t.done ? "" : `<button class="trec" data-id="${esc(t.id)}" title="اجعلها متكررة" aria-label="اجعلها متكررة">🔁</button>`}<button class="tdel" data-id="${esc(t.id)}" aria-label="حذف المهمة">✕</button></div>`;
 }
 const cadLbl = n => n === 1 ? "يوميًا" : n === 7 ? "أسبوعيًا" : n === 2 ? "كل يومين" : n <= 10 ? `كل ${n} أيام` : `كل ${n} يومًا`;
+const recSelHtml = attrs => `<select class="recsel" ${attrs}><option value="1">يومي</option><option value="3">كل 3 أيام</option><option value="7">أسبوعي</option><option value="x">كل X يوم</option></select><input type="number" class="recx" min="2" max="30" value="2" hidden>`;
+const recVal = wrap => { const sel = wrap && wrap.querySelector(".recsel"); if (!sel) return 0; if (sel.value === "x") return Math.min(30, Math.max(2, +wrap.querySelector(".recx").value || 2)); return +sel.value; };
+async function recConvert(id, wrap) {
+  const n = recVal(wrap);
+  const list = (state.tasks[projId] || []), body = list.map(t => t.id === id ? { ...t, every: n, timeHint: "", lastRun: "", lastResult: "", runs: 0 } : t);
+  try { await api("/api/tasks", { method: "PUT", body: JSON.stringify({ project: projId, tasks: body }) }); state.tasks[projId] = body; renderProj(); toast("صارت مهمة متكررة."); } catch (er) { toast("تعذر التحديث."); }
+}
 const nextRun = t => { if (!t.lastRun) return null; const d = new Date(t.lastRun); if (isNaN(d)) return null; d.setDate(d.getDate() + (t.every || 1)); return d; };
 const fmtDay = d => d.toLocaleDateString("ar-u-nu-latn", { month: "short", day: "numeric" }) + " " + d.toLocaleTimeString("ar-u-nu-latn", { hour: "2-digit", minute: "2-digit" });
 const recLine = t => { const nx = nextRun(t); return `<div class="recln">🔁 متكررة · ${cadLbl(t.every)} · آخر مرة: ${t.lastRun ? ago(t.lastRun) : "لم تُشغَّل بعد"} · التالي: ${nx ? fmtDay(nx) : "بعد أول تشغيل"}${t.lastResult ? ` · <span class="recrs">${esc(t.lastResult)}</span>` : ""}</div>`; };
@@ -243,7 +250,7 @@ function renderProj() {
     <p class="muted small">اسحب مهمة من مقبضها لإعادة ترتيبها. تعديلاتك تصل الوكلاء خلال 15 دقيقة.</p>
     <div class="tlist" id="tlist">${tlist.some(x => !x.done) ? tlist.filter(x => !x.done).map(taskItem).join("") : `<div class="muted">${tlist.length ? "كل المهام خلصت." : "لا مهام بعد."}</div>`}</div>
     ${tlist.some(x => x.done) ? `<details class="donearea"><summary>خلصت (${tlist.filter(x => x.done).length})</summary><div class="tlist">${tlist.filter(x => x.done).map(taskItem).join("")}</div></details>` : ""}
-    <form id="taskform" class="taskform"><input id="tasktext" class="search" maxlength="300" placeholder="مهمة جديدة..." autocomplete="off" required><span class="asg a-new"><label>مسندة إلى</label>${asgSel("", space === "agent2" ? "agent2" : "agent1", `id="taskasg"`)}</span><button class="btn primary" type="submit">إضافة</button></form>
+    <form id="taskform" class="taskform"><input id="tasktext" class="search" maxlength="300" placeholder="مهمة جديدة..." autocomplete="off" required><span class="asg a-new"><label>مسندة إلى</label>${asgSel("", space === "agent2" ? "agent2" : "agent1", `id="taskasg"`)}</span><button type="button" class="rectog" id="rectog" title="مهمة متكررة">🔁</button><span class="recwrap" id="recwrap" hidden>${recSelHtml('id="recsel"')}</span><button class="btn primary" type="submit">إضافة</button></form>
   </article>
   ${(state.collections || {})[p.id] ? `<article class="card" id="collcard"></article>` : ""}
   <article class="card rules">
@@ -344,7 +351,8 @@ document.addEventListener("submit", async e => {
   }
   if (f.id === "taskform") {
     e.preventDefault(); const inp = $("#tasktext"); const text = inp.value.trim(); if (!text || !projId) return; inp.value = "";
-    try { const r = await api("/api/tasks", { method: "POST", body: JSON.stringify({ project: projId, text, assignee: $("#taskasg").value }) }); (state.tasks[projId] = state.tasks[projId] || []).push(r.task); renderProj(); toast("أُضيفت المهمة. تصل الوكلاء خلال 15 دقيقة."); }
+    const rw = $("#recwrap"), every = rw && !rw.hidden ? recVal(rw) : 0;
+    try { const r = await api("/api/tasks", { method: "POST", body: JSON.stringify({ project: projId, text, assignee: $("#taskasg").value, ...(every ? { every } : {}) }) }); (state.tasks[projId] = state.tasks[projId] || []).push(r.task); renderProj(); toast(every ? "أُضيفت مهمة متكررة. تصل الوكلاء خلال 15 دقيقة." : "أُضيفت المهمة. تصل الوكلاء خلال 15 دقيقة."); }
     catch (er) { toast("تعذر إضافة المهمة."); }
   }
   if (f.id === "pform") {
@@ -395,6 +403,8 @@ document.addEventListener("click", async e => {
   const pm = e.target.closest(".pmove"); if (pm) { const id = pm.dataset.id, d = +pm.dataset.dir, a = state.projects, i = a.findIndex(x => x.id === id), j = i + d; if (j < 0 || j >= a.length) return; [a[i], a[j]] = [a[j], a[i]]; render(); try { await api("/api/project/reorder", { method: "POST", body: JSON.stringify({ ids: a.map(x => x.id) }) }); toast("تغيّر الترتيب."); } catch (er) { toast("تعذر حفظ الترتيب."); load(true); } return; }
   if (e.target.id === "pd_cancel") { $("#pdlg").close(); return; }
   if (e.target.id === "pd_delete") { if (!pdArm) { pdArm = true; $("#pd_warn").hidden = false; e.target.textContent = "نعم، احذف كل شيء"; return; } try { const r = await api("/api/project/delete", { method: "POST", body: JSON.stringify({ id: pdId }) }); state.projects = state.projects.filter(x => x.id !== pdId); delete state.tasks[pdId]; delete (state.rules || {})[pdId]; if (state.collections) delete state.collections[pdId]; state.onYou = (state.onYou || []).filter(x => x.project !== pdId); $("#pdlg").close(); if (projId === pdId) location.hash = "#/"; render(); toast("حُذف المشروع وكل ما تحته."); } catch (er) { toast("تعذر الحذف."); } return; }
+  if (e.target.id === "rectog") { const rw = $("#recwrap"); rw.hidden = !rw.hidden; e.target.classList.toggle("on", !rw.hidden); return; }
+  const trc = e.target.closest(".trec"); if (trc) { const span = document.createElement("span"); span.className = "recwrap"; span.innerHTML = recSelHtml(`data-tid="${esc(trc.dataset.id)}"`); trc.replaceWith(span); span.querySelector(".recsel").focus(); return; }
   const te = e.target.closest(".tedit"); if (te) { editT = te.dataset.id; renderProj(); const i = document.querySelector(".teditform input"); if (i) i.focus(); return; }
   if (e.target.closest(".tcancel")) { editT = null; renderProj(); return; }
   const oe = e.target.closest(".oyedit"); if (oe) { editOY = oe.dataset.id; onyou(); return; }
@@ -424,6 +434,14 @@ document.addEventListener("click", async e => {
 });
 /* ---- assign + drag + misc ---- */
 document.addEventListener("change", async e => {
+  const rs = e.target.closest(".recsel");
+  if (rs) {
+    const wrap = rs.closest(".recwrap"); const x = wrap && wrap.querySelector(".recx"); if (x) x.hidden = rs.value !== "x";
+    if (!rs.dataset.tid || rs.value === "x") return;
+    await recConvert(rs.dataset.tid, wrap); return;
+  }
+  const rx = e.target.closest(".recx");
+  if (rx) { const wrap = rx.closest(".recwrap"); const sel2 = wrap && wrap.querySelector(".recsel"); if (sel2 && sel2.dataset.tid && sel2.value === "x") await recConvert(sel2.dataset.tid, wrap); return; }
   const sel = e.target.closest(".tasg"); if (!sel) return; const id = sel.dataset.id;
   try { const r = await api("/api/tasks/assign", { method: "POST", body: JSON.stringify({ project: projId, id, assignee: sel.value }) }); Object.assign(state.tasks[projId].find(x => x.id === id), r.task); renderProj(); toast("تغيّر الإسناد."); } catch (er) { toast("تعذر تغيير الإسناد."); }
 });
