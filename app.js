@@ -81,7 +81,8 @@ const cntr = p => {
 };
 const subLine = s => {
   const oy = s.oy && (state.onYou || []).find(o => o.id === s.oy), resolved = !!(oy && oy.done);
-  const ans = resolved ? String(((oy.notes || [])[((oy.notes || []).length - 1)] || "")).slice(0, 160) : "";
+  const ns = resolved ? (oy.notes || []) : [], last = ns.length ? ns[ns.length - 1] : null;
+  const ans = resolved ? String((last && (last.text || last.title)) || last || "").slice(0, 160) : "";
   return `<div class="subp"><span class="sdot st-${resolved ? "done" : esc(s.status)}"></span><div><b>${esc(s.title)}</b><div class="why2">${esc(s.detail)}</div>${resolved ? `<div class="resolved">أجبت: ${esc(ans || "تمت الإجابة")}</div>` : (s.reason ? `<div class="reason">${esc(s.reason)}</div>` : "")}</div></div>`;
 };
 function projCard(p) {
