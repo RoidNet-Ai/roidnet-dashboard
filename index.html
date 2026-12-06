@@ -1,49 +1,57 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#141416">
-<title>RoidNet Control</title>
-<link rel="stylesheet" href="style.css?v=5">
+<title>RoidNet — لوحة التحكم</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <div class="glow" aria-hidden="true"></div>
 <header class="top">
-  <div class="brand"><span class="logo"><i></i><i></i></span><b>RoidNet</b><span class="sub">Control</span></div>
-  <nav id="tabs" class="tabs" aria-label="Sections">
-    <button data-tab="overview" class="on">Overview</button>
-    <button data-tab="onyou">On you <span id="b-onyou" class="badge" hidden></span></button>
-    <button data-tab="work">In work</button>
-    <button data-tab="warehouse">Warehouse</button>
-    <button data-tab="notes">Notes <span id="b-notes" class="badge" hidden></span></button>
+  <div class="brand"><span class="logo"><i></i><i></i></span><b>RoidNet</b><span class="sub">لوحة التحكم</span></div>
+  <nav id="tabs" class="tabs" aria-label="الأقسام">
+    <button data-tab="overview" class="on">نظرة عامة</button>
+    <button data-tab="onyou">عليك <span id="b-onyou" class="badge" hidden></span></button>
+    <button data-tab="work">قيد العمل</button>
+    <button data-tab="warehouse">المستودع</button>
+    <button data-tab="notes">الملاحظات <span id="b-notes" class="badge" hidden></span></button>
   </nav>
-  <div class="sync"><span id="syncdot" class="dot"></span><span id="synctxt">connecting</span></div>
+  <div class="sync"><span id="syncdot" class="dot"></span><span id="synctxt">جارٍ الاتصال</span></div>
 </header>
 
 <main id="app" hidden>
+  <div class="spaces" id="spaces"><span>المساحة:</span><button data-space="instinct" class="on">إنستينكت</button><button data-space="agent2">الوكيل الثاني</button></div>
   <section id="tab-overview" class="tab">
     <div id="needs"></div>
     <div class="grid stats" id="stats"></div>
-    <div class="row-head"><h2>Projects</h2><p>Your switches. On means your agents keep working it until it is finished.</p></div>
+    <div class="row-head"><h2>المشاريع</h2><p>مفاتيحك. التشغيل يعني أن وكلاءك يواصلون العمل حتى يكتمل المشروع.</p></div>
     <div class="grid projects" id="projects"></div>
-    <p class="reach"><b>How to reach me.</b> Anything you write here, on a project, an app, or the Notes tab, reaches your agents within 15 minutes. The switches only route work. Publishing, spending and account changes still wait for your yes.</p>
+    <p class="reach"><b>كيف تصل إلي.</b> أي شيء تكتبه هنا، على مشروع أو تطبيق أو في تبويب الملاحظات، يصل وكلاءك خلال 15 دقيقة. المفاتيح توجّه العمل فقط. النشر والدفع وتغيير الحسابات تبقى بانتظار موافقتك.</p>
+  </section>
+
+  <section id="tab-project" class="tab" hidden>
+    <div id="projpage"></div>
   </section>
 
   <section id="tab-onyou" class="tab" hidden>
-    <div class="row-head"><h2>On you</h2><p id="oycap"></p></div>
+    <div class="row-head"><h2>عليك</h2><p id="oycap"></p></div>
     <div class="grid projects" id="onyou"></div>
   </section>
 
   <section id="tab-notes" class="tab" hidden>
-    <div class="row-head"><h2>Your notes</h2><p>Write a note on any project or app and it reaches your agents within 15 minutes. You can also write a general one.</p></div>
-    <div class="notes-bar"><button class="btn primary" id="newgen">Write a general note</button></div>
+    <div class="row-head"><h2>ملاحظاتك</h2><p>اكتب ملاحظة على أي مشروع أو تطبيق وتصل وكلاءك خلال 15 دقيقة. يمكنك أيضًا كتابة ملاحظة عامة.</p></div>
+    <div class="notes-bar"><button class="btn primary" id="newgen">اكتب ملاحظة عامة</button></div>
     <div class="list" id="notes"></div>
   </section>
 
   <section id="tab-work" class="tab" hidden>
-    <div class="row-head"><h2>In work</h2><p id="workcap"></p></div>
+    <div class="row-head"><h2>قيد العمل</h2><p id="workcap"></p></div>
     <div class="grid apps" id="work"></div>
   </section>
 
@@ -51,38 +59,38 @@
     <div class="grid wh-top">
       <div class="card donutcard"><div id="donut"></div><ul id="legend" class="legend"></ul></div>
       <div class="card filtercard">
-        <h3>Warehouse</h3>
+        <h3>المستودع</h3>
         <p id="whcap" class="muted"></p>
-        <input id="q" class="search" type="search" placeholder="Search apps" autocomplete="off">
+        <input id="q" class="search" type="search" placeholder="ابحث في التطبيقات" autocomplete="off">
         <div id="chips" class="chips"></div>
         <p id="method" class="method"></p>
       </div>
     </div>
     <div class="grid apps" id="wh"></div>
-    <div class="more"><button id="more" class="btn" hidden>Show more</button></div>
+    <div class="more"><button id="more" class="btn" hidden>أظهر المزيد</button></div>
   </section>
 </main>
 
 <div id="lock" class="lock">
   <form id="lockform" class="card lockcard" autocomplete="off">
     <span class="logo big"><i></i><i></i></span>
-    <h1>RoidNet Control</h1>
-    <p class="muted">Enter your passcode. It stays in this browser.</p>
-    <input id="pass" type="password" placeholder="Passcode" autocomplete="current-password" required>
-    <button class="btn primary" type="submit">Open</button>
+    <h1>RoidNet</h1>
+    <p class="muted">أدخل كلمة المرور. تبقى في هذا المتصفح.</p>
+    <input id="pass" type="password" placeholder="كلمة المرور" autocomplete="current-password" required>
+    <button class="btn primary" type="submit">فتح</button>
     <p id="lockerr" class="err" hidden></p>
   </form>
 </div>
 <dialog id="dlg" class="dlg"><form method="dialog" id="noteform" class="card">
-  <h3 id="dlgtitle">Note</h3><p class="muted" id="dlgsub"></p>
-  <div id="pnamewrap" hidden><input id="pname" class="search" maxlength="80" placeholder="Project name" autocomplete="off"></div>
-  <div class="seg2" role="radiogroup"><label><input type="radio" name="kind" value="note" checked><span>Note</span></label><label><input type="radio" name="kind" value="task"><span>Task for the agents</span></label></div>
-  <textarea id="notetext" rows="5" maxlength="1500" placeholder="Write here" required></textarea>
-  <div class="dlgbtn"><button type="button" class="btn" id="dlgcancel">Cancel</button><button type="submit" class="btn primary">Send</button></div>
-  <p class="muted small">Goes to your agents within 15 minutes. Notes do not approve publishing, spending or account changes.</p>
+  <h3 id="dlgtitle">ملاحظة</h3><p class="muted" id="dlgsub"></p>
+  <div id="pnamewrap" hidden><input id="pname" class="search" maxlength="80" placeholder="اسم المشروع" autocomplete="off"></div>
+  <div class="seg2" role="radiogroup"><label><input type="radio" name="kind" value="note" checked><span>ملاحظة</span></label><label><input type="radio" name="kind" value="task"><span>مهمة للوكلاء</span></label></div>
+  <textarea id="notetext" rows="5" maxlength="1500" placeholder="اكتب هنا" required></textarea>
+  <div class="dlgbtn"><button type="button" class="btn" id="dlgcancel">إلغاء</button><button type="submit" class="btn primary">إرسال</button></div>
+  <p class="muted small">يصل وكلاءك خلال 15 دقيقة. الملاحظات لا توافق على النشر أو الدفع أو تغيير الحسابات.</p>
 </form></dialog>
 <div id="toast" class="toast" hidden></div>
-<script src="config.js?v=4"></script>
-<script src="app.js?v=5"></script>
+<script src="config.js?v=6"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
