@@ -128,8 +128,11 @@ function itemCard(c, r, pid) {
   const tags = lc ? (lv.length ? lv.map(x => `<span class="tag bad">${esc((lc.options || {})[x] || x)}</span>`).join("") : (lc.empty ? `<span class="tag good">${esc(lc.empty)}</span>` : "")) : "";
   const rest = c.columns.filter(x => x !== tc && x !== sc && x !== lc && r[x.key] !== undefined && r[x.key] !== null && r[x.key] !== "");
   const nt = nTarget(pid, key);
+  const pv = ((state.projects.find(p => p.id === pid) || {}).previews || []).find(v => v.pkg === key);
+  const tryrow = pv ? (pv.url ? `<a class="trybtn" href="${esc(pv.url)}" target="_blank" rel="noopener">جرّب التطبيق ‹</a>${pv.expiry ? `<span class="tryexp">ينتهي: ${esc(pv.expiry)}</span>` : ""}` : `<span class="trybtn pending">الرابط يُنشأ عند الطلب</span>`) : "";
   return `<article class="card app" data-n="${esc(key)}"><div class="t"><span class="ring s${sv}"></span>${isLatin(key) ? ltr(key) : esc(key)}${sc ? `<em>${esc((sc.options || {})[sv] || "")}</em>` : ""}</div>
     ${sc ? `<div class="bar" style="grid-template-columns:repeat(${smax},1fr)">${bar}</div>` : ""}${tags ? `<div class="miss">${tags}</div>` : ""}
+    ${tryrow ? `<div class="tryrow">${tryrow}</div>` : ""}
     <dl class="detail">${rest.map(x => `<dt>${esc(x.label)}</dt><dd>${cellVal(x, r[x.key])}</dd>`).join("")}</dl>
     <div class="appnotes">${noteLines(nt.type, nt.id)}<div class="row2"><button class="btn sm addnote" data-type="${nt.type}" data-id="${esc(nt.id)}" data-label="${esc(key)}">أضف ملاحظة أو مهمة</button></div></div></article>`;
 }
@@ -209,8 +212,6 @@ function taskItem(t) {
     ${ns.length ? `<div class="oynotes">${ns.map(n => `<div class="noteline">${esc(n.text)}<div class="meta">${esc(WRL[n.by] || n.by)} · ${when(n.ts)}</div></div>`).join("")}</div>` : ""}
     <form class="tnoteform" data-id="${esc(t.id)}"><input class="search" maxlength="1500" placeholder="ملاحظة على المهمة..." autocomplete="off" required><button class="btn sm" type="submit">إضافة</button></form></div><span class="asg a-${esc(a)}"><label>مسندة إلى</label>${asgSel("tasg", a, `data-id="${esc(t.id)}"`)}</span><button class="tedit" data-id="${esc(t.id)}" aria-label="تعديل المهمة">✎</button><button class="tdel" data-id="${esc(t.id)}" aria-label="حذف المهمة">✕</button></div>`;
 }
-const prevSec = p => { const list = p.previews || []; if (!list.length) return "";
-  return `<article class="card prevcard"><h3 class="sect">معاينة التطبيقات</h3><p class="muted small">روابط تجربة مؤقتة من الوكيل. افتحها واحدًا واحدًا قبل النشر.</p>${list.map(v => `<a class="prevrow" href="${esc(v.url)}" target="_blank" rel="noopener"><span class="prevname">${esc(v.app)}</span>${v.expiry ? `<span class="prevexp">ينتهي: ${esc(v.expiry)}</span>` : ""}<span class="prevopen">افتح ‹</span></a>`).join("")}</article>`; };
 function renderProj() {
   const p = state && state.projects.find(x => x.id === projId);
   const el = $("#projpage");
@@ -232,7 +233,6 @@ function renderProj() {
     ${p.next ? `<div class="pnext"><span class="who ${p.owner === "you" ? "you" : "agents"}">${p.owner === "you" ? "عليك" : "الوكلاء"}</span><span>${esc(p.next)}</span></div>` : ""}
     <div class="pp-actions"><button class="btn sm pedit" data-id="${esc(p.id)}">تعديل المشروع</button></div>
   </article>
-  ${prevSec(p)}
   <article class="card">
     <h3 class="sect">المهام</h3>
     <p class="muted small">اسحب مهمة من مقبضها لإعادة ترتيبها. تعديلاتك تصل الوكلاء خلال 15 دقيقة.</p>
