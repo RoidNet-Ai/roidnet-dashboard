@@ -171,3 +171,14 @@ body{font-family:Almarai,Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-se
 .titem.isdone .ttext{text-decoration:line-through;color:var(--mut)}
 .tnoteform{display:flex;gap:6px;margin-top:6px}.tnoteform .search{flex:1;padding:7px 10px;font-size:13px}
 .titem{align-items:flex-start}
+.stat.done .v{color:var(--ok)}.stat.wait .v{color:var(--hold)}.stat.late .v{color:var(--bad)}
+.blist{display:grid;gap:10px;margin-bottom:26px}.brow{padding:14px 16px;display:grid;gap:4px;border-right:3px solid var(--bad)}
+.bwhat{font-weight:700}.bwhy{color:var(--mut);font-size:14px}.bmeta{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--mut)}
+.fl{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--mut)}.fl textarea,.fl .search{font:inherit}
+.sel{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:12px;padding:10px;font:inherit}
+.btn.danger{background:#3a1717;border-color:#7a2b2b;color:#ff9a9a;margin-inline-end:auto}
+.warnbox{background:#2a1a12;border:1px solid #7a4a2b;border-radius:12px;padding:10px 12px;color:#ffc89a;font-size:14px;margin:0}
+.pmv{margin-inline-start:auto;display:flex;gap:6px}.pedit-pg{margin-bottom:10px}
+.tedit{background:none;border:0;color:var(--mut);cursor:pointer;font-size:16px;padding:4px 6px}.tedit:hover{color:var(--txt)}
+.teditform,.oyeditform{display:flex;gap:6px;flex-wrap:wrap;width:100%}.teditform .search{flex:1;min-width:160px}
+.oyeditform{flex-direction:column}

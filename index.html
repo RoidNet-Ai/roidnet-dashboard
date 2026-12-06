@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 <div class="glow" aria-hidden="true"></div>
@@ -28,6 +28,7 @@
   <section id="tab-overview" class="tab">
     <div id="needs"></div>
     <div class="grid stats" id="stats"></div>
+    <div id="blockers"></div>
     <div class="row-head"><h2>المشاريع</h2><p>مفاتيحك. التشغيل يعني أن وكلاءك يواصلون العمل حتى يكتمل المشروع.</p></div>
     <div class="grid projects" id="projects"></div>
     <div class="row-head"><h2>أُنجز اليوم</h2><p id="acccap"></p></div>
@@ -62,6 +63,15 @@
     <p id="lockerr" class="err" hidden></p>
   </form>
 </div>
+<dialog id="pdlg" class="dlg"><form id="pform" class="card">
+  <h3 id="pdtitle">مشروع</h3>
+  <label class="fl">الاسم<input id="pd_title" class="search" maxlength="80" required autocomplete="off"></label>
+  <label class="fl">التفاصيل<textarea id="pd_detail" rows="3" maxlength="600"></textarea></label>
+  <label class="fl">الخطوة التالية<input id="pd_next" class="search" maxlength="300" autocomplete="off"></label>
+  <label class="fl">الحالة<select id="pd_status" class="sel"><option value="running">يعمل</option><option value="progress">قيد التقدم</option><option value="waiting">بانتظارك</option><option value="blocked">متوقف</option><option value="done">مكتمل</option></select></label>
+  <p id="pd_warn" class="warnbox" hidden>سيُحذف المشروع وكل ما تحته: مهامه وملف قواعده وجدوله والأمور المرتبطة به في «عليك». لا يمكن التراجع.</p>
+  <div class="dlgbtn"><button type="button" class="btn danger" id="pd_delete" hidden>حذف المشروع</button><button type="button" class="btn" id="pd_cancel">إلغاء</button><button type="submit" class="btn primary">حفظ</button></div>
+</form></dialog>
 <dialog id="dlg" class="dlg"><form method="dialog" id="noteform" class="card">
   <h3 id="dlgtitle">ملاحظة</h3><p class="muted" id="dlgsub"></p>
   <div id="pnamewrap" hidden><input id="pname" class="search" maxlength="80" placeholder="اسم المشروع" autocomplete="off"></div>
@@ -71,7 +81,7 @@
   <p class="muted small">يصل وكلاءك خلال 15 دقيقة. الملاحظات لا توافق على النشر أو الدفع أو تغيير الحسابات.</p>
 </form></dialog>
 <div id="toast" class="toast" hidden></div>
-<script src="config.js?v=11"></script>
-<script src="app.js?v=11"></script>
+<script src="config.js?v=12"></script>
+<script src="app.js?v=12"></script>
 </body>
 </html>
