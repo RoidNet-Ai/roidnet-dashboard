@@ -239,9 +239,10 @@ async function saveBox() {
   try { await api("/api/box", { method: "PUT", body: JSON.stringify(body) }); toast("حُفظت. تصل الوكلاء خلال 15 دقيقة."); } catch (er) { toast("تعذر الحفظ."); }
 }
 
+const APPPG = { "app-zakat": "zakat", "app-sleep": "sleep", "app-invoice": "invoice", "app-cdl": "cdl", "app-citizen": "citizen", "app-jamiya": "jamiya", "app-hijri": "hijri", "app-vape": "vape" };
 function taskItem(t) {
   const a = t.assignee || "agent1", ns = t.notes || [];
-  return `<div class="titem ${t.done ? "isdone" : ""}" data-id="${esc(t.id)}">${t.every ? `<span class="recicon" title="مهمة متكررة لا تُغلق">🔁</span>` : `<button class="tchk ${t.done ? "on" : ""}" data-id="${esc(t.id)}" data-done="${t.done ? 0 : 1}" role="checkbox" aria-checked="${!!t.done}" aria-label="تمت"></button>`}${t.done ? "" : `<span class="dhandle" title="اسحب لإعادة الترتيب">⠿</span>`}<div class="tmain">${editT === t.id ? `<form class="teditform" data-id="${esc(t.id)}"><input class="search" maxlength="300" value="${esc(t.text)}" required autocomplete="off"><button type="submit" class="btn sm primary">حفظ</button><button type="button" class="btn sm tcancel">إلغاء</button></form>` : `<span class="ttext">${esc(t.text)}</span>`}${t.every ? recLine(t) : ""}<span class="meta">كتبها: ${esc(WRL[t.by] || "عمر 1")}${t.done ? " · تمت " + ago(t.doneAt) : ""}</span>
+  return `<div class="titem ${t.done ? "isdone" : ""}" data-id="${esc(t.id)}">${t.every ? `<span class="recicon" title="مهمة متكررة لا تُغلق">🔁</span>` : `<button class="tchk ${t.done ? "on" : ""}" data-id="${esc(t.id)}" data-done="${t.done ? 0 : 1}" role="checkbox" aria-checked="${!!t.done}" aria-label="تمت"></button>`}${t.done ? "" : `<span class="dhandle" title="اسحب لإعادة الترتيب">⠿</span>`}<div class="tmain">${editT === t.id ? `<form class="teditform" data-id="${esc(t.id)}"><input class="search" maxlength="300" value="${esc(t.text)}" required autocomplete="off"><button type="submit" class="btn sm primary">حفظ</button><button type="button" class="btn sm tcancel">إلغاء</button></form>` : `<span class="ttext">${esc(t.text)}</span>`}${t.value ? `<div class="tval"><input class="tvin" readonly value="${esc(t.value)}" dir="ltr"><button type="button" class="btn sm primary tvcp">نسخ</button></div>` : ""}${t.every ? recLine(t) : ""}<span class="meta">كتبها: ${esc(WRL[t.by] || "عمر 1")}${t.done ? " · تمت " + ago(t.doneAt) : ""}</span>
     ${ns.length ? `<div class="oynotes">${ns.map(n => `<div class="noteline">${esc(n.text)}<div class="meta">${esc(WRL[n.by] || n.by)} · ${when(n.ts)}</div></div>`).join("")}</div>` : ""}
     <form class="tnoteform" data-id="${esc(t.id)}"><input class="search" maxlength="1500" placeholder="ملاحظة على المهمة..." autocomplete="off" required><button class="btn sm" type="submit">إضافة</button></form></div><span class="asg a-${esc(a)}"><label>مسندة إلى</label>${asgSel("tasg", a, `data-id="${esc(t.id)}"`)}</span><button class="tedit" data-id="${esc(t.id)}" aria-label="تعديل المهمة">✎</button>${t.every || t.done ? "" : `<button class="trec" data-id="${esc(t.id)}" title="اجعلها متكررة" aria-label="اجعلها متكررة">🔁</button>`}<button class="tdel" data-id="${esc(t.id)}" aria-label="حذف المهمة">✕</button></div>`;
 }
@@ -276,6 +277,7 @@ function renderProj() {
     ${p.next ? `<div class="pnext"><span class="who ${p.owner === "you" ? "you" : "agents"}">${p.owner === "you" ? "عليك" : "الوكلاء"}</span><span>${esc(p.next)}</span></div>` : ""}
     <div class="pp-actions"><button class="btn sm pedit" data-id="${esc(p.id)}">تعديل المشروع</button></div>
   </article>
+  ${APPPG[p.id] ? `<a class="btn primary" style="display:block;text-align:center;margin:0 0 12px" href="apps/#${APPPG[p.id]}">صفحة التطبيق ‹</a>` : ""}
   <article class="card">
     <h3 class="sect">المهام</h3>
     <p class="muted small">اسحب مهمة من مقبضها لإعادة ترتيبها. تعديلاتك تصل الوكلاء خلال 15 دقيقة.</p>
@@ -525,3 +527,5 @@ route();
 if (localStorage.getItem(LS)) { skeleton(); $("#app").hidden = false; load(true); } else $("#lock").hidden = false;
 setInterval(() => { if ($("#app").hidden || document.hidden) return; if (document.querySelector(".teditform,.oyeditform,.rls-form:not([hidden])") || $("#dlg").open || $("#pdlg").open) return; load(true); }, 120000);
 })();
+
+document.addEventListener("click", e => { const b = e.target.closest(".tvcp"); if (!b) return; const i = b.parentNode.querySelector(".tvin"); try { navigator.clipboard.writeText(i.value); } catch (er) { i.select(); document.execCommand("copy"); } b.textContent = "نُسخ ✓"; setTimeout(() => b.textContent = "نسخ", 1500); });
