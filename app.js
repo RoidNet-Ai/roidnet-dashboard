@@ -39,7 +39,7 @@ function blockerList() {
   openOy.forEach(x => out.push({ what: x.blocks || x.title, why: x.title, who: "عليك", since: x.since }));
   state.projects.forEach(p => {
     const subs = (p.sub || []).filter(x => x.status === "blocked" || x.status === "waiting");
-    subs.forEach(x => { const lnk = x.oy && openOy.some(o => o.id === x.oy); if (!lnk) out.push({ what: x.title, why: x.reason || x.detail || "", who: "", since: "" }); });
+    subs.forEach(x => { const lnk = x.oy && oy.some(o => o.id === x.oy); if (!lnk) out.push({ what: x.title, why: x.reason || x.detail || "", who: "", since: "" }); });
     if (!(p.sub || []).length && (p.status === "blocked" || p.status === "waiting")) out.push({ what: p.title, why: p.next || p.detail || "", who: "", since: p.updated || "" });
   });
   return out.sort((a, b) => (a.since || "9").localeCompare(b.since || "9"));
@@ -79,18 +79,20 @@ const cntr = p => {
   if (p.current > 0) return `<div class="pnum"><div class="pnrow"><span class="pnbig">${p.current}</span>${p.clabel ? `<span class="pnlbl">${esc(p.clabel)}</span>` : ""}</div></div>`;
   return "";
 };
+const subLine = s => {
+  const oy = s.oy && (state.onYou || []).find(o => o.id === s.oy), resolved = !!(oy && oy.done);
+  const ans = resolved ? String(((oy.notes || [])[((oy.notes || []).length - 1)] || "")).slice(0, 160) : "";
+  return `<div class="subp"><span class="sdot st-${resolved ? "done" : esc(s.status)}"></span><div><b>${esc(s.title)}</b><div class="why2">${esc(s.detail)}</div>${resolved ? `<div class="resolved">أجبت: ${esc(ans || "تمت الإجابة")}</div>` : (s.reason ? `<div class="reason">${esc(s.reason)}</div>` : "")}</div></div>`;
+};
 function projCard(p) {
   const st = badge(p), tl = (state.tasks || {})[p.id] || [], td = tl.filter(x => x.done).length;
   return `<article class="card pcard ${p.on ? "on" : ""}" data-pid="${esc(p.id)}">
     <div class="pc-top"><span class="pill st-${esc(st)}"><i></i>${STATUS[st] || esc(st)}</span>
     <button class="tgl" role="switch" aria-checked="${p.on}" aria-label="${esc(p.title)}" data-id="${esc(p.id)}" ${busy.has(p.id) ? "disabled" : ""}></button></div>
     <h3>${esc(p.title)}</h3>
-    <p class="pd">${esc(p.detail)}</p>
+    <p class="pd oneline">${esc(p.detail)}</p>
     ${cntr(p)}
     ${tl.length ? taskProg(tl) : ""}
-    ${(p.sub || []).map(s => `<div class="subp"><span class="sdot st-${esc(s.status)}"></span><div><b>${esc(s.title)}</b><div class="why2">${esc(s.detail)}</div>${s.reason ? `<div class="reason">${esc(s.reason)}</div>` : ""}</div></div>`).join("")}
-    ${p.next ? `<div class="pnext"><span class="who ${p.owner === "you" ? "you" : "agents"}">${p.owner === "you" ? "عليك" : "الوكلاء"}</span><span>${esc(p.next)}</span></div>` : ""}
-    ${noteLines("project", p.id)}
     <div class="pc-actions"><button class="btn primary sm openp grow" data-id="${esc(p.id)}">فتح المشروع</button><button class="ibtn pedit" data-id="${esc(p.id)}" title="تعديل المشروع" aria-label="تعديل المشروع">✎</button><button class="ibtn addnote" data-type="project" data-id="${esc(p.id)}" data-label="${esc(p.title)}" title="أضف ملاحظة أو مهمة" aria-label="أضف ملاحظة أو مهمة">＋</button><span class="pmv"><button class="ibtn pmove" data-id="${esc(p.id)}" data-dir="-1" title="قدّم" aria-label="قدّم">▶</button><button class="ibtn pmove" data-id="${esc(p.id)}" data-dir="1" title="أخّر" aria-label="أخّر">◀</button></span></div>
     <div class="pc-foot"><span>${p.on ? "مفعّل. الوكلاء يعملون عليه" : "مطفأ"}</span><span>${p.updated ? "حُدّث " + ago(p.updated) : ""}</span></div></article>`;
 }
