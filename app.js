@@ -347,7 +347,7 @@ document.addEventListener("click", async e => {
   const nd = e.target.closest(".ndel"); if (nd) { const id = nd.dataset.id; try { await api("/api/notes/delete", { method: "POST", body: JSON.stringify({ id }) }); notes = notes.filter(x => x.id !== id); render(); toast("حُذفت الملاحظة."); } catch (er) { toast("تعذر الحذف."); } return; }
   const db = e.target.closest(".donebtn"); if (db) { api("/api/notes/done", { method: "POST", body: JSON.stringify({ id: db.dataset.id, done: db.dataset.done === "1" }) }).then(r => { const n = notes.find(x => x.id === r.note.id); Object.assign(n, r.note); render(); }).catch(() => toast("تعذر تحديث الملاحظة.")); return; }
   const sp = e.target.closest("[data-space]"); if (sp && sp.dataset.space !== space) { space = sp.dataset.space; document.querySelectorAll("[data-space]").forEach(b => b.classList.toggle("on", b === sp)); state = null; notes = []; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab = "overview"); sync(true, "جارٍ التحميل"); load(true); return; }
-  const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; showTab(tab); return; }
+  const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab); return; }
   const g = e.target.closest(".tgl"); if (g) { toggle(g.dataset.id); return; }
   const op = e.target.closest(".openp"); if (op) { location.hash = "#/p/" + op.dataset.id; return; }
   const c = e.target.closest(".chip"); if (c) { cui.stage = +c.dataset.s; cui.shown = 60; renderColl(); return; }
@@ -397,5 +397,5 @@ const th = (location.hash.match(/tab=(\w+)/) || [])[1]; if (th) setTimeout(() =>
 const hm = location.hash.match(/p=([^&/]+)/); if (hm && !location.hash.startsWith("#/p/")) { localStorage.setItem(LS, decodeURIComponent(hm[1])); history.replaceState(null, "", location.pathname + location.search); }
 route();
 if (localStorage.getItem(LS)) load(true); else $("#lock").hidden = false;
-setInterval(() => { if (!$("#app").hidden && !document.hidden) load(true); }, 30000);
+setInterval(() => { if ($("#app").hidden || document.hidden) return; if (document.querySelector(".teditform,.oyeditform") || $("#dlg").open || $("#pdlg").open) return; load(true); }, 30000);
 })();
