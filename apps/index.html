@@ -136,7 +136,7 @@ async function app(id){
     ${field("Privacy policy URL",a.privacy,{ltr:1})}${field("Support URL",a.support,{ltr:1})}${field("Marketing URL",a.marketing,{ltr:1})}${field("Support email",a.email,{ltr:1})}</div>
   <div class="sec play"><h2>🟢 Google Play Console</h2>
     ${field("الفئة (Category)",a.playCat,{ltr:1})}
-    <div class="f"><div class="l">الوسوم الخمسة (Tags)</div><div>${a.tags.map(t=>`<span class="tag" dir="ltr">${esc(t)}</span>`).join("")}</div>${field("كل الوسوم في سطر واحد",a.tags.join(", "),{ltr:1})}</div>
+    ${a.tags.map((t,i)=>field("الوسم "+(i+1)+" من "+a.tags.length+" (Tag)",t,{ltr:1,max:30})).join("")}${field("كل الوسوم في سطر واحد",a.tags.join(", "),{ltr:1})}
     ${play}</div>
   <div class="sec apple"><h2>🔵 App Store Connect</h2>
     ${field("الفئة الأساسية (Primary category)",a.appleCat,{ltr:1})}
