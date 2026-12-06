@@ -148,7 +148,7 @@ function oyCard(x) {
 function onyou() {
   const oy = state.onYou || [], open = oy.filter(x => !x.done), dn = oy.filter(x => x.done);
   $("#oycap").textContent = open.length ? `${open.length} أمور لا يستطيع غيرك فعلها. علّم ✓ عند الانتهاء أو اكتب ملاحظة على أي بند.` : "لا شيء بانتظارك في هذه المساحة.";
-  $("#onyou").innerHTML = open.map(oyCard).join("") + (dn.length ? `<details class="donearea"><summary>خلصت (${amr(dn.length)})</summary><div class="grid projects">${dn.map(oyCard).join("")}</div></details>` : "");
+  $("#onyou").innerHTML = open.map(oyCard).join("") + (dn.length ? `<details class="donearea"><summary>خلصت (${dn.length})</summary><div class="grid projects">${dn.map(oyCard).join("")}</div></details>` : "");
 }
 function notesTab() {
   const ns = notes.slice().reverse();
@@ -158,7 +158,7 @@ function notesTab() {
     ${n.reply ? `<div class="reply"><b>الوكلاء:</b> ${esc(n.reply)}</div>` : ""}</article>`).join("") : `<div class="card muted">لا ملاحظات بعد. استخدم «أضف ملاحظة أو مهمة» على أي بطاقة.</div>`;
 }
 function badges() {
-  const oy = (state.onYou || []).length;
+  const oy = (state.onYou || []).filter(x => !x.done).length;
   const b1 = $("#b-onyou"); b1.hidden = !oy; b1.textContent = oy;
   const open = notes.filter(n => n.status !== "done").length, b2 = $("#b-notes"); b2.hidden = !open; b2.textContent = open;
 }
