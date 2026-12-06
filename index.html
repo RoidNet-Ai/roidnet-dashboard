@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="style.css?v=23">
+<link rel="stylesheet" href="style.css?v=24">
 </head>
 <body>
 <div class="glow" aria-hidden="true"></div>
@@ -87,6 +87,7 @@
   <label class="fl">التفاصيل<textarea id="pd_detail" rows="3" maxlength="600"></textarea></label>
   <label class="fl">الخطوة التالية<input id="pd_next" class="search" maxlength="300" autocomplete="off"></label>
   <label class="fl">الحالة<select id="pd_status" class="sel"><option value="running">يعمل</option><option value="progress">قيد التقدم</option><option value="waiting">بانتظارك</option><option value="blocked">متوقف</option><option value="done">مكتمل</option></select></label>
+  <div class="row3"><label class="fl">الهدف (رقم)<input id="pd_target" type="number" min="0" inputmode="numeric"></label><label class="fl">الحالي (رقم)<input id="pd_current" type="number" min="0" inputmode="numeric"></label><label class="fl">وصف العدّاد<input id="pd_clabel" maxlength="40" placeholder="تطبيق / مقطع / فيديو"></label></div>
   <p id="pd_warn" class="warnbox" hidden>سيُحذف المشروع وكل ما تحته: مهامه وملف قواعده وجدوله والأمور المرتبطة به في «عليك». لا يمكن التراجع.</p>
   <div class="dlgbtn"><button type="button" class="btn danger" id="pd_delete" hidden>حذف المشروع</button><button type="button" class="btn" id="pd_cancel">إلغاء</button><button type="submit" class="btn primary">حفظ</button></div>
 </form></dialog>
@@ -101,7 +102,7 @@
 </form></dialog>
 
 <div id="toast" class="toast" hidden></div>
-<script src="config.js?v=23"></script>
-<script src="app.js?v=23"></script>
+<script src="config.js?v=24"></script>
+<script src="app.js?v=24"></script>
 </body>
 </html>

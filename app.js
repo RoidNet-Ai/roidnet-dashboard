@@ -71,6 +71,7 @@ function accomp() {
   $("#acccap").textContent = t.length ? `${t.length} اليوم · اضغط واحدة لترى ما تم فعلًا` : "لا شيء مسجّل اليوم بعد";
   $("#accomp").innerHTML = t.map(accCard).join("") + (old.length ? `<details class="donearea"><summary>سابقًا (${old.length})</summary>${old.map(accCard).join("")}</details>` : "");
 }
+const cntr = p => (p.target > 0) ? `<div class="pprog cntr"><div class="ppbar"><span style="width:${Math.min(100, Math.round((p.current || 0) / p.target * 100))}%"></span></div><span class="ppt">${p.current || 0}/${p.target}${p.clabel ? " " + esc(p.clabel) : ""}</span></div>` : "";
 function projCard(p) {
   const st = badge(p), tl = (state.tasks || {})[p.id] || [], td = tl.filter(x => x.done).length;
   return `<article class="card pcard ${p.on ? "on" : ""}" data-pid="${esc(p.id)}">
@@ -78,6 +79,7 @@ function projCard(p) {
     <button class="tgl" role="switch" aria-checked="${p.on}" aria-label="${esc(p.title)}" data-id="${esc(p.id)}" ${busy.has(p.id) ? "disabled" : ""}></button></div>
     <h3>${esc(p.title)}</h3>
     <p class="pd">${esc(p.detail)}</p>
+    ${cntr(p)}
     ${tl.length ? `<div class="pprog"><div class="ppbar"><span style="width:${Math.round(td / tl.length * 100)}%"></span></div><span class="ppt">${td}/${tl.length} مهام</span></div>` : ""}
     ${(p.sub || []).map(s => `<div class="subp"><span class="sdot st-${esc(s.status)}"></span><div><b>${esc(s.title)}</b><div class="why2">${esc(s.detail)}</div>${s.reason ? `<div class="reason">${esc(s.reason)}</div>` : ""}</div></div>`).join("")}
     ${p.next ? `<div class="pnext"><span class="who ${p.owner === "you" ? "you" : "agents"}">${p.owner === "you" ? "عليك" : "الوكلاء"}</span><span>${esc(p.next)}</span></div>` : ""}
@@ -211,6 +213,7 @@ function renderProj() {
     <button class="tgl" role="switch" aria-checked="${p.on}" aria-label="${esc(p.title)}" data-id="${esc(p.id)}" ${busy.has(p.id) ? "disabled" : ""}></button></div>
     <div class="pp-title"><h1>${esc(p.title)}</h1></div>
     <p class="pd">${esc(p.detail)}</p>
+    ${cntr(p)}
     ${tlist.length ? `<div class="pprog"><div class="ppbar"><span style="width:${Math.round(td / tlist.length * 100)}%"></span></div><span class="ppt">${td}/${tlist.length} مهام</span></div>` : ""}
     ${(p.sub || []).map(s => `<div class="subp"><span class="sdot st-${esc(s.status)}"></span><div><b>${esc(s.title)}</b><div class="why2">${esc(s.detail)}</div>${s.reason ? `<div class="reason">${esc(s.reason)}</div>` : ""}</div></div>`).join("")}
     ${p.next ? `<div class="pnext"><span class="who ${p.owner === "you" ? "you" : "agents"}">${p.owner === "you" ? "عليك" : "الوكلاء"}</span><span>${esc(p.next)}</span></div>` : ""}
@@ -294,6 +297,7 @@ function openProjDlg(mode, id) {
   pdMode = mode; pdId = id || null; pdArm = false; const p = mode === "edit" ? state.projects.find(x => x.id === id) : null;
   $("#pdtitle").textContent = mode === "new" ? "مشروع جديد" : "تعديل المشروع";
   $("#pd_title").value = p ? p.title : ""; $("#pd_detail").value = p ? p.detail || "" : ""; $("#pd_next").value = p ? p.next || "" : ""; $("#pd_status").value = p ? p.status : "progress";
+  $("#pd_target").value = p && p.target ? p.target : ""; $("#pd_current").value = p && p.current ? p.current : ""; $("#pd_clabel").value = p && p.clabel ? p.clabel : "";
   $("#pd_warn").hidden = true; const d = $("#pd_delete"); d.hidden = mode === "new"; d.textContent = "حذف المشروع";
   $("#pdlg").showModal(); $("#pd_title").focus();
 }
@@ -325,7 +329,7 @@ document.addEventListener("submit", async e => {
     catch (er) { toast("تعذر إضافة المهمة."); }
   }
   if (f.id === "pform") {
-    e.preventDefault(); const body = { title: $("#pd_title").value.trim(), detail: $("#pd_detail").value, next: $("#pd_next").value, status: $("#pd_status").value }; if (!body.title) return;
+    e.preventDefault(); const body = { title: $("#pd_title").value.trim(), detail: $("#pd_detail").value, next: $("#pd_next").value, status: $("#pd_status").value, target: +$("#pd_target").value || 0, current: +$("#pd_current").value || 0, clabel: $("#pd_clabel").value.trim() }; if (!body.title) return;
     try {
       if (pdMode === "new") { const r = await api("/api/project/new", { method: "POST", body: JSON.stringify(body) }); state.projects.push(r.project); toast("أُضيف المشروع."); }
       else { const r = await api("/api/project/edit", { method: "POST", body: JSON.stringify({ id: pdId, ...body }) }); Object.assign(state.projects.find(x => x.id === pdId), r.project); toast("حُفظ التعديل."); }
