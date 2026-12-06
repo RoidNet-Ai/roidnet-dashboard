@@ -58,6 +58,9 @@ button.sv{display:block;width:100%;margin-top:8px;min-height:52px;font:700 20px 
 .ci .wh{font-size:15px;font-weight:700;border-radius:20px;padding:2px 10px;white-space:nowrap}
 .wh.user{background:#fde8e8;color:#b00020}.wh.agent{background:#e8f0fe;color:#0b57d0}
 a.dl{display:block;text-align:center;min-height:52px;line-height:52px;font-weight:700;font-size:20px;border-radius:10px;background:#0b57d0;color:#fff;text-decoration:none;margin-top:8px}
+.kl{border:3px solid #0b57d0;border-radius:14px;padding:14px;margin:14px 0;background:#fff}
+.kl h2{margin:0 0 4px;font-size:24px}.kl .sub{font-size:16px;color:#555;margin-bottom:8px}
+.kl pre{white-space:pre-wrap;word-break:break-word;font:17px/1.6 system-ui,sans-serif;direction:ltr;text-align:left;background:#f7f8fa;border:1px solid #ccd;border-radius:10px;padding:12px;max-height:340px;overflow:auto;margin:8px 0}
 </style>
 </head>
 <body>
@@ -142,6 +145,14 @@ function checkSec(id){
     return `<div class="ci"><div class="ic">${ic}</div><div class="tx"><div class="nm">${esc(nm)}<span class="vl">${esc(vl)}</span></div><div class="nt">${nt}</div></div>${wh}</div>`}).join("");
   return `<div class="ck"><h2>جاهزية النشر</h2><div class="sum">${done} من ${CLI.length} مؤكّدة بدليل</div>${rows}</div>`;
 }
+function klish(a){
+  const en=a.android.find(x=>x.loc==="en-US")||a.android[0];
+  const rec=CL[a.id]||{};
+  const st=(CLI||[]).map(it=>{const r=rec[it.id];const ic=!r?"? غير متحقق":r.status==="done"?"✔ جاهز":r.status==="blocked"?"✖ متوقف":r.status==="todo"?"… ناقص":"? غير متحقق";return "- "+it.ar+": "+ic+(r&&(r.value||r.n!==undefined)?" ("+(r.value||(r.n+"/"+(it.of||"")))+")":"")+(r&&r.who==="user"?" [عليك]":r&&r.who==="agent"?" [علينا]":"")}).join("\n");
+  const t=["App: "+a.name+" ("+a.ar+")","Android package: "+a.package,"iOS bundle ID: "+a.bundle,"","Store title (en-US): "+en.title,"Short description (en-US): "+en.short,"Full description (en-US):",en.full,"","Play category: "+a.playCat,"App Store category: "+a.appleCat,"Tags: "+a.tags.join(", "),"","Privacy policy: https://roidnet.com/links/app-privacy.html","Terms of use: https://roidnet.com/links/app-terms.html","Phone: +905510185488","","الحالة (من لوحة الجاهزية، لم يُنشر شيء):",st||"- لا توجد بيانات جاهزية بعد (افتح اللوحة وأدخل الرمز)"].join("\n");
+  const i=vals.push(t)-1;
+  return `<div class="kl"><h2>الكليشة الجاهزة للتطبيق</h2><div class="sub">كل تفاصيل التطبيق في نص واحد (النص الإنجليزي en-US). اضغط نسخ ثم الصق.</div><button class="cp" data-i="${i}">نسخ الكليشة كاملة</button><details><summary>عرض النص</summary><pre>${esc(t)}</pre></details></div>`;
+}
 async function app(id){
   const a=await (await fetch("data/"+id+".json")).json();vals.length=0;const cf=await loadCfg();CFG=cf||{};await loadCl();const noauth=cf===null?`<div class="note" style="border-color:#b00020">لحفظ ما تكتبه: افتح <a href="../">اللوحة</a> وأدخل الرمز مرة واحدة ثم ارجع هنا.</div>`:"";
   const play=a.android.map((x,i)=>`<details ${i===0?"open":""}><summary>${esc(ln(x.loc))}</summary><div>
@@ -149,7 +160,7 @@ async function app(id){
   const apple=a.ios.map((x,i)=>`<details ${i===0?"open":""}><summary>${esc(ln(x.loc))}</summary><div>
     ${field("الاسم (Name)",x.name,{max:30})}${field("العنوان الفرعي (Subtitle)",x.subtitle,{max:30})}${field("النص الترويجي (Promotional text)",x.promotional_text,{max:170})}${field("الوصف (Description)",x.description,{max:4000})}${field("الكلمات المفتاحية (Keywords)",x.keywords,{max:100})}
     ${field("Support URL",a.support,{ltr:1})}${field("Marketing URL",a.marketing,{ltr:1})}</div></details>`).join("");
-  $("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(a.ar)}</h1>${noauth}${checkSec(id)}
+  $("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(a.ar)}</h1>${noauth}${checkSec(id)}${klish(a)}
   <div class="sec gen"><h2>بيانات عامة (للمتجرين)</h2>
     ${field("Package name (Android)",a.package,{ltr:1})}${field("Bundle ID (iOS)",a.bundle,{ltr:1})}
     ${field("Privacy policy URL","https://roidnet.com/links/app-privacy.html",{ltr:1})}${field("Terms of use URL","https://roidnet.com/links/app-terms.html",{ltr:1})}${field("رقم الهاتف (Phone)","+905510185488",{ltr:1})}<a class="dl" href="data-safety/${id}.csv" download="data_safety_${id}.csv">تحميل ملف Data safety (CSV)</a></div>
