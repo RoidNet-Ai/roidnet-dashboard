@@ -9,8 +9,11 @@
   --font:Almarai,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 *{box-sizing:border-box}
-html{color-scheme:dark;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.7 var(--font);min-height:100vh;-webkit-font-smoothing:antialiased}
+html{color-scheme:dark;-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.7 var(--font);min-height:100vh;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video,canvas,svg{max-width:100%}
+h1,h2,h3,p,dd,span,b{overflow-wrap:break-word}
+.card,.pcard,.titem,.subp,.oy,.strip,.fold{min-width:0}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 input,textarea,select{font:inherit}
 ::placeholder{color:var(--mut2)}
@@ -239,15 +242,16 @@ a.trybtn:hover{filter:brightness(1.1)}
 .asg.a-user select{color:var(--hold);border-color:rgba(255,159,67,.5)}
 .asg.a-agent1 select,.asg.a-agent2 select{color:var(--acc);border-color:rgba(207,169,242,.4)}
 .tnoteform{display:flex;gap:6px;margin-top:6px}
-.tnoteform .search{flex:1;padding:8px 12px;font-size:13px;min-height:36px}
+.tnoteform .search{flex:1 1 auto;min-width:0;width:auto;padding:8px 12px;font-size:13px;min-height:44px}
+.tnoteform .btn{min-height:44px}
 .taskform{display:flex;gap:8px;margin-top:12px;align-items:flex-end;flex-wrap:wrap}
-.taskform .search{flex:1;min-width:160px}
+.taskform .search{flex:1;min-width:0}
 .tedit{background:none;color:var(--mut2);font-size:16px;padding:6px 8px;border-radius:8px;flex:none;min-height:36px}
 .tedit:hover{color:var(--txt)}
 .tdel{color:var(--mut2);font-size:14px;padding:6px 8px;border-radius:8px;flex:none;min-height:36px}
 .tdel:hover{color:var(--bad);background:#2a1518}
 .teditform{display:flex;gap:6px;flex-wrap:wrap;width:100%}
-.teditform .search{flex:1;min-width:160px}
+.teditform .search{flex:1;min-width:0}
 
 /* ---------- rules ---------- */
 .rulesview{white-space:pre-wrap;background:var(--card2);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px;font-size:14px;line-height:1.9;overflow-wrap:anywhere}
@@ -347,6 +351,14 @@ textarea{width:100%;background:#101014;border:1px solid var(--line2);border-radi
   .sync span:last-child{display:none}
   .sechead h2{font-size:18px}
   .strip{grid-auto-columns:minmax(100px,1fr)}
+  .titem{flex-wrap:wrap;gap:6px}
+  .titem .tmain{flex:1 1 100%;order:3}
+  .titem .tchk,.titem .recicon{order:1}
+  .titem .dhandle{order:2}
+  .titem .asg,.titem .tedit,.titem .tdel,.titem .trec{order:4}
+  .titem .asg{flex-direction:row;align-items:center;gap:6px}
+  .row2cols{grid-template-columns:1fr}
+  main{padding:16px 12px calc(var(--bnav-h) + 48px)}
 }
 .rsec{color:var(--acc);font-size:15px;font-weight:700;margin:16px 0 6px}
 .rsec:first-child{margin-top:0}
