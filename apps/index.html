@@ -136,7 +136,7 @@ function checkSec(id){
   const rec=CL[id]||{};let done=0;
   const rows=CLI.map(it=>{const r=rec[it.id];let ic="❔",nm=it.ar,vl="",wh="",nt="لم يتحقق منه أحد بعد";
     if(r){ic=r.status==="done"?"✅":r.status==="blocked"?"⛔":r.status==="todo"?"⏳":"❔";if(r.status==="done")done++;
-      if(it.of&&r.n!==undefined)vl=r.n+" / "+it.of;else if(r.value)vl=r.value;
+      if(it.of&&r.n!==undefined)vl=(it.id==="admob_file"&&r.n===it.of?"نعم · ":"")+r.n+" / "+it.of;else if(r.value)vl=r.value;
       wh=r.who==="user"?`<span class="wh user">عليك</span>`:r.who==="agent"?`<span class="wh agent">علينا</span>`:"";
       nt=(r.note?esc(r.note)+" · ":"")+esc(tm(r.ts));}
     return `<div class="ci"><div class="ic">${ic}</div><div class="tx"><div class="nm">${esc(nm)}<span class="vl">${esc(vl)}</span></div><div class="nt">${nt}</div></div>${wh}</div>`}).join("");
