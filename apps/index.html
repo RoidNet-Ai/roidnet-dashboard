@@ -61,6 +61,13 @@ a.dl{display:block;text-align:center;min-height:52px;line-height:52px;font-weigh
 .kl{border:3px solid #0b57d0;border-radius:14px;padding:14px;margin:14px 0;background:#fff}
 .kl h2{margin:0 0 4px;font-size:24px}.kl .sub{font-size:16px;color:#555;margin-bottom:8px}
 .kl pre{white-space:pre-wrap;word-break:break-word;font:17px/1.6 system-ui,sans-serif;direction:ltr;text-align:left;background:#f7f8fa;border:1px solid #ccd;border-radius:10px;padding:12px;max-height:340px;overflow:auto;margin:8px 0}
+.pv{margin:10px 0}.pv .gh{font-size:24px;font-weight:800;color:#fff;border-radius:12px;padding:12px 14px;margin:18px 0 10px}.pv .gh.l{background:#0b57d0}.pv .gh.u{background:#5f6368}
+.pv .pth{font-size:16px;color:#444;direction:ltr;text-align:left;margin:4px 0 8px;word-break:break-word}
+.pv .it{direction:ltr;display:flex;gap:12px;align-items:flex-start;border:3px solid;border-radius:14px;padding:12px;margin:10px 0;background:#fff}.pv .it.l{border-color:#0b57d0;background:#f1f6ff}.pv .it.u{border-color:#80868b;background:#f4f5f6}
+.pv .n{flex:none;width:44px;height:44px;border-radius:50%;background:#111;color:#fff;font:800 22px/44px "Almarai",system-ui,sans-serif;text-align:center}
+.pv .bd{flex:1;min-width:0}.pv .nm{font-size:25px;font-weight:800;direction:ltr;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.pv button.cp.sm{display:inline-block;width:auto;min-height:38px;margin:0;padding:0 14px;font-size:16px}
+.pv .ch{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;direction:ltr}.pv .c{font:700 16px "Almarai",system-ui,sans-serif;border-radius:999px;padding:5px 12px;background:#e8eaed;color:#111}.pv .c.p{background:#fff3cd;color:#7a4f00}.pv .c.y{background:#0f9d58;color:#fff}.pv .c.no{background:#d93025;color:#fff}.pv .c.lk{background:#0b57d0;color:#fff}.pv .c.nl{background:#5f6368;color:#fff}
 .nd{border:3px solid #b00020;border-radius:14px;padding:14px;margin:14px 0;background:#fff}
 .nd h2{margin:0 0 6px;font-size:24px;color:#b00020}
 .ndi{border-top:1px solid #ddd;padding:10px 0}.ndi .tt{font-size:21px;font-weight:700}.ndi .ak{font-size:18px;margin:4px 0;white-space:pre-wrap}
@@ -160,9 +167,21 @@ function klish(a){
 }
 let ND={};
 async function loadNd(){try{const r=await fetch(API+"/api/needs",{headers:{"x-passcode":pass()}});if(r.ok)ND=(await r.json()).needs||{}}catch(e){}}
+function pvHtml(v){
+  const ls=v.split("\n"),path=ls[0];let g="",h="",n=0;
+  const cp=t=>`<button class="cp sm" data-i="${vals.push(t)-1}">نسخ</button>`;
+  for(const L of ls){
+    if(/^DATA LINKED/.test(L)){g="l";h+=`<div class="gh l">مرتبطة بك (4)</div>`;continue}
+    if(/^DATA NOT LINKED/.test(L)){g="u";h+=`<div class="gh u">غير مرتبطة بك (4)</div>`;continue}
+    const m=L.match(/^(.+?) \| Purposes: (.+?) \| Linked to you: (Yes|No) \| Tracking: (Yes|No)$/);if(!m)continue;
+    n++;const ch=m[2].split(" + ").map(p=>`<span class="c p">${esc(p)}</span>`).join("")+`<span class="c ${m[3]=="Yes"?"lk":"nl"}">Linked: ${m[3]}</span><span class="c ${m[4]=="Yes"?"y":"no"}">Tracking: ${m[4]}</span>`;
+    h+=`<div class="it ${g}"><div class="n">${n}</div><div class="bd"><div class="nm"><span>${esc(m[1])}</span>${cp(m[1])}</div><div class="ch">${ch}</div></div></div>`;
+  }
+  return `<div class="pv"><div class="pth">${esc(path)}</div><div class="pth">Does the app collect data? Yes</div>${h}<div class="ak" style="font-size:19px;font-weight:700">في النهاية: Save ثم Publish</div></div>`;
+}
 function needSec(id){
   const l=ND[id]||[],open=l.filter(x=>!x.done),done=l.filter(x=>x.done);
-  const row=x=>{const i=x.value?vals.push(x.value)-1:-1;return `<div class="ndi ${x.done?"dn":""}"><div class="tt">${esc(x.title)}</div>${x.ask?`<div class="ak">${esc(x.ask)}</div>`:""}${i>=0?`<div class="f"><div class="v ltr">${esc(x.value)}</div><button class="cp" data-i="${i}">نسخ</button></div>`:""}<button class="dd" data-nd="${esc(id)}|${esc(x.id)}|${x.done?0:1}">${x.done?"أعد فتحه":"تم ✓"}</button><div class="m" style="font-size:14px;color:#666">${esc(tm(x.upd||x.ts))}</div></div>`};
+  const row=x=>{const i=x.value?vals.push(x.value)-1:-1;return `<div class="ndi ${x.done?"dn":""}"><div class="tt">${esc(x.title)}</div>${x.ask?`<div class="ak">${esc(x.ask)}</div>`:""}${i>=0&&/ \| Purposes: /.test(x.value)?pvHtml(x.value):i>=0?`<div class="f"><div class="v ltr">${esc(x.value)}</div><button class="cp" data-i="${i}">نسخ</button></div>`:""}<button class="dd" data-nd="${esc(id)}|${esc(x.id)}|${x.done?0:1}">${x.done?"أعد فتحه":"تم ✓"}</button><div class="m" style="font-size:14px;color:#666">${esc(tm(x.upd||x.ts))}</div></div>`};
   return `<div class="nd"><h2>مطلوب منك${open.length?" ("+open.length+")":""}</h2>${open.length?open.map(row).join(""):`<div class="ak" style="font-size:19px">لا شيء مسجَّل عليك لهذا التطبيق الآن.</div>`}${done.length?`<details><summary style="font-size:18px">المنجز (${done.length})</summary>${done.map(row).join("")}</details>`:""}</div>`;
 }
 document.addEventListener("click",async e=>{
