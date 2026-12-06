@@ -6,7 +6,8 @@ const STAGE = { 5: "مبني", 4: "حزمة المتجر كاملة", 3: "نص �
 const SS = [5, 4, 3, 2, 1];
 const STATUS = { running: "يعمل", progress: "قيد التقدم", waiting: "بانتظارك", blocked: "متوقف", done: "مكتمل", off: "مطفأ" };
 const MISS = { tests: "اختبارات", "Android store text": "نص متجر Android", "iOS store text": "نص متجر iOS", screenshots: "لقطات الشاشة", "privacy file": "ملف الخصوصية", "release workflow": "سير عمل النشر", "release build": "نسخة النشر" };
-const SPACES = { instinct: "إنستينكت", agent2: "الوكيل الثاني" };
+const SPACES = { instinct: "عمر 1", agent2: "عمر 2" };
+function badge(p) { return p.on ? p.status : (p.status === "running" || p.status === "progress" ? "off" : p.status); }
 let notes = [], state = null, wh = null, tab = "overview", stageF = 0, shown = 60, busy = new Set(), projId = null, space = "instinct";
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -42,7 +43,7 @@ function stats() {
   $("#needs").innerHTML = oy.length ? `<div class="card needs" data-tab="onyou" role="button" tabindex="0"><div><b>${amr(oy.length)}</b><p>${esc(oy.slice(0, 3).map(x => x.title).join(" · "))}${oy.length > 3 ? " · وغيرها" : ""}</p></div><span class="btn primary go">اطلع على ما أحتاجه</span></div>` : "";
 }
 function projCard(p) {
-  const st = p.on && p.status === "waiting" ? "waiting" : p.status;
+  const st = badge(p);
   return `<article class="card proj ${p.on ? "on" : ""}" data-pid="${esc(p.id)}">
     <div class="head"><div><span class="pill st-${esc(st)}"><i></i>${STATUS[st] || esc(st)}</span><h3 style="margin-top:10px">${esc(p.title)}</h3></div>
     <button class="tgl" role="switch" aria-checked="${p.on}" aria-label="${esc(p.title)}" data-id="${esc(p.id)}" ${busy.has(p.id) ? "disabled" : ""}></button></div>
@@ -131,7 +132,7 @@ function renderProj() {
   const p = state && state.projects.find(x => x.id === projId);
   const el = $("#projpage");
   if (!p) { el.innerHTML = `<p class="backrow"><a href="#/" class="backlink">&#10554; كل المشاريع</a></p><div class="card muted">المشروع غير موجود.</div>`; return; }
-  const st = p.on && p.status === "waiting" ? "waiting" : p.status;
+  const st = badge(p);
   const tlist = (state.tasks || {})[p.id] || [];
   const rules = (state.rules || {})[p.id] || "";
   el.innerHTML = `
