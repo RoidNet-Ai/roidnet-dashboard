@@ -60,8 +60,8 @@ function stats() {
   ].join("");
   const bc = $("#bcount"); bc.hidden = !bl; bc.textContent = bl;
   $("#blockerslist").innerHTML = bs.length ? bs.map(b => `<div class="brow"><div class="bwhat">${esc(b.what)}</div><div class="bwhy">بانتظار: ${esc(b.why)}</div><div class="bmeta">${b.who ? `<span class="who you">${esc(b.who)}</span>` : ""}${b.since ? `<span>${sinceTxt(b.since)}</span>` : ""}</div></div>`).join("") : `<div class="muted">لا شيء مؤخّر.</div>`;
-  const oy = (state.onYou || []).filter(x => !x.done);
-  $("#needs").innerHTML = oy.length ? `<div class="card needs" data-tab="onyou" role="button" tabindex="0"><span class="ic">⚡</span><div><b>${amr(oy.length)}</b><p>${esc(oy.slice(0, 3).map(x => x.title).join(" · "))}${oy.length > 3 ? " · وغيرها" : ""}</p></div><span class="btn primary sm go">اطلع عليها</span></div>` : "";
+  const oy = (state.onYou || []).filter(x => !x.done), ut2 = utList(), needN = oy.length + ut2.length;
+  $("#needs").innerHTML = needN ? `<div class="card needs" data-tab="onyou" role="button" tabindex="0"><span class="ic">⚡</span><div><b>${amr(needN)}</b><p>${esc(oy.concat(ut2.map(u => ({ title: u.text }))).slice(0, 3).map(x => x.title).join(" · "))}${needN > 3 ? " · وغيرها" : ""}</p></div><span class="btn primary sm go">اطلع عليها</span></div>` : "";
   const pc = $("#pcount"); if (pc) pc.textContent = state.projects.length ? state.projects.length : "";
 }
 const dayKey = iso => new Date(iso).toLocaleDateString("en-CA", { timeZone: "Europe/Istanbul" });
@@ -176,10 +176,12 @@ function oyCard(x) {
       <form class="oynoteform" data-id="${esc(x.id)}"><input class="search" maxlength="1500" placeholder="اكتب ملاحظة على هذا البند..." autocomplete="off" required><button class="btn sm" type="submit">إضافة ملاحظة</button></form>
       <div class="row2"><span class="age">${x.done ? "تم " + ago(x.doneAt) : days(x.since)}</span>${editOY === x.id ? "" : `<button class="btn sm oyedit" data-id="${esc(x.id)}">تعديل</button>`}</div></article>`;
 }
+function utList() { const out = []; for (const pid in (state.tasks || {})) (state.tasks[pid] || []).forEach(x => { if (x.assignee === "user" && !x.done) out.push({ ...x, pid }); }); return out; }
+function utCard(u) { const p = state.projects.find(x => x.id === u.pid); return `<article class="card oy"><div class="head"><button class="tchk utchk" data-p="${esc(u.pid)}" data-id="${esc(u.id)}" data-done="1" role="checkbox" aria-checked="false" aria-label="تم"></button><div class="oyt"><span class="pill st-waiting"><i></i>عليك</span><h3 style="margin-top:10px">${esc(u.text)}</h3><div class="why2">مهمة من مشروع: ${p ? esc(p.title) : esc(u.pid)}</div></div></div></article>`; }
 function onyou() {
-  const oy = state.onYou || [], open = oy.filter(x => !x.done), dn = oy.filter(x => x.done);
-  $("#oycap").textContent = open.length ? `${open.length} أمور لا يستطيع غيرك فعلها. علّم ✓ عند الانتهاء أو اكتب ملاحظة على أي بند.` : "لا شيء بانتظارك في هذه المساحة.";
-  $("#onyou").innerHTML = open.map(oyCard).join("") + (dn.length ? `<details class="donearea"><summary>خلصت (${dn.length})</summary><div class="grid projects">${dn.map(oyCard).join("")}</div></details>` : "");
+  const oy = state.onYou || [], open = oy.filter(x => !x.done), dn = oy.filter(x => x.done), ut = utList(), total = open.length + ut.length;
+  $("#oycap").textContent = total ? `${total} أمور لا يستطيع غيرك فعلها. علّم ✓ عند الانتهاء أو اكتب ملاحظة على أي بند.` : "لا شيء بانتظارك في هذه المساحة.";
+  $("#onyou").innerHTML = open.map(oyCard).join("") + ut.map(utCard).join("") + (dn.length ? `<details class="donearea"><summary>خلصت (${dn.length})</summary><div class="grid projects">${dn.map(oyCard).join("")}</div></details>` : "");
 }
 function notesTab() {
   const el = $("#notes"); if (!el) return;
@@ -190,7 +192,7 @@ function notesTab() {
     ${n.reply ? `<div class="reply"><b>الوكلاء:</b> ${esc(n.reply)}</div>` : ""}</article>`).join("") : `<div class="card muted">لا ملاحظات بعد. استخدم «أضف ملاحظة أو مهمة» على أي بطاقة.</div>`;
 }
 function badges() {
-  const oy = (state.onYou || []).filter(x => !x.done).length;
+  const oy = (state.onYou || []).filter(x => !x.done).length + utList().length;
   $$(".b-onyou").forEach(b => { b.hidden = !oy; b.textContent = oy; });
   const open = notes.filter(n => n.status !== "done").length;
   $$(".b-notes").forEach(b => { b.hidden = !open; b.textContent = open; });
@@ -384,7 +386,7 @@ document.addEventListener("click", async e => {
   if (e.target.closest(".tcancel")) { editT = null; renderProj(); return; }
   const oe = e.target.closest(".oyedit"); if (oe) { editOY = oe.dataset.id; onyou(); return; }
   if (e.target.closest(".oycancel")) { editOY = null; onyou(); return; }
-  const tk = e.target.closest(".tchk"); if (tk) { const id = tk.dataset.id, done = tk.dataset.done === "1"; try { const r = await api("/api/tasks/done", { method: "POST", body: JSON.stringify({ project: projId, id, done }) }); Object.assign(state.tasks[projId].find(x => x.id === id), r.task); renderProj(); stats(); toast(done ? "علّمتها خلصت. تصل الوكلاء خلال 15 دقيقة." : "أُعيد فتح المهمة."); } catch (er) { toast("تعذر التحديث."); } return; }
+  const tk = e.target.closest(".tchk"); if (tk) { const id = tk.dataset.id, pid2 = tk.dataset.p || projId, done = tk.dataset.done === "1"; try { const r = await api("/api/tasks/done", { method: "POST", body: JSON.stringify({ project: pid2, id, done }) }); Object.assign(state.tasks[pid2].find(x => x.id === id), r.task); if (projId) renderProj(); onyou(); stats(); badges(); toast(done ? "علّمتها خلصت. تصل الوكلاء خلال 15 دقيقة." : "أُعيد فتح المهمة."); } catch (er) { toast("تعذر التحديث."); } return; }
   const ck = e.target.closest(".oychk"); if (ck) { const id = ck.dataset.id, done = ck.dataset.done === "1"; try { const r = await api("/api/onyou/done", { method: "POST", body: JSON.stringify({ id, done }) }); Object.assign(state.onYou.find(x => x.id === id), r.item); onyou(); stats(); toast(done ? "علّمتها خلصت. تصل الوكلاء خلال 15 دقيقة." : "أُعيد فتح البند."); } catch (er) { toast("تعذر التحديث."); } return; }
   const an = e.target.closest(".addnote"); if (an) { e.stopPropagation(); openNote({ type: an.dataset.type, id: an.dataset.id, label: an.dataset.label }, an.dataset.re); return; }
   if (e.target.closest("#addproj")) { openProjDlg("new"); return; }
