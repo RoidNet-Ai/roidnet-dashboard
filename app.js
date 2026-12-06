@@ -111,6 +111,7 @@ function pending() {
     <div class="pc-foot"><span class="nst ${n.status}">${n.status === "new" ? "أُرسل. يستلمه الوكلاء خلال 15 دقيقة" : "اطّلع عليه الوكلاء"}</span><span>${when(n.ts)}</span></div>${n.reply ? `<div class="reply">${esc(n.reply)}</div>` : ""}</article>`).join("");
 }
 /* ---- generic project collections ---- */
+const NEW10 = ["ykstytdeneme","kpssales","ekpssprep","learnarabic","nooraniqaida.learnquran","ehliyetsinav","series7series63","dgsprep","yds","turkishforarabic"];
 const coll = {}; let cui = { pid: null, stage: 0, q: "", shown: 60 };
 const nTarget = (pid, key) => pid === "pr2" ? { type: "app", id: key } : { type: "item", id: pid + ":" + key };
 const cTitle = c => c.columns.find(x => x.type === "title") || c.columns[0];
@@ -153,7 +154,9 @@ function itemCard(c, r, pid) {
 }
 function collRows(c) {
   const sc = cStage(c), tc = cTitle(c), q = cui.q.trim().toLowerCase();
-  return c.rows.filter(r => (!cui.stage || (sc && +r[sc.key] === cui.stage)) && (!q || String(r[tc.key]).toLowerCase().includes(q)));
+  const isN = r => NEW10.includes(String(r[tc.key])) && cui.pid === "pr2";
+  const out = c.rows.filter(r => (!cui.stage || (cui.stage === -1 ? isN(r) : (sc && +r[sc.key] === cui.stage))) && (!q || String(r[tc.key]).toLowerCase().includes(q)));
+  return cui.pid === "pr2" ? [...out.filter(isN), ...out.filter(r => !isN(r))] : out;
 }
 function collList() {
   const c = coll[cui.pid], el = $("#collist"); if (!c || !el) return;
@@ -168,7 +171,7 @@ function renderColl() {
   const sc = cStage(c), cnt = {}; if (sc) c.rows.forEach(r => { cnt[r[sc.key]] = (cnt[r[sc.key]] || 0) + 1; });
   const keys = sc ? Object.keys(sc.options || {}).sort((a, b) => b - a) : [];
   const seg = sc ? keys.map(k => `<span class="s${k}" style="flex:${Math.max(cnt[k] || 0, 1)}" title="${esc(sc.options[k])} ${cnt[k] || 0}"></span>`).join("") : "";
-  const chips = sc ? [[0, "الكل " + c.rows.length], ...keys.map(k => [+k, sc.options[k] + " " + (cnt[k] || 0)])].map(([k, l]) => `<button class="chip ${cui.stage === k ? "on" : ""}" data-s="${k}">${esc(l)}</button>`).join("") : "";
+  const chips = sc ? [...(cui.pid === "pr2" ? [[-1, "10 جديدة"]] : []), [0, "الكل " + c.rows.length], ...keys.map(k => [+k, sc.options[k] + " " + (cnt[k] || 0)])].map(([k, l]) => `<button class="chip ${cui.stage === k ? "on" : ""}" data-s="${k}">${esc(l)}</button>`).join("") : "";
   host.innerHTML = `<h3 class="sect">${esc(c.title)} <span class="muted">(${c.rows.length.toLocaleString("en")})</span></h3>
     ${sc ? `<div class="seg">${seg}</div>` : ""}
     ${c.meta && c.meta.method ? `<p class="method">${esc(c.meta.method)}</p>` : ""}
@@ -179,7 +182,7 @@ function renderColl() {
   collList();
 }
 async function loadColl(pid) {
-  if (cui.pid !== pid) cui = { pid, stage: 0, q: "", shown: 60 };
+  if (cui.pid !== pid) cui = { pid, stage: pid === "pr2" ? -1 : 0, q: "", shown: 60 };
   if (!state.collections || !state.collections[pid]) return;
   try { const c = await api("/api/items?project=" + encodeURIComponent(pid)); coll[pid] = c; if (projId === pid) renderColl(); } catch (e) {}
 }
