@@ -218,8 +218,7 @@ const recSelHtml = attrs => `<select class="recsel" ${attrs}><option value="1">�
 const recVal = wrap => { const sel = wrap && wrap.querySelector(".recsel"); if (!sel) return 0; if (sel.value === "x") return Math.min(30, Math.max(2, +wrap.querySelector(".recx").value || 2)); return +sel.value; };
 async function recConvert(id, wrap) {
   const n = recVal(wrap);
-  const list = (state.tasks[projId] || []), body = list.map(t => t.id === id ? { ...t, every: n, timeHint: "", lastRun: "", lastResult: "", runs: 0 } : t);
-  try { await api("/api/tasks", { method: "PUT", body: JSON.stringify({ project: projId, tasks: body }) }); state.tasks[projId] = body; renderProj(); toast("صارت مهمة متكررة."); } catch (er) { toast("تعذر التحديث."); }
+  try { const r = await api("/api/tasks/recur", { method: "POST", body: JSON.stringify({ project: projId, id, every: n }) }); Object.assign(state.tasks[projId].find(x => x.id === id), r.task); renderProj(); toast("صارت مهمة متكررة."); } catch (er) { toast("تعذر التحديث."); }
 }
 const nextRun = t => { if (!t.lastRun) return null; const d = new Date(t.lastRun); if (isNaN(d)) return null; d.setDate(d.getDate() + (t.every || 1)); return d; };
 const fmtDay = d => d.toLocaleDateString("ar-u-nu-latn", { month: "short", day: "numeric" }) + " " + d.toLocaleTimeString("ar-u-nu-latn", { hour: "2-digit", minute: "2-digit" });
