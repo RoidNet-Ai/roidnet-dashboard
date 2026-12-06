@@ -7,7 +7,10 @@ const SS = [5, 4, 3, 2, 1];
 const STATUS = { running: "يعمل", progress: "قيد التقدم", waiting: "بانتظارك", blocked: "متوقف", done: "مكتمل", off: "مطفأ" };
 const MISS = { tests: "اختبارات", "Android store text": "نص متجر Android", "iOS store text": "نص متجر iOS", screenshots: "لقطات الشاشة", "privacy file": "ملف الخصوصية", "release workflow": "سير عمل النشر", "release build": "نسخة النشر" };
 const SPACES = { instinct: "عمر 1", agent2: "عمر 2" };
-function badge(p) { return p.status; }
+function badge(p) { return p.on ? p.status : (p.status === "running" || p.status === "progress" ? "off" : p.status); }
+const OVR = "rn_ovr";
+const getOvr = () => { try { return JSON.parse(localStorage.getItem(OVR) || "{}"); } catch (e) { return {}; } };
+function applyOvr() { const o = getOvr(), now = Date.now(); let ch = false; for (const k in o) { if (now - o[k].t > 120000) { delete o[k]; ch = true; continue; } const p = state.projects.find(x => x.id === k && o[k].s === space); if (p) p.on = o[k].on; } if (ch) localStorage.setItem(OVR, JSON.stringify(o)); }
 let notes = [], accs = [], state = null, tab = "overview", busy = new Set(), projId = null, space = "instinct";
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -220,7 +223,7 @@ function render() {
 }
 async function load(first) {
   try {
-    state = await api("/api/state");
+    state = await api("/api/state"); applyOvr();
     try { notes = (await api("/api/notes")).notes || []; } catch (e) { notes = []; }
     try { accs = (await api("/api/accomplishments")).accomplishments || []; } catch (e) { accs = []; }
     $("#lock").hidden = true; $("#app").hidden = false;
@@ -234,7 +237,7 @@ async function load(first) {
 async function toggle(id) {
   const p = state.projects.find(x => x.id === id); if (!p || busy.has(id)) return;
   const prev = p.on; p.on = !prev; busy.add(id); projects(); stats(); if (projId) renderProj();
-  try { const r = await api("/api/toggle", { method: "POST", body: JSON.stringify({ id, on: p.on }) }); Object.assign(p, r.project || {}); }
+  try { const r = await api("/api/toggle", { method: "POST", body: JSON.stringify({ id, on: p.on }) }); Object.assign(p, r.project || {}); const o = getOvr(); o[id] = { on: p.on, t: Date.now(), s: space }; localStorage.setItem(OVR, JSON.stringify(o)); }
   catch (e) { p.on = prev; toast("تعذر حفظ المفتاح. حاول مجددًا."); }
   busy.delete(id); projects(); stats(); if (projId) renderProj();
 }
