@@ -1,4 +1,4 @@
-const BUILD = "51";
+const BUILD = "52";
 (async () => { try { const v = (await (await fetch("version.txt?t=" + Date.now(), { cache: "no-store" })).text()).trim(); if (v && v !== BUILD && !sessionStorage.getItem("rn_reload_" + v)) { sessionStorage.setItem("rn_reload_" + v, "1"); location.replace(location.pathname + "?r=" + Date.now() + location.hash); } } catch (e) {} })();
 (() => {
 const API = (window.ROID_API || "").replace(/\/$/, "");
@@ -535,11 +535,9 @@ const hm = location.hash.match(/p=([^&/]+)/); if (hm && !location.hash.startsWit
 route();
 if (localStorage.getItem(LS)) { skeleton(); $("#app").hidden = false; load(true); } else $("#lock").hidden = false;
 setInterval(() => { if ($("#app").hidden || document.hidden) return; if (document.querySelector(".teditform,.oyeditform,.rls-form:not([hidden])") || $("#dlg").open || $("#pdlg").open) return; load(true); }, 120000);
-})();
-
 document.addEventListener("click", e => { const b = e.target.closest(".tvcp"); if (!b) return; const i = b.parentNode.querySelector(".tvin"); try { navigator.clipboard.writeText(i.value); } catch (er) { i.select(); document.execCommand("copy"); } b.textContent = "نُسخ ✓"; setTimeout(() => b.textContent = "نسخ", 1500); });
-
 document.addEventListener("click", async e => { const d = e.target.closest(".ctdel"); if (!d) return; const p = d.dataset.p, id = d.dataset.id; try { await api("/api/tasks/delete", { method: "POST", body: JSON.stringify({ project: p, id }) }); state.tasks[p] = (state.tasks[p] || []).filter(x => x.id !== id); collList(); onyou(); toast("حُذفت المهمة."); } catch (er) { toast("تعذر الحذف."); } });
 document.addEventListener("click", async e => { const h = e.target.closest(".cthide"); if (!h) return; const p = h.dataset.p, id = h.dataset.id, hv = h.dataset.h === "1"; try { const r = await api("/api/tasks/hide", { method: "POST", body: JSON.stringify({ project: p, id, hidden: hv }) }); Object.assign(state.tasks[p].find(x => x.id === id), r.task); if (!hv) delete state.tasks[p].find(x => x.id === id).hidden; collList(); } catch (er) { toast("تعذر التحديث."); } });
 document.addEventListener("click", e => { const a = e.target.closest(".ctsec"), b = e.target.closest(".ctrow"), c = e.target.closest(".ctlink"); if (a) { const k = a.dataset.k; ctSec.has(k) ? ctSec.delete(k) : ctSec.add(k); collList(); } else if (b) { const k = b.dataset.k; ctOpen.has(k) ? ctOpen.delete(k) : ctOpen.add(k); collList(); } else if (c) { const set = c.dataset.w === "d" ? ctDone : ctHid, k = c.dataset.k; set.has(k) ? set.delete(k) : set.add(k); collList(); } });
 document.addEventListener("submit", async e => { const f = e.target.closest(".ctadd"); if (!f) return; e.preventDefault(); const inp = f.querySelector("input"), text = inp.value.trim(); if (!text) return; try { const r = await api("/api/tasks", { method: "POST", body: JSON.stringify({ project: f.dataset.p, text, assignee: space === "agent2" ? "agent2" : "agent1" }) }); (state.tasks[f.dataset.p] = state.tasks[f.dataset.p] || []).push(r.task); if (typeof collList === "function") collList(); toast("أُضيفت المهمة."); } catch (er) { toast("تعذر الإضافة."); } });
+})();
