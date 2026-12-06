@@ -94,7 +94,7 @@ button.sitem:hover{border-color:var(--acc)}
 .tgl[disabled]{opacity:.5}
 
 /* ---------- project card ---------- */
-.pcard{display:flex;flex-direction:column;gap:12px;cursor:pointer;transition:border-color .18s,transform .18s}
+.pcard{min-width:0;display:flex;flex-direction:column;gap:12px;cursor:pointer;transition:border-color .18s,transform .18s}
 .pcard:hover{border-color:var(--line2)}
 .pcard.on{border-color:rgba(207,169,242,.4);background:linear-gradient(180deg,rgba(139,92,246,.09),var(--card) 55%)}
 .pc-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
