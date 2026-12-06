@@ -71,9 +71,12 @@ function accomp() {
   $("#acccap").textContent = t.length ? `${t.length} اليوم · اضغط واحدة لترى ما تم فعلًا` : "لا شيء مسجّل اليوم بعد";
   $("#accomp").innerHTML = t.map(accCard).join("") + (old.length ? `<details class="donearea"><summary>سابقًا (${old.length})</summary>${old.map(accCard).join("")}</details>` : "");
 }
+const taskProg = tl => { const td = tl.filter(x => x.done).length, pct = Math.round(td / tl.length * 100);
+  return `<div class="pnum"><div class="pnrow"><span class="pnbig">${td}<span class="pnsep">/</span>${tl.length}</span><span class="pnlbl">مهام مكتملة</span><span class="pnpct">${pct}٪</span></div><div class="ppbar"><span style="width:${pct}%"></span></div></div>`; };
 const cntr = p => {
-  if (p.target > 0) return `<div class="pprog cntr"><div class="ppbar"><span style="width:${Math.min(100, Math.round((p.current || 0) / p.target * 100))}%"></span></div><span class="ppt">${p.current || 0}/${p.target}${p.clabel ? " " + esc(p.clabel) : ""}</span></div>`;
-  if (p.current > 0) return `<div class="pprog cntr"><span class="ppt">${p.current}${p.clabel ? " " + esc(p.clabel) : ""}</span></div>`;
+  if (p.target > 0) { const pct = Math.round((p.current || 0) / p.target * 100);
+    return `<div class="pnum"><div class="pnrow"><span class="pnbig">${p.current || 0}<span class="pnsep">/</span>${p.target}</span>${p.clabel ? `<span class="pnlbl">${esc(p.clabel)}</span>` : ""}<span class="pnpct">${pct}٪</span></div><div class="ppbar"><span style="width:${Math.min(100, pct)}%"></span></div></div>`; }
+  if (p.current > 0) return `<div class="pnum"><div class="pnrow"><span class="pnbig">${p.current}</span>${p.clabel ? `<span class="pnlbl">${esc(p.clabel)}</span>` : ""}</div></div>`;
   return "";
 };
 function projCard(p) {
@@ -84,7 +87,7 @@ function projCard(p) {
     <h3>${esc(p.title)}</h3>
     <p class="pd">${esc(p.detail)}</p>
     ${cntr(p)}
-    ${tl.length ? `<div class="pprog"><div class="ppbar"><span style="width:${Math.round(td / tl.length * 100)}%"></span></div><span class="ppt">${td}/${tl.length} مهام</span></div>` : ""}
+    ${tl.length ? taskProg(tl) : ""}
     ${(p.sub || []).map(s => `<div class="subp"><span class="sdot st-${esc(s.status)}"></span><div><b>${esc(s.title)}</b><div class="why2">${esc(s.detail)}</div>${s.reason ? `<div class="reason">${esc(s.reason)}</div>` : ""}</div></div>`).join("")}
     ${p.next ? `<div class="pnext"><span class="who ${p.owner === "you" ? "you" : "agents"}">${p.owner === "you" ? "عليك" : "الوكلاء"}</span><span>${esc(p.next)}</span></div>` : ""}
     ${noteLines("project", p.id)}
@@ -220,7 +223,7 @@ function renderProj() {
     <div class="pp-title"><h1>${esc(p.title)}</h1></div>
     <p class="pd">${esc(p.detail)}</p>
     ${cntr(p)}
-    ${tlist.length ? `<div class="pprog"><div class="ppbar"><span style="width:${Math.round(td / tlist.length * 100)}%"></span></div><span class="ppt">${td}/${tlist.length} مهام</span></div>` : ""}
+    ${tlist.length ? taskProg(tlist) : ""}
     ${(p.sub || []).map(s => `<div class="subp"><span class="sdot st-${esc(s.status)}"></span><div><b>${esc(s.title)}</b><div class="why2">${esc(s.detail)}</div>${s.reason ? `<div class="reason">${esc(s.reason)}</div>` : ""}</div></div>`).join("")}
     ${p.next ? `<div class="pnext"><span class="who ${p.owner === "you" ? "you" : "agents"}">${p.owner === "you" ? "عليك" : "الوكلاء"}</span><span>${esc(p.next)}</span></div>` : ""}
     <div class="pp-actions"><button class="btn sm pedit" data-id="${esc(p.id)}">تعديل المشروع</button></div>
