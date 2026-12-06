@@ -20,7 +20,11 @@ a{color:#0b57d0}
 .sec.gen{border-color:#6b7280;background:#f9fafb}
 .sec.play{border-color:#0f9d58;background:#f1faf5}
 .sec.apple{border-color:#0b57d0;background:#f1f6ff}
-.sec.ads{border-color:#e37400;background:#fff8ef}
+.sec.ads{border-color:#9aa0a6;background:#fff}
+.blk{margin:10px 0 18px}.blk h3{font-size:24px;margin:6px 0 10px}
+.mu{margin:0 0 14px}.ml{font-size:21px;font-weight:700}.mc{font-size:14px;font-weight:700;color:#0b7a3b;margin-inline-start:8px}
+.mu .in{font-size:19px;min-height:54px}.mu .sv{margin-top:6px}
+
 .sec>h2{margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid rgba(0,0,0,.12)}
 .f{background:#fff;border:1px solid #c9ced6;border-radius:10px;padding:10px;margin:10px 0}
 .f .l{font-size:16px;color:#444;margin-bottom:4px;font-weight:700}
@@ -88,18 +92,11 @@ function input(a,key,label,ph){
   return `<div class="f"><div class="l">${esc(label)}</div><input class="in" data-app="${a.id}" data-key="${key}" value="${esc(f?f.v:"")}" placeholder="${esc(ph)}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="sv" data-app="${a.id}" data-key="${key}">حفظ</button><div class="m" data-st="${a.id}|${key}">${chip(f)}</div></div>`;
 }
 function admobSec(a){
-  const one=(plat,title)=>{
-    const rows=a.admob[plat];
-    return `<h3 style="font-size:21px;margin:14px 0 4px">${title}</h3>
-    <div class="note">في AdMob: التطبيقات ← إضافة تطبيق ← ${plat==="android"?"Android":"iOS"} ← الاسم كما بالأسفل ← (غير منشور بعد). ثم من داخله: وحدات الإعلان ← إضافة وحدة بالاسم والنوع. الصق المعرّف في الخانة واضغط حفظ، والوكيل يعرف تلقائيًا.</div>
-    ${rows.map(r=>`<div class="u"><div class="l"><b>${esc(r.fmtAr)}</b> · ${esc(r.fmtEn)}</div>
-      ${field(r.fmt==="appid"?"اسم التطبيق في AdMob (انسخه)":"اسم الوحدة (انسخه)",r.name,{ltr:1})}
-      ${input(a,plat+":"+r.fmt,r.fmt==="appid"?"ألصق معرّف التطبيق هنا":"ألصق معرّف الوحدة هنا",r.fmt==="appid"?"ca-app-pub-0000000000000000~0000000000":"ca-app-pub-0000000000000000/0000000000")}
-      <div class="m">أين يضعه الوكيل: <span dir="ltr">${esc(r.where)}${r.const?" · "+esc(r.const):""}</span> · ${r.incode?"في الكود قيمة قديمة الآن":"لا قيمة في الكود"}</div></div>`).join("")}`;
-  };
-  return `<div class="sec ads"><h2>AdMob (أنت تعبّي)</h2>
-  <div class="note">المطلوب: معرّف التطبيق + بانر + بيني + فتح التطبيق، وأي نوع آخر يستعمله الكود. الصيغة تُفحص عند الحفظ.</div>
-  ${one("android","Android")}${one("ios","iOS")}</div>`;
+  const U=[["appid","App ID","ca-app-pub-0000000000000000~0000000000"],["banner","Banner"],["interstitial","Interstitial"],["rewarded","Rewarded"],["native","Native"],["appopen","App open"]];
+  const one=(plat,title)=>`<div class="blk"><h3>${title}</h3>${U.map(([f,l,ph])=>{
+    const key=plat+":"+f,c=(CFG[a.id]||{})[key];
+    return `<div class="mu"><div class="ml">${l} <span class="mc" data-st="${a.id}|${key}">${c?"✓":"فارغ"}</span></div><input class="in" data-app="${a.id}" data-key="${key}" value="${esc(c?c.v:"")}" placeholder="${ph||"ca-app-pub-0000000000000000/0000000000"}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="sv" data-app="${a.id}" data-key="${key}">حفظ</button></div>`}).join("")}</div>`;
+  return `<div class="sec ads"><h2>AdMob</h2>${one("android","Android")}${one("ios","iOS")}</div>`;
 }
 function plansSec(a){
   const sg=(CFG[a.id]||{}).suggest;
@@ -119,7 +116,7 @@ document.addEventListener("click",async e=>{
     if(r.status===401)st.innerHTML='<span class="chip e">الرمز غير صحيح، افتح اللوحة وأدخله</span>';
     else if(!r.ok)st.innerHTML=`<span class="chip e">${j.error==="bad format"?"الصيغة غير صحيحة (انسخ المعرّف كاملًا من AdMob)":"تعذّر الحفظ"}</span>`;
     else{(CFG[app]=CFG[app]||{});if(j.field)CFG[app][key]=j.field;else delete CFG[app][key];
-      st.innerHTML=key==="suggest"?(j.field?`<span class="chip p">⏳ بانتظار الوكيل · ${esc(tm(j.field.ts))}</span>`:""):chip(j.field)}
+      st.innerHTML=key==="suggest"?(j.field?`<span class="chip p">⏳ بانتظار الوكيل · ${esc(tm(j.field.ts))}</span>`:""):(j.field?"✓":"فارغ")}
   }catch(er){st.innerHTML='<span class="chip e">تعذّر الاتصال</span>'}
   b.disabled=false;b.textContent=key==="suggest"?"حفظ الاقتراح":"حفظ";
 });
@@ -137,10 +134,10 @@ async function app(id){
   <div class="sec play"><h2>🟢 Google Play Console</h2>
     ${field("الفئة (Category)",a.playCat,{ltr:1})}
     ${a.tags.map((t,i)=>field("الوسم "+(i+1)+" من "+a.tags.length+" (Tag)",t,{ltr:1,max:30})).join("")}
-    ${play}</div>
+    </div>
   <div class="sec apple"><h2>🔵 App Store Connect</h2>
     ${field("الفئة الأساسية (Primary category)",a.appleCat,{ltr:1})}
-    ${apple}</div>
+    </div>
   ${plansSec(a)}${admobSec(a)}`;
   scrollTo(0,0);
 }
