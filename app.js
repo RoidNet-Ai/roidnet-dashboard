@@ -1,3 +1,5 @@
+const BUILD = "50";
+(async () => { try { const v = (await (await fetch("version.txt?t=" + Date.now(), { cache: "no-store" })).text()).trim(); if (v && v !== BUILD && !sessionStorage.getItem("rn_reload_" + v)) { sessionStorage.setItem("rn_reload_" + v, "1"); location.replace(location.pathname + "?r=" + Date.now() + location.hash); } } catch (e) {} })();
 (() => {
 const API = (window.ROID_API || "").replace(/\/$/, "");
 const $ = s => document.querySelector(s);
@@ -140,7 +142,7 @@ function itemCard(c, r, pid) {
   return `<article class="card app" data-n="${esc(key)}" data-pid="${esc(pid)}" data-pv="${pv ? 1 : 0}"><div class="t"><span class="ring s${sv}"></span>${isLatin(key) ? ltr(key) : esc(key)}${sc ? `<em>${esc((sc.options || {})[sv] || "")}</em>` : ""}</div>
     ${sc ? `<div class="bar" style="grid-template-columns:repeat(${smax},1fr)">${bar}</div>` : ""}${tags ? `<div class="miss">${tags}</div>` : ""}
     ${tryrow ? `<div class="tryrow">${tryrow}</div>` : ""}
-    ${pgid(key) ? `<a class="pgbtn" href="apps/#${pgid(key)}" onclick="event.stopPropagation()">صفحة التطبيق ‹</a>` : ""}
+    ${pgid(key) ? `<a class="pgbtn" href="apps/#${pgid(key)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">صفحة التطبيق ‹</a>` : ""}
     <dl class="detail">${rest.map(x => `<dt>${esc(x.label)}</dt><dd>${cellVal(x, r[x.key])}</dd>`).join("")}</dl>
     ${cardTasks(key)}
     <div class="appnotes">${noteLines(nt.type, nt.id)}<div class="row2"><button class="btn sm addnote" data-type="${nt.type}" data-id="${esc(nt.id)}" data-label="${esc(key)}">أضف ملاحظة أو مهمة</button><button class="btn sm boxbtn" data-scope="app:${esc(key)}" data-label="${esc(key)}">الملاحظات والملفات</button></div></div></article>`;
