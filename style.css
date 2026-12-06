@@ -131,7 +131,7 @@ a.trybtn:hover{filter:brightness(1.1)}
 .sdot{width:8px;height:8px;border-radius:50%;margin-top:7px;flex:none;background:var(--mut2)}
 .sdot.st-blocked{background:var(--bad)}.sdot.st-running{background:var(--ok)}.sdot.st-progress{background:var(--warn)}.sdot.st-done{background:var(--ok)}
 .resolved{color:var(--ok);font-size:12.5px;margin-top:2px}
-.pcard .pd.oneline{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pcard .pd.oneline{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:0}
 .pc-actions{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:4px}
 .pc-actions .grow{flex:1}
 .pmv{display:flex;gap:4px;margin-inline-start:auto}
