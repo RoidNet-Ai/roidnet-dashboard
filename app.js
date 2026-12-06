@@ -173,7 +173,7 @@ function notesTab() {
   const ns = notes.slice().reverse();
   $("#notes").innerHTML = ns.length ? ns.map(n => `<article class="card note"><div class="tgt">${n.target.type === "general" ? "عامة" : n.target.type === "newproject" ? "طلب مشروع جديد" : n.target.type === "project" ? "مشروع" : n.target.type === "item" ? "عنصر" : "تطبيق"}${n.target.type === "general" ? "" : ": " + esc(n.target.label)} · ${when(n.ts)} · ${ownChip(n.by)}</div>
     <p>${esc(n.kind === "task" ? "مهمة: " : "")}${esc(n.text)}</p>
-    <div class="row2"><span class="nst ${n.status}">${NST[n.status] || n.status}${n.status === "seen" && n.seenAt ? " " + when(n.seenAt) : ""}</span><button class="btn sm donebtn" data-id="${esc(n.id)}" data-done="${n.status === "done" ? 0 : 1}">${n.status === "done" ? "إعادة فتح" : "وضع علامة منجزة"}</button></div>
+    <div class="row2"><span class="nst ${n.status}">${NST[n.status] || n.status}${n.status === "seen" && n.seenAt ? " " + when(n.seenAt) : ""}</span><button class="btn sm donebtn" data-id="${esc(n.id)}" data-done="${n.status === "done" ? 0 : 1}">${n.status === "done" ? "إعادة فتح" : "وضع علامة منجزة"}</button><button class="btn sm ndel" data-id="${esc(n.id)}">حذف</button></div>
     ${n.reply ? `<div class="reply"><b>الوكلاء:</b> ${esc(n.reply)}</div>` : ""}</article>`).join("") : `<div class="card muted">لا ملاحظات بعد. استخدم «أضف ملاحظة أو مهمة» على أي بطاقة.</div>`;
 }
 function badges() {
@@ -341,6 +341,7 @@ document.addEventListener("click", async e => {
   const an = e.target.closest(".addnote"); if (an) { e.stopPropagation(); openNote({ type: an.dataset.type, id: an.dataset.id, label: an.dataset.label }, an.dataset.re); return; }
   if (e.target.closest("#addproj")) { openProjDlg("new"); return; }
   if (e.target.id === "newgen") { openNote({ type: "general", id: "", label: "عامة" }); return; }
+  const nd = e.target.closest(".ndel"); if (nd) { const id = nd.dataset.id; try { await api("/api/notes/delete", { method: "POST", body: JSON.stringify({ id }) }); notes = notes.filter(x => x.id !== id); render(); toast("حُذفت الملاحظة."); } catch (er) { toast("تعذر الحذف."); } return; }
   const db = e.target.closest(".donebtn"); if (db) { api("/api/notes/done", { method: "POST", body: JSON.stringify({ id: db.dataset.id, done: db.dataset.done === "1" }) }).then(r => { const n = notes.find(x => x.id === r.note.id); Object.assign(n, r.note); render(); }).catch(() => toast("تعذر تحديث الملاحظة.")); return; }
   const sp = e.target.closest("[data-space]"); if (sp && sp.dataset.space !== space) { space = sp.dataset.space; document.querySelectorAll("[data-space]").forEach(b => b.classList.toggle("on", b === sp)); state = null; notes = []; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab = "overview"); sync(true, "جارٍ التحميل"); load(true); return; }
   const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; showTab(tab); return; }
