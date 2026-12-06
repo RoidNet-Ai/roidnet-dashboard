@@ -61,6 +61,11 @@ a.dl{display:block;text-align:center;min-height:52px;line-height:52px;font-weigh
 .kl{border:3px solid #0b57d0;border-radius:14px;padding:14px;margin:14px 0;background:#fff}
 .kl h2{margin:0 0 4px;font-size:24px}.kl .sub{font-size:16px;color:#555;margin-bottom:8px}
 .kl pre{white-space:pre-wrap;word-break:break-word;font:17px/1.6 system-ui,sans-serif;direction:ltr;text-align:left;background:#f7f8fa;border:1px solid #ccd;border-radius:10px;padding:12px;max-height:340px;overflow:auto;margin:8px 0}
+.nd{border:3px solid #b00020;border-radius:14px;padding:14px;margin:14px 0;background:#fff}
+.nd h2{margin:0 0 6px;font-size:24px;color:#b00020}
+.ndi{border-top:1px solid #ddd;padding:10px 0}.ndi .tt{font-size:21px;font-weight:700}.ndi .ak{font-size:18px;margin:4px 0;white-space:pre-wrap}
+.ndi.dn .tt{color:#777;text-decoration:line-through}
+button.dd{display:block;width:100%;margin-top:8px;min-height:52px;font:700 20px "Almarai",system-ui,sans-serif;border:2px solid #0f9d58;border-radius:10px;background:#fff;color:#0f9d58;cursor:pointer}
 </style>
 </head>
 <body>
@@ -153,14 +158,28 @@ function klish(a){
   const i=vals.push(t)-1;
   return `<div class="kl"><h2>الكليشة الجاهزة للتطبيق</h2><div class="sub">كل تفاصيل التطبيق في نص واحد (النص الإنجليزي en-US). اضغط نسخ ثم الصق.</div><button class="cp" data-i="${i}">نسخ الكليشة كاملة</button><details><summary>عرض النص</summary><pre>${esc(t)}</pre></details></div>`;
 }
+let ND={};
+async function loadNd(){try{const r=await fetch(API+"/api/needs",{headers:{"x-passcode":pass()}});if(r.ok)ND=(await r.json()).needs||{}}catch(e){}}
+function needSec(id){
+  const l=ND[id]||[],open=l.filter(x=>!x.done),done=l.filter(x=>x.done);
+  const row=x=>{const i=x.value?vals.push(x.value)-1:-1;return `<div class="ndi ${x.done?"dn":""}"><div class="tt">${esc(x.title)}</div>${x.ask?`<div class="ak">${esc(x.ask)}</div>`:""}${i>=0?`<div class="f"><div class="v ltr">${esc(x.value.length>300?x.value.slice(0,300)+"…":x.value)}</div><button class="cp" data-i="${i}">نسخ</button></div>`:""}<button class="dd" data-nd="${esc(id)}|${esc(x.id)}|${x.done?0:1}">${x.done?"أعد فتحه":"تم ✓"}</button><div class="m" style="font-size:14px;color:#666">${esc(tm(x.upd||x.ts))}</div></div>`};
+  return `<div class="nd"><h2>مطلوب منك${open.length?" ("+open.length+")":""}</h2>${open.length?open.map(row).join(""):`<div class="ak" style="font-size:19px">لا شيء مسجَّل عليك لهذا التطبيق الآن.</div>`}${done.length?`<details><summary style="font-size:18px">المنجز (${done.length})</summary>${done.map(row).join("")}</details>`:""}</div>`;
+}
+document.addEventListener("click",async e=>{
+  const b=e.target.closest("button.dd");if(!b)return;
+  const [app,id,d]=b.dataset.nd.split("|");b.disabled=true;
+  try{const r=await fetch(API+"/api/needs/done",{method:"POST",headers:{"x-passcode":pass(),"content-type":"application/json"},body:JSON.stringify({app,id,done:d==="1"})});
+    if(r.ok){await loadNd();vals.length=0;await window.__rerender()}else b.textContent="تعذّر الحفظ، افتح اللوحة وأدخل الرمز"}catch(er){b.textContent="تعذّر الاتصال"}
+  b.disabled=false;
+});
 async function app(id){
-  const a=await (await fetch("data/"+id+".json")).json();vals.length=0;const cf=await loadCfg();CFG=cf||{};await loadCl();const noauth=cf===null?`<div class="note" style="border-color:#b00020">لحفظ ما تكتبه: افتح <a href="../">اللوحة</a> وأدخل الرمز مرة واحدة ثم ارجع هنا.</div>`:"";
+  const a=await (await fetch("data/"+id+".json")).json();vals.length=0;const cf=await loadCfg();CFG=cf||{};await loadCl();await loadNd();window.__rerender=()=>app(id);const noauth=cf===null?`<div class="note" style="border-color:#b00020">لحفظ ما تكتبه: افتح <a href="../">اللوحة</a> وأدخل الرمز مرة واحدة ثم ارجع هنا.</div>`:"";
   const play=a.android.map((x,i)=>`<details ${i===0?"open":""}><summary>${esc(ln(x.loc))}</summary><div>
     ${field("العنوان (Title)",x.title,{max:30})}${field("وصف قصير (Short description)",x.short,{max:80})}${field("وصف كامل (Full description)",x.full,{max:4000})}</div></details>`).join("");
   const apple=a.ios.map((x,i)=>`<details ${i===0?"open":""}><summary>${esc(ln(x.loc))}</summary><div>
     ${field("الاسم (Name)",x.name,{max:30})}${field("العنوان الفرعي (Subtitle)",x.subtitle,{max:30})}${field("النص الترويجي (Promotional text)",x.promotional_text,{max:170})}${field("الوصف (Description)",x.description,{max:4000})}${field("الكلمات المفتاحية (Keywords)",x.keywords,{max:100})}
     ${field("Support URL",a.support,{ltr:1})}${field("Marketing URL",a.marketing,{ltr:1})}</div></details>`).join("");
-  $("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(a.ar)}</h1>${noauth}${checkSec(id)}${klish(a)}
+  $("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(a.ar)}</h1>${noauth}${needSec(id)}${checkSec(id)}${klish(a)}
   <div class="sec gen"><h2>بيانات عامة (للمتجرين)</h2>
     ${field("Package name (Android)",a.package,{ltr:1})}${field("Bundle ID (iOS)",a.bundle,{ltr:1})}
     ${field("Privacy policy URL","https://roidnet.com/links/app-privacy.html",{ltr:1})}${field("Terms of use URL","https://roidnet.com/links/app-terms.html",{ltr:1})}${field("رقم الهاتف (Phone)","+905510185488",{ltr:1})}<a class="dl" href="data-safety/${id}.csv" download="data_safety_${id}.csv">تحميل ملف Data safety (CSV)</a></div>
