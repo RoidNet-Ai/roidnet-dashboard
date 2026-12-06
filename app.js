@@ -71,7 +71,11 @@ function accomp() {
   $("#acccap").textContent = t.length ? `${t.length} اليوم · اضغط واحدة لترى ما تم فعلًا` : "لا شيء مسجّل اليوم بعد";
   $("#accomp").innerHTML = t.map(accCard).join("") + (old.length ? `<details class="donearea"><summary>سابقًا (${old.length})</summary>${old.map(accCard).join("")}</details>` : "");
 }
-const cntr = p => (p.target > 0) ? `<div class="pprog cntr"><div class="ppbar"><span style="width:${Math.min(100, Math.round((p.current || 0) / p.target * 100))}%"></span></div><span class="ppt">${p.current || 0}/${p.target}${p.clabel ? " " + esc(p.clabel) : ""}</span></div>` : "";
+const cntr = p => {
+  if (p.target > 0) return `<div class="pprog cntr"><div class="ppbar"><span style="width:${Math.min(100, Math.round((p.current || 0) / p.target * 100))}%"></span></div><span class="ppt">${p.current || 0}/${p.target}${p.clabel ? " " + esc(p.clabel) : ""}</span></div>`;
+  if (p.current > 0) return `<div class="pprog cntr"><span class="ppt">${p.current}${p.clabel ? " " + esc(p.clabel) : ""}</span></div>`;
+  return "";
+};
 function projCard(p) {
   const st = badge(p), tl = (state.tasks || {})[p.id] || [], td = tl.filter(x => x.done).length;
   return `<article class="card pcard ${p.on ? "on" : ""}" data-pid="${esc(p.id)}">
