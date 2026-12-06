@@ -250,8 +250,9 @@ function skeleton() {
 function rulesTab() {
   const el = $("#rulescontent"); if (!el) return;
   const t = (state.rules || {}).general || "";
+  const body = t.split("\n").map(l => l.startsWith("## ") ? `<h3 class="rsec">${esc(l.slice(3))}</h3>` : esc(l)).join("\n");
   el.innerHTML = `<article class="card">
-    <div class="rulesview rls-view" data-p="general">${esc(t) || "لا قواعد بعد."}</div>
+    <div class="rulesview rls-view" data-p="general">${body || "لا قواعد بعد."}</div>
     <div class="row2" style="margin-top:10px"><button class="btn sm rls-edit" data-p="general">تعديل</button></div>
     <form class="rls-form" data-p="general" hidden><textarea rows="12" maxlength="8000">${esc(t)}</textarea><div class="dlgbtn"><button type="button" class="btn rls-cancel">إلغاء</button><button type="submit" class="btn primary">حفظ</button></div></form>
   </article>`;

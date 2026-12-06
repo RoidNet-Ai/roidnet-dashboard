@@ -315,3 +315,5 @@ textarea{width:100%;background:#101014;border:1px solid var(--line2);border-radi
   .sechead h2{font-size:18px}
   .strip{grid-auto-columns:minmax(100px,1fr)}
 }
+.rsec{color:var(--acc);font-size:15px;font-weight:700;margin:16px 0 6px}
+.rsec:first-child{margin-top:0}
