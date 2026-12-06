@@ -207,6 +207,7 @@ a.trybtn:hover{filter:brightness(1.1)}
 .oychk{width:32px;height:32px;border-radius:9px;border:2px solid var(--line2);background:var(--card2);flex:none;cursor:pointer;color:var(--acc-ink);font-size:18px;line-height:1;display:flex;align-items:center;justify-content:center}
 .oychk.on{background:var(--ok);border-color:var(--ok)}
 .oychk.on::after{content:"✓"}
+.oychk.sm{width:26px;height:26px;font-size:15px;border-radius:7px;margin-top:1px}
 .oynoteform,.oynotes .noteline{margin-top:8px}
 .oynoteform{display:flex;gap:8px}
 .oynoteform .search{flex:1}

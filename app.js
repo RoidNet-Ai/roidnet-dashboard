@@ -83,7 +83,8 @@ const subLine = s => {
   const oy = s.oy && (state.onYou || []).find(o => o.id === s.oy), resolved = !!(oy && oy.done);
   const ns = resolved ? (oy.notes || []) : [], last = ns.length ? ns[ns.length - 1] : null;
   const ans = resolved ? String((last && (last.text || last.title)) || last || "").slice(0, 160) : "";
-  return `<div class="subp"><span class="sdot st-${resolved ? "done" : esc(s.status)}"></span><div><b>${esc(s.title)}</b><div class="why2">${esc(s.detail)}</div>${resolved ? `<div class="resolved">أجبت: ${esc(ans || "تمت الإجابة")}</div>` : (s.reason ? `<div class="reason">${esc(s.reason)}</div>` : "")}</div></div>`;
+  const chk = s.oy && oy ? `<button class="oychk sm ${resolved ? "on" : ""}" data-id="${esc(s.oy)}" data-done="${resolved ? 0 : 1}" role="checkbox" aria-checked="${resolved}" aria-label="تم"></button>` : `<span class="sdot st-${resolved ? "done" : esc(s.status)}"></span>`;
+  return `<div class="subp">${chk}<div><b>${esc(s.title)}</b><div class="why2">${esc(s.detail)}</div>${resolved ? `<div class="resolved">أجبت: ${esc(ans || "تمت الإجابة")}</div>` : (s.reason ? `<div class="reason">${esc(s.reason)}</div>` : "")}</div></div>`;
 };
 function projCard(p) {
   const st = badge(p), tl = (state.tasks || {})[p.id] || [], td = tl.filter(x => x.done).length;
@@ -409,7 +410,7 @@ document.addEventListener("click", async e => {
   const oe = e.target.closest(".oyedit"); if (oe) { editOY = oe.dataset.id; onyou(); return; }
   if (e.target.closest(".oycancel")) { editOY = null; onyou(); return; }
   const tk = e.target.closest(".tchk"); if (tk) { const id = tk.dataset.id, pid2 = tk.dataset.p || projId, done = tk.dataset.done === "1"; try { const r = await api("/api/tasks/done", { method: "POST", body: JSON.stringify({ project: pid2, id, done }) }); Object.assign(state.tasks[pid2].find(x => x.id === id), r.task); if (projId) renderProj(); onyou(); stats(); badges(); toast(done ? "علّمتها خلصت. تصل الوكلاء خلال 15 دقيقة." : "أُعيد فتح المهمة."); } catch (er) { toast("تعذر التحديث."); } return; }
-  const ck = e.target.closest(".oychk"); if (ck) { const id = ck.dataset.id, done = ck.dataset.done === "1"; try { const r = await api("/api/onyou/done", { method: "POST", body: JSON.stringify({ id, done }) }); Object.assign(state.onYou.find(x => x.id === id), r.item); onyou(); stats(); toast(done ? "علّمتها خلصت. تصل الوكلاء خلال 15 دقيقة." : "أُعيد فتح البند."); } catch (er) { toast("تعذر التحديث."); } return; }
+  const ck = e.target.closest(".oychk"); if (ck) { const id = ck.dataset.id, done = ck.dataset.done === "1"; try { const r = await api("/api/onyou/done", { method: "POST", body: JSON.stringify({ id, done }) }); Object.assign(state.onYou.find(x => x.id === id), r.item); render(); toast(done ? "علّمتها خلصت. تصل الوكلاء خلال 15 دقيقة." : "أُعيد فتح البند."); } catch (er) { toast("تعذر التحديث."); } return; }
   const an = e.target.closest(".addnote"); if (an) { e.stopPropagation(); openNote({ type: an.dataset.type, id: an.dataset.id, label: an.dataset.label }, an.dataset.re); return; }
   if (e.target.closest("#addproj")) { openProjDlg("new"); return; }
   if (e.target.id === "newgen") { openNote({ type: "general", id: "", label: "عامة" }); return; }
