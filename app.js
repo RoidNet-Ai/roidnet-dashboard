@@ -7,7 +7,7 @@ const SS = [5, 4, 3, 2, 1];
 const STATUS = { running: "يعمل", progress: "قيد التقدم", waiting: "بانتظارك", blocked: "متوقف", done: "مكتمل", off: "مطفأ" };
 const MISS = { tests: "اختبارات", "Android store text": "نص متجر Android", "iOS store text": "نص متجر iOS", screenshots: "لقطات الشاشة", "privacy file": "ملف الخصوصية", "release workflow": "سير عمل النشر", "release build": "نسخة النشر" };
 const SPACES = { instinct: "عمر 1", agent2: "عمر 2" };
-function badge(p) { return p.on ? p.status : (p.status === "running" || p.status === "progress" ? "off" : p.status); }
+function badge(p) { return p.status; }
 let notes = [], accs = [], state = null, tab = "overview", busy = new Set(), projId = null, space = "instinct";
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -32,7 +32,7 @@ const amr = n => n === 1 ? "أمر واحد يحتاجك" : n === 2 ? "أمرا�
 
 function stats() {
   const on = state.projects.filter(p => p.on).length, oyn = (state.onYou || []).filter(x => !x.done).length;
-  const tk = Object.values(state.tasks || {}).reduce((n, l) => n + l.length, 0), nc = (state.noteCounts || {}).open || 0;
+  const tk = Object.values(state.tasks || {}).reduce((n, l) => n + l.filter(x => !x.done).length, 0), nc = (state.noteCounts || {}).open || 0;
   $("#stats").innerHTML = [
     `<div class="card stat"><div class="k">مشاريع مفعّلة</div><div class="v">${on}<span style="color:var(--mut);font-size:22px"> / ${state.projects.length}</span></div><div class="d">${esc(state.summaryNote || "المفاتيح توجّه العمل فقط")}</div></div>`,
     `<div class="card stat"><div class="k">عليك</div><div class="v">${oyn}</div><div class="d">${oyn ? "أمور لا يفعلها غيرك" : "لا شيء مطلوب منك"}</div></div>`,
@@ -164,8 +164,10 @@ function badges() {
 }
 /* ---- project page ---- */
 function taskItem(t) {
-  const a = t.assignee || "agent1";
-  return `<div class="titem" data-id="${esc(t.id)}"><span class="dhandle" title="اسحب لإعادة الترتيب">⠿</span><div class="tmain"><span class="ttext">${esc(t.text)}</span><span class="meta">كتبها: ${esc(WRL[t.by] || "عمر 1")}</span></div><span class="asg a-${esc(a)}"><label>مسندة إلى</label>${asgSel("tasg", a, `data-id="${esc(t.id)}"`)}</span><button class="tdel" data-id="${esc(t.id)}" aria-label="حذف المهمة">✕</button></div>`;
+  const a = t.assignee || "agent1", ns = t.notes || [];
+  return `<div class="titem ${t.done ? "isdone" : ""}" data-id="${esc(t.id)}"><button class="tchk ${t.done ? "on" : ""}" data-id="${esc(t.id)}" data-done="${t.done ? 0 : 1}" role="checkbox" aria-checked="${!!t.done}" aria-label="تمت"></button>${t.done ? "" : `<span class="dhandle" title="اسحب لإعادة الترتيب">⠿</span>`}<div class="tmain"><span class="ttext">${esc(t.text)}</span><span class="meta">كتبها: ${esc(WRL[t.by] || "عمر 1")}${t.done ? " · تمت " + ago(t.doneAt) : ""}</span>
+    ${ns.length ? `<div class="oynotes">${ns.map(n => `<div class="noteline">${esc(n.text)}<div class="meta">${esc(WRL[n.by] || n.by)} · ${when(n.ts)}</div></div>`).join("")}</div>` : ""}
+    <form class="tnoteform" data-id="${esc(t.id)}"><input class="search" maxlength="1500" placeholder="ملاحظة على المهمة..." autocomplete="off" required><button class="btn sm" type="submit">إضافة</button></form></div><span class="asg a-${esc(a)}"><label>مسندة إلى</label>${asgSel("tasg", a, `data-id="${esc(t.id)}"`)}</span><button class="tdel" data-id="${esc(t.id)}" aria-label="حذف المهمة">✕</button></div>`;
 }
 function renderProj() {
   const p = state && state.projects.find(x => x.id === projId);
@@ -186,7 +188,8 @@ function renderProj() {
   <article class="card">
     <h3 class="sect">المهام</h3>
     <p class="muted">اسحب مهمة من مقبضها لإعادة ترتيبها. تعديلاتك تصل الوكلاء خلال 15 دقيقة.</p>
-    <div class="tlist" id="tlist">${tlist.length ? tlist.map(taskItem).join("") : `<div class="muted">لا مهام بعد.</div>`}</div>
+    <div class="tlist" id="tlist">${tlist.some(x => !x.done) ? tlist.filter(x => !x.done).map(taskItem).join("") : `<div class="muted">${tlist.length ? "كل المهام خلصت." : "لا مهام بعد."}</div>`}</div>
+    ${tlist.some(x => x.done) ? `<details class="donearea"><summary>خلصت (${tlist.filter(x => x.done).length})</summary><div class="tlist">${tlist.filter(x => x.done).map(taskItem).join("")}</div></details>` : ""}
     <form id="taskform" class="taskform"><input id="tasktext" class="search" maxlength="300" placeholder="مهمة جديدة..." autocomplete="off" required><span class="asg a-new"><label>مسندة إلى</label>${asgSel("", space === "agent2" ? "agent2" : "agent1", `id="taskasg"`)}</span><button class="btn primary" type="submit">إضافة</button></form>
   </article>
   ${(state.collections || {})[p.id] ? `<article class="card" id="collcard"></article>` : ""}
@@ -263,6 +266,11 @@ document.addEventListener("submit", async e => {
     try { const r = await api("/api/tasks", { method: "POST", body: JSON.stringify({ project: projId, text, assignee: $("#taskasg").value }) }); (state.tasks[projId] = state.tasks[projId] || []).push(r.task); renderProj(); toast("أُضيفت المهمة. تصل الوكلاء خلال 15 دقيقة."); }
     catch (er) { toast("تعذر إضافة المهمة."); }
   }
+  if (f.classList.contains("tnoteform")) {
+    e.preventDefault(); const inp = f.querySelector("input"), text = inp.value.trim(); if (!text) return; const id = f.dataset.id;
+    try { const r = await api("/api/tasks/note", { method: "POST", body: JSON.stringify({ project: projId, id, text }) }); const t = state.tasks[projId].find(x => x.id === id); (t.notes = t.notes || []).push(r.note); renderProj(); toast("حُفظت الملاحظة. تصل الوكلاء خلال 15 دقيقة."); }
+    catch (er) { toast("تعذر حفظ الملاحظة."); }
+  }
   if (f.classList.contains("oynoteform")) {
     e.preventDefault(); const inp = f.querySelector("input"), text = inp.value.trim(); if (!text) return; const id = f.dataset.id;
     try { const r = await api("/api/onyou/note", { method: "POST", body: JSON.stringify({ id, text }) }); const it = state.onYou.find(x => x.id === id); (it.notes = it.notes || []).push(r.note); onyou(); toast("حُفظت الملاحظة. تصل الوكلاء خلال 15 دقيقة."); }
@@ -275,6 +283,7 @@ document.addEventListener("submit", async e => {
   }
 });
 document.addEventListener("click", async e => {
+  const tk = e.target.closest(".tchk"); if (tk) { const id = tk.dataset.id, done = tk.dataset.done === "1"; try { const r = await api("/api/tasks/done", { method: "POST", body: JSON.stringify({ project: projId, id, done }) }); Object.assign(state.tasks[projId].find(x => x.id === id), r.task); renderProj(); stats(); toast(done ? "علّمتها خلصت. تصل الوكلاء خلال 15 دقيقة." : "أُعيد فتح المهمة."); } catch (er) { toast("تعذر التحديث."); } return; }
   const ck = e.target.closest(".oychk"); if (ck) { const id = ck.dataset.id, done = ck.dataset.done === "1"; try { const r = await api("/api/onyou/done", { method: "POST", body: JSON.stringify({ id, done }) }); Object.assign(state.onYou.find(x => x.id === id), r.item); onyou(); stats(); toast(done ? "علّمتها خلصت. تصل الوكلاء خلال 15 دقيقة." : "أُعيد فتح البند."); } catch (er) { toast("تعذر التحديث."); } return; }
   const an = e.target.closest(".addnote"); if (an) { e.stopPropagation(); openNote({ type: an.dataset.type, id: an.dataset.id, label: an.dataset.label }, an.dataset.re); return; }
   if (e.target.closest("#addproj")) { openNote({ type: "newproject", id: "", label: "" }); return; }
@@ -317,9 +326,10 @@ document.addEventListener("pointerup", async () => {
   if (!drag) return;
   const item = drag.item; item.classList.remove("dragging"); const list = drag.list; drag = null;
   const ids = [...list.querySelectorAll(".titem")].map(x => x.dataset.id);
-  const cur = (state.tasks[projId] || []).map(x => x.id);
+  const all = state.tasks[projId] || [], cur = all.filter(x => !x.done).map(x => x.id);
   if (ids.join() === cur.join()) return;
-  state.tasks[projId] = ids.map(id => state.tasks[projId].find(x => x.id === id));
+  const doneT = all.filter(x => x.done); state.tasks[projId] = ids.map(id => all.find(x => x.id === id)).concat(doneT);
+  ids.push(...doneT.map(x => x.id));
   try { await api("/api/tasks/reorder", { method: "POST", body: JSON.stringify({ project: projId, ids }) }); toast("أُعيد الترتيب. يصل ذلك الوكلاء خلال 15 دقيقة."); }
   catch (er) { toast("تعذر حفظ الترتيب."); load(true); }
 });
