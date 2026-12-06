@@ -50,11 +50,12 @@ function stats() {
   const today = dayKey(new Date().toISOString()), wk = Date.now() - 7 * 864e5;
   const aT = accs.filter(a => dayKey(a.ts) === today).length, aW = accs.filter(a => new Date(a.ts) >= wk).length;
   const bs = blockerList(), bl = bs.length;
+  const nw = (state.now || []).length;
   $("#statstrip").innerHTML = [
     `<button class="sitem c-ok" data-scroll="accomp"><span class="v">${aT}</span><span class="k">أُنجز اليوم</span><span class="s">${aW} هذا الأسبوع</span></button>`,
     `<button class="sitem c-hold" data-tab="onyou"><span class="v">${oyn + tUser}</span><span class="k">بانتظارك</span><span class="s">بنود + مهام مسندة لك</span></button>`,
+    `<button class="sitem c-ok" data-scroll="nowsec"><span class="v">${nw}</span><span class="k">شغالة حالياً</span><span class="s">مهام في يد الوكلاء</span></button>`,
     `<button class="sitem" data-scroll="projects"><span class="v">${tAg}</span><span class="k">عند الوكلاء</span><span class="s">مهام مفتوحة</span></button>`,
-    `<button class="sitem c-bad" data-openfold="blockerswrap"><span class="v">${bl}</span><span class="k">مأخّر</span><span class="s">${bl ? "افتح الأسباب" : "لا شيء"}</span></button>`,
     `<button class="sitem" data-scroll="projects"><span class="v">${on}<small style="color:var(--mut2);font-size:15px">/${state.projects.length}</small></span><span class="k">مشاريع مفعّلة</span><span class="s">المفاتيح توجّه العمل</span></button>`
   ].join("");
   const bc = $("#bcount"); bc.hidden = !bl; bc.textContent = bl;
