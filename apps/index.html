@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>بيانات المتاجر وAdMob</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;overflow-x:hidden}
+body{background:#fff;color:#111;font:19px/1.7 "Almarai",system-ui,sans-serif;padding:14px;max-width:760px;margin:0 auto}
+h1{font-size:26px;margin:6px 0 14px}
+h2{font-size:23px;margin:0}
+a{color:#0b57d0}
+.apps{display:grid;gap:12px}
+.appbtn{display:block;background:#f3f4f6;border:2px solid #d1d5db;border-radius:14px;padding:16px;text-decoration:none;color:#111;min-height:64px}
+.appbtn b{display:block;font-size:22px}.appbtn span{font-size:15px;color:#555;direction:ltr;display:block;text-align:right}
+.back{display:inline-block;margin:0 0 12px;font-size:20px}
+.sec{border-radius:14px;margin:18px 0;padding:14px;border:3px solid}
+.sec.gen{border-color:#6b7280;background:#f9fafb}
+.sec.play{border-color:#0f9d58;background:#f1faf5}
+.sec.apple{border-color:#0b57d0;background:#f1f6ff}
+.sec.ads{border-color:#e37400;background:#fff8ef}
+.sec>h2{margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid rgba(0,0,0,.12)}
+.f{background:#fff;border:1px solid #c9ced6;border-radius:10px;padding:10px;margin:10px 0}
+.f .l{font-size:16px;color:#444;margin-bottom:4px;font-weight:700}
+.f .v{font-size:19px;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;background:#fafafa;border-radius:8px;padding:8px;max-height:240px;overflow:auto;border:1px solid #e5e7eb}
+.f .v.ltr{direction:ltr;text-align:left}
+.f .m{font-size:14px;color:#555;margin-top:4px}
+.f .m.bad{color:#b00020;font-weight:700}
+button.cp{display:block;width:100%;margin-top:8px;min-height:52px;font:700 20px "Almarai",system-ui,sans-serif;border:0;border-radius:10px;background:#111;color:#fff;cursor:pointer}
+button.cp.ok{background:#0f9d58}
+details{margin:10px 0;border:1px solid #c9ced6;border-radius:12px;background:#fff}
+summary{font-size:21px;font-weight:700;padding:14px;min-height:56px;cursor:pointer}
+details>div{padding:0 10px 10px}
+.tag{display:inline-block;background:#fff;border:1px solid #bbb;border-radius:20px;padding:2px 12px;margin:3px;font-size:17px}
+.u{background:#fff;border:1px solid #f0c78a;border-radius:10px;padding:10px;margin:10px 0}
+.u .st{font-weight:700}.st.yes{color:#0b7a3b}.st.no{color:#b00020}
+.note{font-size:16px;color:#333;background:#fff;border-radius:8px;padding:8px;margin:8px 0;border:1px dashed #999}
+.in{display:block;width:100%;direction:ltr;text-align:left;font:18px ui-monospace,Menlo,monospace;min-height:52px;padding:10px;border:2px solid #9aa0a6;border-radius:10px;background:#fff;margin-top:6px}
+textarea.in{direction:rtl;text-align:right;font:19px "Almarai",system-ui,sans-serif;min-height:96px}
+button.sv{display:block;width:100%;margin-top:8px;min-height:52px;font:700 20px "Almarai",system-ui,sans-serif;border:0;border-radius:10px;background:#0b57d0;color:#fff;cursor:pointer}
+.chip{display:inline-block;border-radius:20px;padding:2px 12px;font-size:16px;font-weight:700;margin-top:6px}
+.chip.e{background:#fde8e8;color:#b00020}.chip.f{background:#e3f5ea;color:#0b7a3b}.chip.p{background:#fff3cd;color:#8a5a00}
+.plan{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #e5e7eb;padding:8px 0;font-size:19px}
+.sec.mine{border-color:#7c3aed;background:#faf5ff}
+.steps{padding-inline-start:22px;margin:6px 0}
+</style>
+</head>
+<body>
+<div id="root">جارٍ التحميل...</div>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const LN={"en-US":"English (US)","ar":"العربية","ar-SA":"العربية","fr-FR":"Français","id":"Indonesia","tr":"Türkçe","tr-TR":"Türkçe","ur":"اردو","ms":"Melayu","bn-BD":"বাংলা","es-US":"Español (US)","es-MX":"Español (México)","es-ES":"Español (España)","es-419":"Español (Latinoamérica)","de-DE":"Deutsch","pt-BR":"Português (Brasil)","hi":"हिन्दी","ko-KR":"한국어","ko":"한국어","tl":"Tagalog","vi":"Tiếng Việt","zh-CN":"中文 (简体)","zh-TW":"中文 (繁體)","zh-Hans":"中文 (简体)","zh-Hant":"中文 (繁體)","en-GB":"English (UK)"};
+const ln=l=>(LN[l]||l)+" · "+l;
+let n=0;const vals=[];
+function field(label,val,o={}){
+  if(val==null||val==="")return "";
+  const i=vals.push(val)-1;
+  const len=[...val].length;
+  let meta="";
+  if(o.max) meta=`<div class="m ${len>o.max?"bad":""}">${len} / ${o.max} حرف${len>o.max?" ⚠ أطول من الحد المسموح":""}</div>`;
+  return `<div class="f"><div class="l">${esc(label)}</div><div class="v ${o.ltr?"ltr":""}">${esc(val)}</div>${meta}<button class="cp" data-i="${i}">نسخ</button></div>`;
+}
+async function copy(t){
+  try{await navigator.clipboard.writeText(t);return true}catch(e){}
+  const a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.focus();a.select();let ok=false;try{ok=document.execCommand("copy")}catch(e){}a.remove();return ok;
+}
+document.addEventListener("click",async e=>{
+  const b=e.target.closest("button.cp");if(!b)return;
+  const ok=await copy(vals[+b.dataset.i]);
+  b.textContent=ok?"تم النسخ ✓":"تعذّر النسخ، اضغط مطولًا على النص";b.classList.toggle("ok",ok);
+  setTimeout(()=>{b.textContent="نسخ";b.classList.remove("ok")},1800);
+});
+async function home(){
+  const idx=await (await fetch("data/index.json")).json();
+  $("#root").innerHTML=`<h1>بيانات المتاجر وAdMob</h1><p>اختر التطبيق. كل قيمة فيها زر نسخ.</p><div class="apps">${idx.map(a=>`<a class="appbtn" href="#${a.id}"><b>${esc(a.ar)}</b><span>${esc(a.name)}</span></a>`).join("")}</div>`;
+}
+const API="https://roidnet-dash.roidnet.workers.dev";
+const pass=()=>localStorage.getItem("roid.pass")||"";
+let CFG={};
+const tm=ts=>{try{return new Date(ts).toLocaleString("ar",{dateStyle:"short",timeStyle:"short"})}catch(e){return ts}};
+async function loadCfg(){try{const r=await fetch(API+"/api/appcfg",{headers:{"x-passcode":pass()}});if(r.status===401)return null;return (await r.json()).apps||{}}catch(e){return null}}
+function chip(f){return f?`<span class="chip f">✓ معبّأ · ${esc(tm(f.ts))}</span>`:`<span class="chip e">فارغ</span>`}
+function input(a,key,label,ph){
+  const f=(CFG[a.id]||{})[key];
+  return `<div class="f"><div class="l">${esc(label)}</div><input class="in" data-app="${a.id}" data-key="${key}" value="${esc(f?f.v:"")}" placeholder="${esc(ph)}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="sv" data-app="${a.id}" data-key="${key}">حفظ</button><div class="m" data-st="${a.id}|${key}">${chip(f)}</div></div>`;
+}
+function admobSec(a){
+  const one=(plat,title)=>{
+    const rows=a.admob[plat];
+    return `<h3 style="font-size:21px;margin:14px 0 4px">${title}</h3>
+    <div class="note">في AdMob: التطبيقات ← إضافة تطبيق ← ${plat==="android"?"Android":"iOS"} ← الاسم كما بالأسفل ← (غير منشور بعد). ثم من داخله: وحدات الإعلان ← إضافة وحدة بالاسم والنوع. الصق المعرّف في الخانة واضغط حفظ، والوكيل يعرف تلقائيًا.</div>
+    ${rows.map(r=>`<div class="u"><div class="l"><b>${esc(r.fmtAr)}</b> · ${esc(r.fmtEn)}</div>
+      ${field(r.fmt==="appid"?"اسم التطبيق في AdMob (انسخه)":"اسم الوحدة (انسخه)",r.name,{ltr:1})}
+      ${input(a,plat+":"+r.fmt,r.fmt==="appid"?"ألصق معرّف التطبيق هنا":"ألصق معرّف الوحدة هنا",r.fmt==="appid"?"ca-app-pub-0000000000000000~0000000000":"ca-app-pub-0000000000000000/0000000000")}
+      <div class="m">أين يضعه الوكيل: <span dir="ltr">${esc(r.where)}${r.const?" · "+esc(r.const):""}</span> · ${r.incode?"في الكود قيمة قديمة الآن":"لا قيمة في الكود"}</div></div>`).join("")}`;
+  };
+  return `<div class="sec ads"><h2>AdMob (أنت تعبّي)</h2>
+  <div class="note">المطلوب: معرّف التطبيق + بانر + بيني + فتح التطبيق، وأي نوع آخر يستعمله الكود. الصيغة تُفحص عند الحفظ.</div>
+  ${one("android","Android")}${one("ios","iOS")}</div>`;
+}
+function plansSec(a){
+  const sg=(CFG[a.id]||{}).suggest;
+  const st=sg?(sg.status==="done"?`<span class="chip f">✓ تمت المعالجة</span>`:`<span class="chip p">⏳ بانتظار الوكيل · ${esc(tm(sg.ts))}</span>`):"";
+  return `<div class="sec mine"><h2>🛒 خطط الشراء</h2>
+  ${a.plans.map(p=>`<div class="plan"><b>${esc(p.n)}</b><span dir="ltr">${esc(p.p)}</span></div>`).join("")}
+  <div class="f"><div class="l">اقتراح تعديل على الخطة</div><textarea class="in" data-app="${a.id}" data-key="suggest" placeholder="اكتب التعديل الذي تريده، مثلًا: السنوي 14.99">${esc(sg?sg.v:"")}</textarea><button class="sv" data-app="${a.id}" data-key="suggest">حفظ الاقتراح</button><div class="m" data-st="${a.id}|suggest">${st}</div>${sg&&sg.reply?`<div class="note"><b>رد الوكيل:</b> ${esc(sg.reply)}</div>`:""}</div></div>`;
+}
+document.addEventListener("click",async e=>{
+  const b=e.target.closest("button.sv");if(!b)return;
+  const app=b.dataset.app,key=b.dataset.key,el=document.querySelector(`.in[data-app="${app}"][data-key="${key}"]`),st=document.querySelector(`[data-st="${app}|${key}"]`);
+  if(!pass()){st.innerHTML='<span class="chip e">افتح اللوحة أولًا وأدخل الرمز</span>';return}
+  b.disabled=true;b.textContent="جارٍ الحفظ...";
+  try{
+    const r=await fetch(API+"/api/appcfg",{method:"PUT",headers:{"x-passcode":pass(),"content-type":"application/json"},body:JSON.stringify({app,key,value:el.value})});
+    const j=await r.json();
+    if(r.status===401)st.innerHTML='<span class="chip e">الرمز غير صحيح، افتح اللوحة وأدخله</span>';
+    else if(!r.ok)st.innerHTML=`<span class="chip e">${j.error==="bad format"?"الصيغة غير صحيحة (انسخ المعرّف كاملًا من AdMob)":"تعذّر الحفظ"}</span>`;
+    else{(CFG[app]=CFG[app]||{});if(j.field)CFG[app][key]=j.field;else delete CFG[app][key];
+      st.innerHTML=key==="suggest"?(j.field?`<span class="chip p">⏳ بانتظار الوكيل · ${esc(tm(j.field.ts))}</span>`:""):chip(j.field)}
+  }catch(er){st.innerHTML='<span class="chip e">تعذّر الاتصال</span>'}
+  b.disabled=false;b.textContent=key==="suggest"?"حفظ الاقتراح":"حفظ";
+});
+async function app(id){
+  const a=await (await fetch("data/"+id+".json")).json();vals.length=0;const cf=await loadCfg();CFG=cf||{};const noauth=cf===null?`<div class="note" style="border-color:#b00020">لحفظ ما تكتبه: افتح <a href="../">اللوحة</a> وأدخل الرمز مرة واحدة ثم ارجع هنا.</div>`:"";
+  const play=a.android.map((x,i)=>`<details ${i===0?"open":""}><summary>${esc(ln(x.loc))}</summary><div>
+    ${field("العنوان (Title)",x.title,{max:30})}${field("وصف قصير (Short description)",x.short,{max:80})}${field("وصف كامل (Full description)",x.full,{max:4000})}</div></details>`).join("");
+  const apple=a.ios.map((x,i)=>`<details ${i===0?"open":""}><summary>${esc(ln(x.loc))}</summary><div>
+    ${field("الاسم (Name)",x.name,{max:30})}${field("العنوان الفرعي (Subtitle)",x.subtitle,{max:30})}${field("النص الترويجي (Promotional text)",x.promotional_text,{max:170})}${field("الوصف (Description)",x.description,{max:4000})}${field("الكلمات المفتاحية (Keywords)",x.keywords,{max:100})}
+    ${field("Support URL",a.support,{ltr:1})}${field("Marketing URL",a.marketing,{ltr:1})}</div></details>`).join("");
+  $("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(a.ar)}</h1>${noauth}
+  <div class="sec gen"><h2>بيانات عامة (للمتجرين)</h2>
+    ${field("Package name (Android)",a.package,{ltr:1})}${field("Bundle ID (iOS)",a.bundle,{ltr:1})}
+    ${field("Privacy policy URL",a.privacy,{ltr:1})}${field("Support URL",a.support,{ltr:1})}${field("Marketing URL",a.marketing,{ltr:1})}${field("Support email",a.email,{ltr:1})}</div>
+  <div class="sec play"><h2>🟢 Google Play Console</h2>
+    ${field("الفئة (Category)",a.playCat,{ltr:1})}
+    <div class="f"><div class="l">الوسوم الخمسة (Tags)</div><div>${a.tags.map(t=>`<span class="tag" dir="ltr">${esc(t)}</span>`).join("")}</div>${field("كل الوسوم في سطر واحد",a.tags.join(", "),{ltr:1})}</div>
+    ${play}</div>
+  <div class="sec apple"><h2>🔵 App Store Connect</h2>
+    ${field("الفئة الأساسية (Primary category)",a.appleCat,{ltr:1})}
+    ${apple}</div>
+  ${plansSec(a)}${admobSec(a)}`;
+  scrollTo(0,0);
+}
+function route(){const h=location.hash.slice(1);(h?app(h):home()).catch(e=>{$("#root").textContent="تعذّر التحميل: "+e.message})}
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
