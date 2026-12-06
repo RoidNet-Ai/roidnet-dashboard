@@ -175,8 +175,9 @@ function onyou() {
   $("#onyou").innerHTML = open.map(oyCard).join("") + (dn.length ? `<details class="donearea"><summary>خلصت (${dn.length})</summary><div class="grid projects">${dn.map(oyCard).join("")}</div></details>` : "");
 }
 function notesTab() {
+  const el = $("#notes"); if (!el) return;
   const ns = notes.slice().reverse();
-  $("#notes").innerHTML = ns.length ? ns.map(n => `<article class="card note"><div class="tgt">${n.target.type === "general" ? "عامة" : n.target.type === "newproject" ? "طلب مشروع جديد" : n.target.type === "project" ? "مشروع" : n.target.type === "item" ? "عنصر" : "تطبيق"}${n.target.type === "general" ? "" : ": " + esc(n.target.label)} · ${when(n.ts)} · ${ownChip(n.by)}</div>
+  el.innerHTML = ns.length ? ns.map(n => `<article class="card note"><div class="tgt">${n.target.type === "general" ? "عامة" : n.target.type === "newproject" ? "طلب مشروع جديد" : n.target.type === "project" ? "مشروع" : n.target.type === "item" ? "عنصر" : "تطبيق"}${n.target.type === "general" ? "" : ": " + esc(n.target.label)} · ${when(n.ts)} · ${ownChip(n.by)}</div>
     <p>${esc(n.kind === "task" ? "مهمة: " : "")}${esc(n.text)}</p>
     <div class="row2"><span class="nst ${n.status}">${NST[n.status] || n.status}${n.status === "seen" && n.seenAt ? " " + when(n.seenAt) : ""}</span><button class="btn sm donebtn" data-id="${esc(n.id)}" data-done="${n.status === "done" ? 0 : 1}">${n.status === "done" ? "إعادة فتح" : "وضع علامة منجزة"}</button><button class="btn sm ndel" data-id="${esc(n.id)}">حذف</button></div>
     ${n.reply ? `<div class="reply"><b>الوكلاء:</b> ${esc(n.reply)}</div>` : ""}</article>`).join("") : `<div class="card muted">لا ملاحظات بعد. استخدم «أضف ملاحظة أو مهمة» على أي بطاقة.</div>`;
@@ -248,20 +249,16 @@ function skeleton() {
 }
 function rulesTab() {
   const el = $("#rulescontent"); if (!el) return;
-  const R = state.rules || {};
-  const card = (pid, title, sub) => `<article class="card">
-    <h3 class="sect">${esc(title)}</h3>
-    <p class="rulebanner">${esc(sub)}</p>
-    <div class="rulesview rls-view" data-p="${esc(pid)}">${esc(R[pid] || "") || "لا قواعد بعد."}</div>
-    <div class="row2" style="margin-top:10px"><button class="btn sm rls-edit" data-p="${esc(pid)}">تعديل</button></div>
-    <form class="rls-form" data-p="${esc(pid)}" hidden><textarea rows="10" maxlength="8000">${esc(R[pid] || "")}</textarea><div class="dlgbtn"><button type="button" class="btn rls-cancel">إلغاء</button><button type="submit" class="btn primary">حفظ</button></div></form>
+  const t = (state.rules || {}).general || "";
+  el.innerHTML = `<article class="card">
+    <div class="rulesview rls-view" data-p="general">${esc(t) || "لا قواعد بعد."}</div>
+    <div class="row2" style="margin-top:10px"><button class="btn sm rls-edit" data-p="general">تعديل</button></div>
+    <form class="rls-form" data-p="general" hidden><textarea rows="12" maxlength="8000">${esc(t)}</textarea><div class="dlgbtn"><button type="button" class="btn rls-cancel">إلغاء</button><button type="submit" class="btn primary">حفظ</button></div></form>
   </article>`;
-  el.innerHTML = card("general", "القواعد العامة", "سارية على كل المشاريع. الوكلاء يقرأونها قبل أي عمل.")
-    + state.projects.map(p => card(p.id, p.title, "قواعد خاصة بهذا المشروع فقط.")).join("");
 }
 function render() {
   if (!state) return;
-  stats(); projects(); accomp(); onyou(); notesTab(); badges(); rulesTab();
+  stats(); projects(); accomp(); onyou(); badges(); rulesTab();
   if (projId) renderProj();
 }
 async function load(first) {
