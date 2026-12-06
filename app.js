@@ -97,9 +97,9 @@ function onyou() {
   $("#onyou").innerHTML = oy.map(x => {
     const pr = state.projects.find(p => p.id === x.project);
     const tgt = x.app ? { type: "app", id: x.app, label: x.app } : { type: "project", id: x.project, label: (pr ? pr.title : x.project) + (x.sub ? ": " + x.sub : "") };
-    return `<article class="card oy proj"><div class="head"><div><span class="pill st-waiting"><i></i>${x.size === "small" ? "Quick one" : "On you"}</span><h3 style="margin-top:10px">${esc(x.title)}</h3>${x.sub ? `<div class="why2">Part of ${esc(x.sub)}</div>` : ""}</div></div>
+    return `<article class="card oy proj"><div class="head"><div><span class="pill st-waiting"><i></i>${x.size === "small" ? "Quick one" : "On you"}</span><h3 style="margin-top:10px">${esc(x.title)}</h3>${x.sub ? `<div class="why2">App factory: ${esc(x.sub)}</div>` : ""}</div></div>
       <p class="why">${esc(x.ask)}</p><div class="blk"><b>Blocks:</b> ${esc(x.blocks)}</div>
-      ${noteLines(tgt.type, tgt.id)}
+      ${x.app ? noteLines(tgt.type, tgt.id) : ""}
       <div class="row2"><button class="btn primary sm addnote" data-type="${tgt.type}" data-id="${esc(tgt.id)}" data-label="${esc(tgt.label)}" data-re="${esc(x.title)}">Reply</button><span class="age">${days(x.since)}</span></div></article>`;
   }).join("");
 }
