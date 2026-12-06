@@ -180,9 +180,11 @@ function pvHtml(v){
   return `<div class="pv"><div class="pth">${esc(path)}</div><div class="pth">Does the app collect data? Yes</div>${h}<div class="ak" style="font-size:19px;font-weight:700">في النهاية: Save ثم Publish</div></div>`;
 }
 function needSec(id){
-  const l=ND[id]||[],open=l.filter(x=>!x.done),done=l.filter(x=>x.done);
+  const ph=(ND[id]||[]).find(x=>x.title==='رقم الهاتف'&&x.value)||[].concat(...Object.values(ND)).find(x=>x.title==='رقم الهاتف'&&x.value);
+  const phHtml=ph?`<div class="f" style="border:3px solid #0b57d0;background:#f1f6ff;margin:14px 0"><div class="l" style="font-size:20px">رقم الهاتف</div><div class="v ltr" style="font-size:26px;font-weight:800">${esc(ph.value)}</div><button class="cp" data-i="${vals.push(ph.value)-1}">نسخ</button></div>`:'';
+  const l=(ND[id]||[]).filter(x=>x.title!=='رقم الهاتف'),open=l.filter(x=>!x.done),done=l.filter(x=>x.done);
   const row=x=>{const i=x.value?vals.push(x.value)-1:-1;return `<div class="ndi ${x.done?"dn":""}"><div class="tt">${esc(x.title)}</div>${x.ask?`<div class="ak">${esc(x.ask)}</div>`:""}${i>=0&&/ \| Purposes: /.test(x.value)?pvHtml(x.value):i>=0?`<div class="f"><div class="v ltr">${esc(x.value)}</div><button class="cp" data-i="${i}">نسخ</button></div>`:""}<button class="dd" data-nd="${esc(id)}|${esc(x.id)}|${x.done?0:1}">${x.done?"أعد فتحه":"تم ✓"}</button><div class="m" style="font-size:14px;color:#666">${esc(tm(x.upd||x.ts))}</div></div>`};
-  return `<div class="nd"><h2>مطلوب منك${open.length?" ("+open.length+")":""}</h2>${open.length?open.map(row).join(""):`<div class="ak" style="font-size:19px">لا شيء مسجَّل عليك لهذا التطبيق الآن.</div>`}${done.length?`<details><summary style="font-size:18px">المنجز (${done.length})</summary>${done.map(row).join("")}</details>`:""}</div>`;
+  return phHtml+`<div class="nd"><h2>مطلوب منك${open.length?" ("+open.length+")":""}</h2>${open.length?open.map(row).join(""):`<div class="ak" style="font-size:19px">لا شيء مسجَّل عليك لهذا التطبيق الآن.</div>`}${done.length?`<details><summary style="font-size:18px">المنجز (${done.length})</summary>${done.map(row).join("")}</details>`:""}</div>`;
 }
 document.addEventListener("click",async e=>{
   const b=e.target.closest("button.dd");if(!b)return;
