@@ -246,9 +246,22 @@ function skeleton() {
   $("#projects").innerHTML = `<div class="sk"></div><div class="sk"></div><div class="sk"></div>`;
   $("#accomp").innerHTML = ""; $("#blockerslist").innerHTML = "";
 }
+function rulesTab() {
+  const el = $("#rulescontent"); if (!el) return;
+  const R = state.rules || {};
+  const card = (pid, title, sub) => `<article class="card">
+    <h3 class="sect">${esc(title)}</h3>
+    <p class="rulebanner">${esc(sub)}</p>
+    <div class="rulesview rls-view" data-p="${esc(pid)}">${esc(R[pid] || "") || "لا قواعد بعد."}</div>
+    <div class="row2" style="margin-top:10px"><button class="btn sm rls-edit" data-p="${esc(pid)}">تعديل</button></div>
+    <form class="rls-form" data-p="${esc(pid)}" hidden><textarea rows="10" maxlength="8000">${esc(R[pid] || "")}</textarea><div class="dlgbtn"><button type="button" class="btn rls-cancel">إلغاء</button><button type="submit" class="btn primary">حفظ</button></div></form>
+  </article>`;
+  el.innerHTML = card("general", "القواعد العامة", "سارية على كل المشاريع. الوكلاء يقرأونها قبل أي عمل.")
+    + state.projects.map(p => card(p.id, p.title, "قواعد خاصة بهذا المشروع فقط.")).join("");
+}
 function render() {
   if (!state) return;
-  stats(); projects(); accomp(); onyou(); notesTab(); badges();
+  stats(); projects(); accomp(); onyou(); notesTab(); badges(); rulesTab();
   if (projId) renderProj();
 }
 async function load(first) {
@@ -340,6 +353,11 @@ document.addEventListener("submit", async e => {
     try { await api("/api/rules", { method: "PUT", body: JSON.stringify({ project: projId, text }) }); (state.rules = state.rules || {})[projId] = text; renderProj(); toast("حُفظت القواعد. تصل الوكلاء خلال 15 دقيقة."); }
     catch (er) { toast("تعذر حفظ القواعد."); }
   }
+  if (f.classList.contains("rls-form")) {
+    e.preventDefault(); const pid2 = f.dataset.p, text2 = f.querySelector("textarea").value;
+    try { await api("/api/rules", { method: "PUT", body: JSON.stringify({ project: pid2, text: text2 }) }); (state.rules = state.rules || {})[pid2] = text2; rulesTab(); toast("حُفظت القواعد. تصل الوكلاء خلال 15 دقيقة."); }
+    catch (er) { toast("تعذر حفظ القواعد."); }
+  }
 });
 /* ---- click handlers ---- */
 document.addEventListener("click", async e => {
@@ -371,6 +389,8 @@ document.addEventListener("click", async e => {
   const td = e.target.closest(".tdel"); if (td) { const id = td.dataset.id; try { await api("/api/tasks/delete", { method: "POST", body: JSON.stringify({ project: projId, id }) }); state.tasks[projId] = state.tasks[projId].filter(x => x.id !== id); renderProj(); toast("حُذفت المهمة. يصل ذلك الوكلاء خلال 15 دقيقة."); } catch (er) { toast("تعذر حذف المهمة."); } return; }
   if (e.target.id === "rulesedit") { $("#rulestext").value = (state.rules || {})[projId] || ""; $("#rulesform").hidden = false; $("#rulesview").hidden = true; e.target.hidden = true; $("#rulestext").focus(); return; }
   if (e.target.id === "rulescancel") { $("#rulesform").hidden = true; $("#rulesview").hidden = false; $("#rulesedit").hidden = false; return; }
+  const re2 = e.target.closest(".rls-edit"); if (re2) { const card2 = re2.closest(".card"); if (card2) { const fm = card2.querySelector(".rls-form"); fm.hidden = false; card2.querySelector(".rls-view").hidden = true; re2.closest(".row2").hidden = true; fm.querySelector("textarea").focus(); } return; }
+  if (e.target.closest(".rls-cancel")) { rulesTab(); return; }
   const pc = e.target.closest(".card.pcard[data-pid]"); if (pc && !e.target.closest("button,a,.tgl,.addnote,select,input")) { location.hash = "#/p/" + pc.dataset.pid; return; }
   const ai = e.target.closest(".accitem"); if (ai) { ai.classList.toggle("open"); return; }
   const a2 = e.target.closest(".app"); if (a2 && !e.target.closest(".appnotes")) a2.classList.toggle("open");
@@ -413,5 +433,5 @@ $("#lockform").addEventListener("submit", e => { e.preventDefault(); localStorag
 const hm = location.hash.match(/p=([^&/]+)/); if (hm && !location.hash.startsWith("#/p/")) { localStorage.setItem(LS, decodeURIComponent(hm[1])); history.replaceState(null, "", location.pathname + location.search); }
 route();
 if (localStorage.getItem(LS)) { skeleton(); $("#app").hidden = false; load(true); } else $("#lock").hidden = false;
-setInterval(() => { if ($("#app").hidden || document.hidden) return; if (document.querySelector(".teditform,.oyeditform") || $("#dlg").open || $("#pdlg").open) return; load(true); }, 30000);
+setInterval(() => { if ($("#app").hidden || document.hidden) return; if (document.querySelector(".teditform,.oyeditform,.rls-form:not([hidden])") || $("#dlg").open || $("#pdlg").open) return; load(true); }, 30000);
 })();

@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="style.css?v=18">
+<link rel="stylesheet" href="style.css?v=19">
 </head>
 <body>
 <div class="glow" aria-hidden="true"></div>
@@ -19,6 +19,7 @@
     <a class="brand" href="#/" aria-label="الصفحة الرئيسية"><span class="logo"><i></i><i></i></span><b>RoidNet</b></a>
     <nav class="htabs" aria-label="الأقسام">
       <button class="navbtn on" data-tab="overview">نظرة عامة</button>
+      <button class="navbtn" data-tab="rules">القواعد</button>
       <button class="navbtn" data-tab="onyou">عليك<span class="nbadge b-onyou" hidden></span></button>
       <button class="navbtn" data-tab="notes">الملاحظات<span class="nbadge b-notes" hidden></span></button>
     </nav>
@@ -51,6 +52,11 @@
     <div id="projpage"></div>
   </section>
 
+  <section id="tab-rules" class="tab" hidden>
+    <div class="sechead"><h2>القواعد</h2><span class="sub">القواعد العامة وقواعد كل مشروع في مكان واحد. الوكلاء يقرأونها قبل أي عمل.</span></div>
+    <div id="rulescontent" class="grid"></div>
+  </section>
+
   <section id="tab-onyou" class="tab" hidden>
     <div class="sechead"><h2>عليك</h2><span class="sub" id="oycap"></span></div>
     <div class="grid projects" id="onyou"></div>
@@ -65,6 +71,7 @@
 
 <nav class="bnav" aria-label="الأقسام">
   <button class="navbtn on" data-tab="overview"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg><span>الرئيسية</span></button>
+  <button class="navbtn" data-tab="rules"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 1 2-2h13"/><path d="M9 7h6"/></svg><span>القواعد</span></button>
   <button class="navbtn" data-tab="onyou"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/></svg><span>عليك</span><span class="nbadge b-onyou" hidden></span></button>
   <button class="navbtn" data-tab="notes"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span>الملاحظات</span><span class="nbadge b-notes" hidden></span></button>
 </nav>
@@ -100,7 +107,7 @@
 </form></dialog>
 
 <div id="toast" class="toast" hidden></div>
-<script src="config.js?v=18"></script>
-<script src="app.js?v=18"></script>
+<script src="config.js?v=19"></script>
+<script src="app.js?v=19"></script>
 </body>
 </html>
