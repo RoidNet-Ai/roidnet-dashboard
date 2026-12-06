@@ -378,3 +378,6 @@ textarea{width:100%;background:#101014;border:1px solid var(--line2);border-radi
 .trec:hover{color:var(--txt)}
 .recln{color:var(--mut);font-size:12.5px;margin-top:3px}
 .recrs{color:var(--txt)}
+
+.pgbtn{display:block;text-align:center;padding:14px;border-radius:12px;background:#fff;color:#111;font-weight:800;font-size:17px;text-decoration:none;border:2px solid #111}
+.pgbtn:hover{background:#111;color:#fff}
