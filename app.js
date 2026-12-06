@@ -40,6 +40,7 @@ function projects() {
       <div class="head"><div><span class="pill st-${esc(st)}"><i></i>${STATUS[st] || esc(st)}</span><h3 style="margin-top:10px">${esc(p.title)}</h3></div>
       <button class="tgl" role="switch" aria-checked="${p.on}" aria-label="${esc(p.title)} on or off" data-id="${esc(p.id)}" ${busy.has(p.id) ? "disabled" : ""}></button></div>
       <p>${esc(p.detail)}</p>
+      ${(p.sub || []).map(s => `<div class="sub"><span class="sdot st-${esc(s.status)}"></span><div><b>${esc(s.title)}</b><div class="why2">${esc(s.detail)}</div>${s.reason ? `<div class="reason">${esc(s.reason)}</div>` : ""}</div></div>`).join("")}
       ${p.next ? `<div class="next"><span class="who ${p.owner === "you" ? "you" : "agents"}">${p.owner === "you" ? "On you" : "Agents"}</span><span>${esc(p.next)}</span></div>` : ""}
       ${noteLines("project", p.id)}
       <div class="row2"><button class="btn sm addnote" data-type="project" data-id="${esc(p.id)}" data-label="${esc(p.title)}">Add note or task</button></div>
@@ -95,8 +96,8 @@ function onyou() {
   $("#oycap").textContent = oy.length ? `${oy.length} things only you can do. Each one says what it blocks. Tap Reply to answer here.` : "Nothing is waiting on you.";
   $("#onyou").innerHTML = oy.map(x => {
     const pr = state.projects.find(p => p.id === x.project);
-    const tgt = x.app ? { type: "app", id: x.app, label: x.app } : { type: "project", id: x.project, label: pr ? pr.title : x.project };
-    return `<article class="card oy proj"><div class="head"><div><span class="pill st-waiting"><i></i>${x.size === "small" ? "Quick one" : "On you"}</span><h3 style="margin-top:10px">${esc(x.title)}</h3></div></div>
+    const tgt = x.app ? { type: "app", id: x.app, label: x.app } : { type: "project", id: x.project, label: (pr ? pr.title : x.project) + (x.sub ? ": " + x.sub : "") };
+    return `<article class="card oy proj"><div class="head"><div><span class="pill st-waiting"><i></i>${x.size === "small" ? "Quick one" : "On you"}</span><h3 style="margin-top:10px">${esc(x.title)}</h3>${x.sub ? `<div class="why2">Part of ${esc(x.sub)}</div>` : ""}</div></div>
       <p class="why">${esc(x.ask)}</p><div class="blk"><b>Blocks:</b> ${esc(x.blocks)}</div>
       ${noteLines(tgt.type, tgt.id)}
       <div class="row2"><button class="btn primary sm addnote" data-type="${tgt.type}" data-id="${esc(tgt.id)}" data-label="${esc(tgt.label)}" data-re="${esc(x.title)}">Reply</button><span class="age">${days(x.since)}</span></div></article>`;
