@@ -111,6 +111,11 @@ button.sitem:hover{border-color:var(--acc)}
 .pnlbl{font-size:13px;color:var(--mut)}
 .pnpct{font-size:15px;font-weight:800;color:var(--acc);margin-inline-start:auto;font-variant-numeric:tabular-nums}
 .pnum .ppbar{margin-top:8px;width:100%;flex:none}
+.prevrow{display:flex;align-items:center;gap:12px;padding:13px 16px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--card2);margin-top:10px;text-decoration:none;color:var(--txt)}
+.prevrow:hover{border-color:var(--acc-deep)}
+.prevname{font-weight:700}
+.prevexp{color:var(--mut);font-size:12px;margin-inline-start:auto}
+.prevopen{color:var(--acc);font-weight:700;font-size:13px;white-space:nowrap}
 .pnext{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.6;background:var(--card2);border:1px solid var(--line);border-radius:var(--r-sm);padding:10px 12px}
 .who{flex:none;font-size:11px;font-weight:800;padding:2px 9px;border-radius:var(--r-pill);border:1px solid var(--line2);margin-top:1px}
 .who.you{color:var(--hold);border-color:rgba(255,159,67,.5)}
