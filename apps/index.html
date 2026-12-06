@@ -166,8 +166,7 @@ function klish(a){
   return `<div class="kl"><h2>الكليشة الجاهزة للتطبيق</h2><div class="sub">كل تفاصيل التطبيق في نص واحد (النص الإنجليزي en-US). اضغط نسخ ثم الصق.</div><button class="cp" data-i="${i}">نسخ الكليشة كاملة</button><details><summary>عرض النص</summary><pre>${esc(t)}</pre></details></div>`;
 }
 let ND={};
-let TK={};
-async function loadNd(){try{const r2=await fetch(API+"/api/state",{headers:{"x-passcode":pass()}});if(r2.ok)TK=(await r2.json()).tasks||{}}catch(e){}try{const r=await fetch(API+"/api/needs",{headers:{"x-passcode":pass()}});if(r.ok)ND=(await r.json()).needs||{}}catch(e){}}
+async function loadNd(){try{const r=await fetch(API+"/api/needs",{headers:{"x-passcode":pass()}});if(r.ok)ND=(await r.json()).needs||{}}catch(e){}}
 function pvHtml(v){
   const ls=v.split("\n"),path=ls[0];let g="",h="",n=0;
   const cp=t=>`<button class="cp sm" data-i="${vals.push(t)-1}">نسخ</button>`;
@@ -183,9 +182,7 @@ function pvHtml(v){
 function needSec(id){
   const l=(ND[id]||[]),open=l.filter(x=>!x.done),done=l.filter(x=>x.done);
   const row=x=>{const i=x.value?vals.push(x.value)-1:-1;return `<div class="ndi ${x.done?"dn":""}"><div class="tt">${esc(x.title)}</div>${x.ask?`<div class="ak">${esc(x.ask)}</div>`:""}${i>=0&&/ \| Purposes: /.test(x.value)?pvHtml(x.value):i>=0?`<div class="f"><div class="v ltr">${esc(x.value)}</div><button class="cp" data-i="${i}">نسخ</button></div>`:""}<button class="dd" data-nd="${esc(id)}|${esc(x.id)}|${x.done?0:1}">${x.done?"أعد فتحه":"تم ✓"}</button><div class="m" style="font-size:14px;color:#666">${esc(tm(x.upd||x.ts))}</div></div>`};
-  const ag=(TK["app-"+id]||[]).filter(x=>!x.done&&!x.hidden&&x.assignee!=="user");
-  const agHtml=ag.length?`<div class="nd" style="border-color:#0b57d0"><h2 style="color:#0b57d0">قيد التنفيذ من طرفنا (${ag.length})</h2>${ag.map(x=>`<div class="ndi"><div class="tt" style="font-size:19px">${esc(x.text)}</div></div>`).join("")}</div>`:"";
-  return agHtml+`<div class="nd"><h2>مطلوب منك${open.length?" ("+open.length+")":""}</h2>${open.length?open.map(row).join(""):`<div class="ak" style="font-size:19px">لا شيء مسجَّل عليك لهذا التطبيق الآن.</div>`}${done.length?`<details><summary style="font-size:18px">المنجز (${done.length})</summary>${done.map(row).join("")}</details>`:""}</div>`;
+  return `<div class="nd"><h2>مطلوب منك${open.length?" ("+open.length+")":""}</h2>${open.length?open.map(row).join(""):`<div class="ak" style="font-size:19px">لا شيء مسجَّل عليك لهذا التطبيق الآن.</div>`}${done.length?`<details><summary style="font-size:18px">المنجز (${done.length})</summary>${done.map(row).join("")}</details>`:""}</div>`;
 }
 document.addEventListener("click",async e=>{
   const b=e.target.closest("button.dd");if(!b)return;
