@@ -165,6 +165,7 @@ function klish(a){
   const i=vals.push(t)-1;
   return `<div class="kl"><h2>الكليشة الجاهزة للتطبيق</h2><div class="sub">كل تفاصيل التطبيق في نص واحد (النص الإنجليزي en-US). اضغط نسخ ثم الصق.</div><button class="cp" data-i="${i}">نسخ الكليشة كاملة</button><details><summary>عرض النص</summary><pre>${esc(t)}</pre></details></div>`;
 }
+const NM={ykstytdeneme:"YKS TYT Deneme",kpssales:"KPSS ALES",ekpssprep:"EKPSS Prep",learnarabic:"Learn Arabic",nooraniqaidalearnquran:"Noorani Qaida",ehliyetsinav:"Ehliyet Sınav",series7series63:"Series 7 / 63",dgsprep:"DGS Prep",yds:"YDS",turkishforarabic:"Turkish for Arabic"};
 let ND={};
 async function loadNd(){try{const r=await fetch(API+"/api/needs",{headers:{"x-passcode":pass()}});if(r.ok)ND=(await r.json()).needs||{}}catch(e){}}
 function pvHtml(v){
@@ -193,7 +194,7 @@ document.addEventListener("click",async e=>{
 });
 async function app(id){
   const rs=await fetch("data/"+id+".json");
-  if(!rs.ok){vals.length=0;await loadNd();window.__rerender=()=>app(id);$("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(id)}</h1>${needSec(id)}<div class="note">لا بيانات متجر لهذا التطبيق بعد. تظهر هنا المهام المطلوبة منك فقط.</div>`;scrollTo(0,0);return}
+  if(!rs.ok){vals.length=0;await loadNd();window.__rerender=()=>app(id);$("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(NM[id]||id)}</h1>${needSec(id)}<div class="note">لا بيانات متجر لهذا التطبيق بعد. تظهر هنا المهام المطلوبة منك فقط.</div>`;scrollTo(0,0);return}
   const a=await rs.json();vals.length=0;const cf=await loadCfg();CFG=cf||{};await loadCl();await loadNd();window.__rerender=()=>app(id);const noauth=cf===null?`<div class="note" style="border-color:#b00020">لحفظ ما تكتبه: افتح <a href="../">اللوحة</a> وأدخل الرمز مرة واحدة ثم ارجع هنا.</div>`:"";
   const play=a.android.map((x,i)=>`<details ${i===0?"open":""}><summary>${esc(ln(x.loc))}</summary><div>
     ${field("العنوان (Title)",x.title,{max:30})}${field("وصف قصير (Short description)",x.short,{max:80})}${field("وصف كامل (Full description)",x.full,{max:4000})}</div></details>`).join("");
