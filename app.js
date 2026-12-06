@@ -1,4 +1,4 @@
-const BUILD = "53";
+const BUILD = "54";
 (async () => { try { const v = (await (await fetch("version.txt?t=" + Date.now(), { cache: "no-store" })).text()).trim(); if (v && v !== BUILD && !sessionStorage.getItem("rn_reload_" + v)) { sessionStorage.setItem("rn_reload_" + v, "1"); location.replace(location.pathname + "?r=" + Date.now() + location.hash); } } catch (e) {} })();
 (() => {
 const API = (window.ROID_API || "").replace(/\/$/, "");
@@ -149,7 +149,7 @@ function itemCard(c, r, pid) {
     ${pgid(key) ? `<a class="pgbtn" href="apps/#${pgid(key)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">صفحة التطبيق ‹</a>` : ""}
     ${rest.length ? `<details class="cdet"><summary>تفاصيل</summary><dl class="detail">${rest.map(x => `<dt>${esc(x.label)}</dt><dd>${cellVal(x, r[x.key])}</dd>`).join("")}</dl></details>` : ""}
     ${cardTasks(key)}
-    <div class="appnotes">${(() => { const nl = noteLines(nt.type, nt.id); return nl ? `<details class="cdet"><summary>ملاحظات</summary>${nl}</details>` : ""; })()}<div class="row2"><button class="btn sm addnote" data-type="${nt.type}" data-id="${esc(nt.id)}" data-label="${esc(key)}">أضف ملاحظة أو مهمة</button><button class="btn sm boxbtn" data-scope="app:${esc(key)}" data-label="${esc(key)}">الملاحظات والملفات</button></div></div></article>`;
+    </article>`;
 }
 function collRows(c) {
   const sc = cStage(c), tc = cTitle(c), q = cui.q.trim().toLowerCase();
