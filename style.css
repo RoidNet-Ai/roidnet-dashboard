@@ -6,7 +6,11 @@ body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 Inter,system-
 .glow{position:fixed;inset:-20% -10% auto auto;width:70vw;height:60vh;background:radial-gradient(closest-side,rgba(170,102,230,.28),transparent);pointer-events:none;filter:blur(30px)}
 button{font:inherit;color:inherit;cursor:pointer}
 .top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:20px;padding:14px max(20px,calc((100vw - 1180px)/2));background:rgba(20,20,22,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:10px;font-size:17px}
+.brand{display:flex;align-items:center;gap:10px;font-size:17px;cursor:pointer;border-radius:10px;padding:2px 6px;margin:-2px -6px}
+.brand:hover{opacity:.85}
+.brand:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.stat.linkc{cursor:pointer;transition:border-color .15s}
+.stat.linkc:hover{border-color:var(--acc)}
 .brand .sub{color:var(--mut)}
 .logo{width:30px;height:30px;border-radius:9px;background:var(--acc);display:inline-flex;align-items:center;justify-content:center;gap:5px}
 .logo i{width:6px;height:9px;border-radius:50%;background:#141416;display:block}

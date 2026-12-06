@@ -51,10 +51,10 @@ function stats() {
   const today = dayKey(new Date().toISOString()), wk = Date.now() - 7 * 864e5;
   const aT = accs.filter(a => dayKey(a.ts) === today).length, aW = accs.filter(a => new Date(a.ts) >= wk).length, bl = blockerList().length;
   $("#stats").innerHTML = [
-    `<div class="card stat done"><div class="k">أُنجز</div><div class="v">${aT}</div><div class="d">اليوم · ${aW} هذا الأسبوع · ${accs.length} الإجمالي</div></div>`,
-    `<div class="card stat wait"><div class="k">ناطر</div><div class="v">${oyn + tasks.length}</div><div class="d"><span>عليك ${oyn + tUser}</span> · <span>الوكلاء ${tAg}</span></div></div>`,
-    `<div class="card stat late"><div class="k">مأخّر الشغل</div><div class="v">${bl}</div><div class="d">${bl ? "الأسباب بالأسفل" : "لا شيء مؤخّر"}</div></div>`,
-    `<div class="card stat"><div class="k">مشاريع مفعّلة</div><div class="v">${on}<span style="color:var(--mut);font-size:22px"> / ${state.projects.length}</span></div><div class="d">المفاتيح توجّه العمل فقط</div></div>`
+    `<div class="card stat done linkc" data-scroll="accomp" role="button" tabindex="0" title="انتقل إلى المنجزات"><div class="k">أُنجز</div><div class="v">${aT}</div><div class="d">اليوم · ${aW} هذا الأسبوع · ${accs.length} الإجمالي</div></div>`,
+    `<div class="card stat wait linkc" data-tab="onyou" role="button" tabindex="0" title="افتح تبويب عليك"><div class="k">ناطر</div><div class="v">${oyn + tasks.length}</div><div class="d"><span>عليك ${oyn + tUser}</span> · <span>الوكلاء ${tAg}</span></div></div>`,
+    `<div class="card stat late linkc" data-scroll="blockers" role="button" tabindex="0" title="انتقل إلى الأسباب"><div class="k">مأخّر الشغل</div><div class="v">${bl}</div><div class="d">${bl ? "الأسباب بالأسفل" : "لا شيء مؤخّر"}</div></div>`,
+    `<div class="card stat linkc" data-scroll="projects" role="button" tabindex="0" title="انتقل إلى المشاريع"><div class="k">مشاريع مفعّلة</div><div class="v">${on}<span style="color:var(--mut);font-size:22px"> / ${state.projects.length}</span></div><div class="d">المفاتيح توجّه العمل فقط</div></div>`
   ].join("");
   const bs = blockerList();
   $("#blockers").innerHTML = bs.length ? `<div class="row-head"><h2>شو مأخّر الشغل</h2><p>${bs.length} ${bs.length === 1 ? "سبب" : "أسباب"}. كلها محسوبة تلقائيًا من «عليك» ومن حالة المشاريع.</p></div><div class="blist">${bs.map(b => `<div class="card brow"><div class="bwhat">${esc(b.what)}</div><div class="bwhy">بانتظار: ${esc(b.why)}</div><div class="bmeta">${b.who ? `<span class="who you">${esc(b.who)}</span>` : ""}${b.since ? `<span>${sinceTxt(b.since)}</span>` : ""}</div></div>`).join("")}</div>` : "";
@@ -327,7 +327,10 @@ document.addEventListener("submit", async e => {
     catch (er) { toast("تعذر حفظ القواعد."); }
   }
 });
+function goHome() { tab = "overview"; if (location.hash && location.hash !== "#/") location.hash = "#/"; else { projId = null; showTab("overview"); } window.scrollTo({ top: 0, behavior: "smooth" }); }
 document.addEventListener("click", async e => {
+  if (e.target.closest(".brand")) { goHome(); return; }
+  const sl = e.target.closest("[data-scroll]"); if (sl) { const el = document.getElementById(sl.dataset.scroll); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
   const pe = e.target.closest(".pedit"); if (pe) { openProjDlg("edit", pe.dataset.id); return; }
   const pm = e.target.closest(".pmove"); if (pm) { const id = pm.dataset.id, d = +pm.dataset.dir, a = state.projects, i = a.findIndex(x => x.id === id), j = i + d; if (j < 0 || j >= a.length) return; [a[i], a[j]] = [a[j], a[i]]; render(); try { await api("/api/project/reorder", { method: "POST", body: JSON.stringify({ ids: a.map(x => x.id) }) }); toast("تغيّر الترتيب."); } catch (er) { toast("تعذر حفظ الترتيب."); load(true); } return; }
   if (e.target.id === "pd_cancel") { $("#pdlg").close(); return; }
@@ -388,6 +391,7 @@ document.addEventListener("pointerup", async () => {
   catch (er) { toast("تعذر حفظ الترتيب."); load(true); }
 });
 document.addEventListener("input", e => { if (e.target.id === "collq") { cui.q = e.target.value; cui.shown = 60; collList(); } });
+document.addEventListener("keydown", e => { if (e.key !== "Enter" && e.key !== " ") return; const b = e.target && e.target.closest && e.target.closest('.brand,.stat.linkc'); if (b) { e.preventDefault(); b.click(); } });
 $("#lockform").addEventListener("submit", e => { e.preventDefault(); localStorage.setItem(LS, $("#pass").value); $("#lockerr").hidden = true; load(false); });
 const th = (location.hash.match(/tab=(\w+)/) || [])[1]; if (th) setTimeout(() => { const b = document.querySelector(`[data-tab=${th}]`); b && b.click(); }, 0);
 const hm = location.hash.match(/p=([^&/]+)/); if (hm && !location.hash.startsWith("#/p/")) { localStorage.setItem(LS, decodeURIComponent(hm[1])); history.replaceState(null, "", location.pathname + location.search); }
