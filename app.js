@@ -7,7 +7,7 @@ const SS = [5, 4, 3, 2, 1];
 const STATUS = { running: "يعمل", progress: "قيد التقدم", waiting: "بانتظارك", blocked: "متوقف", done: "مكتمل", off: "مطفأ" };
 const MISS = { tests: "اختبارات", "Android store text": "نص متجر Android", "iOS store text": "نص متجر iOS", screenshots: "لقطات الشاشة", "privacy file": "ملف الخصوصية", "release workflow": "سير عمل النشر", "release build": "نسخة النشر" };
 const SPACES = { instinct: "عمر 1", agent2: "عمر 2" };
-function badge(p) { return p.on ? p.status : (p.status === "running" || p.status === "progress" ? "off" : p.status); }
+function badge(p) { return p.on ? p.status : "off"; }
 const OVR = "rn_ovr";
 const getOvr = () => { try { return JSON.parse(localStorage.getItem(OVR) || "{}"); } catch (e) { return {}; } };
 function applyOvr() { const o = getOvr(), now = Date.now(); let ch = false; for (const k in o) { if (now - o[k].t > 120000) { delete o[k]; ch = true; continue; } const p = state.projects.find(x => x.id === k && o[k].s === space); if (p) p.on = o[k].on; } if (ch) localStorage.setItem(OVR, JSON.stringify(o)); }
