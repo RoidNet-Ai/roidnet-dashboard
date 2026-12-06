@@ -213,7 +213,7 @@ a.trybtn:hover{filter:brightness(1.1)}
 .filebtn{display:inline-block;margin-top:10px;cursor:pointer}
 .row2cols{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .ltrin{text-align:left}
-#boxdlg .card{max-width:560px;width:92vw}
+#boxdlg .card{width:100%;max-width:520px;display:flex;flex-direction:column;gap:12px;overflow-x:hidden}
 .oynoteform,.oynotes .noteline{margin-top:8px}
 .oynoteform{display:flex;gap:8px}
 .oynoteform .search{flex:1}
