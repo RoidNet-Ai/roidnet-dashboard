@@ -287,7 +287,7 @@ function renderProj() {
     <p class="rulebanner">الوكلاء يقرأون هذا الملف قبل أي عمل على هذا المشروع.</p>
     <div id="rulesview" class="rulesview">${esc(rules) || "لا قواعد بعد."}</div>
     <div class="row2" style="margin-top:10px"><button class="btn sm" id="rulesedit">تعديل</button></div>
-    <form id="rulesform" hidden><textarea id="rulestext" rows="14" maxlength="8000"></textarea><div class="dlgbtn"><button type="button" class="btn" id="rulescancel">إلغاء</button><button type="submit" class="btn primary">حفظ</button></div><p class="muted small">تصل تعديلاتك إلى الوكلاء خلال 15 دقيقة.</p></form>
+    <form id="rulesform" hidden><textarea id="rulestext" rows="14" maxlength="40000"></textarea><div class="dlgbtn"><button type="button" class="btn" id="rulescancel">إلغاء</button><button type="submit" class="btn primary">حفظ</button></div><p class="muted small">تصل تعديلاتك إلى الوكلاء خلال 15 دقيقة.</p></form>
   </article>
   <article class="card">
     <h3 class="sect">الملاحظات</h3>
@@ -318,7 +318,7 @@ function rulesTab() {
   el.innerHTML = `<article class="card">
     <div class="rulesview rls-view" data-p="general">${body || "لا قواعد بعد."}</div>
     <div class="row2" style="margin-top:10px"><button class="btn sm rls-edit" data-p="general">تعديل</button></div>
-    <form class="rls-form" data-p="general" hidden><textarea rows="12" maxlength="8000">${esc(t)}</textarea><div class="dlgbtn"><button type="button" class="btn rls-cancel">إلغاء</button><button type="submit" class="btn primary">حفظ</button></div></form>
+    <form class="rls-form" data-p="general" hidden><textarea rows="12" maxlength="40000">${esc(t)}</textarea><div class="dlgbtn"><button type="button" class="btn rls-cancel">إلغاء</button><button type="submit" class="btn primary">حفظ</button></div></form>
   </article>`;
 }
 function render() {
