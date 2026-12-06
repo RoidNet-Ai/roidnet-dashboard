@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 <div class="glow" aria-hidden="true"></div>
@@ -18,8 +18,6 @@
   <nav id="tabs" class="tabs" aria-label="الأقسام">
     <button data-tab="overview" class="on">نظرة عامة</button>
     <button data-tab="onyou">عليك <span id="b-onyou" class="badge" hidden></span></button>
-    <button data-tab="work">قيد العمل</button>
-    <button data-tab="warehouse">المستودع</button>
     <button data-tab="notes">الملاحظات <span id="b-notes" class="badge" hidden></span></button>
   </nav>
   <div class="sync"><span id="syncdot" class="dot"></span><span id="synctxt">جارٍ الاتصال</span></div>
@@ -32,7 +30,9 @@
     <div class="grid stats" id="stats"></div>
     <div class="row-head"><h2>المشاريع</h2><p>مفاتيحك. التشغيل يعني أن وكلاءك يواصلون العمل حتى يكتمل المشروع.</p></div>
     <div class="grid projects" id="projects"></div>
-    <p class="reach"><b>كيف تصل إلي.</b> أي شيء تكتبه هنا، على مشروع أو تطبيق أو في تبويب الملاحظات، يصل وكلاءك خلال 15 دقيقة. المفاتيح توجّه العمل فقط. النشر والدفع وتغيير الحسابات تبقى بانتظار موافقتك.</p>
+    <div class="row-head"><h2>أُنجز اليوم</h2><p id="acccap"></p></div>
+    <div id="accomp" class="acclist"></div>
+    <p class="reach"><b>كيف تصل إلي.</b> أي شيء تكتبه هنا، على مشروع أو مهمة أو بند أو في تبويب الملاحظات، يصل وكلاءك خلال 15 دقيقة. المفاتيح توجّه العمل فقط. النشر والدفع وتغيير الحسابات تبقى بانتظار موافقتك.</p>
   </section>
 
   <section id="tab-project" class="tab" hidden>
@@ -50,25 +50,6 @@
     <div class="list" id="notes"></div>
   </section>
 
-  <section id="tab-work" class="tab" hidden>
-    <div class="row-head"><h2>قيد العمل</h2><p id="workcap"></p></div>
-    <div class="grid apps" id="work"></div>
-  </section>
-
-  <section id="tab-warehouse" class="tab" hidden>
-    <div class="grid wh-top">
-      <div class="card donutcard"><div id="donut"></div><ul id="legend" class="legend"></ul></div>
-      <div class="card filtercard">
-        <h3>المستودع</h3>
-        <p id="whcap" class="muted"></p>
-        <input id="q" class="search" type="search" placeholder="ابحث في التطبيقات" autocomplete="off">
-        <div id="chips" class="chips"></div>
-        <p id="method" class="method"></p>
-      </div>
-    </div>
-    <div class="grid apps" id="wh"></div>
-    <div class="more"><button id="more" class="btn" hidden>أظهر المزيد</button></div>
-  </section>
 </main>
 
 <div id="lock" class="lock">
@@ -90,7 +71,7 @@
   <p class="muted small">يصل وكلاءك خلال 15 دقيقة. الملاحظات لا توافق على النشر أو الدفع أو تغيير الحسابات.</p>
 </form></dialog>
 <div id="toast" class="toast" hidden></div>
-<script src="config.js?v=6"></script>
-<script src="app.js?v=6"></script>
+<script src="config.js?v=8"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>

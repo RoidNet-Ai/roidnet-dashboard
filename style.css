@@ -146,3 +146,23 @@ body{font-family:Almarai,Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-se
 .rulebanner{font-size:13px;color:var(--acc);border:1px dashed rgba(214,168,245,.4);border-radius:12px;padding:8px 12px;margin:0 0 10px}
 .rules textarea{margin-top:10px}
 #projpage{display:grid;gap:14px}
+.acclist{display:grid;gap:10px}.accitem{padding:14px 16px;cursor:pointer}
+.acch{display:flex;align-items:center;gap:12px}.accdot{width:10px;height:10px;border-radius:50%;background:var(--ok);flex:none}
+.acct{flex:1}.acct b{font-weight:600}.acchev{color:var(--mut);font-size:22px;transition:transform .15s}
+.accitem.open .acchev{transform:rotate(-90deg)}
+.accdet{display:none;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);color:var(--txt);font-size:14px;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere}
+.accitem.open .accdet{display:block}
+.tmain{flex:1;display:flex;flex-direction:column;gap:2px}.titem .meta{font-size:11px;color:var(--mut)}
+.asg{display:flex;flex-direction:column;gap:2px;flex:none}.asg label{font-size:10px;color:var(--mut)}
+.asg select{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:999px;padding:5px 10px;font:inherit;font-size:13px;font-weight:700}
+.asg.a-user select{color:var(--hold);border-color:rgba(255,154,61,.5)}.asg.a-agent1 select,.asg.a-agent2 select{color:var(--acc);border-color:rgba(214,168,245,.4)}
+.taskform{align-items:flex-end;flex-wrap:wrap}
+.oychk{width:28px;height:28px;border-radius:8px;border:2px solid var(--line);background:var(--card2);flex:none;cursor:pointer;color:#141416;font-size:18px;line-height:1}
+.oychk.on{background:var(--ok);border-color:var(--ok)}.oychk.on::after{content:"✓"}
+.oy .head{align-items:flex-start;gap:12px}.oyt{flex:1}
+.oy.isdone h3,.oy.isdone .why{text-decoration:line-through;color:var(--mut)}
+.donearea{grid-column:1/-1;margin-top:8px}.donearea summary{cursor:pointer;color:var(--mut);padding:10px 4px}
+.donearea .grid{margin-top:8px}
+.oynoteform{display:flex;gap:8px;margin-top:10px}.oynoteform .search{flex:1}
+.oynotes .noteline{border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+.method{font-size:12px;color:var(--mut)}
