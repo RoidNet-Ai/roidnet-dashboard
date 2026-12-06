@@ -1,4 +1,4 @@
-const BUILD = "54";
+const BUILD = "55";
 (async () => { try { const v = (await (await fetch("version.txt?t=" + Date.now(), { cache: "no-store" })).text()).trim(); if (v && v !== BUILD && !sessionStorage.getItem("rn_reload_" + v)) { sessionStorage.setItem("rn_reload_" + v, "1"); location.replace(location.pathname + "?r=" + Date.now() + location.hash); } } catch (e) {} })();
 (() => {
 const API = (window.ROID_API || "").replace(/\/$/, "");
@@ -125,10 +125,10 @@ function cellVal(col, v) {
   return esc(v);
 }
 const PGAPPS = { "zakatcalculator": "zakat", "sleepsounds.whitenoise": "sleep", "invoice": "invoice", "cdlprep": "cdl", "citizenshiptest": "citizen", "savingscircle.organizer": "jamiya", "agecalculator.hijri": "hijri", "quitvaping.vapefree": "vape" };
-const pgid = k => PGAPPS[String(k).replace(/^com\.roidnet\./, "")] || "";
+const pgid = (k, st) => { const kk = String(k).replace(/^com\.roidnet\./, ""); return PGAPPS[kk] || ((st >= 5 || ((state.tasks || {})["app-" + kk.replace(/[^a-z0-9]/g, "").slice(0, 30)] || []).length) ? kk.replace(/[^a-z0-9]/g, "").slice(0, 30) : ""); };
 const ctOpen = new Set(), ctSec = new Set(), ctDone = new Set(), ctHid = new Set();
 const ctTitle = t => { const x = String(t.text).split(/\. /)[0]; return x.length > 70 ? x.slice(0, 68) + "…" : x; };
-const cardTasks = key => { const g = pgid(key); if (!g) return ""; const tp = "app-" + g, tl = (state.tasks || {})[tp] || [], op = tl.filter(x => !x.done && !x.hidden), dn = tl.filter(x => x.done && !x.hidden), hd = tl.filter(x => x.hidden), mine = op.filter(x => x.assignee === "user").length;
+const cardTasks = (key, st) => { const g = pgid(key, st); if (!g) return ""; const tp = "app-" + g, tl = (state.tasks || {})[tp] || [], op = tl.filter(x => !x.done && !x.hidden), dn = tl.filter(x => x.done && !x.hidden), hd = tl.filter(x => x.hidden), mine = op.filter(x => x.assignee === "user").length;
   const full = t => `<div class="ctfull"><div class="ttext">${esc(t.text)}</div>${t.value ? `<div class="tval"><textarea class="tvin" readonly dir="ltr" rows="${Math.min(7, t.value.split("\n").length)}">${esc(t.value)}</textarea><button type="button" class="btn sm primary tvcp">نسخ</button></div>` : ""}${(t.notes || []).map(n => `<div class="noteline">${esc(n.text)}</div>`).join("")}<div class="ctacts">${true ? `<button class="btn sm cthide" data-p="${tp}" data-id="${esc(t.id)}" data-h="${t.hidden ? 0 : 1}">${t.hidden ? "إظهار" : "إخفاء نهائيًا"}</button>` : ""}<button class="btn sm ctdel" data-p="${tp}" data-id="${esc(t.id)}">حذف</button></div></div>`;
   const row = t => `<div class="ctask ${t.done ? "isdone" : ""}"><button class="tchk ${t.done ? "on" : ""}" data-p="${tp}" data-id="${esc(t.id)}" data-done="${t.done ? 0 : 1}" role="checkbox" aria-checked="${!!t.done}" aria-label="تمت"></button><div class="ctm"><button class="ctrow" data-k="${tp}/${esc(t.id)}"><span class="ctt">${esc(ctTitle(t))}</span>${t.assignee === "user" && !t.done ? `<span class="ctme">عليك</span>` : ""}${t.value ? `<span class="ctcp">نسخ ⧉</span>` : ""}<i>${ctOpen.has(tp + "/" + t.id) ? "▴" : "▾"}</i></button>${ctOpen.has(tp + "/" + t.id) ? full(t) : ""}</div></div>`;
   const secOpen = ctSec.has(tp), dOpen = ctDone.has(tp), hOpen = ctHid.has(tp);
@@ -146,9 +146,9 @@ function itemCard(c, r, pid) {
   return `<article class="card app" data-n="${esc(key)}" data-pid="${esc(pid)}" data-pv="${pv ? 1 : 0}"><div class="t"><span class="ring s${sv}"></span>${isLatin(key) ? ltr(key) : esc(key)}${sc ? `<em>${esc((sc.options || {})[sv] || "")}</em>` : ""}</div>
     ${sc ? `<div class="bar" style="grid-template-columns:repeat(${smax},1fr)">${bar}</div>` : ""}${tags ? `<div class="miss">${tags}</div>` : ""}
     ${tryrow ? `<div class="tryrow">${tryrow}</div>` : ""}
-    ${pgid(key) ? `<a class="pgbtn" href="apps/#${pgid(key)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">صفحة التطبيق ‹</a>` : ""}
+    ${pgid(key, sv) ? `<a class="pgbtn" href="apps/#${pgid(key, sv)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">صفحة التطبيق ‹</a>` : ""}
     ${rest.length ? `<details class="cdet"><summary>تفاصيل</summary><dl class="detail">${rest.map(x => `<dt>${esc(x.label)}</dt><dd>${cellVal(x, r[x.key])}</dd>`).join("")}</dl></details>` : ""}
-    ${cardTasks(key)}
+    ${cardTasks(key, sv)}
     </article>`;
 }
 function collRows(c) {

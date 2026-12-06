@@ -173,7 +173,9 @@ document.addEventListener("click",async e=>{
   b.disabled=false;
 });
 async function app(id){
-  const a=await (await fetch("data/"+id+".json")).json();vals.length=0;const cf=await loadCfg();CFG=cf||{};await loadCl();await loadNd();window.__rerender=()=>app(id);const noauth=cf===null?`<div class="note" style="border-color:#b00020">لحفظ ما تكتبه: افتح <a href="../">اللوحة</a> وأدخل الرمز مرة واحدة ثم ارجع هنا.</div>`:"";
+  const rs=await fetch("data/"+id+".json");
+  if(!rs.ok){vals.length=0;await loadNd();window.__rerender=()=>app(id);$("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(id)}</h1>${needSec(id)}<div class="note">لا بيانات متجر لهذا التطبيق بعد. تظهر هنا المهام المطلوبة منك فقط.</div>`;scrollTo(0,0);return}
+  const a=await rs.json();vals.length=0;const cf=await loadCfg();CFG=cf||{};await loadCl();await loadNd();window.__rerender=()=>app(id);const noauth=cf===null?`<div class="note" style="border-color:#b00020">لحفظ ما تكتبه: افتح <a href="../">اللوحة</a> وأدخل الرمز مرة واحدة ثم ارجع هنا.</div>`:"";
   const play=a.android.map((x,i)=>`<details ${i===0?"open":""}><summary>${esc(ln(x.loc))}</summary><div>
     ${field("العنوان (Title)",x.title,{max:30})}${field("وصف قصير (Short description)",x.short,{max:80})}${field("وصف كامل (Full description)",x.full,{max:4000})}</div></details>`).join("");
   const apple=a.ios.map((x,i)=>`<details ${i===0?"open":""}><summary>${esc(ln(x.loc))}</summary><div>
