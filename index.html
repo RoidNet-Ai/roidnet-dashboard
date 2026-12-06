@@ -4,34 +4,45 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#141416">
+<meta name="theme-color" content="#0b0b0e">
 <title>RoidNet — لوحة التحكم</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=17">
 </head>
 <body>
 <div class="glow" aria-hidden="true"></div>
-<header class="top">
-  <div class="brand" role="link" tabindex="0" title="الصفحة الرئيسية" aria-label="الصفحة الرئيسية"><span class="logo"><i></i><i></i></span><b>RoidNet</b><span class="sub">لوحة التحكم</span></div>
-  <nav id="tabs" class="tabs" aria-label="الأقسام">
-    <button data-tab="overview" class="on">نظرة عامة</button>
-    <button data-tab="onyou">عليك <span id="b-onyou" class="badge" hidden></span></button>
-    <button data-tab="notes">الملاحظات <span id="b-notes" class="badge" hidden></span></button>
-  </nav>
-  <div class="sync"><span id="syncdot" class="dot"></span><span id="synctxt">جارٍ الاتصال</span></div>
+
+<header class="topbar">
+  <div class="tb-in">
+    <a class="brand" href="#/" aria-label="الصفحة الرئيسية"><span class="logo"><i></i><i></i></span><b>RoidNet</b></a>
+    <nav class="htabs" aria-label="الأقسام">
+      <button class="navbtn on" data-tab="overview">نظرة عامة</button>
+      <button class="navbtn" data-tab="onyou">عليك<span class="nbadge b-onyou" hidden></span></button>
+      <button class="navbtn" data-tab="notes">الملاحظات<span class="nbadge b-notes" hidden></span></button>
+    </nav>
+    <div class="tb-end">
+      <div class="spaceseg" id="spaces" role="group" aria-label="المساحة">
+        <button data-space="instinct" class="on">عمر 1</button>
+        <button data-space="agent2">عمر 2</button>
+      </div>
+      <div class="sync"><span id="syncdot" class="dot"></span><span id="synctxt">جارٍ الاتصال</span></div>
+    </div>
+  </div>
 </header>
 
 <main id="app" hidden>
-  <div class="spaces" id="spaces"><span>المساحة:</span><button data-space="instinct" class="on">عمر 1</button><button data-space="agent2">عمر 2</button></div>
   <section id="tab-overview" class="tab">
     <div id="needs"></div>
-    <div class="grid stats" id="stats"></div>
-    <div id="blockers"></div>
-    <div class="row-head"><h2>المشاريع</h2><p>مفاتيحك. التشغيل يعني أن وكلاءك يواصلون العمل حتى يكتمل المشروع.</p></div>
+    <div class="strip" id="statstrip" aria-label="إحصائيات"></div>
+    <div class="sechead"><h2>المشاريع</h2><span class="count" id="pcount"></span><span class="sub">مفاتيحك. التشغيل يعني أن وكلاءك يواصلون العمل حتى يكتمل المشروع.</span></div>
     <div class="grid projects" id="projects"></div>
-    <div class="row-head"><h2>أُنجز اليوم</h2><p id="acccap"></p></div>
+    <details class="fold" id="blockerswrap" style="margin-top:28px">
+      <summary>شو مأخّر الشغل <span class="nbadge" id="bcount" style="background:var(--bad);color:#1c0a0c" hidden></span><span class="chev">‹</span></summary>
+      <div class="fbody" id="blockerslist"></div>
+    </details>
+    <div class="sechead"><h2>أُنجز</h2><span class="sub" id="acccap"></span></div>
     <div id="accomp" class="acclist"></div>
     <p class="reach"><b>كيف تصل إلي.</b> أي شيء تكتبه هنا، على مشروع أو مهمة أو بند أو في تبويب الملاحظات، يصل وكلاءك خلال 15 دقيقة. المفاتيح توجّه العمل فقط. النشر والدفع وتغيير الحسابات تبقى بانتظار موافقتك.</p>
   </section>
@@ -41,17 +52,22 @@
   </section>
 
   <section id="tab-onyou" class="tab" hidden>
-    <div class="row-head"><h2>عليك</h2><p id="oycap"></p></div>
+    <div class="sechead"><h2>عليك</h2><span class="sub" id="oycap"></span></div>
     <div class="grid projects" id="onyou"></div>
   </section>
 
   <section id="tab-notes" class="tab" hidden>
-    <div class="row-head"><h2>ملاحظاتك</h2><p>اكتب ملاحظة على أي مشروع أو تطبيق وتصل وكلاءك خلال 15 دقيقة. يمكنك أيضًا كتابة ملاحظة عامة.</p></div>
+    <div class="sechead"><h2>ملاحظاتك</h2><span class="sub">اكتب على أي مشروع أو تطبيق وتصل وكلاءك خلال 15 دقيقة.</span></div>
     <div class="notes-bar"><button class="btn primary" id="newgen">اكتب ملاحظة عامة</button></div>
     <div class="list" id="notes"></div>
   </section>
-
 </main>
+
+<nav class="bnav" aria-label="الأقسام">
+  <button class="navbtn on" data-tab="overview"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg><span>الرئيسية</span></button>
+  <button class="navbtn" data-tab="onyou"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/></svg><span>عليك</span><span class="nbadge b-onyou" hidden></span></button>
+  <button class="navbtn" data-tab="notes"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span>الملاحظات</span><span class="nbadge b-notes" hidden></span></button>
+</nav>
 
 <div id="lock" class="lock">
   <form id="lockform" class="card lockcard" autocomplete="off">
@@ -63,6 +79,7 @@
     <p id="lockerr" class="err" hidden></p>
   </form>
 </div>
+
 <dialog id="pdlg" class="dlg"><form id="pform" class="card">
   <h3 id="pdtitle">مشروع</h3>
   <label class="fl">الاسم<input id="pd_title" class="search" maxlength="80" required autocomplete="off"></label>
@@ -72,6 +89,7 @@
   <p id="pd_warn" class="warnbox" hidden>سيُحذف المشروع وكل ما تحته: مهامه وملف قواعده وجدوله والأمور المرتبطة به في «عليك». لا يمكن التراجع.</p>
   <div class="dlgbtn"><button type="button" class="btn danger" id="pd_delete" hidden>حذف المشروع</button><button type="button" class="btn" id="pd_cancel">إلغاء</button><button type="submit" class="btn primary">حفظ</button></div>
 </form></dialog>
+
 <dialog id="dlg" class="dlg"><form method="dialog" id="noteform" class="card">
   <h3 id="dlgtitle">ملاحظة</h3><p class="muted" id="dlgsub"></p>
   <div id="pnamewrap" hidden><input id="pname" class="search" maxlength="80" placeholder="اسم المشروع" autocomplete="off"></div>
@@ -80,8 +98,9 @@
   <div class="dlgbtn"><button type="button" class="btn" id="dlgcancel">إلغاء</button><button type="submit" class="btn primary">إرسال</button></div>
   <p class="muted small">يصل وكلاءك خلال 15 دقيقة. الملاحظات لا توافق على النشر أو الدفع أو تغيير الحسابات.</p>
 </form></dialog>
+
 <div id="toast" class="toast" hidden></div>
-<script src="config.js?v=16"></script>
-<script src="app.js?v=16"></script>
+<script src="config.js?v=17"></script>
+<script src="app.js?v=17"></script>
 </body>
 </html>
