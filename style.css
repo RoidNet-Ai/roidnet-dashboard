@@ -219,7 +219,7 @@ a.trybtn:hover{filter:brightness(1.1)}
 #boxdlg .card{width:100%;max-width:520px;display:flex;flex-direction:column;gap:12px;overflow-x:hidden}
 .oynoteform,.oynotes .noteline{margin-top:8px}
 .oynoteform{display:flex;gap:8px}
-.oynoteform .search{flex:1}
+.oynoteform .search{flex:1 1 auto;min-width:0;width:auto}
 .oynotes .noteline{padding-top:8px}
 .oyeditform{display:flex;flex-direction:column;gap:8px;width:100%}
 
@@ -282,7 +282,7 @@ a.trybtn:hover{filter:brightness(1.1)}
 .seg{display:flex;gap:3px;height:8px;margin:12px 0 4px}
 .seg span{border-radius:4px;min-width:3px}
 .s5{background:var(--acc)}.s4{background:var(--ok)}.s3{background:var(--warn)}.s2{background:var(--hold)}.s1{background:var(--bad)}
-.search{width:100%;background:#101014;border:1px solid var(--line2);border-radius:var(--r-sm);padding:11px 14px;color:var(--txt);min-height:44px}
+.search{width:100%;background:#101014;border:1px solid var(--line2);border-radius:var(--r-sm);padding:11px 14px;color:var(--txt);min-height:44px;box-sizing:border-box}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .chip{border:1px solid var(--line2);background:var(--card2);border-radius:var(--r-pill);padding:7px 13px;color:var(--mut);font-weight:700;font-size:13px}
 .chip.on{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
