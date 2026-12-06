@@ -40,7 +40,7 @@ function projects() {
       <div class="head"><div><span class="pill st-${esc(st)}"><i></i>${STATUS[st] || esc(st)}</span><h3 style="margin-top:10px">${esc(p.title)}</h3></div>
       <button class="tgl" role="switch" aria-checked="${p.on}" aria-label="${esc(p.title)} on or off" data-id="${esc(p.id)}" ${busy.has(p.id) ? "disabled" : ""}></button></div>
       <p>${esc(p.detail)}</p>
-      ${(p.sub || []).map(s => `<div class="sub"><span class="sdot st-${esc(s.status)}"></span><div><b>${esc(s.title)}</b><div class="why2">${esc(s.detail)}</div>${s.reason ? `<div class="reason">${esc(s.reason)}</div>` : ""}</div></div>`).join("")}
+      ${(p.sub || []).map(s => `<div class="subp"><span class="sdot st-${esc(s.status)}"></span><div><b>${esc(s.title)}</b><div class="why2">${esc(s.detail)}</div>${s.reason ? `<div class="reason">${esc(s.reason)}</div>` : ""}</div></div>`).join("")}
       ${p.next ? `<div class="next"><span class="who ${p.owner === "you" ? "you" : "agents"}">${p.owner === "you" ? "On you" : "Agents"}</span><span>${esc(p.next)}</span></div>` : ""}
       ${noteLines("project", p.id)}
       <div class="row2"><button class="btn sm addnote" data-type="project" data-id="${esc(p.id)}" data-label="${esc(p.title)}">Add note or task</button></div>
@@ -125,7 +125,7 @@ async function load(first) {
     state = await api("/api/state");
     try { notes = (await api("/api/notes")).notes || []; } catch (e) {}
     $("#lock").hidden = true; $("#app").hidden = false;
-    sync(true, "synced " + ago(state.updated));
+    sync(true, "synced just now");
     render();
     if (!wh) { api("/api/warehouse").then(w => { wh = w; warehouse(); }).catch(() => {}); }
   } catch (e) {
