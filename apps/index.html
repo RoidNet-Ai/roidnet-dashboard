@@ -64,7 +64,7 @@ a.dl{display:block;text-align:center;min-height:52px;line-height:52px;font-weigh
 .nd{border:3px solid #b00020;border-radius:14px;padding:14px;margin:14px 0;background:#fff}
 .nd h2{margin:0 0 6px;font-size:24px;color:#b00020}
 .ndi{border-top:1px solid #ddd;padding:10px 0}.ndi .tt{font-size:21px;font-weight:700}.ndi .ak{font-size:18px;margin:4px 0;white-space:pre-wrap}
-.ndi.dn .tt{color:#777;text-decoration:line-through}
+.nd .f .v{max-height:none;overflow:visible}.ndi.dn .tt{color:#777;text-decoration:line-through}
 button.dd{display:block;width:100%;margin-top:8px;min-height:52px;font:700 20px "Almarai",system-ui,sans-serif;border:2px solid #0f9d58;border-radius:10px;background:#fff;color:#0f9d58;cursor:pointer}
 </style>
 </head>
@@ -162,7 +162,7 @@ let ND={};
 async function loadNd(){try{const r=await fetch(API+"/api/needs",{headers:{"x-passcode":pass()}});if(r.ok)ND=(await r.json()).needs||{}}catch(e){}}
 function needSec(id){
   const l=ND[id]||[],open=l.filter(x=>!x.done),done=l.filter(x=>x.done);
-  const row=x=>{const i=x.value?vals.push(x.value)-1:-1;return `<div class="ndi ${x.done?"dn":""}"><div class="tt">${esc(x.title)}</div>${x.ask?`<div class="ak">${esc(x.ask)}</div>`:""}${i>=0?`<div class="f"><div class="v ltr">${esc(x.value.length>300?x.value.slice(0,300)+"…":x.value)}</div><button class="cp" data-i="${i}">نسخ</button></div>`:""}<button class="dd" data-nd="${esc(id)}|${esc(x.id)}|${x.done?0:1}">${x.done?"أعد فتحه":"تم ✓"}</button><div class="m" style="font-size:14px;color:#666">${esc(tm(x.upd||x.ts))}</div></div>`};
+  const row=x=>{const i=x.value?vals.push(x.value)-1:-1;return `<div class="ndi ${x.done?"dn":""}"><div class="tt">${esc(x.title)}</div>${x.ask?`<div class="ak">${esc(x.ask)}</div>`:""}${i>=0?`<div class="f"><div class="v ltr">${esc(x.value)}</div><button class="cp" data-i="${i}">نسخ</button></div>`:""}<button class="dd" data-nd="${esc(id)}|${esc(x.id)}|${x.done?0:1}">${x.done?"أعد فتحه":"تم ✓"}</button><div class="m" style="font-size:14px;color:#666">${esc(tm(x.upd||x.ts))}</div></div>`};
   return `<div class="nd"><h2>مطلوب منك${open.length?" ("+open.length+")":""}</h2>${open.length?open.map(row).join(""):`<div class="ak" style="font-size:19px">لا شيء مسجَّل عليك لهذا التطبيق الآن.</div>`}${done.length?`<details><summary style="font-size:18px">المنجز (${done.length})</summary>${done.map(row).join("")}</details>`:""}</div>`;
 }
 document.addEventListener("click",async e=>{
