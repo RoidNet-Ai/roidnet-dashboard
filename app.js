@@ -131,7 +131,7 @@ function itemCard(c, r, pid) {
   const nt = nTarget(pid, key);
   const pv = ((state.projects.find(p => p.id === pid) || {}).previews || []).find(v => v.pkg === key);
   const tryrow = pv ? (pv.url ? `<a class="trybtn" href="${esc(pv.url)}" target="_blank" rel="noopener">جرّب التطبيق ‹</a>${pv.expiry ? `<span class="tryexp">ينتهي: ${esc(pv.expiry)}</span>` : ""}` : `<span class="trybtn pending">الرابط يُنشأ عند الطلب</span>`) : "";
-  return `<article class="card app" data-n="${esc(key)}"><div class="t"><span class="ring s${sv}"></span>${isLatin(key) ? ltr(key) : esc(key)}${sc ? `<em>${esc((sc.options || {})[sv] || "")}</em>` : ""}</div>
+  return `<article class="card app" data-n="${esc(key)}" data-pid="${esc(pid)}" data-pv="${pv ? 1 : 0}"><div class="t"><span class="ring s${sv}"></span>${isLatin(key) ? ltr(key) : esc(key)}${sc ? `<em>${esc((sc.options || {})[sv] || "")}</em>` : ""}</div>
     ${sc ? `<div class="bar" style="grid-template-columns:repeat(${smax},1fr)">${bar}</div>` : ""}${tags ? `<div class="miss">${tags}</div>` : ""}
     ${tryrow ? `<div class="tryrow">${tryrow}</div>` : ""}
     <dl class="detail">${rest.map(x => `<dt>${esc(x.label)}</dt><dd>${cellVal(x, r[x.key])}</dd>`).join("")}</dl>
