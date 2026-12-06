@@ -317,3 +317,8 @@ textarea{width:100%;background:#101014;border:1px solid var(--line2);border-radi
 }
 .rsec{color:var(--acc);font-size:15px;font-weight:700;margin:16px 0 6px}
 .rsec:first-child{margin-top:0}
+.nowcard{padding:6px 16px}
+.nowitem{display:flex;flex-direction:column;gap:4px;padding:10px 0;border-top:1px solid var(--line)}
+.nowitem:first-child{border-top:0}
+.nowtx{font-size:14px;line-height:1.7}
+.nowmeta{font-size:12px;color:var(--mut)}

@@ -247,6 +247,11 @@ function skeleton() {
   $("#projects").innerHTML = `<div class="sk"></div><div class="sk"></div><div class="sk"></div>`;
   $("#accomp").innerHTML = ""; $("#blockerslist").innerHTML = "";
 }
+function nowSec() {
+  const el = $("#nowsec"); if (!el) return;
+  const items = state.now || [];
+  el.innerHTML = items.length ? `<div class="sechead"><h2>شغال حالياً</h2><span class="sub">ما في يد الوكلاء الآن، يُحدَّث أولًا بأول</span></div><div class="card nowcard">${items.map(x => { const p = (state.projects || []).find(y => y.id === x.project); return `<div class="nowitem"><span class="chip">${esc(p ? p.title : (x.project || "عام"))}</span><span class="nowtx">${esc(x.text)}</span><span class="nowmeta">${x.agent === "agent2" ? "عمر 2" : "عمر 1"} · منذ ${when(x.ts)}</span></div>`; }).join("")}</div>` : "";
+}
 function rulesTab() {
   const el = $("#rulescontent"); if (!el) return;
   const t = (state.rules || {}).general || "";
@@ -259,7 +264,7 @@ function rulesTab() {
 }
 function render() {
   if (!state) return;
-  stats(); projects(); accomp(); onyou(); badges(); rulesTab();
+  stats(); projects(); accomp(); onyou(); badges(); rulesTab(); nowSec();
   if (projId) renderProj();
 }
 async function load(first) {
@@ -431,5 +436,5 @@ $("#lockform").addEventListener("submit", e => { e.preventDefault(); localStorag
 const hm = location.hash.match(/p=([^&/]+)/); if (hm && !location.hash.startsWith("#/p/")) { localStorage.setItem(LS, decodeURIComponent(hm[1])); history.replaceState(null, "", location.pathname + location.search); }
 route();
 if (localStorage.getItem(LS)) { skeleton(); $("#app").hidden = false; load(true); } else $("#lock").hidden = false;
-setInterval(() => { if ($("#app").hidden || document.hidden) return; if (document.querySelector(".teditform,.oyeditform,.rls-form:not([hidden])") || $("#dlg").open || $("#pdlg").open) return; load(true); }, 30000);
+setInterval(() => { if ($("#app").hidden || document.hidden) return; if (document.querySelector(".teditform,.oyeditform,.rls-form:not([hidden])") || $("#dlg").open || $("#pdlg").open) return; load(true); }, 120000);
 })();
