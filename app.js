@@ -26,7 +26,7 @@ function syncNow() { sync(true, "آخر مزامنة " + new Date().toLocaleTime
 function ago(iso) { if (!iso) return ""; const m = Math.round((Date.now() - new Date(iso)) / 60000); return m < 1 ? "الآن" : m < 60 ? `منذ ${m} دقيقة` : `منذ ${Math.round(m / 60)} ساعة`; }
 const when = iso => { const d = new Date(iso); return d.toLocaleDateString("ar-u-nu-latn", { month: "short", day: "numeric" }) + " " + d.toLocaleTimeString("ar-u-nu-latn", { hour: "2-digit", minute: "2-digit" }); };
 const days = iso => { const d = Math.floor((Date.now() - new Date(iso + "T00:00:00")) / 864e5); return d <= 0 ? "منذ اليوم" : d === 1 ? "منذ أمس" : d === 2 ? "بانتظار يومين" : d <= 10 ? `بانتظار ${d} أيام` : `بانتظار ${d} يومًا`; };
-let editT = null, editOY = null, pdMode = null, pdId = null, pdArm = false;
+let editT = null, editOY = null, pdMode = null, pdId = null, pdArm = false, boxScope = null;
 const ASGL = { user: "عليك", agent1: "عمر 1", agent2: "عمر 2" };
 const WRL = { user: "أنت", instinct: "عمر 1", agent: "عمر 1", agent1: "عمر 1", agent2: "عمر 2" };
 const asgSel = (cls, cur, extra = "") => `<select class="${cls}" ${extra} aria-label="الإسناد">${["user", "agent1", "agent2"].map(v => `<option value="${v}" ${v === cur ? "selected" : ""}>${ASGL[v]}</option>`).join("")}</select>`;
@@ -136,7 +136,7 @@ function itemCard(c, r, pid) {
     ${sc ? `<div class="bar" style="grid-template-columns:repeat(${smax},1fr)">${bar}</div>` : ""}${tags ? `<div class="miss">${tags}</div>` : ""}
     ${tryrow ? `<div class="tryrow">${tryrow}</div>` : ""}
     <dl class="detail">${rest.map(x => `<dt>${esc(x.label)}</dt><dd>${cellVal(x, r[x.key])}</dd>`).join("")}</dl>
-    <div class="appnotes">${noteLines(nt.type, nt.id)}<div class="row2"><button class="btn sm addnote" data-type="${nt.type}" data-id="${esc(nt.id)}" data-label="${esc(key)}">أضف ملاحظة أو مهمة</button></div></div></article>`;
+    <div class="appnotes">${noteLines(nt.type, nt.id)}<div class="row2"><button class="btn sm addnote" data-type="${nt.type}" data-id="${esc(nt.id)}" data-label="${esc(key)}">أضف ملاحظة أو مهمة</button><button class="btn sm boxbtn" data-scope="app:${esc(key)}" data-label="${esc(key)}">الملاحظات والملفات</button></div></div></article>`;
 }
 function collRows(c) {
   const sc = cStage(c), tc = cTitle(c), q = cui.q.trim().toLowerCase();
@@ -207,7 +207,35 @@ function badges() {
   const open = notes.filter(n => n.status !== "done").length;
   $$(".b-notes").forEach(b => { b.hidden = !open; b.textContent = open; });
 }
-/* ---- project page ---- */
+/* ---- notes & files box ---- */
+const SECRET_RE = /(password|passwd|secret|api[_ -]?key|private[ _-]?key|keystore|token|bearer|كلمة\s*(السر|المرور)|سرّ|سري|مفتاح سري|توكن)/i;
+function openBox(scope, label) {
+  boxScope = scope;
+  $("#boxtitle").textContent = "ملاحظات وملفات — " + label;
+  $("#boxadmob").hidden = !scope.startsWith("app:");
+  $("#boxnotes").value = ""; $("#boxfiles").innerHTML = "<span class='muted'>…</span>";
+  ["ad_android", "ad_ios", "ad_banner", "ad_inter"].forEach(i => $("#" + i).value = "");
+  $("#boxdlg").showModal();
+  api("/api/box?scope=" + encodeURIComponent(scope)).then(bx => {
+    if (boxScope !== scope) return;
+    $("#boxnotes").value = bx.notes || "";
+    const a = bx.admob || {}; $("#ad_android").value = a.appAndroid || ""; $("#ad_ios").value = a.appIos || ""; $("#ad_banner").value = a.banner || ""; $("#ad_inter").value = a.interstitial || "";
+    renderBoxFiles(bx.files || []);
+  }).catch(() => { $("#boxfiles").innerHTML = "<span class='muted'>تعذر التحميل.</span>"; });
+}
+function renderBoxFiles(fs) {
+  $("#boxfiles").innerHTML = fs.length ? fs.map(f => `<div class="frow"><span class="fname">${esc(f.name)}</span><span class="muted small">${Math.max(1, Math.round(f.size / 1024))} KB</span><button class="btn sm boxdl" data-id="${esc(f.id)}">تحميل</button><button class="btn sm boxdel" data-id="${esc(f.id)}">حذف</button></div>`).join("") : `<span class="muted small">لا ملفات بعد.</span>`;
+}
+async function saveBox() {
+  const scope = boxScope; if (!scope) return;
+  const notes = $("#boxnotes").value;
+  const body = { scope, notes };
+  if (scope.startsWith("app:")) body.admob = { appAndroid: $("#ad_android").value.trim(), appIos: $("#ad_ios").value.trim(), banner: $("#ad_banner").value.trim(), interstitial: $("#ad_inter").value.trim() };
+  const joined = notes + " " + (body.admob ? Object.values(body.admob).join(" ") : "");
+  if (SECRET_RE.test(joined) && !confirm("يبدو أن في النص سرًّا (كلمة مرور أو مفتاح). الأسرار لا تُخزَّن هنا. هل تريد المتابعة؟")) return;
+  try { await api("/api/box", { method: "PUT", body: JSON.stringify(body) }); toast("حُفظت. تصل الوكلاء خلال 15 دقيقة."); } catch (er) { toast("تعذر الحفظ."); }
+}
+
 function taskItem(t) {
   const a = t.assignee || "agent1", ns = t.notes || [];
   return `<div class="titem ${t.done ? "isdone" : ""}" data-id="${esc(t.id)}">${t.every ? `<span class="recicon" title="مهمة متكررة لا تُغلق">🔁</span>` : `<button class="tchk ${t.done ? "on" : ""}" data-id="${esc(t.id)}" data-done="${t.done ? 0 : 1}" role="checkbox" aria-checked="${!!t.done}" aria-label="تمت"></button>`}${t.done ? "" : `<span class="dhandle" title="اسحب لإعادة الترتيب">⠿</span>`}<div class="tmain">${editT === t.id ? `<form class="teditform" data-id="${esc(t.id)}"><input class="search" maxlength="300" value="${esc(t.text)}" required autocomplete="off"><button type="submit" class="btn sm primary">حفظ</button><button type="button" class="btn sm tcancel">إلغاء</button></form>` : `<span class="ttext">${esc(t.text)}</span>`}${t.every ? recLine(t) : ""}<span class="meta">كتبها: ${esc(WRL[t.by] || "عمر 1")}${t.done ? " · تمت " + ago(t.doneAt) : ""}</span>
@@ -253,6 +281,7 @@ function renderProj() {
     <form id="taskform" class="taskform"><input id="tasktext" class="search" maxlength="300" placeholder="مهمة جديدة..." autocomplete="off" required><span class="asg a-new"><label>مسندة إلى</label>${asgSel("", space === "agent2" ? "agent2" : "agent1", `id="taskasg"`)}</span><button type="button" class="rectog" id="rectog" title="مهمة متكررة">🔁</button><span class="recwrap" id="recwrap" hidden>${recSelHtml('id="recsel"')}</span><button class="btn primary" type="submit">إضافة</button></form>
   </article>
   ${(state.collections || {})[p.id] ? `<article class="card" id="collcard"></article>` : ""}
+  <article class="card"><h3 class="sect">ملاحظات وملفات</h3><p class="muted small">روابط وأرقام وملفات صغيرة خاصة بهذا المشروع، يراها الوكلاء. الأسرار لا تُخزَّن هنا.</p><button class="btn sm" id="projbox" data-scope="${esc(p.id)}" data-label="${esc(p.title)}">فتح الملاحظات والملفات</button></article>
   <article class="card rules">
     <h3 class="sect">ملف القواعد</h3>
     <p class="rulebanner">الوكلاء يقرأون هذا الملف قبل أي عمل على هذا المشروع.</p>
@@ -400,6 +429,11 @@ document.addEventListener("click", async e => {
   const of = e.target.closest("[data-openfold]"); if (of) { const d = document.getElementById(of.dataset.openfold); if (d) { d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); } return; }
   const sl = e.target.closest("[data-scroll]"); if (sl) { const el = document.getElementById(sl.dataset.scroll); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
   const pe = e.target.closest(".pedit"); if (pe) { openProjDlg("edit", pe.dataset.id); return; }
+  const pb = e.target.closest("#projbox, .boxbtn"); if (pb) { openBox(pb.dataset.scope, pb.dataset.label || pb.dataset.scope); return; }
+  if (e.target.id === "boxsave") { saveBox(); return; }
+  if (e.target.id === "boxclose") { $("#boxdlg").close(); boxScope = null; return; }
+  const bdel = e.target.closest(".boxdel"); if (bdel) { try { await api("/api/box/file/delete", { method: "POST", body: JSON.stringify({ scope: boxScope, id: bdel.dataset.id }) }); const bx = await api("/api/box?scope=" + encodeURIComponent(boxScope)); renderBoxFiles(bx.files || []); toast("حُذف الملف."); } catch (er) { toast("تعذر الحذف."); } return; }
+  const bdl = e.target.closest(".boxdl"); if (bdl) { try { const f = await api("/api/box/file?scope=" + encodeURIComponent(boxScope) + "&id=" + encodeURIComponent(bdl.dataset.id)); const bin = atob(f.data), bytes = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i); const u2 = URL.createObjectURL(new Blob([bytes], { type: f.type })); const a2 = document.createElement("a"); a2.href = u2; a2.download = f.name; a2.click(); setTimeout(() => URL.revokeObjectURL(u2), 5000); } catch (er) { toast("تعذر التحميل."); } return; }
   const pm = e.target.closest(".pmove"); if (pm) { const id = pm.dataset.id, d = +pm.dataset.dir, a = state.projects, i = a.findIndex(x => x.id === id), j = i + d; if (j < 0 || j >= a.length) return; [a[i], a[j]] = [a[j], a[i]]; render(); try { await api("/api/project/reorder", { method: "POST", body: JSON.stringify({ ids: a.map(x => x.id) }) }); toast("تغيّر الترتيب."); } catch (er) { toast("تعذر حفظ الترتيب."); load(true); } return; }
   if (e.target.id === "pd_cancel") { $("#pdlg").close(); return; }
   if (e.target.id === "pd_delete") { if (!pdArm) { pdArm = true; $("#pd_warn").hidden = false; e.target.textContent = "نعم، احذف كل شيء"; return; } try { const r = await api("/api/project/delete", { method: "POST", body: JSON.stringify({ id: pdId }) }); state.projects = state.projects.filter(x => x.id !== pdId); delete state.tasks[pdId]; delete (state.rules || {})[pdId]; if (state.collections) delete state.collections[pdId]; state.onYou = (state.onYou || []).filter(x => x.project !== pdId); $("#pdlg").close(); if (projId === pdId) location.hash = "#/"; render(); toast("حُذف المشروع وكل ما تحته."); } catch (er) { toast("تعذر الحذف."); } return; }
@@ -434,6 +468,14 @@ document.addEventListener("click", async e => {
 });
 /* ---- assign + drag + misc ---- */
 document.addEventListener("change", async e => {
+  if (e.target.id === "boxfile") {
+    const file = e.target.files && e.target.files[0]; e.target.value = ""; if (!file || !boxScope) return;
+    if (file.size > 400 * 1024) { toast("الملف أكبر من 400 KB."); return; }
+    if (SECRET_RE.test(file.name) && !confirm("اسم الملف يبدو سرًّا. الأسرار لا تُخزَّن هنا. متابعة الرفع؟")) return;
+    const rd = new FileReader();
+    rd.onload = async () => { try { const data = String(rd.result).split(",")[1]; await api("/api/box/file", { method: "POST", body: JSON.stringify({ scope: boxScope, name: file.name, type: file.type || "application/octet-stream", data }) }); const bx = await api("/api/box?scope=" + encodeURIComponent(boxScope)); renderBoxFiles(bx.files || []); toast("أُضيف الملف. يصل الوكلاء خلال 15 دقيقة."); } catch (er) { toast("تعذر رفع الملف (الحد 400 KB)."); } };
+    rd.readAsDataURL(file); return;
+  }
   const rs = e.target.closest(".recsel");
   if (rs) {
     const wrap = rs.closest(".recwrap"); const x = wrap && wrap.querySelector(".recx"); if (x) x.hidden = rs.value !== "x";
