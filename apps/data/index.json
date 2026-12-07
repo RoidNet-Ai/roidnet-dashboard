@@ -49,61 +49,61 @@
   },
   {
     "id": "dgsprep",
-    "ar": "DGS prep",
+    "ar": "تحضير DGS: الانتقال العمودي",
     "name": "DGS Prep: Dikey Gecis Test",
     "package": "com.roidnet.dgsprep"
   },
   {
     "id": "ekpssprep",
-    "ar": "EKPSS prep",
+    "ar": "تحضير EKPSS: أسئلة وتجارب",
     "name": "EKPSS Prep: Questions & Mock",
     "package": "com.roidnet.ekpssprep"
   },
   {
     "id": "series7series63",
-    "ar": "Series 7, 63 & SIE",
+    "ar": "تحضير Series 7 و63 وSIE",
     "name": "Series 7, 63 & SIE Prep",
     "package": "com.roidnet.series7series63"
   },
   {
     "id": "nooraniqaida.learnquran",
-    "ar": "Noorani Qaida · HELD",
+    "ar": "القاعدة النورانية: تعلم القرآن",
     "name": "Noorani Qaida: Learn Quran",
     "package": "com.roidnet.nooraniqaida.learnquran"
   },
   {
     "id": "learnarabic",
-    "ar": "Learn Arabic",
+    "ar": "تعلم العربية للناطقين بغيرها",
     "name": "Learn Arabic: Alphabet to Talk",
     "package": "com.roidnet.learnarabic"
   },
   {
     "id": "turkishforarabic",
-    "ar": "Turkish for Arabic speakers",
+    "ar": "تعلم التركية للعرب من الصفر",
     "name": "Turkish for Arabic Speakers",
     "package": "com.roidnet.turkishforarabic"
   },
   {
     "id": "yds",
-    "ar": "YDS & YÖKDİL",
+    "ar": "YDS: مفردات وقواعد",
     "name": "YDS & YÖKDİL Vocab Prep",
     "package": "com.roidnet.yds"
   },
   {
     "id": "ykstytdeneme",
-    "ar": "TYT practice tests",
+    "ar": "TYT: تجارب لجميع المواد",
     "name": "TYT Mock Tests: All Subjects",
     "package": "com.roidnet.ykstytdeneme"
   },
   {
     "id": "kpssales",
-    "ar": "KPSS & ALES",
+    "ar": "KPSS وALES: اختبارات تدريبية",
     "name": "KPSS & ALES Practice Tests",
     "package": "com.roidnet.kpssales"
   },
   {
     "id": "ehliyetsinav",
-    "ar": "Turkey driving test",
+    "ar": "امتحان رخصة القيادة تركيا 2027",
     "name": "Turkey Driving Test 2027",
     "package": "com.roidnet.ehliyetsinav"
   }
