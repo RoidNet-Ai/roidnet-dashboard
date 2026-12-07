@@ -1,1 +1,35 @@
-{"id": "kpssales", "ar": "KPSS ALES", "name": "KPSS ALES Deneme 2027", "short": "KPSS ALES", "package": "com.roidnet.kpssales", "bundle": "com.roidnet.kpssales", "playCat": "Education", "tags": ["Test preparation", "Education", "Civil service exam", "Study guide", "Practice exams"], "appleCat": "Education", "privacy": "https://roidnet.com/links/app-privacy.html", "support": "https://roidnet.com", "marketing": "https://roidnet.com", "email": "info@roidnet.com", "android": [{"loc": "tr", "title": "KPSS ALES Deneme 2027", "short": "KPSS ve ALES denemeleri, soru bankası ve konu notları.", "full": "KPSS (Genel Yetenek - Genel Kültür) ve ALES hazırlığı için eksiksiz uygulama.\n\n- Konu bankaları: Türkçe, Matematik, Tarih, Coğrafya, Vatandaşlık, ALES Sayısal ve Sözel, her biri çalışma notlarıyla\n- Süreli denemeler: GY, GK, ALES, karışık ve konu bazlı; net hesabı (doğru - yanlış/4)\n- Hata defteri: yanlış sorular otomatik kuyruğa girer\n- Kaydedilen sorular ve aralıklı tekrar sistemi (1, 3, 7, 14, 30 gün)\n- ÖSYM soruları kopyalanmamıştır; sorular resmî MEB materyallerindeki konulara dayanarak yazılmış ya da hesaplanarak üretilmiştir\n- Tamamen çevrimdışı, Türkçe."}], "ios": [], "admob": {"android": [], "ios": []}, "plans": []}
+{
+  "id": "kpssales",
+  "ar": "KPSS وALES: اختبارات تدريبية",
+  "name": "KPSS & ALES Practice Tests",
+  "short": "Original KPSS and ALES questions, timed mocks and topic tracking. Offline.",
+  "package": "com.roidnet.kpssales",
+  "bundle": "com.roidnet.kpssales",
+  "playCat": "Education",
+  "tags": [
+    "Test preparation",
+    "Education",
+    "Civil service exam",
+    "Study guide",
+    "Practice exams"
+  ],
+  "appleCat": "Education",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "support": "https://roidnet.com",
+  "marketing": "https://roidnet.com",
+  "email": "info@roidnet.com",
+  "android": [
+    {
+      "loc": "tr",
+      "title": "KPSS & ALES Deneme Sınavı",
+      "short": "KPSS ve ALES denemeleri, soru bankası ve konu notları.",
+      "full": "KPSS (Genel Yetenek - Genel Kültür) ve ALES hazırlığı için eksiksiz uygulama.\n\n- Konu bankaları: Türkçe, Matematik, Tarih, Coğrafya, Vatandaşlık, ALES Sayısal ve Sözel, her biri çalışma notlarıyla\n- Süreli denemeler: GY, GK, ALES, karışık ve konu bazlı; net hesabı (doğru - yanlış/4)\n- Hata defteri: yanlış sorular otomatik kuyruğa girer\n- Kaydedilen sorular ve aralıklı tekrar sistemi (1, 3, 7, 14, 30 gün)\n- ÖSYM soruları kopyalanmamıştır; sorular resmî MEB materyallerindeki konulara dayanarak yazılmış ya da hesaplanarak üretilmiştir\n- Tamamen çevrimdışı, Türkçe."
+    }
+  ],
+  "ios": [],
+  "admob": {
+    "android": [],
+    "ios": []
+  },
+  "plans": []
+}
