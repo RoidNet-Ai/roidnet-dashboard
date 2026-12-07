@@ -28,7 +28,7 @@
     {
       "loc": "tr",
       "title": "Ehliyet Sınavı Soruları 2027",
-      "short": "800+ original questions for the Turkish driving licence exam, with mock tests.",
+      "short": "Ehliyet sınavı için 800+ özgün soru, deneme ve konu notları. İnternetsiz.",
       "full": "Ehliyet Sınavı 2027 ile e-sınava hazırlan: Trafik ve Çevre, İlk Yardım, Araç Tekniği ve Trafik Adabı derslerinden 839 özgün soru.\n\n- Konu konu çalışma ve karışık soru modu\n- 50 soruluk deneme sınavı: 45 dakika, gerçek sınav düzeninde\n- 30 animasyonlu senaryo sorusu (TR/EN/AR metin), her denemede 3 tane\n- Her seçenek için açıklama\n- Yanlışlarını tekrar çöz, zayıf konularını gör\n- İstatistik ve günlük çalışma planı\n- Hesap yok, kayıt yok; çalışma verilerin cihazında kalır\n\nSorular özgündür; resmi sınav soruları değildir.\n\nAyrıca 20 numaralı deneme: her biri aynı 50 soruyu verir, en iyi puanın kaydedilir.\n\nHer konuda kısa ders notu: önce oku, sonra soruları çöz.\n\nUygulama Firebase servisleri içerir; ayrıntılar için gizlilik politikasına bakın.\nReklam içerir (Google AdMob); reklamlar cihaz reklam kimliğinizi kullanabilir."
     }
   ],
