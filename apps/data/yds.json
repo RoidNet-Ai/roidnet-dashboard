@@ -28,7 +28,7 @@
     {
       "loc": "tr",
       "title": "YDS Kelime ve Dil Bilgisi",
-      "short": "YDS and YÖKDİL vocabulary, grammar, timed mock tests and stats.",
+      "short": "YDS ve YÖKDİL için kelime, gramer, süreli deneme ve istatistik.",
       "full": "YDS Kelime: YÖKDİL Vocabulary ile YDS, YÖKDİL ve YDT'ye hazırlan. 540 özgün soru; her sorunun açıklaması ve doğru kelimenin Türkçe anlamı var.\n\nİçerik:\n- Kelime: Temel — sıklık sıralı akademik kelimeler, özgün örnek cümlelerle\n- Kelime: İleri — daha zor YDS/YÖKDİL kelimeleri\n- Dilbilgisi — tense, preposition, conjunction, inversion ve causative soruları\n\nÖzellikler:\n- Kategoriye göre pratik, her soruda anında açıklama\n- Zamanlı mini testler ve deneme sınavları\n- Yanlış yapılan sorular öğrenene kadar otomatik tekrar eder\n- İlerleme istatistikleri, günlük hedef ve seri takibi\n- Arama, yer imleri ve karanlık mod\n- Türkçe ve İngilizce arayüz; tüm veriler cihazında, hesap gerekmez\n\nNot: Bu uygulama ÖSYM'nin resmi uygulaması değildir ve çıkmış sınav metinlerinden kopyalama içermez. Sınav formatı değişebilir; güncel bilgiyi osym.gov.tr adresinden doğrulayın.\n\nÜcretsiz ve Pro: Temel pratik ücretsizdir; günde bir tam deneme sınavı çözebilirsiniz. Pro, günlük deneme sınırını kaldırır ve hatalarınızdan oluşan zayıf alan çalışmalarını ekler. Pro; haftalık, aylık veya yıllık abonelik ya da tek seferlik ömür boyu satın alma olarak sunulur. Abonelikler, mağaza hesap ayarlarınızdan iptal edene kadar mağazada gösterilen fiyatla otomatik yenilenir. Fiyatları ülkenize göre mağaza belirler.\n\nUygulama reklam içerir (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir."
     }
   ],
