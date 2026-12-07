@@ -1,1 +1,41 @@
-{"id":"learnarabic","ar":"تعلّم العربية من الصفر","name":"Learn Arabic from Zero","short":"Learn Arabic","package":"com.roidnet.learnarabic","bundle":"com.roidnet.learnarabic","playCat":"Education","tags":["Education","Language learning","Arabic","Study guide","Offline"],"appleCat":"Education","privacy":"https://roidnet.com/links/app-privacy.html","support":"https://roidnet.com","marketing":"https://roidnet.com","email":"info@roidnet.com","android":[{"loc":"ar","title":"تعلّم العربية من الصفر","short":"دورة عربية دون إنترنت: الحروف والعبارات والقواعد واختبارات بعد كل درس","full":"تعلّم العربية من الصفر مع 31 درسًا دون إنترنت كُتبت لمتحدثي الإنجليزية.\n\nابدأ بالحروف\nثمانية دروس قصيرة تعلّمك الحروف الـ 28 وطريقة وصلها وعلامات الحركات القصيرة. ولكل كلمة مثال بالخط العربي مع نقل حرفي ومعنى بالإنجليزية.\n\nثم تحدّث وكوّن الجمل\nتعلّم التحيات وكلمات المجاملة والتعريف بالنفس والضمائر والأعداد والعائلة. ثم أداة التعريف والمذكر والمؤنث والجمع والصفات والإضافة وأسماء الإشارة وحروف الجر والأفعال في المضارع والماضي والأسئلة والنفي. وتنتهي بالطعام والتسوق والأيام والوقت والاتجاهات وملاحظات قصيرة عن اللهجتين المصرية والخليجية.\n\nفي كل درس\nخمس عبارات بالخط العربي مع الحركات، ونقل حرفي، ومعنى بالإنجليزية، وملاحظة نحوية، واختبار من ثلاثة أسئلة.\n\nتعلّم بطريقتك\nاحفظ الدروس، وتابع سلسلة أيامك، وشاهد أفضل نتيجة لك في اختبار كل درس. يعمل التطبيق دون إنترنت ويبقى تقدمك على جهازك. لا حاجة إلى حساب. نص الدروس بالإنجليزية، وشاشات التطبيق بالإنجليزية والعربية.\n\nمجاني ونسخة Pro\nأول 10 دروس مجانية مع إعلانات. الاشتراك الشهري أو السنوي يدعم التطوير المستمر ويفتح كل الدروس؛ يتجدد تلقائيًا بالسعر الظاهر في المتجر حتى تلغيه من حسابك في المتجر. تتوفر أيضًا عملية شراء واحدة مدى الحياة.\n\nملاحظة مهمة\nجميع الدروس أصلية وتعلّم العربية الفصحى المعاصرة. لا يحتوي التطبيق على صوت، والنقل الحرفي وسيلة مساعدة فقط، لذا استمع إلى متحدثين أصليين لتدريب النطق. تختلف اللهجات المحكية من منطقة إلى أخرى. التطبيق غير تابع لأي جهة امتحانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك."},{"loc":"en-US","title":"Learn Arabic from Zero","short":"Arabic for English speakers: alphabet, phrases, grammar and quizzes offline","full":"Learn Arabic from zero with 31 offline lessons written for English speakers.\n\nStart with the alphabet\nEight short lessons teach the 28 letters, how they join, and the short vowel marks. Every example word comes with Arabic script, transliteration and an English meaning.\n\nThen speak and build sentences\nLearn greetings, polite words, introductions, pronouns, numbers and family. Move on to the article, gender, plurals, adjectives, possession, this and that, prepositions, present and past verbs, questions and negation. Finish with food, shopping, days and time, directions, and short notes on Egyptian and Gulf speech.\n\nEvery lesson has\nFive phrases in Arabic script with short vowels, a transliteration, an English meaning, a grammar note and a three-question quiz.\n\nStudy your way\nBookmark lessons, track your daily streak and see your best quiz score for each lesson. The app works fully offline, and your progress stays on your device. No account is needed. Lessons are in English; app screens are in English and Arabic.\n\nFree and Pro\nThe first 10 lessons are free with ads. A monthly or yearly subscription supports ongoing development and opens all lessons; it renews automatically at the price shown in the store until you cancel it in your store account. A one-time lifetime purchase is also available.\n\nPlease note\nAll lessons are original and teach Modern Standard Arabic. The app has no audio, and transliteration is only an aid, so listen to native speakers to practise pronunciation. Spoken dialects vary between regions. The app is not affiliated with any exam body.\n\nContains ads (Google AdMob), which may use your device advertising ID."}],"ios":[],"admob":{"android":[],"ios":[]},"plans":[]}
+{
+  "id": "learnarabic",
+  "ar": "تعلم العربية للناطقين بغيرها",
+  "name": "Learn Arabic: Alphabet to Talk",
+  "short": "Arabic course for beginners: alphabet, phrases, grammar and quizzes. Offline.",
+  "package": "com.roidnet.learnarabic",
+  "bundle": "com.roidnet.learnarabic",
+  "playCat": "Education",
+  "tags": [
+    "Education",
+    "Language learning",
+    "Arabic",
+    "Study guide",
+    "Offline"
+  ],
+  "appleCat": "Education",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "support": "https://roidnet.com",
+  "marketing": "https://roidnet.com",
+  "email": "info@roidnet.com",
+  "android": [
+    {
+      "loc": "ar",
+      "title": "تعلم العربية للناطقين بغيرها",
+      "short": "دورة عربية دون إنترنت: الحروف والعبارات والقواعد واختبارات بعد كل درس",
+      "full": "تعلّم العربية من الصفر مع 31 درسًا دون إنترنت كُتبت لمتحدثي الإنجليزية.\n\nابدأ بالحروف\nثمانية دروس قصيرة تعلّمك الحروف الـ 28 وطريقة وصلها وعلامات الحركات القصيرة. ولكل كلمة مثال بالخط العربي مع نقل حرفي ومعنى بالإنجليزية.\n\nثم تحدّث وكوّن الجمل\nتعلّم التحيات وكلمات المجاملة والتعريف بالنفس والضمائر والأعداد والعائلة. ثم أداة التعريف والمذكر والمؤنث والجمع والصفات والإضافة وأسماء الإشارة وحروف الجر والأفعال في المضارع والماضي والأسئلة والنفي. وتنتهي بالطعام والتسوق والأيام والوقت والاتجاهات وملاحظات قصيرة عن اللهجتين المصرية والخليجية.\n\nفي كل درس\nخمس عبارات بالخط العربي مع الحركات، ونقل حرفي، ومعنى بالإنجليزية، وملاحظة نحوية، واختبار من ثلاثة أسئلة.\n\nتعلّم بطريقتك\nاحفظ الدروس، وتابع سلسلة أيامك، وشاهد أفضل نتيجة لك في اختبار كل درس. يعمل التطبيق دون إنترنت ويبقى تقدمك على جهازك. لا حاجة إلى حساب. نص الدروس بالإنجليزية، وشاشات التطبيق بالإنجليزية والعربية.\n\nمجاني ونسخة Pro\nأول 10 دروس مجانية مع إعلانات. الاشتراك الشهري أو السنوي يدعم التطوير المستمر ويفتح كل الدروس؛ يتجدد تلقائيًا بالسعر الظاهر في المتجر حتى تلغيه من حسابك في المتجر. تتوفر أيضًا عملية شراء واحدة مدى الحياة.\n\nملاحظة مهمة\nجميع الدروس أصلية وتعلّم العربية الفصحى المعاصرة. لا يحتوي التطبيق على صوت، والنقل الحرفي وسيلة مساعدة فقط، لذا استمع إلى متحدثين أصليين لتدريب النطق. تختلف اللهجات المحكية من منطقة إلى أخرى. التطبيق غير تابع لأي جهة امتحانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك."
+    },
+    {
+      "loc": "en-US",
+      "title": "Learn Arabic: Alphabet to Talk",
+      "short": "Arabic course for beginners: alphabet, phrases, grammar and quizzes. Offline.",
+      "full": "Learn Arabic from zero with 31 offline lessons written for English speakers.\n\nStart with the alphabet\nEight short lessons teach the 28 letters, how they join, and the short vowel marks. Every example word comes with Arabic script, transliteration and an English meaning.\n\nThen speak and build sentences\nLearn greetings, polite words, introductions, pronouns, numbers and family. Move on to the article, gender, plurals, adjectives, possession, this and that, prepositions, present and past verbs, questions and negation. Finish with food, shopping, days and time, directions, and short notes on Egyptian and Gulf speech.\n\nEvery lesson has\nFive phrases in Arabic script with short vowels, a transliteration, an English meaning, a grammar note and a three-question quiz.\n\nStudy your way\nBookmark lessons, track your daily streak and see your best quiz score for each lesson. The app works fully offline, and your progress stays on your device. No account is needed. Lessons are in English; app screens are in English and Arabic.\n\nFree and Pro\nThe first 10 lessons are free with ads. A monthly or yearly subscription supports ongoing development and opens all lessons; it renews automatically at the price shown in the store until you cancel it in your store account. A one-time lifetime purchase is also available.\n\nPlease note\nAll lessons are original and teach Modern Standard Arabic. The app has no audio, and transliteration is only an aid, so listen to native speakers to practise pronunciation. Spoken dialects vary between regions. The app is not affiliated with any exam body.\n\nContains ads (Google AdMob), which may use your device advertising ID."
+    }
+  ],
+  "ios": [],
+  "admob": {
+    "android": [],
+    "ios": []
+  },
+  "plans": []
+}
