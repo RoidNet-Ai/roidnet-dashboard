@@ -182,7 +182,8 @@ function pvHtml(v){
 }
 function needSec(id){
   const l=(ND[id]||[]),open=l.filter(x=>!x.done),done=l.filter(x=>x.done);
-  const row=x=>{const i=x.value?vals.push(x.value)-1:-1;return `<div class="ndi ${x.done?"dn":""}"><div class="tt">${esc(x.title)}</div>${x.ask?`<div class="ak">${esc(x.ask)}</div>`:""}${i>=0&&/ \| Purposes: /.test(x.value)?pvHtml(x.value):i>=0?`<div class="f"><div class="v ltr">${esc(x.value)}</div><button class="cp" data-i="${i}">نسخ</button></div>`:""}<button class="dd" data-nd="${esc(id)}|${esc(x.id)}|${x.done?0:1}">${x.done?"أعد فتحه":"تم ✓"}</button><div class="m" style="font-size:14px;color:#666">${esc(tm(x.upd||x.ts))}</div></div>`};
+  const row=x=>{let am=null;if(/AdMob/i.test(x.title||"")&&typeof x.value==="string"){const m=x.value.match(/^\s*Package:\s*com\.roidnet\.(\S+)\s*$/);if(m)am=m[1]}
+    const i=am?vals.push(am)-1:x.value?vals.push(x.value)-1:-1;return `<div class="ndi ${x.done?"dn":""}"><div class="tt">${esc(x.title)}</div>${x.ask?`<div class="ak">${esc(x.ask)}</div>`:""}${i>=0&&/ \| Purposes: /.test(x.value)?pvHtml(x.value):i>=0?`<div class="f">${am?`<div class="l">AdMob app name:</div>`:""}<div class="v ltr">${esc(am||x.value)}</div><button class="cp" data-i="${i}">نسخ</button></div>`:""}<button class="dd" data-nd="${esc(id)}|${esc(x.id)}|${x.done?0:1}">${x.done?"أعد فتحه":"تم ✓"}</button><div class="m" style="font-size:14px;color:#666">${esc(tm(x.upd||x.ts))}</div></div>`};
   return `<div class="nd"><h2>مطلوب منك${open.length?" ("+open.length+")":""}</h2>${open.length?open.map(row).join(""):`<div class="ak" style="font-size:19px">لا شيء مسجَّل عليك لهذا التطبيق الآن.</div>`}${done.length?`<details><summary style="font-size:18px">المنجز (${done.length})</summary>${done.map(row).join("")}</details>`:""}</div>`;
 }
 document.addEventListener("click",async e=>{
