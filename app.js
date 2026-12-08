@@ -343,6 +343,12 @@ function render() {
   stats(); projects(); accomp(); onyou(); badges(); rulesTab(); nowSec();
   if (projId) renderProj();
 }
+async function accessmem() {
+  try {
+    const r = await api("/api/accessmem");
+    $("#accessmemlist").innerHTML = r.rows.map(x => `<div class="brow ${x.c}"><div class="bwhat">${esc(x.what)}</div><div class="bwhy">${esc(x.why)}</div><div class="bmeta"><span>${esc(x.meta)}</span></div></div>`).join("") + `<p class="muted small" style="margin-top:10px">أسماء وحالات فقط — لا توجد هنا أي مفاتيح أو أسرار. آخر تحقق: ${esc(r.checked)}.</p>`;
+  } catch (e) { const d = $("#accessmem"); if (d) d.hidden = true; }
+}
 async function load(first) {
   try {
     state = await api("/api/state"); applyOvr();
@@ -351,6 +357,7 @@ async function load(first) {
     $("#lock").hidden = true; $("#app").hidden = false;
     syncNow();
     render();
+    accessmem();
   } catch (e) {
     if (e.auth) { localStorage.removeItem(LS); $("#lock").hidden = false; $("#app").hidden = true; if (!first) { $("#lockerr").textContent = "كلمة المرور غير صحيحة"; $("#lockerr").hidden = false; } }
     else { sync(false, "غير متصل"); if (!state) { $("#lockerr").textContent = "تعذر الوصول إلى خدمة البيانات"; $("#lockerr").hidden = false; } }
