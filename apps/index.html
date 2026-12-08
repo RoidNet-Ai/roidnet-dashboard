@@ -70,6 +70,7 @@ a.dl{display:block;text-align:center;min-height:52px;line-height:52px;font-weigh
 .pv .ch{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;direction:ltr}.pv .c{font:700 16px "Almarai",system-ui,sans-serif;border-radius:999px;padding:5px 12px;background:#e8eaed;color:#111}.pv .c.p{background:#fff3cd;color:#7a4f00}.pv .c.y{background:#0f9d58;color:#fff}.pv .c.no{background:#d93025;color:#fff}.pv .c.lk{background:#0b57d0;color:#fff}.pv .c.nl{background:#5f6368;color:#fff}
 .nd{border:3px solid #b00020;border-radius:14px;padding:14px;margin:14px 0;background:#fff}
 .nd h2{margin:0 0 6px;font-size:24px;color:#b00020}
+.nd>summary{color:#b00020}
 .ndi{border-top:1px solid #ddd;padding:10px 0}.ndi .tt{font-size:21px;font-weight:700}.ndi .ak{font-size:18px;margin:4px 0;white-space:pre-wrap}
 .nd .f .v{max-height:none;overflow:visible}.ndi.dn .tt{color:#777;text-decoration:line-through}
 button.dd{display:block;width:100%;margin-top:8px;min-height:52px;font:700 20px "Almarai",system-ui,sans-serif;border:2px solid #0f9d58;border-radius:10px;background:#fff;color:#0f9d58;cursor:pointer}
@@ -120,14 +121,14 @@ function admobSec(a){
   const one=(plat,title)=>`<div class="blk"><h3>${title}</h3>${U.map(([f,l,ph])=>{
     const key=plat+":"+f,c=(CFG[a.id]||{})[key];
     return `<div class="mu"><div class="ml">${plat==="android"?"🤖":"🍎"} ${l} <span class="mc" data-st="${a.id}|${key}">${c?"✓":"فارغ"}</span></div><input class="in" data-app="${a.id}" data-key="${key}" value="${esc(c?c.v:"")}" placeholder="${ph||"ca-app-pub-0000000000000000/0000000000"}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="sv" data-app="${a.id}" data-key="${key}">حفظ</button></div>`}).join("")}</div>`;
-  return `<div class="sec ads"><h2>AdMob</h2>${one("android","Android")}${one("ios","iOS")}</div>`;
+  return `<details class="sec ads"><summary>AdMob</summary>${one("android","Android")}${one("ios","iOS")}</details>`;
 }
 function plansSec(a){
   const sg=(CFG[a.id]||{}).suggest;
   const st=sg?(sg.status==="done"?`<span class="chip f">✓ تمت المعالجة</span>`:`<span class="chip p">⏳ بانتظار الوكيل · ${esc(tm(sg.ts))}</span>`):"";
-  return `<div class="sec mine"><h2>🛒 خطط الشراء</h2>
+  return `<details class="sec mine"><summary>🛒 خطط الشراء</summary>
   ${a.plans.map(p=>`<div class="plan"><b>${esc(p.n)}</b><span dir="ltr">${esc(p.p)}</span></div>`).join("")}
-  <div class="f"><div class="l">اقتراح تعديل على الخطة</div><textarea class="in" data-app="${a.id}" data-key="suggest" placeholder="اكتب التعديل الذي تريده، مثلًا: السنوي 14.99">${esc(sg?sg.v:"")}</textarea><button class="sv" data-app="${a.id}" data-key="suggest">حفظ الاقتراح</button><div class="m" data-st="${a.id}|suggest">${st}</div>${sg&&sg.reply?`<div class="note"><b>رد الوكيل:</b> ${esc(sg.reply)}</div>`:""}</div></div>`;
+  <div class="f"><div class="l">اقتراح تعديل على الخطة</div><textarea class="in" data-app="${a.id}" data-key="suggest" placeholder="اكتب التعديل الذي تريده، مثلًا: السنوي 14.99">${esc(sg?sg.v:"")}</textarea><button class="sv" data-app="${a.id}" data-key="suggest">حفظ الاقتراح</button><div class="m" data-st="${a.id}|suggest">${st}</div>${sg&&sg.reply?`<div class="note"><b>رد الوكيل:</b> ${esc(sg.reply)}</div>`:""}</div></details>`;
 }
 document.addEventListener("click",async e=>{
   const b=e.target.closest("button.sv");if(!b)return;
@@ -155,7 +156,7 @@ function checkSec(id){
       wh=r.who==="user"?`<span class="wh user">عليك</span>`:r.who==="agent"?`<span class="wh agent">علينا</span>`:"";
       nt=(r.note?esc(r.note)+" · ":"")+esc(tm(r.ts));}
     return `<div class="ci"><div class="ic">${ic}</div><div class="tx"><div class="nm">${esc(nm)}<span class="vl">${esc(vl)}</span></div><div class="nt">${nt}</div></div>${wh}</div>`}).join("");
-  return `<div class="ck"><h2>جاهزية النشر</h2><div class="sum">${done} من ${CLI.length} مؤكّدة بدليل</div>${rows}</div>`;
+  return `<details class="ck"><summary>جاهزية النشر · ${done} من ${CLI.length}</summary><div class="sum">${done} من ${CLI.length} مؤكّدة بدليل</div>${rows}</details>`;
 }
 function klish(a){
   const en=a.android.find(x=>x.loc==="en-US")||a.android[0];
@@ -163,11 +164,16 @@ function klish(a){
   const st=(CLI||[]).map(it=>{const r=rec[it.id];const ic=!r?"? غير متحقق":r.status==="done"?"✔ جاهز":r.status==="blocked"?"✖ متوقف":r.status==="todo"?"… ناقص":"? غير متحقق";return "- "+it.ar+": "+ic+(r&&(r.value||r.n!==undefined)?" ("+(r.value||(r.n+"/"+(it.of||"")))+")":"")+(r&&r.who==="user"?" [عليك]":r&&r.who==="agent"?" [علينا]":"")}).join("\n");
   const t=["App: "+a.name+" ("+a.ar+")","Android package: "+a.package,"iOS bundle ID: "+a.bundle,"","Store title (en-US): "+en.title,"Short description (en-US): "+en.short,"Full description (en-US):",en.full,"","Play category: "+a.playCat,"App Store category: "+a.appleCat,"Tags: "+a.tags.join(", "),"","Privacy policy: https://roidnet.com/links/app-privacy.html","Terms of use: https://roidnet.com/links/app-terms.html","Phone: +963933025098","","الحالة (من لوحة الجاهزية، لم يُنشر شيء):",st||"- لا توجد بيانات جاهزية بعد (افتح اللوحة وأدخل الرمز)"].join("\n");
   const i=vals.push(t)-1;
-  return `<div class="kl"><h2>الكليشة الجاهزة للتطبيق</h2><div class="sub">كل تفاصيل التطبيق في نص واحد (النص الإنجليزي en-US). اضغط نسخ ثم الصق.</div><button class="cp" data-i="${i}">نسخ الكليشة كاملة</button><details><summary>عرض النص</summary><pre>${esc(t)}</pre></details></div>`;
+  return `<details class="kl"><summary>الكليشة الجاهزة للتطبيق</summary><div class="sub">كل تفاصيل التطبيق في نص واحد (النص الإنجليزي en-US). اضغط نسخ ثم الصق.</div><button class="cp" data-i="${i}">نسخ الكليشة كاملة</button><details><summary>عرض النص</summary><pre>${esc(t)}</pre></details></details>`;
 }
 const NM={ykstytdeneme:"YKS TYT Deneme",kpssales:"KPSS ALES",ekpssprep:"EKPSS Prep",learnarabic:"Learn Arabic",nooraniqaidalearnquran:"Noorani Qaida",ehliyetsinav:"Ehliyet Sınav",series7series63:"Series 7 / 63",dgsprep:"DGS Prep",yds:"YDS",turkishforarabic:"Turkish for Arabic"};
 let ND={};
 async function loadNd(){try{const r=await fetch(API+"/api/needs",{headers:{"x-passcode":pass()}});if(r.ok)ND=(await r.json()).needs||{}}catch(e){}}
+function defaultPrivacy(name){
+  const L=["Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes","Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No","Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No","Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No"];
+  const N=["Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No","Crash Data | Purposes: Analytics | Linked to you: No | Tracking: No","Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No","Purchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No"];
+  return "App Store Connect > Apps > "+name+" > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\n"+L.join("\n")+"\nDATA NOT LINKED TO YOU (tick 4 boxes):\n"+N.join("\n");
+}
 function pvHtml(v){
   const ls=v.split("\n"),path=ls[0];let g="",h="",n=0;
   const cp=t=>`<button class="cp sm" data-i="${vals.push(t)-1}">نسخ</button>`;
@@ -197,7 +203,7 @@ function needSec(id){
     else if(x.value){const i=vals.push(x.value)-1;inner=(x.ask&&!isAm?`<div class="ak">${esc(x.ask)}</div>`:"")+`<div class="f"><div class="v ltr">${esc(x.value)}</div><button class="cp" data-i="${i}">نسخ</button></div>`}
     else inner=x.ask&&!isAm?`<div class="ak">${esc(x.ask)}</div>`:"";
     return `<div class="ndi ${x.done?"dn":""}">${isAm?"":`<div class="tt">${esc(ttl)}</div>`}${inner}<button class="dd" data-nd="${esc(id)}|${esc(x.id)}|${x.done?0:1}">${x.done?"أعد فتحه":"تم ✓"}</button><div class="m" style="font-size:14px;color:#666">${esc(tm(x.upd||x.ts))}</div></div>`};
-  return `<div class="nd"><h2>مطلوب منك${open.length?" ("+open.length+")":""}</h2>${open.length?open.map(row).join(""):`<div class="ak" style="font-size:19px">لا شيء مسجَّل عليك لهذا التطبيق الآن.</div>`}${done.length?`<details><summary style="font-size:18px">المنجز (${done.length})</summary>${done.map(row).join("")}</details>`:""}</div>`;
+  return `<details class="nd" open><summary>مطلوب منك${open.length?" ("+open.length+")":""}</summary>${open.length?open.map(row).join(""):`<div class="ak" style="font-size:19px">لا شيء مسجَّل عليك لهذا التطبيق الآن.</div>`}${done.length?`<details><summary style="font-size:18px">المنجز (${done.length})</summary>${done.map(row).join("")}</details>`:""}</details>`;
 }
 document.addEventListener("click",async e=>{
   const b=e.target.closest("button.dd");if(!b)return;
@@ -216,16 +222,16 @@ async function app(id){
     ${field("الاسم (Name)",x.name,{max:30})}${field("العنوان الفرعي (Subtitle)",x.subtitle,{max:30})}${field("النص الترويجي (Promotional text)",x.promotional_text,{max:170})}${field("الوصف (Description)",x.description,{max:4000})}${field("الكلمات المفتاحية (Keywords)",x.keywords,{max:100})}
     ${field("Support URL",a.support,{ltr:1})}${field("Marketing URL",a.marketing,{ltr:1})}</div></details>`).join("");
   $("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(a.ar)}</h1>${noauth}${needSec(id)}
-  <div class="sec gen"><h2>بيانات عامة (للمتجرين)</h2>
-    ${field("Privacy policy URL","https://roidnet.com/links/app-privacy.html",{ltr:1})}${field("Terms of use URL","https://roidnet.com/links/app-terms.html",{ltr:1})}<a class="dl" href="data-safety/${id}.csv" download="data_safety_${id}.csv">تحميل ملف Data safety (CSV)</a></div>
-  <div class="sec play"><h2>🟢 Google Play Console</h2>
+  <details class="sec gen"><summary>بيانات عامة (للمتجرين)</summary>
+    ${field("Privacy policy URL","https://roidnet.com/links/app-privacy.html",{ltr:1})}${field("Terms of use URL","https://roidnet.com/links/app-terms.html",{ltr:1})}<a class="dl" href="data-safety/${id}.csv" download="data_safety_${id}.csv">تحميل ملف Data safety (CSV)</a></details>
+  <details class="sec play"><summary>🟢 Google Play Console</summary>
     ${field("الفئة (Category)",a.playCat,{ltr:1})}
     ${a.tags.map((t,i)=>field("الوسم "+(i+1)+" من "+a.tags.length+" (Tag)",t,{ltr:1,max:30})).join("")}
     ${field("رقم الهاتف (Phone)","+963933025098",{ltr:1})}
-    </div>
-  <div class="sec apple"><h2>🔵 App Store Connect</h2>
+    </details>
+  <details class="sec apple"><summary>🔵 App Store Connect</summary>
     ${field("الفئة الأساسية (Primary category)",a.appleCat,{ltr:1})}
-    ${a.appPrivacy?pvHtml(a.appPrivacy):""}</div>
+    ${pvHtml(a.appPrivacy||defaultPrivacy(a.name))}</details>
   ${plansSec(a)}${admobSec(a)}${checkSec(id)}${klish(a)}`;
   scrollTo(0,0);
 }
