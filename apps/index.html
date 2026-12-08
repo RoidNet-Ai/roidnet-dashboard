@@ -184,7 +184,7 @@ function needSec(id){
   const l=(ND[id]||[]),open=l.filter(x=>!x.done),done=l.filter(x=>x.done);
   const row=x=>{
     const ttl=x.title||"";
-    if(/Apple/i.test(ttl)||/مفاتيح التوقيع|أسرار|secret/i.test(ttl))return "";
+    if(/Apple/i.test(ttl)||/AdMob/i.test(ttl)||/مفاتيح التوقيع|أسرار|secret/i.test(ttl))return "";
     const isAm=/AdMob/i.test(ttl);
     let fs=null;
     if(typeof x.value==="string"&&x.value){
@@ -222,10 +222,10 @@ async function app(id){
     ${field("الفئة (Category)",a.playCat,{ltr:1})}
     ${a.tags.map((t,i)=>field("الوسم "+(i+1)+" من "+a.tags.length+" (Tag)",t,{ltr:1,max:30})).join("")}
     ${field("رقم الهاتف (Phone)","+963933025098",{ltr:1})}
-    </div>
+    ${play}</div>
   <div class="sec apple"><h2>🔵 App Store Connect</h2>
     ${field("الفئة الأساسية (Primary category)",a.appleCat,{ltr:1})}
-    </div>
+    ${apple}</div>
   ${plansSec(a)}${admobSec(a)}${checkSec(id)}${klish(a)}`;
   scrollTo(0,0);
 }
