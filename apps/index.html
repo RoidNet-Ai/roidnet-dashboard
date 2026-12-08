@@ -222,10 +222,10 @@ async function app(id){
     ${field("الفئة (Category)",a.playCat,{ltr:1})}
     ${a.tags.map((t,i)=>field("الوسم "+(i+1)+" من "+a.tags.length+" (Tag)",t,{ltr:1,max:30})).join("")}
     ${field("رقم الهاتف (Phone)","+963933025098",{ltr:1})}
-    ${play}</div>
+    </div>
   <div class="sec apple"><h2>🔵 App Store Connect</h2>
     ${field("الفئة الأساسية (Primary category)",a.appleCat,{ltr:1})}
-    ${a.appPrivacy?pvHtml(a.appPrivacy):""}${apple}</div>
+    ${a.appPrivacy?pvHtml(a.appPrivacy):""}</div>
   ${plansSec(a)}${admobSec(a)}${checkSec(id)}${klish(a)}`;
   scrollTo(0,0);
 }
