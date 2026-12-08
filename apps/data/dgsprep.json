@@ -1,1 +1,42 @@
-{"id": "dgsprep", "ar": "تحضير DGS: الانتقال العمودي", "name": "DGS Prep: Dikey Gecis Test", "short": "DGS practice questions with explained answers and timed mock exams. Offline.", "package": "com.roidnet.dgsprep", "bundle": "com.roidnet.dgsprep", "playCat": "Education", "tags": ["Test preparation", "Education", "University transfer", "Study guide", "Practice exams"], "appleCat": "Education", "privacy": "https://roidnet.com/links/app-privacy.html", "support": "https://roidnet.com", "marketing": "https://roidnet.com", "email": "info@roidnet.com", "android": [{"loc": "ar", "title": "تحضير DGS: الانتقال العمودي", "short": "أسئلة DGS مع حلول مشروحة واختبارات تجريبية بوقت محدد. بدون إنترنت.", "full": "مراجعة شاملة لامتحان DGS التركي (الانتقال العمودي): 1001 سؤالاً أصلياً عبر ستة أقسام (المعنى في التركية، الفقرة، المنطق اللفظي، أساسيات الرياضيات، المسائل، الهندسة) مع تعليل لكل سؤال، واختبار مؤقت 50 سؤالاً في 60 دقيقة. يعمل دون اتصال وكل البيانات تبقى على الجهاز. غير تابع لـ ÖSYM.\n\nقسم المعنى في التركية (208 سؤالاً) مجاني؛ ويفتح Pro بقية الأقسام والاختبارات المؤقتة غير المحدودة.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك."}, {"loc": "en-US", "title": "DGS Prep: Dikey Gecis Test", "short": "DGS practice questions with explained answers and timed mock exams. Offline.", "full": "DGS Hazırlık helps you review for Türkiye’s Dikey Geçiş Sınavı (DGS), run by ÖSYM for graduates of two-year ön lisans programs transferring to four-year lisans programs.\n\n- 1001 original multiple-choice questions with clear rationales (none are real exam items)\n- Six banks: Türkçe word and sentence meaning, paragraph, verbal logic, core math concepts, word problems, geometry\n- Free Türkçe meaning bank (208 questions); Pro unlocks the other banks plus unlimited timed mock exams (50 questions in 60 minutes) with score history\n- Works offline; all your data stays on your device\n- UI in English and Arabic; questions in Turkish, as in the real exam\n\nExam structure follows the ÖSYM DGS guide: one 135-minute session, 100 questions (50 verbal, 50 quantitative). Verify the current kılavuz at osym.gov.tr.\n\nNot affiliated with ÖSYM or the Republic of Türkiye. Practice questions only.\n\nContains ads (Google AdMob), which may use your device advertising ID."}], "ios": [], "admob": {"android": [], "ios": []}, "plans": []}
+{
+ "id": "dgsprep",
+ "ar": "تحضير DGS: الانتقال العمودي",
+ "name": "DGS Prep: Dikey Gecis Test",
+ "short": "DGS practice questions with explained answers and timed mock exams. Offline.",
+ "package": "com.roidnet.dgsprep",
+ "bundle": "com.roidnet.dgsprep",
+ "playCat": "Education",
+ "tags": [
+  "Test preparation",
+  "Education",
+  "University transfer",
+  "Study guide",
+  "Practice exams"
+ ],
+ "appleCat": "Education",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "support": "https://roidnet.com",
+ "marketing": "https://roidnet.com",
+ "email": "info@roidnet.com",
+ "android": [
+  {
+   "loc": "ar",
+   "title": "تحضير DGS: الانتقال العمودي",
+   "short": "أسئلة DGS مع حلول مشروحة واختبارات تجريبية بوقت محدد. بدون إنترنت.",
+   "full": "مراجعة شاملة لامتحان DGS التركي (الانتقال العمودي): 1001 سؤالاً أصلياً عبر ستة أقسام (المعنى في التركية، الفقرة، المنطق اللفظي، أساسيات الرياضيات، المسائل، الهندسة) مع تعليل لكل سؤال، واختبار مؤقت 50 سؤالاً في 60 دقيقة. يعمل دون اتصال وكل البيانات تبقى على الجهاز. غير تابع لـ ÖSYM.\n\nقسم المعنى في التركية (208 سؤالاً) مجاني؛ ويفتح Pro بقية الأقسام والاختبارات المؤقتة غير المحدودة.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك."
+  },
+  {
+   "loc": "en-US",
+   "title": "DGS Prep: Dikey Gecis Test",
+   "short": "DGS practice questions with explained answers and timed mock exams. Offline.",
+   "full": "DGS Hazırlık helps you review for Türkiye’s Dikey Geçiş Sınavı (DGS), run by ÖSYM for graduates of two-year ön lisans programs transferring to four-year lisans programs.\n\n- 1001 original multiple-choice questions with clear rationales (none are real exam items)\n- Six banks: Türkçe word and sentence meaning, paragraph, verbal logic, core math concepts, word problems, geometry\n- Free Türkçe meaning bank (208 questions); Pro unlocks the other banks plus unlimited timed mock exams (50 questions in 60 minutes) with score history\n- Works offline; all your data stays on your device\n- UI in English and Arabic; questions in Turkish, as in the real exam\n\nExam structure follows the ÖSYM DGS guide: one 135-minute session, 100 questions (50 verbal, 50 quantitative). Verify the current kılavuz at osym.gov.tr.\n\nNot affiliated with ÖSYM or the Republic of Türkiye. Practice questions only.\n\nContains ads (Google AdMob), which may use your device advertising ID."
+  }
+ ],
+ "ios": [],
+ "admob": {
+  "android": [],
+  "ios": []
+ },
+ "plans": [],
+ "appPrivacy": "App Store Connect > Apps > DGS Prep: Dikey Gecis Test > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No"
+}
