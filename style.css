@@ -388,3 +388,8 @@ textarea{width:100%;background:#101014;border:1px solid var(--line2);border-radi
 .ctasks{margin:10px 0;padding:0;border:0}.ctsec{width:100%;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line2);border-radius:12px;padding:10px 12px;color:inherit;font:inherit;cursor:pointer;text-align:start}.ctsec b{font-size:15px}.ctsec span{font-size:13px;color:var(--muted,#9a9aa8)}.ctsec i,.ctrow i{margin-inline-start:auto;font-style:normal;opacity:.6}.ctsec .ctme,.ctrow .ctme{color:#ffb454;border:1px solid #ffb454;border-radius:99px;padding:1px 8px;font-size:12px}
 .ctbody{padding:6px 2px}.ctask{display:flex;gap:10px;align-items:flex-start;margin:6px 0}.ctrow{width:100%;display:flex;align-items:center;gap:8px;background:none;border:0;color:inherit;font:inherit;font-size:14px;cursor:pointer;text-align:start;padding:4px 0}.ctt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ctcp{font-size:12px;opacity:.6}.ctfull{padding:6px 0 8px}.ctacts{display:flex;gap:8px;margin-top:8px}.ctlink{background:none;border:0;color:#8ab4ff;font:inherit;font-size:13px;cursor:pointer;padding:6px 0}.cdet{margin:8px 0}.cdet summary{cursor:pointer;font-size:14px;opacity:.8}.ctadd{display:flex;gap:8px;margin-top:8px}.ctask.isdone .ctt{opacity:.55;text-decoration:line-through}
 .ctask .tchk{width:24px;height:24px;margin-top:3px}
+
+/* ---------- access memory ---------- */
+.m-ok{border-inline-start-color:var(--ok)}
+.m-gap{border-inline-start-color:var(--bad)}
+.m-part{border-inline-start-color:#d9a441}

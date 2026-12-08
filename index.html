@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="style.css?v=55">
+<link rel="stylesheet" href="style.css?v=56">
 </head>
 <body>
 <div class="glow" aria-hidden="true"></div>
@@ -42,6 +42,21 @@
     <details class="fold" id="blockerswrap" style="margin-top:28px">
       <summary>شو مأخّر الشغل <span class="nbadge" id="bcount" style="background:var(--bad);color:#1c0a0c" hidden></span><span class="chev">‹</span></summary>
       <div class="fbody" id="blockerslist"></div>
+    </details>
+    <details class="fold" id="accessmem" style="margin-top:28px">
+      <summary>ذاكرة الوصول والصلاحيات <span class="chev">‹</span></summary>
+      <div class="fbody" id="accessmemlist">
+        <div class="brow m-gap"><div class="bwhat">AdMob API — ناقص صلاحية</div><div class="bwhy">الموجود: OAuth client بمشروع roidnet-admob وrefresh token محفوظ. النطاق الحالي: admob.monetization فقط. الناقص: admob.readonly لقراءة التطبيقات والوحدات الإعلانية (الـ API يرجع 403). أُرسل رابط موافقة جديد في 8 كانون الأول. معرّف حساب AdMob: pub-1953373847953177. معرّفات الوحدات الإعلانية للتطبيقات العشرة الجديدة غير متوفرة بعد.</div><div class="bmeta"><span>انتهاء: شاشة الموافقة بوضع Testing تجعل الـ refresh token ينتهي كل 7 أيام. الحل الدائم: نشر التطبيق (Publish app) — الخطوة أُرسلت في 8 كانون الأول.</span></div></div>
+        <div class="brow m-ok"><div class="bwhat">Google Play</div><div class="bwhy">حساب الخدمة roidnet-ci (ملف JSON محفوظ) يملك صلاحية Play.</div><div class="bmeta"><span>بدون انتهاء معروف</span></div></div>
+        <div class="brow m-part"><div class="bwhat">Firebase — جزئي</div><div class="bwhy">roidnet-ci عليه دور Firebase Admin على مشروع roidnet-ai فقط. المشاريع roidnet-ai-1 وroidnet-ai-2 وroidnet-ai-3 موجودة لكن بلا صلاحية لحساب الخدمة حتى تُمنح.</div><div class="bmeta"><span>الناقص: منح الصلاحية على المشاريع الثلاثة</span></div></div>
+        <div class="brow m-ok"><div class="bwhat">App Store Connect</div><div class="bwhy">مفتاح API (.p8) محفوظ، ومفتاح In-App Purchase (.p8) محفوظ.</div><div class="bmeta"><span>بدون انتهاء معروف</span></div></div>
+        <div class="brow m-part"><div class="bwhat">GitHub — جزئي</div><div class="bwhy">توكنات RoidNet-Ai وRoidNet-Agent-Rule موجودة وتعمل. 8 مستودعات Apple غير متاحة لتوكنات البناء.</div><div class="bmeta"><span>الناقص: وصول إلى مستودعات Apple الثمانية</span></div></div>
+        <div class="brow m-ok"><div class="bwhat">Cloudflare</div><div class="bwhy">توكن نشر عامل لوحة التحكم (roidnet-dash) محفوظ.</div><div class="bmeta"><span>بدون انتهاء معروف</span></div></div>
+        <div class="brow m-ok"><div class="bwhat">Codemagic</div><div class="bwhy">توكن API محفوظ.</div><div class="bmeta"><span>بدون انتهاء معروف</span></div></div>
+        <div class="brow m-ok"><div class="bwhat">RevenueCat</div><div class="bwhy">مفتاح API v2 ومفتاح المطوّر محفوظان.</div><div class="bmeta"><span>بدون انتهاء معروف</span></div></div>
+        <div class="brow m-ok"><div class="bwhat">Etsy (RoidNetPrep)</div><div class="bwhy">توكن OAuth للمستخدم وتطبيق المطوّر محفوظان.</div><div class="bmeta"><span>بدون انتهاء معروف</span></div></div>
+        <p class="muted small" style="margin-top:10px">أسماء وحالات فقط — لا توجد هنا أي مفاتيح أو أسرار. آخر تحقق: 8 كانون الأول 2026.</p>
+      </div>
     </details>
     <div class="sechead"><h2>أُنجز</h2><span class="sub" id="acccap"></span></div>
     <div id="accomp" class="acclist"></div>
