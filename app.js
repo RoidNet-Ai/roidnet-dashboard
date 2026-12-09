@@ -387,6 +387,7 @@ function route() {
   const m = location.hash.match(/#\/p\/([\w-]+)/);
   projId = m ? m[1] : null;
   if (projId) { showTab("project"); if (state) renderProj(); }
+  else if (location.hash === "#/rules") { tab = "rules"; showTab("rules"); }
   else if (state) showTab(tab);
 }
 window.addEventListener("hashchange", route);
