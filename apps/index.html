@@ -104,7 +104,7 @@ document.addEventListener("click",async e=>{
 });
 async function home(){
   const idx=await (await fetch("data/index.json")).json();
-  $("#root").innerHTML=`<h1>بيانات المتاجر وAdMob</h1><p>اختر التطبيق. كل قيمة فيها زر نسخ.</p><div class="apps">${idx.map(a=>`<a class="appbtn" href="#${a.id}"><b>${esc(a.ar)}</b><span>${esc(a.name)}</span></a>`).join("")}</div>`;
+  $("#root").innerHTML=`<h1>بيانات المتاجر وAdMob</h1><p>اختر التطبيق. كل قيمة فيها زر نسخ.</p><a class="appbtn" style="border-color:#0f9d58;background:#f1faf5" href="standard.html"><b>معيار إصدار التطبيقات</b><span>كل تطبيق يتبعه قبل النشر · 8 بنود</span></a><div class="apps">${idx.map(a=>`<a class="appbtn" href="#${a.id}"><b>${esc(a.ar)}</b><span>${esc(a.name)}</span></a>`).join("")}</div>`;
 }
 const API="https://roidnet-dash.roidnet.workers.dev";
 const pass=()=>localStorage.getItem("roid.pass")||"";
