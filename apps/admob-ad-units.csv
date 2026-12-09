@@ -1,0 +1,121 @@
+app,platform,admob_ad_format,unit_id,admob_unit_name,admob_app_id,admob_app_name,repo_config_key,format_matches_config_key,app_approval_state
+dgsprep,android,APP_ID,ca-app-pub-1953373847953177~2903367955,,ca-app-pub-1953373847953177~2903367955,dgsprep,android:appid,n/a,ACTION_REQUIRED
+dgsprep,android,APP_OPEN,ca-app-pub-1953373847953177/9524616624,App open,ca-app-pub-1953373847953177~2903367955,dgsprep,android:appopen,yes,ACTION_REQUIRED
+dgsprep,android,BANNER,ca-app-pub-1953373847953177/7987786639,Banner,ca-app-pub-1953373847953177~2903367955,dgsprep,android:banner,yes,ACTION_REQUIRED
+dgsprep,android,INTERSTITIAL,ca-app-pub-1953373847953177/1238932493,Interstitial,ca-app-pub-1953373847953177~2903367955,dgsprep,android:interstitial,yes,ACTION_REQUIRED
+dgsprep,android,NATIVE,ca-app-pub-1953373847953177/2488047949,Native advanced,ca-app-pub-1953373847953177~2903367955,dgsprep,android:native,yes,ACTION_REQUIRED
+dgsprep,android,REWARDED,ca-app-pub-1953373847953177/5361623295,Rewarded,ca-app-pub-1953373847953177~2903367955,dgsprep,android:rewarded,yes,ACTION_REQUIRED
+dgsprep,ios,APP_ID,ca-app-pub-1953373847953177~3829436819,,ca-app-pub-1953373847953177~3829436819,dgsprep,ios:appid,n/a,ACTION_REQUIRED
+dgsprep,ios,APP_OPEN,ca-app-pub-1953373847953177/5102155885,App open,ca-app-pub-1953373847953177~3829436819,dgsprep,ios:appopen,yes,ACTION_REQUIRED
+dgsprep,ios,BANNER,ca-app-pub-1953373847953177/1207142901,Banner,ca-app-pub-1953373847953177~3829436819,dgsprep,ios:banner,yes,ACTION_REQUIRED
+dgsprep,ios,INTERSTITIAL,ca-app-pub-1953373847953177/2959208276,Interstitial,ca-app-pub-1953373847953177~3829436819,dgsprep,ios:interstitial,yes,ACTION_REQUIRED
+dgsprep,ios,NATIVE,ca-app-pub-1953373847953177/6415237556,Native advanced,ca-app-pub-1953373847953177~3829436819,dgsprep,ios:native,yes,ACTION_REQUIRED
+dgsprep,ios,REWARDED,ca-app-pub-1953373847953177/2824631859,Rewarded,ca-app-pub-1953373847953177~3829436819,dgsprep,ios:rewarded,yes,ACTION_REQUIRED
+ehliyetsinav,android,APP_ID,ca-app-pub-1953373847953177~9306279720,,ca-app-pub-1953373847953177~9306279720,ehliyetsinav,android:appid,n/a,ACTION_REQUIRED
+ehliyetsinav,android,APP_OPEN,ca-app-pub-1953373847953177/1231193639,App open,ca-app-pub-1953373847953177~9306279720,ehliyetsinav,android:appopen,yes,ACTION_REQUIRED
+ehliyetsinav,android,BANNER,ca-app-pub-1953373847953177/4647694468,Banner,ca-app-pub-1953373847953177~9306279720,ehliyetsinav,android:banner,yes,ACTION_REQUIRED
+ehliyetsinav,android,INTERSTITIAL,ca-app-pub-1953373847953177/4675614629,Interstitial,ca-app-pub-1953373847953177~9306279720,ehliyetsinav,android:interstitial,yes,ACTION_REQUIRED
+ehliyetsinav,android,NATIVE,ca-app-pub-1953373847953177/2544275302,Native advanced,ca-app-pub-1953373847953177~9306279720,ehliyetsinav,android:native,yes,ACTION_REQUIRED
+ehliyetsinav,android,REWARDED,ca-app-pub-1953373847953177/5367034719,Rewarded,ca-app-pub-1953373847953177~9306279720,ehliyetsinav,android:rewarded,yes,ACTION_REQUIRED
+ehliyetsinav,ios,APP_ID,ca-app-pub-1953373847953177~5797124601,,ca-app-pub-1953373847953177~5797124601,ehliyetsinav,ios:appid,n/a,ACTION_REQUIRED
+ehliyetsinav,ios,APP_OPEN,ca-app-pub-1953373847953177/9516877763,App open,ca-app-pub-1953373847953177~5797124601,ehliyetsinav,ios:appopen,yes,ACTION_REQUIRED
+ehliyetsinav,ios,BANNER,ca-app-pub-1953373847953177/5769204446,Banner,ca-app-pub-1953373847953177~5797124601,ehliyetsinav,ios:banner,yes,ACTION_REQUIRED
+ehliyetsinav,ios,INTERSTITIAL,ca-app-pub-1953373847953177/1438690157,Interstitial,ca-app-pub-1953373847953177~5797124601,ehliyetsinav,ios:interstitial,yes,ACTION_REQUIRED
+ehliyetsinav,ios,NATIVE,ca-app-pub-1953373847953177/4484042933,Native advanced,ca-app-pub-1953373847953177~5797124601,ehliyetsinav,ios:native,yes,ACTION_REQUIRED
+ehliyetsinav,ios,REWARDED,ca-app-pub-1953373847953177/1427789704,Rewarded,ca-app-pub-1953373847953177~5797124601,ehliyetsinav,ios:rewarded,yes,ACTION_REQUIRED
+ekpssprep,android,APP_ID,ca-app-pub-1953373847953177~3661915850,,ca-app-pub-1953373847953177~3661915850,ekpssprep,android:appid,n/a,ACTION_REQUIRED
+ekpssprep,android,APP_OPEN,ca-app-pub-1953373847953177/9504882430,App open,ca-app-pub-1953373847953177~3661915850,ekpssprep,android:appopen,yes,ACTION_REQUIRED
+ekpssprep,android,BANNER,ca-app-pub-1953373847953177/9393909630,Banner,ca-app-pub-1953373847953177~3661915850,ekpssprep,android:banner,yes,ACTION_REQUIRED
+ekpssprep,android,INTERSTITIAL,ca-app-pub-1953373847953177/4124950283,Interstitial,ca-app-pub-1953373847953177~3661915850,ekpssprep,android:interstitial,yes,ACTION_REQUIRED
+ekpssprep,android,NATIVE,ca-app-pub-1953373847953177/1035752510,Native advanced,ca-app-pub-1953373847953177~3661915850,ekpssprep,android:native,yes,ACTION_REQUIRED
+ekpssprep,android,REWARDED,ca-app-pub-1953373847953177/8718801411,Rewarded,ca-app-pub-1953373847953177~3661915850,ekpssprep,android:rewarded,yes,ACTION_REQUIRED
+ekpssprep,ios,APP_ID,ca-app-pub-1953373847953177~8722670844,,ca-app-pub-1953373847953177~8722670844,ekpssprep,ios:appid,n/a,ACTION_REQUIRED
+ekpssprep,ios,APP_OPEN,ca-app-pub-1953373847953177/2939474085,App open,ca-app-pub-1953373847953177~8722670844,ekpssprep,ios:appopen,yes,ACTION_REQUIRED
+ekpssprep,ios,BANNER,ca-app-pub-1953373847953177/9185705278,Banner,ca-app-pub-1953373847953177~8722670844,ekpssprep,ios:banner,yes,ACTION_REQUIRED
+ekpssprep,ios,INTERSTITIAL,ca-app-pub-1953373847953177/3470344168,Interstitial,ca-app-pub-1953373847953177~8722670844,ekpssprep,ios:interstitial,yes,ACTION_REQUIRED
+ekpssprep,ios,NATIVE,ca-app-pub-1953373847953177/8531099157,Native advanced,ca-app-pub-1953373847953177~8722670844,ekpssprep,ios:native,yes,ACTION_REQUIRED
+ekpssprep,ios,REWARDED,ca-app-pub-1953373847953177/6878719097,Rewarded,ca-app-pub-1953373847953177~8722670844,ekpssprep,ios:rewarded,yes,ACTION_REQUIRED
+kpssales,android,APP_ID,ca-app-pub-1953373847953177~8203796093,,ca-app-pub-1953373847953177~8203796093,kpssales,android:appid,n/a,ACTION_REQUIRED
+kpssales,android,APP_OPEN,ca-app-pub-1953373847953177/3786359735,App open,ca-app-pub-1953373847953177~8203796093,kpssales,android:appopen,yes,ACTION_REQUIRED
+kpssales,android,BANNER,ca-app-pub-1953373847953177/7812526810,Banner,ca-app-pub-1953373847953177~8203796093,kpssales,android:banner,yes,ACTION_REQUIRED
+kpssales,android,INTERSTITIAL,ca-app-pub-1953373847953177/1638387745,Interstitial,ca-app-pub-1953373847953177~8203796093,kpssales,android:interstitial,yes,ACTION_REQUIRED
+kpssales,android,NATIVE,ca-app-pub-1953373847953177/1236218011,Native advanced,ca-app-pub-1953373847953177~8203796093,kpssales,android:native,yes,ACTION_REQUIRED
+kpssales,android,REWARDED,ca-app-pub-1953373847953177/2549299681,Rewarded,ca-app-pub-1953373847953177~8203796093,kpssales,android:rewarded,yes,ACTION_REQUIRED
+kpssales,ios,APP_ID,ca-app-pub-1953373847953177~6157372202,,ca-app-pub-1953373847953177~6157372202,kpssales,ios:appid,n/a,ACTION_REQUIRED
+kpssales,ios,APP_OPEN,ca-app-pub-1953373847953177/4787295264,App open,ca-app-pub-1953373847953177~6157372202,kpssales,ios:appopen,yes,ACTION_REQUIRED
+kpssales,ios,BANNER,ca-app-pub-1953373847953177/2357727995,Banner,ca-app-pub-1953373847953177~6157372202,kpssales,ios:banner,yes,ACTION_REQUIRED
+kpssales,ios,INTERSTITIAL,ca-app-pub-1953373847953177/3531208865,Interstitial,ca-app-pub-1953373847953177~6157372202,kpssales,ios:interstitial,yes,ACTION_REQUIRED
+kpssales,ios,NATIVE,ca-app-pub-1953373847953177/8287556577,Native advanced,ca-app-pub-1953373847953177~6157372202,kpssales,ios:native,yes,ACTION_REQUIRED
+kpssales,ios,REWARDED,ca-app-pub-1953373847953177/1913719916,Rewarded,ca-app-pub-1953373847953177~6157372202,kpssales,ios:rewarded,yes,ACTION_REQUIRED
+learnarabic,android,APP_ID,ca-app-pub-1953373847953177~2979389575,,ca-app-pub-1953373847953177~2979389575,learnarabic,android:appid,n/a,ACTION_REQUIRED
+learnarabic,android,APP_OPEN,ca-app-pub-1953373847953177/6727062898,App open,ca-app-pub-1953373847953177~2979389575,learnarabic,android:appopen,yes,ACTION_REQUIRED
+learnarabic,android,BANNER,ca-app-pub-1953373847953177/7620955121,Banner,ca-app-pub-1953373847953177~2979389575,learnarabic,android:banner,yes,ACTION_REQUIRED
+learnarabic,android,INTERSTITIAL,ca-app-pub-1953373847953177/6910508688,Interstitial,ca-app-pub-1953373847953177~2979389575,learnarabic,android:interstitial,yes,ACTION_REQUIRED
+learnarabic,android,NATIVE,ca-app-pub-1953373847953177/8847114724,Native advanced,ca-app-pub-1953373847953177~2979389575,learnarabic,android:native,yes,ACTION_REQUIRED
+learnarabic,android,REWARDED,ca-app-pub-1953373847953177/4994791789,Rewarded,ca-app-pub-1953373847953177~2979389575,learnarabic,android:rewarded,yes,ACTION_REQUIRED
+learnarabic,ios,APP_ID,ca-app-pub-1953373847953177~6718936994,,ca-app-pub-1953373847953177~6718936994,learnarabic,ios:appid,n/a,ACTION_REQUIRED
+learnarabic,ios,APP_OPEN,ca-app-pub-1953373847953177/4092773652,App open,ca-app-pub-1953373847953177~6718936994,learnarabic,ios:appopen,yes,ACTION_REQUIRED
+learnarabic,ios,BANNER,ca-app-pub-1953373847953177/1474736218,Banner,ca-app-pub-1953373847953177~6718936994,learnarabic,ios:banner,yes,ACTION_REQUIRED
+learnarabic,ios,INTERSTITIAL,ca-app-pub-1953373847953177/5469821545,Interstitial,ca-app-pub-1953373847953177~6718936994,learnarabic,ios:interstitial,yes,ACTION_REQUIRED
+learnarabic,ios,NATIVE,ca-app-pub-1953373847953177/4156739872,Native advanced,ca-app-pub-1953373847953177~6718936994,learnarabic,ios:native,yes,ACTION_REQUIRED
+learnarabic,ios,REWARDED,ca-app-pub-1953373847953177/2166156305,Rewarded,ca-app-pub-1953373847953177~6718936994,learnarabic,ios:rewarded,yes,ACTION_REQUIRED
+nooraniqaida.learnquran,android,APP_ID,ca-app-pub-1953373847953177~1063672675,,ca-app-pub-1953373847953177~1063672675,nooraniqaida.learnquran,android:appid,n/a,ACTION_REQUIRED
+nooraniqaida.learnquran,android,APP_OPEN,ca-app-pub-1953373847953177/2281706378,App open,ca-app-pub-1953373847953177~1063672675,nooraniqaida.learnquran,android:appopen,yes,ACTION_REQUIRED
+nooraniqaida.learnquran,android,BANNER,ca-app-pub-1953373847953177/5278249850,Banner,ca-app-pub-1953373847953177~1063672675,nooraniqaida.learnquran,android:banner,yes,ACTION_REQUIRED
+nooraniqaida.learnquran,android,INTERSTITIAL,ca-app-pub-1953373847953177/8970082857,Interstitial,ca-app-pub-1953373847953177~1063672675,nooraniqaida.learnquran,android:interstitial,yes,ACTION_REQUIRED
+nooraniqaida.learnquran,android,NATIVE,ca-app-pub-1953373847953177/2652086510,Native advanced,ca-app-pub-1953373847953177~1063672675,nooraniqaida.learnquran,android:native,yes,ACTION_REQUIRED
+nooraniqaida.learnquran,android,REWARDED,ca-app-pub-1953373847953177/3965168182,Rewarded,ca-app-pub-1953373847953177~1063672675,nooraniqaida.learnquran,android:rewarded,yes,ACTION_REQUIRED
+nooraniqaida.learnquran,ios,APP_ID,ca-app-pub-1953373847953177~1339004845,,ca-app-pub-1953373847953177~1339004845,nooraniqaida.learnquran,ios:appid,n/a,ACTION_REQUIRED
+nooraniqaida.learnquran,ios,APP_OPEN,ca-app-pub-1953373847953177/1909850489,App open,ca-app-pub-1953373847953177~1339004845,nooraniqaida.learnquran,ios:appopen,yes,ACTION_REQUIRED
+nooraniqaida.learnquran,ios,BANNER,ca-app-pub-1953373847953177/2404674502,Banner,ca-app-pub-1953373847953177~1339004845,nooraniqaida.learnquran,ios:banner,yes,ACTION_REQUIRED
+nooraniqaida.learnquran,ios,INTERSTITIAL,ca-app-pub-1953373847953177/9968624708,Interstitial,ca-app-pub-1953373847953177~1339004845,nooraniqaida.learnquran,ios:interstitial,yes,ACTION_REQUIRED
+nooraniqaida.learnquran,ios,NATIVE,ca-app-pub-1953373847953177/4811345995,Native advanced,ca-app-pub-1953373847953177~1339004845,nooraniqaida.learnquran,ios:native,yes,ACTION_REQUIRED
+nooraniqaida.learnquran,ios,REWARDED,ca-app-pub-1953373847953177/6124427666,Rewarded,ca-app-pub-1953373847953177~1339004845,nooraniqaida.learnquran,ios:rewarded,yes,ACTION_REQUIRED
+series7series63,android,APP_ID,ca-app-pub-1953373847953177~6152347825,,ca-app-pub-1953373847953177~6152347825,series7series63,android:appid,n/a,ACTION_REQUIRED
+series7series63,android,APP_OPEN,ca-app-pub-1953373847953177/5733158382,App open,ca-app-pub-1953373847953177~6152347825,series7series63,android:appopen,yes,ACTION_REQUIRED
+series7series63,android,BANNER,ca-app-pub-1953373847953177/8283687140,Banner,ca-app-pub-1953373847953177~6152347825,series7series63,android:banner,yes,ACTION_REQUIRED
+series7series63,android,INTERSTITIAL,ca-app-pub-1953373847953177/4404151884,Interstitial,ca-app-pub-1953373847953177~6152347825,series7series63,android:interstitial,yes,ACTION_REQUIRED
+series7series63,android,NATIVE,ca-app-pub-1953373847953177/7342461360,Native advanced,ca-app-pub-1953373847953177~6152347825,series7series63,android:native,yes,ACTION_REQUIRED
+series7series63,android,REWARDED,ca-app-pub-1953373847953177/1845884260,Rewarded,ca-app-pub-1953373847953177~6152347825,series7series63,android:rewarded,yes,ACTION_REQUIRED
+series7series63,ios,APP_ID,ca-app-pub-1953373847953177~1718278791,,ca-app-pub-1953373847953177~1718278791,series7series63,ios:appid,n/a,ACTION_REQUIRED
+series7series63,ios,APP_OPEN,ca-app-pub-1953373847953177/5465952116,App open,ca-app-pub-1953373847953177~1718278791,series7series63,ios:appopen,yes,ACTION_REQUIRED
+series7series63,ios,BANNER,ca-app-pub-1953373847953177/4269575462,Banner,ca-app-pub-1953373847953177~1718278791,series7series63,ios:banner,yes,ACTION_REQUIRED
+series7series63,ios,INTERSTITIAL,ca-app-pub-1953373847953177/9405197129,Interstitial,ca-app-pub-1953373847953177~1718278791,series7series63,ios:interstitial,yes,ACTION_REQUIRED
+series7series63,ios,NATIVE,ca-app-pub-1953373847953177/2956493794,Native advanced,ca-app-pub-1953373847953177~1718278791,series7series63,ios:native,yes,ACTION_REQUIRED
+series7series63,ios,REWARDED,ca-app-pub-1953373847953177/9777053016,Rewarded,ca-app-pub-1953373847953177~1718278791,series7series63,ios:rewarded,yes,ACTION_REQUIRED
+turkishforarabic,android,APP_ID,ca-app-pub-1953373847953177~8028149231,,ca-app-pub-1953373847953177~8028149231,turkishforarabic,android:appid,n/a,ACTION_REQUIRED
+turkishforarabic,android,APP_OPEN,ca-app-pub-1953373847953177/7700846177,App open,ca-app-pub-1953373847953177~8028149231,turkishforarabic,android:appopen,yes,ACTION_REQUIRED
+turkishforarabic,android,BANNER,ca-app-pub-1953373847953177/2839788776,Banner,ca-app-pub-1953373847953177~8028149231,turkishforarabic,android:banner,yes,ACTION_REQUIRED
+turkishforarabic,android,INTERSTITIAL,ca-app-pub-1953373847953177/3106995040,Interstitial,ca-app-pub-1953373847953177~8028149231,turkishforarabic,android:interstitial,yes,ACTION_REQUIRED
+turkishforarabic,android,NATIVE,ca-app-pub-1953373847953177/1271169199,Native advanced,ca-app-pub-1953373847953177~8028149231,turkishforarabic,android:native,yes,ACTION_REQUIRED
+turkishforarabic,android,REWARDED,ca-app-pub-1953373847953177/3115120949,Rewarded,ca-app-pub-1953373847953177~8028149231,turkishforarabic,android:rewarded,yes,ACTION_REQUIRED
+turkishforarabic,ios,APP_ID,ca-app-pub-1953373847953177~6204318711,,ca-app-pub-1953373847953177~6204318711,turkishforarabic,ios:appid,n/a,ACTION_REQUIRED
+turkishforarabic,ios,APP_OPEN,ca-app-pub-1953373847953177/2265073702,App open,ca-app-pub-1953373847953177~6204318711,turkishforarabic,ios:appopen,yes,ACTION_REQUIRED
+turkishforarabic,ios,BANNER,ca-app-pub-1953373847953177/3578155372,Banner,ca-app-pub-1953373847953177~6204318711,turkishforarabic,ios:banner,yes,ACTION_REQUIRED
+turkishforarabic,ios,INTERSTITIAL,ca-app-pub-1953373847953177/3705760840,Interstitial,ca-app-pub-1953373847953177~6204318711,turkishforarabic,ios:interstitial,yes,ACTION_REQUIRED
+turkishforarabic,ios,NATIVE,ca-app-pub-1953373847953177/4236630923,Native advanced,ca-app-pub-1953373847953177~6204318711,turkishforarabic,ios:native,yes,ACTION_REQUIRED
+turkishforarabic,ios,REWARDED,ca-app-pub-1953373847953177/2392679171,Rewarded,ca-app-pub-1953373847953177~6204318711,turkishforarabic,ios:rewarded,yes,ACTION_REQUIRED
+yds,android,APP_ID,ca-app-pub-1953373847953177~9293516483,,ca-app-pub-1953373847953177~9293516483,yds,android:appid,n/a,ACTION_REQUIRED
+yds,android,APP_OPEN,ca-app-pub-1953373847953177/7317702799,App open,ca-app-pub-1953373847953177~9293516483,yds,android:appopen,yes,ACTION_REQUIRED
+yds,android,BANNER,ca-app-pub-1953373847953177/4883111142,Banner,ca-app-pub-1953373847953177~9293516483,yds,android:banner,yes,ACTION_REQUIRED
+yds,android,INTERSTITIAL,ca-app-pub-1953373847953177/2256947804,Interstitial,ca-app-pub-1953373847953177~9293516483,yds,android:interstitial,yes,ACTION_REQUIRED
+yds,android,NATIVE,ca-app-pub-1953373847953177/9943866139,Native advanced,ca-app-pub-1953373847953177~9293516483,yds,android:native,yes,ACTION_REQUIRED
+yds,android,REWARDED,ca-app-pub-1953373847953177/9101944799,Rewarded,ca-app-pub-1953373847953177~9293516483,yds,android:rewarded,yes,ACTION_REQUIRED
+yds,ios,APP_ID,ca-app-pub-1953373847953177~1898562999,,ca-app-pub-1953373847953177~1898562999,yds,ios:appid,n/a,ACTION_REQUIRED
+yds,ios,APP_OPEN,ca-app-pub-1953373847953177/4212580192,App open,ca-app-pub-1953373847953177~1898562999,yds,ios:appopen,yes,ACTION_REQUIRED
+yds,ios,BANNER,ca-app-pub-1953373847953177/5162699782,Banner,ca-app-pub-1953373847953177~1898562999,yds,ios:banner,yes,ACTION_REQUIRED
+yds,ios,INTERSTITIAL,ca-app-pub-1953373847953177/1418895891,Interstitial,ca-app-pub-1953373847953177~1898562999,yds,ios:interstitial,yes,ACTION_REQUIRED
+yds,ios,NATIVE,ca-app-pub-1953373847953177/3378457784,Native advanced,ca-app-pub-1953373847953177~1898562999,yds,ios:native,yes,ACTION_REQUIRED
+yds,ios,REWARDED,ca-app-pub-1953373847953177/7134257009,Rewarded,ca-app-pub-1953373847953177~1898562999,yds,ios:rewarded,yes,ACTION_REQUIRED
+ykstytdeneme,android,APP_ID,ca-app-pub-1953373847953177~1410769993,,ca-app-pub-1953373847953177~1410769993,ykstytdeneme,android:appid,n/a,ACTION_REQUIRED
+ykstytdeneme,android,APP_OPEN,ca-app-pub-1953373847953177/2540405873,App open,ca-app-pub-1953373847953177~1410769993,ykstytdeneme,android:appopen,yes,ACTION_REQUIRED
+ykstytdeneme,android,BANNER,ca-app-pub-1953373847953177/9273335181,Banner,ca-app-pub-1953373847953177~1410769993,ykstytdeneme,android:banner,yes,ACTION_REQUIRED
+ykstytdeneme,android,INTERSTITIAL,ca-app-pub-1953373847953177/7792732555,Interstitial,ca-app-pub-1953373847953177~1410769993,ykstytdeneme,android:interstitial,yes,ACTION_REQUIRED
+ykstytdeneme,android,NATIVE,ca-app-pub-1953373847953177/4499967762,Native advanced,ca-app-pub-1953373847953177~1410769993,ykstytdeneme,android:native,yes,ACTION_REQUIRED
+ykstytdeneme,android,REWARDED,ca-app-pub-1953373847953177/4333154646,Rewarded,ca-app-pub-1953373847953177~1410769993,ykstytdeneme,android:rewarded,yes,ACTION_REQUIRED
+ykstytdeneme,ios,APP_ID,ca-app-pub-1953373847953177~8914242536,,ca-app-pub-1953373847953177~8914242536,ykstytdeneme,ios:appid,n/a,ACTION_REQUIRED
+ykstytdeneme,ios,APP_OPEN,ca-app-pub-1953373847953177/4444127446,App open,ca-app-pub-1953373847953177~8914242536,ykstytdeneme,ios:appopen,yes,ACTION_REQUIRED
+ykstytdeneme,ios,BANNER,ca-app-pub-1953373847953177/6471524986,Banner,ca-app-pub-1953373847953177~8914242536,ykstytdeneme,ios:banner,yes,ACTION_REQUIRED
+ykstytdeneme,ios,INTERSTITIAL,ca-app-pub-1953373847953177/3845361644,Interstitial,ca-app-pub-1953373847953177~8914242536,ykstytdeneme,ios:interstitial,yes,ACTION_REQUIRED
+ykstytdeneme,ios,NATIVE,ca-app-pub-1953373847953177/5334090171,Native advanced,ca-app-pub-1953373847953177~8914242536,ykstytdeneme,ios:native,yes,ACTION_REQUIRED
+ykstytdeneme,ios,REWARDED,ca-app-pub-1953373847953177/7601160860,Rewarded,ca-app-pub-1953373847953177~8914242536,ykstytdeneme,ios:rewarded,yes,ACTION_REQUIRED
