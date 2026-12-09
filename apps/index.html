@@ -212,9 +212,22 @@ document.addEventListener("click",async e=>{
     if(r.ok){await loadNd();vals.length=0;await window.__rerender()}else b.textContent="تعذّر الحفظ، افتح اللوحة وأدخل الرمز"}catch(er){b.textContent="تعذّر الاتصال"}
   b.disabled=false;
 });
+let IDX=null;
+async function indexList(){try{if(!IDX){const r=await fetch("data/index.json");IDX=r.ok?await r.json():[]}return IDX}catch(e){return []}}
+const normId=s=>String(s).toLowerCase().replace(/[^a-z0-9]/g,"");
+// Some ids carry a dot (nooraniqaida.learnquran) and links that pass through
+// chat apps lose it. Match on letters and digits so those links still land on
+// the right app instead of an empty page.
+async function canonicalId(id){
+  const list=await indexList();
+  const hit=list.find(a=>normId(a.id)===normId(id));
+  return hit?hit.id:id;
+}
 async function app(id){
+  const real=await canonicalId(id);
+  if(real!==id){id=real;try{history.replaceState(null,"","#"+id)}catch(e){}}
   const rs=await fetch("data/"+id+".json");
-  if(!rs.ok){vals.length=0;await loadNd();window.__rerender=()=>app(id);$("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(NM[id]||id)}</h1>${needSec(id)}<div class="note">لا بيانات متجر لهذا التطبيق بعد. تظهر هنا المهام المطلوبة منك فقط.</div>`;scrollTo(0,0);return}
+  if(!rs.ok){vals.length=0;await loadNd();window.__rerender=()=>app(id);$("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(NM[id]||id)}</h1>${needSec(id)}<div class="note">لا بيانات متجر لهذا التطبيق بعد. تظهر هنا المهام المطلوبة منك فقط.</div><div class="note">إن كنت وصلت من رابط قديم، افتح التطبيق من <a href="#">قائمة التطبيقات</a>.</div>`;scrollTo(0,0);return}
   const a=await rs.json();vals.length=0;const cf=await loadCfg();CFG=cf||{};await loadCl();await loadNd();window.__rerender=()=>app(id);const noauth=cf===null?`<div class="note" style="border-color:#b00020">لحفظ ما تكتبه: افتح <a href="../">اللوحة</a> وأدخل الرمز مرة واحدة ثم ارجع هنا.</div>`:"";
   const play=a.android.map((x,i)=>`<details ${i===0?"open":""}><summary>${esc(ln(x.loc))}</summary><div>
     ${field("العنوان (Title)",x.title,{max:30})}${field("وصف قصير (Short description)",x.short,{max:80})}${field("وصف كامل (Full description)",x.full,{max:4000})}</div></details>`).join("");
