@@ -245,7 +245,7 @@ async function app(id){
   <details class="sec apple"><summary>🔵 App Store Connect</summary>
     ${field("الفئة الأساسية (Primary category)",a.appleCat,{ltr:1})}
     ${pvHtml(a.appPrivacy||defaultPrivacy(a.name))}</details>
-  ${plansSec(a)}${admobSec(a)}${checkSec(id)}${klish(a)}`;
+  ${a.quranSource?`<details class="sec gen"><summary>مصدر نص القرآن (معتمد)</summary><div class="f"><div class="l">Approved Quran text source</div><div class="v ltr">${esc(a.quranSource)}</div></div><div class="f"><div class="l">المصدر المعتمد</div><div class="v">${esc(a.quranSourceAr||"")}</div></div></details>`:""}${plansSec(a)}${admobSec(a)}${checkSec(id)}${klish(a)}`;
   scrollTo(0,0);
 }
 function route(){const h=location.hash.slice(1);(h?app(h):home()).catch(e=>{$("#root").textContent="تعذّر التحميل: "+e.message})}
