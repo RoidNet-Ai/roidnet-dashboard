@@ -31,7 +31,7 @@
   "ar": "تعلم العربية للناطقين بغيرها",
   "name": "Learn Arabic: Alphabet to Talk",
   "package": "com.roidnet.learnarabic",
-  "version": "1.0.0+2",
+  "version": "1.1.1+20",
   "icon": "img/learnarabic/icon.png",
   "current": true
  },
