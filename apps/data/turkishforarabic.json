@@ -173,11 +173,11 @@
   "status": [
     {
       "label": "الحالة العامة (2026-12-12)",
-      "value": "الإصدار 1.3.4+27 أُرسل للمراجعة على المتجرين 2026-12-12 بأمر Muhammad. بانتظار قراري المراجعة؛ الإصدار بعد الموافقة بقراره."
+      "value": "الإصدار 1.3.4+27: Apple WAITING_FOR_REVIEW، وGoogle Play أُرسلت تغييراته صراحة للمراجعة 2026-12-12 بعد رفع Data Safety بالAPI (commit 200). بانتظار قراري المراجعة؛ النشر بعد الموافقة بقرار محمد."
     },
     {
       "label": "Google Play — الحالة",
-      "value": "production draft 1.3.4 (27) أُرسل للمراجعة (play_upload run 49009113404؛ draft إلزامي لأول إصدار)، تحقق play_state 49009342994. المنتجات الستة ACTIVE والأسعار مطبقة في 166 منطقة."
+      "value": "production draft 1.3.4 (27). تصحيح 2026-12-12: محمد لاحظ Changes not yet submitted؛ رُفع Data Safety بالAPI (49017302223، 204) ثم أُرسلت التغييرات صراحة للمراجعة changesNotSentForReview=false (49017346721، COMMIT 200)، تحقق play_state 49017387979 draft 27 والمنتجات الستة ACTIVE. draft إلزامي لأول إصدار ولا يعني غير مرسل."
     },
     {
       "label": "Apple — الحالة",
