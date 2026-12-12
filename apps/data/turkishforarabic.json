@@ -7,8 +7,11 @@
  "bundle": "com.roidnet.turkishforarabic",
  "playCat": "Education",
  "tags": [
+  "Language education",
   "Education",
-  "Language education"
+  "Grammar",
+  "Pronunciation",
+  "Dictionary"
  ],
  "appleCat": "Education",
  "privacy": "https://roidnet.com/links/app-privacy.html",
@@ -113,14 +116,7 @@
  ],
  "playCatSource": "board",
  "appleCatSource": "board",
- "tagsReplaced": {
-  "Language learning": "Language education"
- },
- "tagsDropped": [
-  "Turkish",
-  "Arabic speakers",
-  "Offline"
- ],
+ "tagsUnverified": [],
  "tagsRepoDeclared": [],
  "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
  "repoUrl": "https://github.com/RoidNet-Ai/turkishforarabic",

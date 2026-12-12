@@ -9,7 +9,9 @@
  "tags": [
   "Test preparation",
   "Education",
-  "Study guide"
+  "Study guide",
+  "Mathematics",
+  "Job seeking"
  ],
  "appleCat": "Education",
  "privacy": "https://roidnet.com/links/app-privacy.html",
@@ -68,11 +70,7 @@
  ],
  "playCatSource": "store/google-play/tr-TR/categories_tags.txt",
  "appleCatSource": "board",
- "tagsReplaced": {},
- "tagsDropped": [
-  "Civil service exam",
-  "Practice exams"
- ],
+ "tagsUnverified": [],
  "tagsRepoDeclared": [
   "Education",
   "Exam Prep",

@@ -7,8 +7,10 @@
  "bundle": "com.roidnet.learnarabic",
  "playCat": "Education",
  "tags": [
-  "Education",
   "Language education",
+  "Education",
+  "Grammar",
+  "Pronunciation",
   "Study guide"
  ],
  "appleCat": "Education",
@@ -59,13 +61,7 @@
  ],
  "playCatSource": "board",
  "appleCatSource": "board",
- "tagsReplaced": {
-  "Language learning": "Language education"
- },
- "tagsDropped": [
-  "Arabic",
-  "Offline"
- ],
+ "tagsUnverified": [],
  "tagsRepoDeclared": [],
  "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
  "repoUrl": "https://github.com/RoidNet-Ai/learnarabic",
