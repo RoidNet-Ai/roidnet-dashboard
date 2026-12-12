@@ -1,91 +1,91 @@
 {
- "id": "learnarabic",
- "ar": "تعلم العربية للناطقين بغيرها",
- "name": "Learn Arabic: Alphabet to Talk",
- "short": "Arabic course for beginners: alphabet, phrases, grammar and quizzes. Offline.",
- "package": "com.roidnet.learnarabic",
- "bundle": "com.roidnet.learnarabic",
- "playCat": "Education",
- "tags": [
-  "Language education",
-  "Education",
-  "Grammar",
-  "Pronunciation",
-  "Study guide"
- ],
- "appleCat": "Education",
- "privacy": "https://roidnet.com/links/app-privacy.html",
- "support": "https://roidnet.com",
- "marketing": "https://roidnet.com",
- "email": "info@roidnet.com",
- "android": [
-  {
-   "loc": "en-US",
-   "title": "Learn Arabic: Alphabet to Talk",
-   "short": "Arabic course for beginners: alphabet, phrases, grammar and quizzes. Offline.",
-   "full": "Learn Arabic from zero, in short lessons.\n\n31 offline lessons that take you from the alphabet to everyday phrases, with grammar notes and quizzes after each lesson.\n\n- Alphabet and sounds\n- Everyday phrases and vocabulary\n- Grammar explained in plain English\n- Quizzes and progress tracking\n- Works offline, no account\n\n- Optional: watch a short ad to open a locked lesson\n\nFree: the first 10 lessons. Pro: all lessons. Any paid plan removes all ads.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions. A one-time lifetime Pro purchase is also available."
+  "id": "learnarabic",
+  "ar": "تعلم العربية للناطقين بغيرها",
+  "name": "Learn Arabic: Alphabet to Talk",
+  "short": "Arabic course for beginners: alphabet, phrases, grammar and quizzes. Offline.",
+  "package": "com.roidnet.learnarabic",
+  "bundle": "com.roidnet.learnarabic",
+  "playCat": "Education",
+  "tags": [
+    "Language education",
+    "Education",
+    "Grammar",
+    "Pronunciation",
+    "Study guide"
+  ],
+  "appleCat": "Education",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "support": "https://roidnet.com",
+  "marketing": "https://roidnet.com",
+  "email": "info@roidnet.com",
+  "android": [
+    {
+      "loc": "en-US",
+      "title": "Learn Arabic: Alphabet to Talk",
+      "short": "Arabic course for beginners: alphabet, phrases, grammar and quizzes. Offline.",
+      "full": "Learn Arabic from zero, in short lessons.\n\n31 offline lessons that take you from the alphabet to everyday phrases, with grammar notes and quizzes after each lesson.\n\n- Alphabet and sounds\n- Everyday phrases and vocabulary\n- Grammar explained in plain English\n- Quizzes and progress tracking\n- Works offline, no account\n\n- Optional: watch a short ad to open a locked lesson\n\nFree: the first 10 lessons. Pro: all lessons. Any paid plan removes all ads.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions. A one-time lifetime Pro purchase is also available."
+    },
+    {
+      "loc": "ar",
+      "title": "تعلم العربية للناطقين بغيرها",
+      "short": "دورة عربية للمبتدئين: الحروف والعبارات والقواعد والاختبارات. بدون إنترنت.",
+      "full": "تعلّم العربية من الصفر عبر دروس قصيرة.\n\n31 درساً بدون إنترنت تنقلك من الحروف إلى عبارات الحياة اليومية، مع ملاحظات قواعد واختبارات بعد كل درس.\n\n- الحروف والأصوات\n- عبارات ومفردات يومية\n- شرح القواعد بأسلوب بسيط\n- اختبارات وتتبع التقدم\n- يعمل بدون إنترنت وبدون حساب\n\nملاحظة: شرح الدروس باللغة الإنجليزية؛ واجهة التطبيق تدعم الإنجليزية والعربية.\n\n- اختياري: شاهد إعلاناً قصيراً لفتح درس مقفل\n\nمجاني: أول 10 دروس. Pro: كل الدروس. أي خطة مدفوعة تزيل كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (شهري أو سنوي) تتجدد تلقائياً ما لم تُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارتها وإلغاؤها من إعدادات اشتراكات Google Play. وهناك أيضاً خيار شراء Pro مرة واحدة مدى الحياة."
+    },
+    {
+      "loc": "tr-TR",
+      "title": "Arapça Öğren: Sıfırdan",
+      "short": "Yeni başlayanlar için Arapça: alfabe, kalıplar, gramer ve testler. İnternetsiz.",
+      "full": "Arapça'yı sıfırdan, kısa derslerle öğren.\n\nAlfabeden günlük konuşma kalıplarına götüren 31 çevrimdışı ders; her dersin ardından gramer notları ve testler.\n\n- Alfabe ve sesler\n- Günlük kalıplar ve kelimeler\n- İngilizce anlatılan gramer notları\n- Testler ve ilerleme takibi\n- İnternet olmadan çalışır, hesap yok\n\nNot: Ders anlatımı İngilizce'dir; uygulama arayüzü İngilizce ve Arapça destekler.\n\n- İsteğe bağlı: kilitli bir dersi açmak için kısa bir reklam izle\n\nÜcretsiz: ilk 10 ders. Pro: tüm dersler. Her ücretli plan tüm reklamları kaldırır.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (aylık veya yıllık) yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir. Tek seferlik ömür boyu Pro satın alma seçeneği de vardır."
+    }
+  ],
+  "ios": [],
+  "admob": {
+    "android": [],
+    "ios": []
   },
-  {
-   "loc": "ar",
-   "title": "تعلم العربية للناطقين بغيرها",
-   "short": "دورة عربية للمبتدئين: الحروف والعبارات والقواعد والاختبارات. بدون إنترنت.",
-   "full": "تعلّم العربية من الصفر عبر دروس قصيرة.\n\n31 درساً بدون إنترنت تنقلك من الحروف إلى عبارات الحياة اليومية، مع ملاحظات قواعد واختبارات بعد كل درس.\n\n- الحروف والأصوات\n- عبارات ومفردات يومية\n- شرح القواعد بأسلوب بسيط\n- اختبارات وتتبع التقدم\n- يعمل بدون إنترنت وبدون حساب\n\nملاحظة: شرح الدروس باللغة الإنجليزية؛ واجهة التطبيق تدعم الإنجليزية والعربية.\n\n- اختياري: شاهد إعلاناً قصيراً لفتح درس مقفل\n\nمجاني: أول 10 دروس. Pro: كل الدروس. أي خطة مدفوعة تزيل كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (شهري أو سنوي) تتجدد تلقائياً ما لم تُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارتها وإلغاؤها من إعدادات اشتراكات Google Play. وهناك أيضاً خيار شراء Pro مرة واحدة مدى الحياة."
-  },
-  {
-   "loc": "tr-TR",
-   "title": "Arapça Öğren: Sıfırdan",
-   "short": "Yeni başlayanlar için Arapça: alfabe, kalıplar, gramer ve testler. İnternetsiz.",
-   "full": "Arapça'yı sıfırdan, kısa derslerle öğren.\n\nAlfabeden günlük konuşma kalıplarına götüren 31 çevrimdışı ders; her dersin ardından gramer notları ve testler.\n\n- Alfabe ve sesler\n- Günlük kalıplar ve kelimeler\n- İngilizce anlatılan gramer notları\n- Testler ve ilerleme takibi\n- İnternet olmadan çalışır, hesap yok\n\nNot: Ders anlatımı İngilizce'dir; uygulama arayüzü İngilizce ve Arapça destekler.\n\n- İsteğe bağlı: kilitli bir dersi açmak için kısa bir reklam izle\n\nÜcretsiz: ilk 10 ders. Pro: tüm dersler. Her ücretli plan tüm reklamları kaldırır.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (aylık veya yıllık) yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir. Tek seferlik ömür boyu Pro satın alma seçeneği de vardır."
-  }
- ],
- "ios": [],
- "admob": {
-  "android": [],
-  "ios": []
- },
- "plans": [],
- "appPrivacy": "App Store Connect > Apps > Learn Arabic: Alphabet to Talk > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
- "versionName": "1.1.1",
- "versionCode": "20",
- "pubspecName": "learnarabic",
- "pubspecDescription": "Arabic course for English speakers: 31 offline lessons from the alphabet to everyday phrases, with grammar and quizzes.",
- "manifestLabel": "Learn Arabic",
- "manifestLabelRef": "@string/app_name",
- "icon": "img/learnarabic/icon.png",
- "feature": "img/learnarabic/feature.png",
- "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
- "screenshots": [
-  "img/learnarabic/shot-1.png",
-  "img/learnarabic/shot-2.png",
-  "img/learnarabic/shot-3.png"
- ],
- "playCatSource": "board",
- "appleCatSource": "board",
- "tagsUnverified": [],
- "tagsRepoDeclared": [],
- "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
- "repoUrl": "https://github.com/RoidNet-Ai/learnarabic",
- "dataSafetyCsv": true,
- "priceTable": true,
- "buildLabel": "1.1.1+20",
- "terms": "https://roidnet.com/links/app-terms.html",
- "phone": "+905510185488",
- "status": [
-  {
-   "label": "الحالة العامة (2026-12-12)",
-   "value": "الإصدار 1.1.1+20 (60 درسًا/720 بندًا/480 سؤالًا، 22 مجانيًا). Google Play: production draft مُرسل للمراجعة. Apple: قُدّم 17:13Z ثم ظهرت النسخة INVALID_BINARY وطلب المراجعة UNRESOLVED_ISSUES (العنصر REJECTED) عند فحص 17:28Z — سبب الرفض في Resolution Center/البريد، يحتاج إصلاحًا وإعادة تقديم."
-  },
-  {
-   "label": "Apple — لقطات الشاشة (مُتحقق بالAPI)",
-   "value": "en-US/ar-SA/tr: ‏APP_IPHONE_67 ‏8 لقطات 1290x2796 + APP_IPAD_PRO_3GEN_129 ‏8 لقطات 2064x2752 لكل لغة، كلها assetDeliveryState=COMPLETE بلا أخطاء (run 49003946441). لا appPreviewSets (فيديو معاينة/هيدر) بأي لغة — اختياري عند Apple."
-  },
-  {
-   "label": "Google Play — الصور (مُتحقق بالAPI)",
-   "value": "en-US/ar/tr-TR: أيقونة 1 + feature graphic ‏1 + لقطات هاتف 8 لكل لغة. لقطات تابلت 7/10 بوصة: 0 (اختيارية). فحص بتعديل غير مُرسل (run 49004051078)."
-  },
-  {
-   "label": "RevenueCat",
-   "value": "proj07d65781: مفتاح ASC ومفتاح الاشتراكات ورقم البائع وحساب Play كلها مهيأة ومُتحقق منها حيًّا."
-  }
- ]
+  "plans": [],
+  "appPrivacy": "App Store Connect > Apps > Learn Arabic: Alphabet to Talk > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
+  "versionName": "1.1.1",
+  "versionCode": 21,
+  "pubspecName": "learnarabic",
+  "pubspecDescription": "Arabic course for English speakers: 31 offline lessons from the alphabet to everyday phrases, with grammar and quizzes.",
+  "manifestLabel": "Learn Arabic",
+  "manifestLabelRef": "@string/app_name",
+  "icon": "img/learnarabic/icon.png",
+  "feature": "img/learnarabic/feature.png",
+  "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
+  "screenshots": [
+    "img/learnarabic/shot-1.png",
+    "img/learnarabic/shot-2.png",
+    "img/learnarabic/shot-3.png"
+  ],
+  "playCatSource": "board",
+  "appleCatSource": "board",
+  "tagsUnverified": [],
+  "tagsRepoDeclared": [],
+  "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
+  "repoUrl": "https://github.com/RoidNet-Ai/learnarabic",
+  "dataSafetyCsv": true,
+  "priceTable": true,
+  "buildLabel": "1.1.1+21",
+  "terms": "https://roidnet.com/links/app-terms.html",
+  "phone": "+905510185488",
+  "status": [
+    {
+      "label": "الحالة العامة (2026-12-12)",
+      "value": "الإصدار 1.1.1+21 (60 درسًا/720 بندًا/480 سؤالًا، 22 مجانيًا). Apple: أُعيد التقديم 18:17Z بإرسال واحد (النسخة + منتجان مدى الحياة + مجموعة الاشتراك + 4 اشتراكات) WAITING_FOR_REVIEW، بناء 21 VALID؛ لقطات 10/لغة/حجم COMPLETE، header وsearch موضوعان لكل لغة. Google Play: production draft 1.1.1(20) قيد المراجعة، المنتجات ACTIVE، صور: أيقونة+feature+هاتف/تابلت 8 لكل لغة (حد Play الأقصى 8)."
+    },
+    {
+      "label": "Apple — لقطات الشاشة (مُتحقق بالAPI)",
+      "value": "en-US/ar-SA/tr: ‏APP_IPHONE_67 ‏8 لقطات 1290x2796 + APP_IPAD_PRO_3GEN_129 ‏8 لقطات 2064x2752 لكل لغة، كلها assetDeliveryState=COMPLETE بلا أخطاء (run 49003946441). لا appPreviewSets (فيديو معاينة/هيدر) بأي لغة — اختياري عند Apple."
+    },
+    {
+      "label": "Google Play — الصور (مُتحقق بالAPI)",
+      "value": "en-US/ar/tr-TR: أيقونة 1 + feature graphic ‏1 + لقطات هاتف 8 لكل لغة. لقطات تابلت 7/10 بوصة: 0 (اختيارية). فحص بتعديل غير مُرسل (run 49004051078)."
+    },
+    {
+      "label": "RevenueCat",
+      "value": "proj07d65781: مفتاح ASC ومفتاح الاشتراكات ورقم البائع وحساب Play كلها مهيأة ومُتحقق منها حيًّا."
+    }
+  ]
 }
