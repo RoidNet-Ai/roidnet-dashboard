@@ -23,7 +23,7 @@
    "loc": "en-US",
    "title": "Learn Quran: Noorani Qaida",
    "short": "Noorani Qaida lessons, Arabic letters and Quran reading.",
-   "full": "Learn to read Arabic and the Quran step by step.\n\n- Noorani Qaida in 17 structured lessons, from letters to joined words\n- Arabic letter forms and the most frequent Quranic words\n- Surah reader with per-ayah audio (streamed from Quran Foundation, with credit)\n- Quran text: King Fahd Complex Hafs edition, unmodified, via quran.ws Quran Text (CC BY 4.0)\n- English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali interface\n- Works offline for lessons and text; audio streams when online.\n\nFree: Qaida lessons 1 to 8, 30 core word meanings and the first 10 frequent-word sets. Optional Pro unlocks lessons 9 to 17 and the remaining word lists, as a yearly subscription or a one-time lifetime purchase. The yearly subscription renews automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions.\n\nA learning aid. The recitation audio belongs to its reciter and Quran Foundation; the app credits both.\n\nApp languages: English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali."
+   "full": "Learn to read Arabic and the Quran step by step.\n\n- Noorani Qaida in 34 structured lessons, from letters to joined words\n- Arabic letter forms and the most frequent Quranic words\n- Surah reader with per-ayah audio (streamed from Quran Foundation, with credit)\n- Quran text: King Fahd Complex Hafs edition, unmodified, via quran.ws Quran Text (CC BY 4.0)\n- English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali interface\n- Works offline for lessons and text; audio streams when online.\n\nFree: Qaida lessons 1 to 8, 30 core word meanings and the first 10 frequent-word sets. Optional Pro unlocks lessons 9 to 17 and the remaining word lists, as a yearly subscription or a one-time lifetime purchase. The yearly subscription renews automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions.\n\nA learning aid. The recitation audio belongs to its reciter and Quran Foundation; the app credits both.\n\nApp languages: English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali."
   },
   {
    "loc": "ar",
@@ -80,7 +80,7 @@
    "name": "Learn Quran: Noorani Qaida",
    "subtitle": "Learn to read the Quran",
    "keywords": "noorani qaida,learn quran,arabic letters,quran reading,tajweed,qaida",
-   "description": "Learn to read Arabic and the Quran step by step.\n\n- Noorani Qaida in 17 structured lessons, from letters to joined words\n- Arabic letter forms and the most frequent Quranic words\n- Surah reader with per-ayah audio (streamed from Quran Foundation, with credit)\n- Quran text: King Fahd Complex Hafs edition, unmodified, via quran.ws Quran Text (CC BY 4.0)\n- English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali interface\n- Works offline for lessons and text; audio streams when online.\n\nA learning aid. The recitation audio belongs to its reciter and Quran Foundation; the app credits both.\n\nApp languages: English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali.",
+   "description": "Learn to read Arabic and the Quran step by step.\n\n- Noorani Qaida in 34 structured lessons, from letters to joined words\n- Arabic letter forms and the most frequent Quranic words\n- Surah reader with per-ayah audio (streamed from Quran Foundation, with credit)\n- Quran text: King Fahd Complex Hafs edition, unmodified, via quran.ws Quran Text (CC BY 4.0)\n- English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali interface\n- Works offline for lessons and text; audio streams when online.\n\nA learning aid. The recitation audio belongs to its reciter and Quran Foundation; the app credits both.\n\nApp languages: English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali.",
    "promotional_text": "Noorani Qaida lessons, Arabic letters and Quran reading."
   },
   {
@@ -152,15 +152,38 @@
   "android": [],
   "ios": []
  },
- "plans": [],
+ "plans": [
+  {
+   "id": "pro_yearly",
+   "type": "subscription",
+   "period": "yearly",
+   "priceUSD": 19.99
+  },
+  {
+   "id": "pro_yrdisc",
+   "type": "subscription",
+   "period": "yearly-welcome",
+   "priceUSD": 13.99
+  },
+  {
+   "id": "pro_lifetime",
+   "type": "lifetime",
+   "priceUSD": 39.99
+  },
+  {
+   "id": "pro_lifetime_discount",
+   "type": "lifetime-welcome",
+   "priceUSD": 27.99
+  }
+ ],
  "held": false,
- "status": "internal-draft",
- "holdReason": "Uploaded to the Play internal track as a draft on 8 Dec 2026 (play_upload run on 2fdf47f). Not published to production; production needs the owner's go-ahead. Quran text source approved by the owner on 6 Dec 2026.",
- "appPrivacy": "App Store Connect > Apps > Noorani Qaida: Learn Quran > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
+ "status": "submitted-play-draft-apple-privacy-pending",
+ "holdReason": "2026-12-12: Google Play production draft 1.1.1(16) sent for review (draft app, mandatory first-release draft; play_submit 49008661490, verified play_state 49010461895). Apple 1.1.1 build 16 VALID attached; combined reviewSubmission 6f2d60bb-7311-466a-8ada-c1d0c3267ad6 already contains both lifetime IAP versions, subscription group version and both subscription versions; adding the version is blocked only by unpublished App Privacy answers (STATE_ERROR.APP_DATA_USAGES_REQUIRED, asc_submit 49011451952). Publish App Privacy in ASC, then rerun asc_submit mode=submit. Images complete: Apple 10 iPhone 6.7in + 10 iPad 12.9in COMPLETE x9 locales, header + search placements x9; Play icon+feature+8 phone/7in/10in screenshots x9 locales (Play cap 8). No ads ever in this app.",
+ "appPrivacy": "# App Privacy answers — القاعدة النورانية (com.roidnet.nooraniqaida.learnquran)\n\nApp Store Connect > Apps > Learn Quran: Noorani Qaida > App Privacy.\nNo public API exists for this questionnaire; publish these answers in ASC.\n\n- Data collected: YES (only via RevenueCat purchases SDK; no ads, no\n  analytics, no tracking, no account).\n- Tracking: NO. The app does not track users.\n\nData types (both: NOT linked to identity, NOT used for tracking,\npurpose = App Functionality only):\n\n| Data type | Linked | Tracking | Purpose |\n|---|---|---|---|\n| Purchase History | No | No | App Functionality |\n| Device ID | No | No | App Functionality |\n\nNothing else is collected: no location, contacts, identifiers for\nadvertising, usage data, diagnostics, or user content. Lesson progress\nstays on device (SharedPreferences). This matches\nios/Runner/PrivacyInfo.xcprivacy (NSPrivacyTracking=false; PurchaseHistory\n+ DeviceID, linked=false, tracking=false, AppFunctionality).\n\nPrivacy policy: https://roidnet.com/links/app-privacy.html\n",
  "quranSource": "Approved Quran text: quran.ws Quran Text (hafs.json, CC BY 4.0) - word-for-word identical to the King Fahd Complex Hafs 3.0 Madinah mushaf. Tanzil (tanzil.net, CC BY 3.0) is the fallback text and the word-list source. Owner approved quran.ws as the source for all RoidNet Quran apps on 6 Dec 2026; the release gate (tool/quran_gate.py) checks these exact file hashes.",
  "quranSourceAr": "نص القرآن المعتمد: quran.ws Quran Text (hafs.json، رخصة CC BY 4.0) - مطابق كلمة بكلمة لمصحف المدينة برواية حفص عن عاصم من مجمع الملك فهد. نص تنزيل (tanzil.net، رخصة CC BY 3.0) هو النص الاحتياطي ومصدر قوائم الكلمات. اعتمد المالك quran.ws مصدراً لنص القرآن في كل تطبيقات رويد نت بتاريخ 6 ديسمبر 2026، وبوابة الإصدار تتحقق من بصمات هذه الملفات.",
- "versionName": "1.0.0",
- "versionCode": "2",
+ "versionName": "1.1.1",
+ "versionCode": "16",
  "pubspecName": "noorani_qaida",
  "pubspecDescription": "Learn to read the Quran from zero: Noorani Qaida lessons, the Arabic alphabet, Quranic words and surah reading practice in 8 languages.",
  "manifestLabel": "Noorani Qaida",
@@ -181,5 +204,5 @@
  "repoUrl": "https://github.com/RoidNet-Ai/nooraniqaida.learnquran",
  "dataSafetyCsv": true,
  "priceTable": true,
- "buildLabel": "1.0.0+2"
+ "buildLabel": "1.1.1+16"
 }
