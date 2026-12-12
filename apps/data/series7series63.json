@@ -163,7 +163,7 @@
     },
     {
       "label": "Google Play — الحالة",
-      "value": "AAB 1.0.1 (18) على production بحالة draft (إلزامية لأول إصدار) والتغييرات مُرسلة للمراجعة. المنتجات الستة ACTIVE. يُنشر بعد موافقة المراجعة."
+      "value": "AAB 1.0.1 (18) على production بحالة draft (إلزامية لأول إصدار)، ملاحظات إصدار en-US (284 حرفًا) وar (232 حرفًا)، edits:validate 200 (run 49018964950)، وإرسال صريح commit changesNotSentForReview=false رجع COMMIT_SEND_FOR_REVIEW 200 (run 49019018520)، تحقق مستقل play_state run 49019089969: production draft 18 والمنتجات الستة ACTIVE. يُنشر بعد موافقة المراجعة."
     },
     {
       "label": "Apple — الحالة",
