@@ -9,9 +9,7 @@
  "tags": [
   "Test preparation",
   "Education",
-  "Language exam",
-  "Vocabulary",
-  "Practice exams"
+  "Language education"
  ],
  "appleCat": "Education",
  "privacy": "https://roidnet.com/links/app-privacy.html",
@@ -23,20 +21,72 @@
    "loc": "en-US",
    "title": "YDS & YÖKDİL Vocab Prep",
    "short": "YDS and YÖKDİL vocabulary, grammar, timed mock tests and stats.",
-   "full": "Prepare for the YDS, YÖKDİL and YDT with YDS Kelime: 540 original questions, each with an explanation and the Turkish meaning of the correct word.\n\nContent:\n- Vocabulary: Core — frequency-ranked academic words in original example sentences\n- Vocabulary: Advanced — harder YDS/YÖKDİL words\n- Grammar — tenses, prepositions, conjunctions, inversion and causatives\n\nFeatures:\n- Practice per category with instant explanations\n- Timed mini tests and exam simulation\n- Missed questions automatically re-queued until you master them\n- Progress stats, daily goal and streaks\n- Search, bookmarks and dark mode\n- Turkish and English interface; all data stays on your device, no account\n\nNote: this is not an official ÖSYM app and contains no copied past-exam texts. The exam format can change; verify current information at osym.gov.tr.\n\nFree and Pro: Core practice is free, with one full mock exam per day. Pro removes the daily mock limit and adds weak-area drills built from your mistakes. Pro is a weekly, monthly or yearly subscription, or a one-time lifetime purchase. Subscriptions renew automatically at the price shown in the store until you cancel in your store account settings. Prices are set by the store for your country.\n\nContains ads (Google AdMob), which may use your device advertising ID."
+   "full": "Prepare for YDS and YÖKDİL with vocabulary and grammar.\n\n- Vocabulary sets by level, frequency-ranked\n- Grammar questions with explanations\n- Timed mock tests\n- Words learned and words to review, with stats\n- Works offline\n\nFree: 35% of each bank, up to 100 questions, 25 practice answers a day and 1 full mock exam a day, with ads. Pro: unlimited practice and mock exams, and all ads removed.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (weekly, monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions. A one-time lifetime Pro purchase is also available.\n\nContent is original, not past exam questions. Not affiliated with ÖSYM or YÖK."
+  },
+  {
+   "loc": "ar",
+   "title": "YDS: مفردات وقواعد",
+   "short": "مفردات وقواعد واختبارات تجريبية بوقت محدد وإحصاءات لامتحاني YDS و YÖKDİL.",
+   "full": "حضّر لامتحاني YDS و YÖKDİL بالمفردات والقواعد.\n\n- مجموعات مفردات مقسمة حسب المستوى ومرتبة حسب التكرار\n- أسئلة قواعد مع شرح\n- اختبارات تجريبية بوقت محدد\n- الكلمات المتعلَّمة وكلمات المراجعة مع إحصاءات\n- يعمل بدون إنترنت\n\nمجاني: 35% من كل قسم (حتى 100 سؤال)، و25 إجابة تدريب يومياً واختبار تجريبي كامل واحد يومياً مع الإعلانات. Pro: تدريب واختبارات تجريبية بلا حدود وإزالة كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (أسبوعي، شهري أو سنوي) تتجدد تلقائياً ما لم تُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارتها وإلغاؤها من إعدادات اشتراكات Google Play. وهناك أيضاً خيار شراء Pro مرة واحدة مدى الحياة.\n\nالمحتوى أصلي وليس من الأسئلة السابقة. التطبيق غير تابع لـ ÖSYM أو YÖK."
+  },
+  {
+   "loc": "tr-TR",
+   "title": "YDS Kelime ve Dil Bilgisi",
+   "short": "YDS ve YÖKDİL için kelime, gramer, süreli deneme ve istatistik.",
+   "full": "YDS ve YÖKDİL'e kelime ve gramerle hazırlan.\n\n- Seviyelere ayrılmış, sıklık sıralı kelime setleri\n- Gramer soruları ve açıklamalar\n- Süreli deneme testleri\n- Öğrenilen ve tekrar edilecek kelimeler, istatistik\n- İnternet olmadan çalışır\n\nÜcretsiz: her bankanın %35'i (en fazla 100 soru), günde 25 alıştırma cevabı ve günde 1 tam deneme, reklamlarla. Pro: sınırsız alıştırma ve deneme, tüm reklamlar kaldırılır.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (haftalık, aylık veya yıllık) yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir. Tek seferlik ömür boyu Pro satın alma seçeneği de vardır.\n\nİçerik özgündür; çıkmış sorular değildir. ÖSYM veya YÖK ile bağlantılı değildir."
+  }
+ ],
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "YDS Kelime: YÖKDİL Vocabulary",
+   "subtitle": "Vocabulary + grammar quizzes",
+   "keywords": "yds,yokdil,yds vocabulary,yds kelime,turkish english vocabulary,ydt",
+   "description": "Prepare for the YDS, YÖKDİL and YDT with YDS Kelime: 100 original questions, each with an explanation and the Turkish meaning of the correct word.\n\nContent:\n- Vocabulary: Core — frequency-ranked academic words in original example sentences\n- Vocabulary: Advanced — harder YDS/YÖKDİL words\n- Grammar — tenses, prepositions, conjunctions, inversion and causatives\n\nFeatures:\n- Practice per category with instant explanations\n- Timed mini tests and exam simulation\n- Missed questions automatically re-queued until you master them\n- Progress stats, daily goal and streaks\n- Search, bookmarks and dark mode\n- Turkish and English interface; all data stays on your device, no account\n\nNote: this is not an official ÖSYM app and contains no copied past-exam texts. The exam format can change; verify current information at osym.gov.tr.\n\nFree and Pro: Core practice is free, with one full mock exam per day. Pro removes the daily mock limit and adds weak-area drills built from your mistakes. Pro is a weekly, monthly or yearly subscription, or a one-time lifetime purchase. Subscriptions renew automatically at the price shown in the store until you cancel in your store account settings. Prices are set by the store for your country.\n\nContains ads (Google AdMob), which may use your device advertising ID.",
+   "promotional_text": "100 original YDS questions: frequency-ranked vocabulary decks with Turkish meanings and grammar quizzes."
   },
   {
    "loc": "tr",
-   "title": "YDS Kelime ve Dil Bilgisi",
-   "short": "YDS ve YÖKDİL için kelime, gramer, süreli deneme ve istatistik.",
-   "full": "YDS Kelime: YÖKDİL Vocabulary ile YDS, YÖKDİL ve YDT'ye hazırlan. 540 özgün soru; her sorunun açıklaması ve doğru kelimenin Türkçe anlamı var.\n\nİçerik:\n- Kelime: Temel — sıklık sıralı akademik kelimeler, özgün örnek cümlelerle\n- Kelime: İleri — daha zor YDS/YÖKDİL kelimeleri\n- Dilbilgisi — tense, preposition, conjunction, inversion ve causative soruları\n\nÖzellikler:\n- Kategoriye göre pratik, her soruda anında açıklama\n- Zamanlı mini testler ve deneme sınavları\n- Yanlış yapılan sorular öğrenene kadar otomatik tekrar eder\n- İlerleme istatistikleri, günlük hedef ve seri takibi\n- Arama, yer imleri ve karanlık mod\n- Türkçe ve İngilizce arayüz; tüm veriler cihazında, hesap gerekmez\n\nNot: Bu uygulama ÖSYM'nin resmi uygulaması değildir ve çıkmış sınav metinlerinden kopyalama içermez. Sınav formatı değişebilir; güncel bilgiyi osym.gov.tr adresinden doğrulayın.\n\nÜcretsiz ve Pro: Temel pratik ücretsizdir; günde bir tam deneme sınavı çözebilirsiniz. Pro, günlük deneme sınırını kaldırır ve hatalarınızdan oluşan zayıf alan çalışmalarını ekler. Pro; haftalık, aylık veya yıllık abonelik ya da tek seferlik ömür boyu satın alma olarak sunulur. Abonelikler, mağaza hesap ayarlarınızdan iptal edene kadar mağazada gösterilen fiyatla otomatik yenilenir. Fiyatları ülkenize göre mağaza belirler.\n\nUygulama reklam içerir (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir."
+   "name": "YDS Kelime: YÖKDİL Vocabulary",
+   "subtitle": "Kelime + dilbilgisi quizleri",
+   "keywords": "yds,yökdil,yds kelime,ydt kelime,ingilizce kelime ezberleme,yds çıkmış sorular tarzı",
+   "description": "YDS Kelime: YÖKDİL Vocabulary ile YDS, YÖKDİL ve YDT'ye hazırlan. 100 özgün soru; her sorunun açıklaması ve doğru kelimenin Türkçe anlamı var.\n\nİçerik:\n- Kelime: Temel — sıklık sıralı akademik kelimeler, özgün örnek cümlelerle\n- Kelime: İleri — daha zor YDS/YÖKDİL kelimeleri\n- Dilbilgisi — tense, preposition, conjunction, inversion ve causative soruları\n\nÖzellikler:\n- Kategoriye göre pratik, her soruda anında açıklama\n- Zamanlı mini testler ve deneme sınavları\n- Yanlış yapılan sorular öğrenene kadar otomatik tekrar eder\n- İlerleme istatistikleri, günlük hedef ve seri takibi\n- Arama, yer imleri ve karanlık mod\n- Türkçe ve İngilizce arayüz; tüm veriler cihazında, hesap gerekmez\n\nNot: Bu uygulama ÖSYM'nin resmi uygulaması değildir ve çıkmış sınav metinlerinden kopyalama içermez. Sınav formatı değişebilir; güncel bilgiyi osym.gov.tr adresinden doğrulayın.\n\nÜcretsiz ve Pro: Temel pratik ücretsizdir; günde bir tam deneme sınavı çözebilirsiniz. Pro, günlük deneme sınırını kaldırır ve hatalarınızdan oluşan zayıf alan çalışmalarını ekler. Pro; haftalık, aylık veya yıllık abonelik ya da tek seferlik ömür boyu satın alma olarak sunulur. Abonelikler, mağaza hesap ayarlarınızdan iptal edene kadar mağazada gösterilen fiyatla otomatik yenilenir. Fiyatları ülkenize göre mağaza belirler.\n\nUygulama reklam içerir (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir.",
+   "promotional_text": "100 özgün YDS sorusu: sıklık sıralı kelime desteleri, Türkçe anlamlar ve dilbilgisi quizleri."
   }
  ],
- "ios": [],
  "admob": {
   "android": [],
   "ios": []
  },
  "plans": [],
- "appPrivacy": "App Store Connect > Apps > YDS & YÖKDİL Vocab Prep > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No"
+ "appPrivacy": "App Store Connect > Apps > YDS & YÖKDİL Vocab Prep > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
+ "versionName": "1.0.0",
+ "versionCode": "1",
+ "pubspecName": "yds",
+ "pubspecDescription": "YDS Kelime: original YDS/YÖKDİL vocabulary and grammar prep with mock tests and stats.",
+ "manifestLabel": "YDS & YÖKDİL",
+ "manifestLabelRef": "@string/app_name",
+ "icon": "img/yds/icon.png",
+ "feature": "img/yds/feature.png",
+ "featureSource": "assets/icon/feature_graphic.png",
+ "screenshots": [
+  "img/yds/shot-1.png",
+  "img/yds/shot-2.png",
+  "img/yds/shot-3.png"
+ ],
+ "playCatSource": "store/play_listing.md",
+ "appleCatSource": "board",
+ "tagsReplaced": {
+  "Language exam": "Language education"
+ },
+ "tagsDropped": [
+  "Vocabulary",
+  "Practice exams"
+ ],
+ "tagsRepoDeclared": [],
+ "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
+ "repoUrl": "https://github.com/RoidNet-Ai/yds",
+ "dataSafetyCsv": true,
+ "priceTable": true,
+ "buildLabel": "1.0.0+1"
 }

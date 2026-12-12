@@ -1,7 +1,7 @@
 {
  "id": "dgsprep",
  "ar": "تحضير DGS: الانتقال العمودي",
- "name": "DGS Prep: Dikey Gecis Test",
+ "name": "DGS Prep: Dikey Geçiş",
  "short": "DGS practice questions with explained answers and timed mock exams. Offline.",
  "package": "com.roidnet.dgsprep",
  "bundle": "com.roidnet.dgsprep",
@@ -9,9 +9,7 @@
  "tags": [
   "Test preparation",
   "Education",
-  "University transfer",
-  "Study guide",
-  "Practice exams"
+  "Study guide"
  ],
  "appleCat": "Education",
  "privacy": "https://roidnet.com/links/app-privacy.html",
@@ -20,16 +18,22 @@
  "email": "info@roidnet.com",
  "android": [
   {
+   "loc": "en-US",
+   "title": "DGS Prep: Dikey Geçiş",
+   "short": "DGS practice questions with explained answers and timed mock exams. Offline.",
+   "full": "Practice for the Turkish DGS (vertical transfer) exam in one place.\n\n1,000+ original DGS-style questions: Verbal Logic, Turkish Meaning, Paragraph, Basic Math, Math Problems and Geometry.\n\n- Explained answer for every question\n- Timed mock exam\n- Topic progress and a wrong-answers list\n- Works offline\n- No account\n\nFree: 35% of each bank, up to 100 questions, 25 practice answers a day and one 50-question timed mock a day, with ads. Pro: unlimited practice and mock exams, and all ads removed.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (weekly, monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions. A one-time lifetime Pro purchase is also available.\n\nQuestions are original, not past ÖSYM questions. Not affiliated with ÖSYM or any institution. Check ÖSYM's official site for dates and rules."
+  },
+  {
    "loc": "ar",
    "title": "تحضير DGS: الانتقال العمودي",
    "short": "أسئلة DGS مع حلول مشروحة واختبارات تجريبية بوقت محدد. بدون إنترنت.",
-   "full": "مراجعة شاملة لامتحان DGS التركي (الانتقال العمودي): 1001 سؤالاً أصلياً عبر ستة أقسام (المعنى في التركية، الفقرة، المنطق اللفظي، أساسيات الرياضيات، المسائل، الهندسة) مع تعليل لكل سؤال، واختبار مؤقت 50 سؤالاً في 60 دقيقة. يعمل دون اتصال وكل البيانات تبقى على الجهاز. غير تابع لـ ÖSYM.\n\nقسم المعنى في التركية (208 سؤالاً) مجاني؛ ويفتح Pro بقية الأقسام والاختبارات المؤقتة غير المحدودة.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك."
+   "full": "حضّر لامتحان DGS التركي (الانتقال العمودي) في تطبيق واحد.\n\nأكثر من 1000 سؤال أصلي بأسلوب DGS: المنطق اللفظي، معاني اللغة التركية، الفقرة، الرياضيات الأساسية، مسائل الرياضيات والهندسة.\n\n- حل مشروح لكل سؤال\n- اختبار تجريبي بوقت محدد\n- متابعة التقدم حسب الموضوع وقائمة الأخطاء\n- يعمل بدون إنترنت\n- بدون حساب أو تسجيل\n\nمجاني: 35% من كل قسم (حتى 100 سؤال)، 25 إجابة تدريب يومياً واختبار تجريبي مؤقت واحد من 50 سؤالاً يومياً مع الإعلانات. Pro: تدريب واختبارات تجريبية بلا حدود وإزالة كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (أسبوعي، شهري أو سنوي) تتجدد تلقائياً ما لم تُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارتها وإلغاؤها من إعدادات اشتراكات Google Play. وهناك أيضاً خيار شراء Pro مرة واحدة مدى الحياة.\n\nالأسئلة أصلية وليست من أسئلة ÖSYM السابقة. التطبيق غير تابع لـ ÖSYM أو لأي جهة. راجع الموقع الرسمي لـ ÖSYM لمعرفة المواعيد والشروط."
   },
   {
-   "loc": "en-US",
-   "title": "DGS Prep: Dikey Gecis Test",
-   "short": "DGS practice questions with explained answers and timed mock exams. Offline.",
-   "full": "DGS Hazırlık helps you review for Türkiye’s Dikey Geçiş Sınavı (DGS), run by ÖSYM for graduates of two-year ön lisans programs transferring to four-year lisans programs.\n\n- 1001 original multiple-choice questions with clear rationales (none are real exam items)\n- Six banks: Türkçe word and sentence meaning, paragraph, verbal logic, core math concepts, word problems, geometry\n- Free Türkçe meaning bank (208 questions); Pro unlocks the other banks plus unlimited timed mock exams (50 questions in 60 minutes) with score history\n- Works offline; all your data stays on your device\n- UI in English and Arabic; questions in Turkish, as in the real exam\n\nExam structure follows the ÖSYM DGS guide: one 135-minute session, 100 questions (50 verbal, 50 quantitative). Verify the current kılavuz at osym.gov.tr.\n\nNot affiliated with ÖSYM or the Republic of Türkiye. Practice questions only.\n\nContains ads (Google AdMob), which may use your device advertising ID."
+   "loc": "tr-TR",
+   "title": "DGS Hazırlık: Dikey Geçiş",
+   "short": "DGS soru bankası, açıklamalı çözümler ve süreli deneme. İnternetsiz.",
+   "full": "DGS'ye çalışırken tek yerde soru, çözüm ve deneme.\n\n1.000'den fazla özgün DGS tarzı soru; Sözel Mantık, Türkçe Anlam, Paragraf, Temel Matematik, Matematik Problemleri ve Geometri başlıklarında.\n\n- Her soruda açıklamalı çözüm\n- Süreli deneme sınavı\n- Konu bazlı ilerleme ve yanlış listesi\n- İnternet olmadan çalışır\n- Hesap ve kayıt yok\n\nÜcretsiz: her bankanın %35'i (en fazla 100 soru), günde 25 alıştırma cevabı ve günde 1 süreli deneme (50 soru / 60 dakika), reklamlarla. Pro: sınırsız alıştırma ve deneme, tüm reklamlar kaldırılır.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (haftalık, aylık veya yıllık) yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir. Tek seferlik ömür boyu Pro satın alma seçeneği de vardır.\n\nSorular özgündür, çıkmış ÖSYM sorusu değildir. Bu uygulama ÖSYM veya herhangi bir kurumla bağlantılı değildir. Sınav tarihleri ve koşulları için ÖSYM'nin resmî sitesine bakın."
   }
  ],
  "ios": [],
@@ -38,5 +42,32 @@
   "ios": []
  },
  "plans": [],
- "appPrivacy": "App Store Connect > Apps > DGS Prep: Dikey Gecis Test > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No"
+ "appPrivacy": "App Store Connect > Apps > DGS Prep: Dikey Gecis Test > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
+ "versionName": "1.0.4",
+ "versionCode": "8",
+ "pubspecName": "dgsprep",
+ "pubspecDescription": "1,001 original DGS (Dikey Geçiş) practice questions with explanations and timed mock exams.",
+ "manifestLabel": "DGS Prep",
+ "manifestLabelRef": "@string/app_name",
+ "icon": "img/dgsprep/icon.png",
+ "feature": "img/dgsprep/feature.png",
+ "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
+ "screenshots": [
+  "img/dgsprep/shot-1.png",
+  "img/dgsprep/shot-2.png",
+  "img/dgsprep/shot-3.png"
+ ],
+ "playCatSource": "board",
+ "appleCatSource": "board",
+ "tagsReplaced": {},
+ "tagsDropped": [
+  "University transfer",
+  "Practice exams"
+ ],
+ "tagsRepoDeclared": [],
+ "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
+ "repoUrl": "https://github.com/RoidNet-Ai/dgsprep",
+ "dataSafetyCsv": true,
+ "priceTable": true,
+ "buildLabel": "1.0.4+8"
 }

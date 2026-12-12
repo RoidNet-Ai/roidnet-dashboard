@@ -1,110 +1,156 @@
 [
-  {
-    "id": "sleep",
-    "ar": "أصوات النوم",
-    "name": "Sleep Sounds: White Noise",
-    "package": "com.roidnet.sleepsounds.whitenoise"
-  },
-  {
-    "id": "invoice",
-    "ar": "الفواتير",
-    "name": "Invoice Generator & Receipt",
-    "package": "com.roidnet.invoice"
-  },
-  {
-    "id": "cdl",
-    "ar": "CDL Prep",
-    "name": "CDL Practice Test Prep 2027",
-    "package": "com.roidnet.cdlprep"
-  },
-  {
-    "id": "citizen",
-    "ar": "الجنسية الأمريكية",
-    "name": "US Citizenship Test Prep 2027",
-    "package": "com.roidnet.citizenshiptest"
-  },
-  {
-    "id": "jamiya",
-    "ar": "جمعية (Jamiya)",
-    "name": "Jamiya - Savings Circle & Susu",
-    "package": "com.roidnet.savingscircle.organizer"
-  },
-  {
-    "id": "zakat",
-    "ar": "حاسبة الزكاة",
-    "name": "Zakat Calculator: Nisab & Gold",
-    "package": "com.roidnet.zakatcalculator"
-  },
-  {
-    "id": "hijri",
-    "ar": "العمر الهجري",
-    "name": "Age Calculator Hijri Gregorian",
-    "package": "com.roidnet.agecalculator.hijri"
-  },
-  {
-    "id": "vape",
-    "ar": "Vape Free",
-    "name": "Quit Vaping Tracker: VapeFree",
-    "package": "com.roidnet.quitvaping.vapefree"
-  },
-  {
-    "id": "dgsprep",
-    "ar": "تحضير DGS: الانتقال العمودي",
-    "name": "DGS Prep: Dikey Gecis Test",
-    "package": "com.roidnet.dgsprep"
-  },
-  {
-    "id": "ekpssprep",
-    "ar": "تحضير EKPSS: أسئلة وتجارب",
-    "name": "EKPSS Prep: Questions & Mock",
-    "package": "com.roidnet.ekpssprep"
-  },
-  {
-    "id": "series7series63",
-    "ar": "تحضير Series 7 و63 وSIE",
-    "name": "Series 7, 63 & SIE Prep",
-    "package": "com.roidnet.series7series63"
-  },
-  {
-    "id": "nooraniqaida.learnquran",
-    "ar": "القاعدة النورانية: تعلم القرآن",
-    "name": "Noorani Qaida: Learn Quran",
-    "package": "com.roidnet.nooraniqaida.learnquran"
-  },
-  {
-    "id": "learnarabic",
-    "ar": "تعلم العربية للناطقين بغيرها",
-    "name": "Learn Arabic: Alphabet to Talk",
-    "package": "com.roidnet.learnarabic"
-  },
-  {
-    "id": "turkishforarabic",
-    "ar": "تعلم التركية للعرب من الصفر",
-    "name": "Turkish for Arabic Speakers",
-    "package": "com.roidnet.turkishforarabic"
-  },
-  {
-    "id": "yds",
-    "ar": "YDS: مفردات وقواعد",
-    "name": "YDS & YÖKDİL Vocab Prep",
-    "package": "com.roidnet.yds"
-  },
-  {
-    "id": "ykstytdeneme",
-    "ar": "TYT: تجارب لجميع المواد",
-    "name": "TYT Mock Tests: All Subjects",
-    "package": "com.roidnet.ykstytdeneme"
-  },
-  {
-    "id": "kpssales",
-    "ar": "KPSS وALES: اختبارات تدريبية",
-    "name": "KPSS & ALES Practice Tests",
-    "package": "com.roidnet.kpssales"
-  },
-  {
-    "id": "ehliyetsinav",
-    "ar": "امتحان رخصة القيادة تركيا 2027",
-    "name": "Turkey Driving Test 2027",
-    "package": "com.roidnet.ehliyetsinav"
-  }
+ {
+  "id": "ykstytdeneme",
+  "ar": "YKS TYT: اختبارات وبنك أسئلة",
+  "name": "YKS TYT Quiz & Mock Exams",
+  "package": "com.roidnet.ykstytdeneme",
+  "version": "1.0.0+2",
+  "icon": "img/ykstytdeneme/icon.png",
+  "current": true
+ },
+ {
+  "id": "kpssales",
+  "ar": "KPSS وALES: اختبارات تدريبية",
+  "name": "KPSS & ALES Practice Tests",
+  "package": "com.roidnet.kpssales",
+  "version": "1.0.0+1",
+  "icon": "img/kpssales/icon.png",
+  "current": true
+ },
+ {
+  "id": "ekpssprep",
+  "ar": "EKPSS: أسئلة واختبارات تجريبية",
+  "name": "EKPSS Prep: Questions & Mock",
+  "package": "com.roidnet.ekpssprep",
+  "version": "1.0.0+1",
+  "icon": "img/ekpssprep/icon.png",
+  "current": true
+ },
+ {
+  "id": "learnarabic",
+  "ar": "تعلم العربية للناطقين بغيرها",
+  "name": "Learn Arabic: Alphabet to Talk",
+  "package": "com.roidnet.learnarabic",
+  "version": "1.0.0+2",
+  "icon": "img/learnarabic/icon.png",
+  "current": true
+ },
+ {
+  "id": "nooraniqaida.learnquran",
+  "ar": "القاعدة النورانية: تعلم القرآن",
+  "name": "Learn Quran: Noorani Qaida",
+  "package": "com.roidnet.nooraniqaida.learnquran",
+  "version": "1.0.0+2",
+  "icon": "img/nooraniqaida.learnquran/icon.png",
+  "current": true
+ },
+ {
+  "id": "ehliyetsinav",
+  "ar": "امتحان رخصة القيادة في تركيا",
+  "name": "Turkey Driving Test 2027",
+  "package": "com.roidnet.ehliyetsinav",
+  "version": "1.0.0+2",
+  "icon": "img/ehliyetsinav/icon.png",
+  "current": true
+ },
+ {
+  "id": "series7series63",
+  "ar": "تحضير Series 7 و63 وSIE",
+  "name": "Series 7, 63 & SIE Prep",
+  "package": "com.roidnet.series7series63",
+  "version": "1.0.0+2",
+  "icon": "img/series7series63/icon.png",
+  "current": true
+ },
+ {
+  "id": "dgsprep",
+  "ar": "تحضير DGS: الانتقال العمودي",
+  "name": "DGS Prep: Dikey Geçiş",
+  "package": "com.roidnet.dgsprep",
+  "version": "1.0.4+8",
+  "icon": "img/dgsprep/icon.png",
+  "current": true
+ },
+ {
+  "id": "yds",
+  "ar": "YDS: مفردات وقواعد",
+  "name": "YDS & YÖKDİL Vocab Prep",
+  "package": "com.roidnet.yds",
+  "version": "1.0.0+1",
+  "icon": "img/yds/icon.png",
+  "current": true
+ },
+ {
+  "id": "turkishforarabic",
+  "ar": "تعلم التركية للعرب من الصفر",
+  "name": "Turkish for Arabic Speakers",
+  "package": "com.roidnet.turkishforarabic",
+  "version": "1.3.1+13",
+  "icon": "img/turkishforarabic/icon.png",
+  "current": true
+ },
+ {
+  "id": "sleep",
+  "ar": "أصوات النوم",
+  "name": "Sleep Sounds: White Noise",
+  "package": "com.roidnet.sleepsounds.whitenoise",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "invoice",
+  "ar": "الفواتير",
+  "name": "Invoice Generator & Receipt",
+  "package": "com.roidnet.invoice",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "cdl",
+  "ar": "CDL Prep",
+  "name": "CDL Practice Test Prep 2027",
+  "package": "com.roidnet.cdlprep",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "citizen",
+  "ar": "الجنسية الأمريكية",
+  "name": "US Citizenship Test Prep 2027",
+  "package": "com.roidnet.citizenshiptest",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "jamiya",
+  "ar": "جمعية (Jamiya)",
+  "name": "Jamiya - Savings Circle & Susu",
+  "package": "com.roidnet.savingscircle.organizer",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "zakat",
+  "ar": "حاسبة الزكاة",
+  "name": "Zakat Calculator: Nisab & Gold",
+  "package": "com.roidnet.zakatcalculator",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "hijri",
+  "ar": "العمر الهجري",
+  "name": "Age Calculator Hijri Gregorian",
+  "package": "com.roidnet.agecalculator.hijri",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "vape",
+  "ar": "Vape Free",
+  "name": "Quit Vaping Tracker: VapeFree",
+  "package": "com.roidnet.quitvaping.vapefree",
+  "icon": "",
+  "current": false
+ }
 ]

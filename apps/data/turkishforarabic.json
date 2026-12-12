@@ -8,10 +8,7 @@
  "playCat": "Education",
  "tags": [
   "Education",
-  "Language learning",
-  "Turkish",
-  "Arabic speakers",
-  "Offline"
+  "Language education"
  ],
  "appleCat": "Education",
  "privacy": "https://roidnet.com/links/app-privacy.html",
@@ -20,16 +17,22 @@
  "email": "info@roidnet.com",
  "android": [
   {
-   "loc": "ar-SA",
-   "title": "تعلم التركية للعرب من الصفر",
-   "short": "دروس تركية بالعربية: حروف، كلمات، جمل يومية وتمارين. بدون إنترنت.",
-   "full": "يعلّمك Turkish for Arabic Speakers اللغة التركية بالعربية. تُشرح القواعد والأصوات بالمقارنة مع العربية كما يفعل معلم من لغتك.\n\n- الأصوات: الحروف التسعة والعشرون مع أقرب صوت عربي وما يجب الانتباه إليه (ç وğ وı وö وü وp وv)\n- الدروس: 16 درساً قصيراً من تناغم الحركات إلى الملكية والنفي مع أمثلة\n- الحوارات: 11 محادثة يومية (تحيات ومقهى واتجاهات وتسوق)\n- الكلمات: 213 كلمة حسب الموضوع بمعانيها بالعربية والإنجليزية\n- التدريب: اختيار أو كتابة واختبار قواعد مع مراجعة متباعدة تعيد ما أخطأت فيه\n- واجهة بالعربية والإنجليزية. بلا حساب ويعمل دون اتصال.\n\nمجاني ومميز\nالدروس من 1 إلى 4 في كل دورة مجانية، وتعرض النسخة المجانية إعلاناً شريطياً (Google AdMob وقد يستخدم معرّف الإعلانات في جهازك). تفتح النسخة المميزة كل الدروس باشتراك أسبوعي أو شهري أو سنوي أو بشراء واحد مدى الحياة. تتجدد الاشتراكات تلقائياً حتى تلغيها في Google Play.\n\nملاحظات\nالمحتوى أصلي ومن معرفة المؤلف. ستُضاف لغات ومحتوى آخر. لا صوت بعد. تطبيق مستقل غير تابع لأي مدرسة أو حكومة أو جهة امتحانات."
-  },
-  {
    "loc": "en-US",
    "title": "Turkish for Arabic Speakers",
    "short": "Turkish lessons explained in Arabic: letters, words, daily phrases, quizzes.",
-   "full": "Turkish for Arabic Speakers teaches Turkish through Arabic. Grammar and sounds are explained by comparing with Arabic, the way a teacher from your own language would.\n\n- SOUNDS: the 29 letters with the closest Arabic sound and what to watch (ç, ğ, ı, ö, ü, p, v)\n- LESSONS: 16 short lessons from vowel harmony to possession and negation, with examples\n- DIALOGUES: 11 everyday conversations (greetings, café, directions, shopping)\n- WORDS: 213 words by topic with Arabic and English meanings\n- PRACTICE: choose or type, plus a grammar quiz, with spaced review that brings back what you miss\n- English and Arabic interface. No account, works offline.\n\nFREE AND PRO\nLessons 1 to 4 of each course are free and the free version shows a banner ad (Google AdMob, which may use your device advertising ID). Pro unlocks every lesson and is available as a weekly, monthly or yearly subscription or a one-time lifetime purchase. Subscriptions renew automatically until you cancel in Google Play.\n\nNOTES\nContent is original and from the author's own knowledge. More languages and content are planned. No audio yet. Independent app, not affiliated with any school, government or exam body."
+   "full": "Learn Turkish with clear explanations in Arabic.\n\n- Three courses: Turkish A1, Turkish A2-B1 and Everyday Turkish, with lessons and dialogues\n- Hear Turkish read aloud (uses your device's text-to-speech voice)\n- Flashcards with spaced repetition\n- A phrasebook for daily life\n- Grammar explained in Arabic, verbs, quizzes, streak and daily goal\n- No account needed\n\nFree: 35% of each course's lessons, dialogues and phrases, up to 100 items, 3 practice rounds a day, with ads. Pro: all lessons, dialogues and phrase topics, verb tables, flashcards and mock tests, unlimited practice, and all ads removed.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (weekly, monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions. A one-time lifetime Pro purchase is also available."
+  },
+  {
+   "loc": "ar",
+   "title": "تعلم التركية للعرب من الصفر",
+   "short": "دروس تركية بالعربية: حروف، كلمات، جمل يومية وتمارين. بدون إنترنت.",
+   "full": "تعلم اللغة التركية بشرح عربي واضح.\n\n- ثلاث دورات: التركية A1 والتركية A2-B1 والتركية اليومية، بدروس وحوارات\n- استمع إلى النطق التركي (بصوت القراءة الآلية في جهازك)\n- بطاقات بالتكرار المتباعد\n- كتيّب عبارات للحياة اليومية\n- قواعد بالعربية وأفعال واختبارات وسلسلة أيام وهدف يومي\n- بدون حساب\n\nمجاني: 35% من دروس وحوارات وعبارات كل دورة (حتى 100 عنصر)، و3 جولات تدريب يومياً مع الإعلانات. Pro: كل الدروس والحوارات وموضوعات العبارات وجداول الأفعال والبطاقات والاختبارات التجريبية وتدريب بلا حدود وإزالة كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (أسبوعي، شهري أو سنوي) تتجدد تلقائياً ما لم تُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارتها وإلغاؤها من إعدادات اشتراكات Google Play. وهناك أيضاً خيار شراء Pro مرة واحدة مدى الحياة."
+  },
+  {
+   "loc": "tr-TR",
+   "title": "Araplar İçin Türkçe Öğren",
+   "short": "Arapça anlatımlı Türkçe dersleri: harfler, kelimeler, günlük cümleler, testler.",
+   "full": "Arapça açıklamalarla Türkçe öğren.\n\n- Üç kurs: Türkçe A1, Türkçe A2-B1 ve Günlük Türkçe; dersler ve diyaloglar\n- Türkçeyi sesli dinle (cihazınızın metin okuma sesini kullanır)\n- Aralıklı tekrar ile kartlar\n- Günlük hayat için ifade kitabı\n- Arapça anlatılan gramer, fiiller, testler, seri ve günlük hedef\n- Hesap gerekmez\n\nÜcretsiz: her kursun ders, diyalog ve ifade konularının %35'i (en fazla 100 içerik), günde 3 alıştırma turu, reklamlarla. Pro: tüm dersler, diyaloglar ve ifade konuları, fiil tabloları, bilgi kartları ve deneme sınavları, sınırsız alıştırma, tüm reklamlar kaldırılır.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (haftalık, aylık veya yıllık) yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir. Tek seferlik ömür boyu Pro satın alma seçeneği de vardır."
   }
  ],
  "ios": [],
@@ -93,5 +96,35 @@
    "p": "com.roidnet.turkishforarabic.pro_lifetime (السعر يُحدَّد في المتجر)"
   }
  ],
- "appPrivacy": "App Store Connect > Apps > Turkish for Arabic Speakers > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No"
+ "appPrivacy": "App Store Connect > Apps > Turkish for Arabic Speakers > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
+ "versionName": "1.3.1",
+ "versionCode": "13",
+ "pubspecName": "turkishforarabic",
+ "pubspecDescription": "Turkish course for Arabic speakers: sounds, graded lessons, dialogues, vocabulary and a grammar quiz, offline.",
+ "manifestLabel": "Learn Turkish",
+ "manifestLabelRef": "@string/app_name",
+ "icon": "img/turkishforarabic/icon.png",
+ "feature": "img/turkishforarabic/feature.png",
+ "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
+ "screenshots": [
+  "img/turkishforarabic/shot-1.png",
+  "img/turkishforarabic/shot-2.png",
+  "img/turkishforarabic/shot-3.png"
+ ],
+ "playCatSource": "board",
+ "appleCatSource": "board",
+ "tagsReplaced": {
+  "Language learning": "Language education"
+ },
+ "tagsDropped": [
+  "Turkish",
+  "Arabic speakers",
+  "Offline"
+ ],
+ "tagsRepoDeclared": [],
+ "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
+ "repoUrl": "https://github.com/RoidNet-Ai/turkishforarabic",
+ "dataSafetyCsv": true,
+ "priceTable": true,
+ "buildLabel": "1.3.1+13"
 }
