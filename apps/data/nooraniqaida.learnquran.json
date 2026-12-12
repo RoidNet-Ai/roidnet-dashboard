@@ -177,7 +177,32 @@
   }
  ],
  "held": false,
- "status": "submitted-play-draft-apple-privacy-pending",
+ "status": [
+  {
+   "label": "الحالة العامة (2026-12-12)",
+   "value": "الإصدار 1.1.1+16 — Google Play أُرسل للمراجعة، وApple جاهز بانتظار نشر إجابات App Privacy من طرفك ثم نرسله فورًا. 34 درسًا، المجاني 11/34، لا إعلانات أبدًا."
+  },
+  {
+   "label": "Google Play — الحالة",
+   "value": "أُرسل للمراجعة: production draft 1.1.1 (16) — صفة draft إلزامية لأول إصدار — والمنتجات الأربعة ACTIVE (تحقق حي play_state 49010461895)."
+  },
+  {
+   "label": "Apple — الحالة والخطوة المتبقية عليك",
+   "value": "النسخة 1.1.1 وبناء 16 VALID مرفق، والمنتجات كلها داخل إرسال موحّد واحد. المانع الوحيد: نشر إجابات App Privacy في App Store Connect (لا يوجد API). انشر الإجابات أدناه ثم أخبرنا فنعيد الإرسال فورًا لتُضاف النسخة لنفس الإرسال مع المنتجات."
+  },
+  {
+   "label": "Apple App Privacy — إجابات جاهزة للنسخ",
+   "value": "App Store Connect > Apps > Learn Quran: Noorani Qaida > App Privacy\nData collected: YES (RevenueCat purchases SDK only; no ads, no analytics, no account)\nTracking: NO\nPurchase History | Linked: No | Tracking: No | Purpose: App Functionality\nDevice ID | Linked: No | Tracking: No | Purpose: App Functionality\nNothing else collected. Privacy policy: https://roidnet.com/links/app-privacy.html"
+  },
+  {
+   "label": "الصور — مكتملة ومتحقق منها",
+   "value": "Apple: 9 لغات × 10 لقطات iPhone 6.7in + 10 iPad 12.9in مكتملة، header 3840x1646 وصور بحث 3840x2560 موضوعة لكل لغة. Google Play: 9 لغات × أيقونة + feature graphic + 8 لقطات هاتف + 8 لكل حجم تابلت (8 حد Play الأقصى)."
+  },
+  {
+   "label": "الأسعار (بعد دراسة منافسين)",
+   "value": "Yearly $19.99 · Yearly welcome $13.99 · Lifetime $39.99 · Lifetime welcome $27.99 — في المتجرين."
+  }
+ ],
  "holdReason": "2026-12-12: Google Play production draft 1.1.1(16) sent for review (draft app, mandatory first-release draft; play_submit 49008661490, verified play_state 49010461895). Apple 1.1.1 build 16 VALID attached; combined reviewSubmission 6f2d60bb-7311-466a-8ada-c1d0c3267ad6 already contains both lifetime IAP versions, subscription group version and both subscription versions; adding the version is blocked only by unpublished App Privacy answers (STATE_ERROR.APP_DATA_USAGES_REQUIRED, asc_submit 49011451952). Publish App Privacy in ASC, then rerun asc_submit mode=submit. Images complete: Apple 10 iPhone 6.7in + 10 iPad 12.9in COMPLETE x9 locales, header + search placements x9; Play icon+feature+8 phone/7in/10in screenshots x9 locales (Play cap 8). No ads ever in this app.",
  "appPrivacy": "# App Privacy answers — القاعدة النورانية (com.roidnet.nooraniqaida.learnquran)\n\nApp Store Connect > Apps > Learn Quran: Noorani Qaida > App Privacy.\nNo public API exists for this questionnaire; publish these answers in ASC.\n\n- Data collected: YES (only via RevenueCat purchases SDK; no ads, no\n  analytics, no tracking, no account).\n- Tracking: NO. The app does not track users.\n\nData types (both: NOT linked to identity, NOT used for tracking,\npurpose = App Functionality only):\n\n| Data type | Linked | Tracking | Purpose |\n|---|---|---|---|\n| Purchase History | No | No | App Functionality |\n| Device ID | No | No | App Functionality |\n\nNothing else is collected: no location, contacts, identifiers for\nadvertising, usage data, diagnostics, or user content. Lesson progress\nstays on device (SharedPreferences). This matches\nios/Runner/PrivacyInfo.xcprivacy (NSPrivacyTracking=false; PurchaseHistory\n+ DeviceID, linked=false, tracking=false, AppFunctionality).\n\nPrivacy policy: https://roidnet.com/links/app-privacy.html\n",
  "quranSource": "Approved Quran text: quran.ws Quran Text (hafs.json, CC BY 4.0) - word-for-word identical to the King Fahd Complex Hafs 3.0 Madinah mushaf. Tanzil (tanzil.net, CC BY 3.0) is the fallback text and the word-list source. Owner approved quran.ws as the source for all RoidNet Quran apps on 6 Dec 2026; the release gate (tool/quran_gate.py) checks these exact file hashes.",

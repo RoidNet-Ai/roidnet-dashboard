@@ -117,7 +117,7 @@ function input(a,key,label,ph){
   return `<div class="f"><div class="l">${esc(label)}</div><input class="in" data-app="${a.id}" data-key="${key}" value="${esc(f?f.v:"")}" placeholder="${esc(ph)}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="sv" data-app="${a.id}" data-key="${key}">حفظ</button><div class="m" data-st="${a.id}|${key}">${chip(f)}</div></div>`;
 }
 function statusSec(a){
-  if(!a.status||!a.status.length)return "";
+  if(!Array.isArray(a.status)||!a.status.length)return "";
   return `<details class="sec gen" open><summary>حالة المتاجر والإجابات الجاهزة${a.buildLabel?" · "+esc(a.buildLabel):""}</summary>${a.status.map(s=>field(s.label,s.value)).join("")}</details>`;
 }
 function admobSec(a){
@@ -173,7 +173,7 @@ function klish(a){
   const en=a.android.find(x=>x.loc==="en-US")||a.android[0];
   const rec=CL[a.id]||{};
   const st=(CLI||[]).map(it=>{const r=rec[it.id];const ic=!r?"? غير متحقق":r.status==="done"?"✔ جاهز":r.status==="blocked"?"✖ متوقف":r.status==="todo"?"… ناقص":"? غير متحقق";return "- "+it.ar+": "+ic+(r&&(r.value||r.n!==undefined)?" ("+(r.value||(r.n+"/"+(it.of||"")))+")":"")+(r&&r.who==="user"?" [عليك]":r&&r.who==="agent"?" [علينا]":"")}).join("\n");
-  const t=["App: "+a.name+" ("+a.ar+")","Android package: "+a.package,"iOS bundle ID: "+a.bundle,"","Store title (en-US): "+en.title,"Short description (en-US): "+en.short,"Full description (en-US):",en.full,"","Play category: "+a.playCat,"App Store category: "+a.appleCat,"Tags: "+a.tags.join(", "),"","Privacy policy: https://roidnet.com/links/app-privacy.html","Terms of use: https://roidnet.com/links/app-terms.html","Phone: +905510185488","","الحالة (من لوحة الجاهزية):",st||"- لا توجد بيانات جاهزية بعد (افتح اللوحة وأدخل الرمز)",...(a.status||[]).map(s=>s.label+": "+s.value)].join("\n");
+  const t=["App: "+a.name+" ("+a.ar+")","Android package: "+a.package,"iOS bundle ID: "+a.bundle,"","Store title (en-US): "+en.title,"Short description (en-US): "+en.short,"Full description (en-US):",en.full,"","Play category: "+a.playCat,"App Store category: "+a.appleCat,"Tags: "+a.tags.join(", "),"","Privacy policy: https://roidnet.com/links/app-privacy.html","Terms of use: https://roidnet.com/links/app-terms.html","Phone: +905510185488","","الحالة (من لوحة الجاهزية):",st||"- لا توجد بيانات جاهزية بعد (افتح اللوحة وأدخل الرمز)",...(Array.isArray(a.status)?a.status:[]).map(s=>s.label+": "+s.value)].join("\n");
   const i=vals.push(t)-1;
   return `<details class="kl"><summary>الكليشة الجاهزة للتطبيق</summary><div class="sub">كل تفاصيل التطبيق في نص واحد (النص الإنجليزي en-US). اضغط نسخ ثم الصق.</div><button class="cp" data-i="${i}">نسخ الكليشة كاملة</button><details><summary>عرض النص</summary><pre>${esc(t)}</pre></details></details>`;
 }
