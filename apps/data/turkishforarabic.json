@@ -38,70 +38,115 @@
    "full": "Arapça açıklamalarla Türkçe öğren.\n\n- Üç kurs: Türkçe A1, Türkçe A2-B1 ve Günlük Türkçe; dersler ve diyaloglar\n- Türkçeyi sesli dinle (cihazınızın metin okuma sesini kullanır)\n- Aralıklı tekrar ile kartlar\n- Günlük hayat için ifade kitabı\n- Arapça anlatılan gramer, fiiller, testler, seri ve günlük hedef\n- Hesap gerekmez\n\nÜcretsiz: her kursun ders, diyalog ve ifade konularının %35'i (en fazla 100 içerik), günde 3 alıştırma turu, reklamlarla. Pro: tüm dersler, diyaloglar ve ifade konuları, fiil tabloları, bilgi kartları ve deneme sınavları, sınırsız alıştırma, tüm reklamlar kaldırılır.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (haftalık, aylık veya yıllık) yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir. Tek seferlik ömür boyu Pro satın alma seçeneği de vardır."
   }
  ],
- "ios": [],
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Turkish for Arabic Speakers",
+   "subtitle": "Learn Turkish from Arabic",
+   "keywords": "turkish,learn,arabic,lessons,grammar,phrases,vocabulary,speaking,travel,istanbul",
+   "description": "Learn Turkish with clear explanations in Arabic.\n\n- Three courses: Turkish A1, Turkish A2-B1 and Everyday Turkish, with lessons and dialogues\n- Hear Turkish read aloud (uses your device's text-to-speech voice)\n- Flashcards with spaced repetition\n- A phrasebook for daily life\n- Grammar explained in Arabic, verbs, quizzes, streak and daily goal\n- No account needed\n\nFree: 35% of each course's lessons, dialogues and phrases, up to 100 items, 3 practice rounds a day, with ads. Pro: all lessons, dialogues and phrase topics, verb tables and mock tests, unlimited practice, and all ads removed.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (weekly, monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in App Store subscription settings. A one-time lifetime Pro purchase is also available.\n\nPrivacy Policy: https://roidnet.com/links/app-privacy.html?utm_source=turkishforarabic\nTerms of Use: https://roidnet.com/links/app-terms.html?utm_source=turkishforarabic",
+   "promotional_text": "Three Turkish courses explained in Arabic: lessons, dialogues, daily phrases and spaced-repetition flashcards. Start free today."
+  },
+  {
+   "loc": "ar-SA",
+   "name": "تعلم التركية للعرب من الصفر",
+   "subtitle": "دروس تركية بشرح عربي واضح",
+   "keywords": "تركية,تعلم,لغة,دروس,قواعد,عبارات,محادثة,سفر,اسطنبول,مفردات",
+   "description": "تعلم اللغة التركية بشرح عربي واضح.\n\n- ثلاث دورات: التركية A1 والتركية A2-B1 والتركية اليومية، بدروس وحوارات\n- استمع إلى النطق التركي (بصوت القراءة الآلية في جهازك)\n- بطاقات بالتكرار المتباعد\n- كتيّب عبارات للحياة اليومية\n- قواعد بالعربية وأفعال واختبارات وسلسلة أيام وهدف يومي\n- بدون حساب\n\nمجاني: 35% من دروس وحوارات وعبارات كل دورة (حتى 100 عنصر)، و3 جولات تدريب يومياً مع الإعلانات. Pro: كل الدروس والحوارات وموضوعات العبارات وجداول الأفعال والاختبارات التجريبية وتدريب بلا حدود وإزالة كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (أسبوعي، شهري أو سنوي) تتجدد تلقائياً ما لم تُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارتها وإلغاؤها من إعدادات اشتراكات App Store. وهناك أيضاً خيار شراء Pro مرة واحدة مدى الحياة.\n\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html?utm_source=turkishforarabic\nشروط الاستخدام: https://roidnet.com/links/app-terms.html?utm_source=turkishforarabic",
+   "promotional_text": "ثلاث دورات تركية بشرح عربي: دروس وحوارات وعبارات يومية وبطاقات تكرار متباعد. ابدأ مجانًا اليوم."
+  },
+  {
+   "loc": "tr",
+   "name": "Araplar İçin Türkçe Öğren",
+   "subtitle": "Arapça Anlatımlı Türkçe Ders",
+   "keywords": "türkçe,öğren,arapça,ders,gramer,cümleler,kelime,konuşma,seyahat,istanbul",
+   "description": "Arapça açıklamalarla Türkçe öğren.\n\n- Üç kurs: Türkçe A1, Türkçe A2-B1 ve Günlük Türkçe; dersler ve diyaloglar\n- Türkçeyi sesli dinle (cihazınızın metin okuma sesini kullanır)\n- Aralıklı tekrar ile kartlar\n- Günlük hayat için ifade kitabı\n- Arapça anlatılan gramer, fiiller, testler, seri ve günlük hedef\n- Hesap gerekmez\n\nÜcretsiz: her kursun ders, diyalog ve ifade konularının %35'i (en fazla 100 içerik), günde 3 alıştırma turu, reklamlarla. Pro: tüm dersler, diyaloglar ve ifade konuları, fiil tabloları ve deneme sınavları, sınırsız alıştırma, tüm reklamlar kaldırılır.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (haftalık, aylık veya yıllık) yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; App Store abonelik ayarlarından yönetilebilir veya iptal edilebilir. Tek seferlik ömür boyu Pro satın alma seçeneği de vardır.\n\nGizlilik Politikası: https://roidnet.com/links/app-privacy.html?utm_source=turkishforarabic\nKullanım Şartları: https://roidnet.com/links/app-terms.html?utm_source=turkishforarabic",
+   "promotional_text": "Arapça açıklamalı üç Türkçe kursu: dersler, diyaloglar, günlük ifadeler ve aralıklı tekrar kartları. Bugün ücretsiz başla."
+  }
+ ],
  "admob": {
   "android": [
    {
-    "fmt": "appid",
-    "fmtEn": "App ID",
-    "fmtAr": "معرّف التطبيق",
-    "name": "Turkish for Arabic Android",
-    "incode": false,
-    "where": "متغير/ملف: AndroidManifest.xml (placeholder اختبار حاليًا)",
-    "const": null
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~8028149231"
    },
    {
-    "fmt": "banner",
-    "fmtEn": "Banner",
-    "fmtAr": "بانر",
-    "name": "Turkish for Arabic - Banner - Android",
-    "incode": true,
-    "where": "متغير البناء ADMOB_BANNER_ANDROID (فارغ = لا إعلان؛ في التطوير معرّف اختبار Google)",
-    "const": "bannerUnitId"
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/2839788776"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/3106995040"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/3115120949"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/1271169199"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/7700846177"
    }
   ],
   "ios": [
    {
-    "fmt": "appid",
-    "fmtEn": "App ID",
-    "fmtAr": "معرّف التطبيق",
-    "name": "Turkish for Arabic iOS",
-    "incode": false,
-    "where": "Info.plist (معرّف اختبار حاليًا)",
-    "const": null
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~6204318711"
    },
    {
-    "fmt": "banner",
-    "fmtEn": "Banner",
-    "fmtAr": "بانر",
-    "name": "Turkish for Arabic - Banner - iOS",
-    "incode": true,
-    "where": "متغير البناء ADMOB_BANNER_IOS (فارغ = لا إعلان؛ في التطوير معرّف اختبار Google)",
-    "const": "bannerUnitId"
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/3578155372"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/3705760840"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/2392679171"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/4236630923"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/2265073702"
    }
   ]
  },
  "plans": [
   {
-   "n": "اشتراك أسبوعي",
-   "p": "com.roidnet.turkishforarabic.pro_weekly (السعر يُحدَّد في المتجر)"
+   "n": "pro_weekly — أسبوعي",
+   "p": "$1.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
   },
   {
-   "n": "اشتراك شهري",
-   "p": "com.roidnet.turkishforarabic.pro_monthly (السعر يُحدَّد في المتجر)"
+   "n": "pro_monthly — شهري",
+   "p": "$4.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
   },
   {
-   "n": "اشتراك سنوي",
-   "p": "com.roidnet.turkishforarabic.pro_yearly (السعر يُحدَّد في المتجر)"
+   "n": "pro_yearly — سنوي",
+   "p": "$34.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
   },
   {
-   "n": "مدى الحياة",
-   "p": "com.roidnet.turkishforarabic.pro_lifetime (السعر يُحدَّد في المتجر)"
+   "n": "pro_yrdisc — سنوي ترحيبي",
+   "p": "$22.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+  },
+  {
+   "n": "pro_lifetime — مدى الحياة",
+   "p": "$69.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+  },
+  {
+   "n": "pro_lifetime_discount — مدى الحياة مخفض",
+   "p": "$44.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
   }
  ],
- "appPrivacy": "App Store Connect > Apps > Turkish for Arabic Speakers > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
- "versionName": "1.3.1",
- "versionCode": "13",
+ "appPrivacy": "App Store Connect > Apps > Turkish for Arabic Speakers > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes): none — Tracking: No (no ATT prompt, IDFA not accessed)\nDATA LINKED TO YOU (tick 0 boxes): none\nDATA NOT LINKED TO YOU (tick 5 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Analytics + Third-Party Advertising | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nSource: store/app_privacy.md in the app repo; matches ios/Runner/PrivacyInfo.xcprivacy. No account, no Firebase.",
+ "versionName": "1.3.4",
+ "versionCode": "27",
  "pubspecName": "turkishforarabic",
  "pubspecDescription": "Turkish course for Arabic speakers: sounds, graded lessons, dialogues, vocabulary and a grammar quiz, offline.",
  "manifestLabel": "Learn Turkish",
@@ -122,5 +167,57 @@
  "repoUrl": "https://github.com/RoidNet-Ai/turkishforarabic",
  "dataSafetyCsv": true,
  "priceTable": true,
- "buildLabel": "1.3.1+13"
+ "buildLabel": "1.3.4+27",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "phone": "+905510185488",
+ "status": [
+  {
+   "label": "الحالة العامة (2026-12-12)",
+   "value": "الإصدار 1.3.4+27 — APK أُرسل إلى Telegram بانتظار اختبار Muhammad. لم يُقدَّم للمراجعة ولم يُنشر إنتاج بعد."
+  },
+  {
+   "label": "Google Play — الحالة",
+   "value": "internal على 1.3.2 (25)، production فارغ. المنتجات الستة ACTIVE والأسعار الجديدة مطبقة في 166 منطقة بمعادلة إقليمية رسمية (run 48992386164)."
+  },
+  {
+   "label": "Apple — الحالة",
+   "value": "App ID 6844229229. المنتجات الستة READY_TO_SUBMIT وأسعار USA كلها على الهدف. بعض الأقاليم ما زالت على السعر القديم (السنوي 75 إقليمًا، السنوي الترحيبي 73) بسبب حد معدل طلبات 429؛ إعادة تشغيل مجدولة الليلة لإكمالها بسعر أساسي واحد. نسخة ASC الحالية 1.0 PREPARE_FOR_SUBMISSION ولم يُرفع بناء 1.3.4 بعد."
+  },
+  {
+   "label": "الأسعار الموحدة Play + Apple (USD)",
+   "value": "أسبوعي 1.99 · شهري 4.99 · سنوي 34.99 · سنوي ترحيبي (yrdisc) 22.99 · مدى الحياة 69.99 · مدى الحياة مخفض 44.99. دراسة المنافسين: docs/pricing-study-2026-12-12.md في ريبو التطبيق."
+  },
+  {
+   "label": "المنتجات الستة وحالاتها",
+   "value": "pro_weekly / pro_monthly / pro_yearly / pro_yrdisc / pro_lifetime / pro_lifetime_discount — Google Play: كلها ACTIVE. Apple: كلها READY_TO_SUBMIT."
+  },
+  {
+   "label": "RevenueCat",
+   "value": "المشروع proj14eeb655 — 12 منتجًا (6 لكل منصة)، entitlement: pro، عرضا default + discount مربوطان بالمنصتين. الأعلام كلها true: ASC API key، subscription key، رقم البائع 91129713 مضبوط، Play service account مربوط."
+  },
+  {
+   "label": "AdMob",
+   "value": "تطبيقا Android وiOS باسم turkishforarabic، 5 وحدات لكل منصة (banner / interstitial / app open / rewarded / native) ومعرّفات أسرار الريبو الـ12 مطابقة حيًا. التطبيقان يدويان غير مرتبطين بالمتجر بعد (حالة ACTION_REQUIRED، يُربطان بعد النشر). المعرّفات في قسم AdMob أدناه."
+  },
+  {
+   "label": "روابط وتواصل",
+   "value": "Privacy: https://roidnet.com/links/app-privacy.html\nTerms: https://roidnet.com/links/app-terms.html\nPhone: +905510185488\nEmail: info@roidnet.com"
+  },
+  {
+   "label": "Data Safety وإعلانات Play — إجابات جاهزة",
+   "value": "يحتوي إعلانات (AdMob). Advertising ID: نعم، يُستخدم للتحليلات والإعلانات أو التسويق ومنع الاحتيال والأمان والامتثال. لا إنشاء حساب. Data Safety (من store/data_safety.csv): يجمع ويشارك Approximate location وApp interactions وDevice or other IDs (تحليلات/إعلانات/منع احتيال)، ويجمع ويشارك Diagnostics (تحليلات/منع احتيال)، ويجمع فقط User IDs (وظيفة التطبيق/تحليلات) وPurchase history (وظيفة التطبيق)؛ كلها مطلوبة؛ مشفر أثناء النقل؛ لا حذف بيانات عند الطلب. ملف CSV جاهز للتحميل من قسم البيانات العامة أدناه وللاستيراد في Play Console (App content > Data safety > Import)."
+  },
+  {
+   "label": "App Privacy — إجابات جاهزة",
+   "value": "لا تتبع (لا ATT ولا IDFA)، لا بيانات مرتبطة بالهوية. غير المرتبطة: Device ID (إعلانات طرف ثالث + تحليلات)، Coarse Location (إعلانات طرف ثالث)، Product Interaction (تحليلات + إعلانات طرف ثالث)، Purchase History (وظيفة التطبيق)، User ID (وظيفة التطبيق). التفاصيل القابلة للنسخ في قسم App Store Connect أدناه."
+  },
+  {
+   "label": "المحتوى المجاني",
+   "value": "35% من دروس وحوارات وعبارات كل دورة/قسم بحد أقصى 100 عنصر (A1 دروس 8/24، حوارات 4/11؛ A2-B1 دروس 6/18، حوارات 3/8؛ Everyday دروس 4/10، حوارات 5/14؛ موضوعات العبارات 2/7؛ جداول الأفعال 8/24)، 3 جولات تدريب/يوم، وإعلان مكافأة يفتح عنصرًا واحدًا أو 10 أسئلة (حد 3 فيديوهات/قسم/يوم)."
+  },
+  {
+   "label": "روابط الملفات",
+   "value": "Repo: https://github.com/RoidNet-Ai/turkishforarabic\nApp Privacy + Data Safety answers: https://github.com/RoidNet-Ai/turkishforarabic/blob/main/store/app_privacy.md\nData Safety CSV: https://github.com/RoidNet-Ai/turkishforarabic/blob/main/store/data_safety.csv\nPricing study: https://github.com/RoidNet-Ai/turkishforarabic/blob/main/docs/pricing-study-2026-12-12.md"
+  }
+ ]
 }
