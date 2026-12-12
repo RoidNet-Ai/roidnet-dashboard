@@ -107,27 +107,27 @@
  "plans": [
   {
    "n": "pro_weekly — أسبوعي",
-   "p": "$3.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+   "p": "$3.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
   },
   {
    "n": "pro_monthly — شهري",
-   "p": "$9.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+   "p": "$9.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
   },
   {
    "n": "pro_yearly — سنوي",
-   "p": "$39.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+   "p": "$39.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
   },
   {
    "n": "pro_yrdisc — سنوي مخفض",
-   "p": "$29.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+   "p": "$29.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
   },
   {
    "n": "pro_lifetime — مدى الحياة",
-   "p": "$79.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+   "p": "$79.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
   },
   {
    "n": "pro_lifetime_discount — مدى الحياة مخفض",
-   "p": "$59.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+   "p": "$59.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
   }
  ],
  "appPrivacy": "App Store Connect > Apps > Series 7, 63 & SIE Prep > App Privacy\nDATA USED TO TRACK YOU (tick 1 box):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nDATA NOT LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: App Functionality | Linked to you: No | Tracking: No",
@@ -159,19 +159,19 @@
  "status": [
   {
    "label": "الحالة العامة (2026-12-12)",
-   "value": "الإصدار 1.0.1+18 — Google Play أُرسل للمراجعة، وApple جاهز بالكامل بانتظار نشر إجابات App Privacy فقط."
+   "value": "الإصدار 1.0.1+18 — المتجران الآن في المراجعة: Google Play أُرسل، وApple أُرسل بعد نشر إجابات App Privacy."
   },
   {
    "label": "Google Play — الحالة",
    "value": "AAB 1.0.1 (18) على production بحالة draft (إلزامية لأول إصدار) والتغييرات مُرسلة للمراجعة. المنتجات الستة ACTIVE. يُنشر بعد موافقة المراجعة."
   },
   {
-   "label": "Apple — الحالة والمانع الوحيد",
-   "value": "Build 18 VALID مرفق بنسخة 1.0.1، الوصف و8 لقطات لكل لغة (en-US/ar-SA) مرفوعة، ومنتجات الشراء والاشتراكات في إرسال المراجعة READY_FOR_REVIEW. المانع حرفيًا: \"You must have published answers to your app's data usages.\" / \"Your app indicates that your track users.\" — انشر إجابات App Privacy أدناه في App Store Connect ثم أعد تشغيل workflow asc_submit (mode=submit) فيُرسل فورًا."
+   "label": "Apple — الحالة",
+   "value": "أُرسل للمراجعة: النسخة 1.0.1 WAITING_FOR_REVIEW، Build 18 VALID مرفق، submittedDate 2026-12-12T17:24:04Z (asc_submit mode=submit run 49003463971 نجاح؛ تحقق مستقل inspect run 49003530392). منتجا lifetime ومجموعة الاشتراكات والاشتراكات الأربعة كلها WAITING_FOR_REVIEW. الوصف و8 لقطات لكل لغة (en-US/ar-SA) مرفوعة."
   },
   {
-   "label": "App Privacy — خطوات النشر",
-   "value": "App Store Connect > Apps > Series 7, 63 & SIE Prep > App Privacy > Get Started/Edit. Tracking: Device ID فقط. Linked to you: لا شيء. Not linked: Device ID (Third-Party Advertising + App Functionality)، Purchase History (App Functionality)، Product Interaction (Analytics)، Crash Data (App Functionality). ثم Save ثم Publish."
+   "label": "App Privacy — منشورة ✅",
+   "value": "نشر Muhammad إجابات App Privacy في App Store Connect، فزال مانع الإرسال. الإجابات المنشورة: Tracking: Device ID فقط. Linked to you: لا شيء. Not linked: Device ID (Third-Party Advertising + App Functionality)، Purchase History (App Functionality)، Product Interaction (Analytics)، Crash Data (App Functionality). التفاصيل القابلة للنسخ في قسم App Privacy أدناه."
   },
   {
    "label": "الأسعار الموحدة Play + Apple (USD)",
@@ -179,7 +179,7 @@
   },
   {
    "label": "المنتجات الستة وحالاتها",
-   "value": "pro_weekly / pro_monthly / pro_yearly / pro_yrdisc / pro_lifetime / pro_lifetime_discount — Google Play: كلها ACTIVE. Apple: كلها READY_TO_SUBMIT ومضافة لإرسال المراجعة."
+   "value": "pro_weekly / pro_monthly / pro_yearly / pro_yrdisc / pro_lifetime / pro_lifetime_discount — Google Play: كلها ACTIVE. Apple: كلها WAITING_FOR_REVIEW مع النسخة 1.0.1."
   },
   {
    "label": "RevenueCat",
