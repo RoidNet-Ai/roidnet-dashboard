@@ -162,7 +162,7 @@ function klish(a){
   const en=a.android.find(x=>x.loc==="en-US")||a.android[0];
   const rec=CL[a.id]||{};
   const st=(CLI||[]).map(it=>{const r=rec[it.id];const ic=!r?"? غير متحقق":r.status==="done"?"✔ جاهز":r.status==="blocked"?"✖ متوقف":r.status==="todo"?"… ناقص":"? غير متحقق";return "- "+it.ar+": "+ic+(r&&(r.value||r.n!==undefined)?" ("+(r.value||(r.n+"/"+(it.of||"")))+")":"")+(r&&r.who==="user"?" [عليك]":r&&r.who==="agent"?" [علينا]":"")}).join("\n");
-  const t=["App: "+a.name+" ("+a.ar+")","Android package: "+a.package,"iOS bundle ID: "+a.bundle,"","Store title (en-US): "+en.title,"Short description (en-US): "+en.short,"Full description (en-US):",en.full,"","Play category: "+a.playCat,"App Store category: "+a.appleCat,"Tags: "+a.tags.join(", "),"","Privacy policy: https://roidnet.com/links/app-privacy.html","Terms of use: https://roidnet.com/links/app-terms.html","Phone: +963933025098","","الحالة (من لوحة الجاهزية، لم يُنشر شيء):",st||"- لا توجد بيانات جاهزية بعد (افتح اللوحة وأدخل الرمز)"].join("\n");
+  const t=["App: "+a.name+" ("+a.ar+")","Android package: "+a.package,"iOS bundle ID: "+a.bundle,"","Store title (en-US): "+en.title,"Short description (en-US): "+en.short,"Full description (en-US):",en.full,"","Play category: "+a.playCat,"App Store category: "+a.appleCat,"Tags: "+a.tags.join(", "),"","Privacy policy: https://roidnet.com/links/app-privacy.html","Terms of use: https://roidnet.com/links/app-terms.html","Phone: +905510185488","","الحالة (من لوحة الجاهزية، لم يُنشر شيء):",st||"- لا توجد بيانات جاهزية بعد (افتح اللوحة وأدخل الرمز)"].join("\n");
   const i=vals.push(t)-1;
   return `<details class="kl"><summary>الكليشة الجاهزة للتطبيق</summary><div class="sub">كل تفاصيل التطبيق في نص واحد (النص الإنجليزي en-US). اضغط نسخ ثم الصق.</div><button class="cp" data-i="${i}">نسخ الكليشة كاملة</button><details><summary>عرض النص</summary><pre>${esc(t)}</pre></details></details>`;
 }
@@ -240,7 +240,7 @@ async function app(id){
   <details class="sec play"><summary>🟢 Google Play Console</summary>
     ${field("الفئة (Category)",a.playCat,{ltr:1})}
     ${a.tags.map((t,i)=>field("الوسم "+(i+1)+" من "+a.tags.length+" (Tag)",t,{ltr:1,max:30})).join("")}
-    ${field("رقم الهاتف (Phone)","+963933025098",{ltr:1})}
+    ${field("رقم الهاتف (Phone)","+905510185488",{ltr:1})}
     </details>
   <details class="sec apple"><summary>🔵 App Store Connect</summary>
     ${field("الفئة الأساسية (Primary category)",a.appleCat,{ltr:1})}
