@@ -51,13 +51,88 @@
   }
  ],
  "admob": {
-  "android": [],
-  "ios": []
+  "android": [
+   {
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~6152347825"
+   },
+   {
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/8283687140"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/4404151884"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/1845884260"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/7342461360"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/5733158382"
+   }
+  ],
+  "ios": [
+   {
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~1718278791"
+   },
+   {
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/4269575462"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/9405197129"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/9777053016"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/2956493794"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/5465952116"
+   }
+  ]
  },
- "plans": [],
- "appPrivacy": "App Store Connect > Apps > Series 7, 63 & SIE Prep > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
- "versionName": "1.0.0",
- "versionCode": "2",
+ "plans": [
+  {
+   "n": "pro_weekly — أسبوعي",
+   "p": "$3.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+  },
+  {
+   "n": "pro_monthly — شهري",
+   "p": "$9.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+  },
+  {
+   "n": "pro_yearly — سنوي",
+   "p": "$39.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+  },
+  {
+   "n": "pro_yrdisc — سنوي مخفض",
+   "p": "$29.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+  },
+  {
+   "n": "pro_lifetime — مدى الحياة",
+   "p": "$79.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+  },
+  {
+   "n": "pro_lifetime_discount — مدى الحياة مخفض",
+   "p": "$59.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+  }
+ ],
+ "appPrivacy": "App Store Connect > Apps > Series 7, 63 & SIE Prep > App Privacy\nDATA USED TO TRACK YOU (tick 1 box):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nDATA NOT LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: App Functionality | Linked to you: No | Tracking: No",
+ "versionName": "1.0.1",
+ "versionCode": "18",
  "pubspecName": "series7series63",
  "pubspecDescription": "Practice questions for the FINRA SIE, Series 7 and Series 63 exams.",
  "manifestLabel": "Series 7, 63 & SIE Prep",
@@ -78,5 +153,57 @@
  "repoUrl": "https://github.com/RoidNet-Ai/series7series63",
  "dataSafetyCsv": true,
  "priceTable": true,
- "buildLabel": "1.0.0+2"
+ "buildLabel": "1.0.1+18",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "phone": "+905510185488",
+ "status": [
+  {
+   "label": "الحالة العامة (2026-12-12)",
+   "value": "الإصدار 1.0.1+18 — Google Play أُرسل للمراجعة، وApple جاهز بالكامل بانتظار نشر إجابات App Privacy فقط."
+  },
+  {
+   "label": "Google Play — الحالة",
+   "value": "AAB 1.0.1 (18) على production بحالة draft (إلزامية لأول إصدار) والتغييرات مُرسلة للمراجعة. المنتجات الستة ACTIVE. يُنشر بعد موافقة المراجعة."
+  },
+  {
+   "label": "Apple — الحالة والمانع الوحيد",
+   "value": "Build 18 VALID مرفق بنسخة 1.0.1، الوصف و8 لقطات لكل لغة (en-US/ar-SA) مرفوعة، ومنتجات الشراء والاشتراكات في إرسال المراجعة READY_FOR_REVIEW. المانع حرفيًا: \"You must have published answers to your app's data usages.\" / \"Your app indicates that your track users.\" — انشر إجابات App Privacy أدناه في App Store Connect ثم أعد تشغيل workflow asc_submit (mode=submit) فيُرسل فورًا."
+  },
+  {
+   "label": "App Privacy — خطوات النشر",
+   "value": "App Store Connect > Apps > Series 7, 63 & SIE Prep > App Privacy > Get Started/Edit. Tracking: Device ID فقط. Linked to you: لا شيء. Not linked: Device ID (Third-Party Advertising + App Functionality)، Purchase History (App Functionality)، Product Interaction (Analytics)، Crash Data (App Functionality). ثم Save ثم Publish."
+  },
+  {
+   "label": "الأسعار الموحدة Play + Apple (USD)",
+   "value": "أسبوعي 3.99 · شهري 9.99 · سنوي 39.99 · سنوي مخفض (yrdisc) 29.99 · مدى الحياة 79.99 · مدى الحياة مخفض 59.99. دراسة المنافسين: store/pricing-study-2026-12-12.md في ريبو التطبيق."
+  },
+  {
+   "label": "المنتجات الستة وحالاتها",
+   "value": "pro_weekly / pro_monthly / pro_yearly / pro_yrdisc / pro_lifetime / pro_lifetime_discount — Google Play: كلها ACTIVE. Apple: كلها READY_TO_SUBMIT ومضافة لإرسال المراجعة."
+  },
+  {
+   "label": "RevenueCat",
+   "value": "المشروع proje0e35229 — 12 منتجًا (6 لكل منصة)، entitlement: pro، عرضا default + welcome كاملان. الأعلام كلها true: ASC API key، subscription key، رقم البائع مضبوط، Play service account مربوط."
+  },
+  {
+   "label": "AdMob",
+   "value": "تطبيقا Android وiOS، 5 وحدات لكل منصة (banner / interstitial / app open / rewarded / native)، المعرّفات في قسم AdMob أدناه. التطبيقان يدويان غير مرتبطين بالمتجر بعد (يُربطان بعد النشر)."
+  },
+  {
+   "label": "روابط وتواصل",
+   "value": "Privacy: https://roidnet.com/links/app-privacy.html\nTerms: https://roidnet.com/links/app-terms.html\nPhone: +905510185488\nEmail: info@roidnet.com"
+  },
+  {
+   "label": "Data Safety وإعلانات Play",
+   "value": "Advertising ID: نعم، يُستخدم للتحليلات والإعلانات ومنع الاحتيال. الجمهور المستهدف: 18+. يحتوي إعلانات. التصنيف: IARC 3+ / ESRB Everyone / PEGI 3. Data Safety: يجمع ويشارك Device/other IDs للإعلانات، ويجمع Purchase history وApp interactions وCrash logs؛ مشفر أثناء النقل؛ لا إنشاء حساب. ملف CSV جاهز للتحميل من قسم البيانات العامة أدناه."
+  },
+  {
+   "label": "المحتوى المجاني",
+   "value": "423 من 1,205 سؤالًا مجانيًا (35% من كل بنك من البنوك الـ15، بحد أقصى 100/بنك)، 25 إجابة تدريب/يوم + امتحان تجريبي/يوم، وإعلان مكافأة يفتح 10 أسئلة/بنك (حد 3 فيديوهات/بنك/يوم)."
+  },
+  {
+   "label": "روابط الملفات",
+   "value": "Repo: https://github.com/RoidNet-Ai/series7series63\nApp Privacy answers: https://github.com/RoidNet-Ai/series7series63/blob/main/store/app_privacy.md\nPricing study: https://github.com/RoidNet-Ai/series7series63/blob/main/store/pricing-study-2026-12-12.md"
+  }
+ ]
 }

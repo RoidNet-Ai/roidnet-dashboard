@@ -116,7 +116,18 @@ function input(a,key,label,ph){
   const f=(CFG[a.id]||{})[key];
   return `<div class="f"><div class="l">${esc(label)}</div><input class="in" data-app="${a.id}" data-key="${key}" value="${esc(f?f.v:"")}" placeholder="${esc(ph)}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="sv" data-app="${a.id}" data-key="${key}">حفظ</button><div class="m" data-st="${a.id}|${key}">${chip(f)}</div></div>`;
 }
+function statusSec(a){
+  if(!a.status||!a.status.length)return "";
+  return `<details class="sec gen" open><summary>حالة المتاجر والإجابات الجاهزة${a.buildLabel?" · "+esc(a.buildLabel):""}</summary>${a.status.map(s=>field(s.label,s.value)).join("")}</details>`;
+}
 function admobSec(a){
+  const ro=(plat,title)=>{
+    const list=(a.admob&&a.admob[plat])||[];
+    if(!list.length)return null;
+    return `<div class="blk"><h3>${title}</h3>${list.map(u=>field((plat==="android"?"🤖 ":"🍎 ")+(u.format||u.n||"unit"),u.unit_id||u.id||u.p,{ltr:1})).join("")}</div>`;
+  };
+  const ra=ro("android","Android"),ri=ro("ios","iOS");
+  if(ra&&ri)return `<details class="sec ads"><summary>AdMob</summary>${ra}${ri}</details>`;
   const U=[["appid","App ID","ca-app-pub-0000000000000000~0000000000"],["banner","Banner"],["interstitial","Interstitial"],["rewarded","Rewarded"],["native","Native"],["appopen","App open"]];
   const one=(plat,title)=>`<div class="blk"><h3>${title}</h3>${U.map(([f,l,ph])=>{
     const key=plat+":"+f,c=(CFG[a.id]||{})[key];
@@ -162,7 +173,7 @@ function klish(a){
   const en=a.android.find(x=>x.loc==="en-US")||a.android[0];
   const rec=CL[a.id]||{};
   const st=(CLI||[]).map(it=>{const r=rec[it.id];const ic=!r?"? غير متحقق":r.status==="done"?"✔ جاهز":r.status==="blocked"?"✖ متوقف":r.status==="todo"?"… ناقص":"? غير متحقق";return "- "+it.ar+": "+ic+(r&&(r.value||r.n!==undefined)?" ("+(r.value||(r.n+"/"+(it.of||"")))+")":"")+(r&&r.who==="user"?" [عليك]":r&&r.who==="agent"?" [علينا]":"")}).join("\n");
-  const t=["App: "+a.name+" ("+a.ar+")","Android package: "+a.package,"iOS bundle ID: "+a.bundle,"","Store title (en-US): "+en.title,"Short description (en-US): "+en.short,"Full description (en-US):",en.full,"","Play category: "+a.playCat,"App Store category: "+a.appleCat,"Tags: "+a.tags.join(", "),"","Privacy policy: https://roidnet.com/links/app-privacy.html","Terms of use: https://roidnet.com/links/app-terms.html","Phone: +905510185488","","الحالة (من لوحة الجاهزية، لم يُنشر شيء):",st||"- لا توجد بيانات جاهزية بعد (افتح اللوحة وأدخل الرمز)"].join("\n");
+  const t=["App: "+a.name+" ("+a.ar+")","Android package: "+a.package,"iOS bundle ID: "+a.bundle,"","Store title (en-US): "+en.title,"Short description (en-US): "+en.short,"Full description (en-US):",en.full,"","Play category: "+a.playCat,"App Store category: "+a.appleCat,"Tags: "+a.tags.join(", "),"","Privacy policy: https://roidnet.com/links/app-privacy.html","Terms of use: https://roidnet.com/links/app-terms.html","Phone: +905510185488","","الحالة (من لوحة الجاهزية):",st||"- لا توجد بيانات جاهزية بعد (افتح اللوحة وأدخل الرمز)",...(a.status||[]).map(s=>s.label+": "+s.value)].join("\n");
   const i=vals.push(t)-1;
   return `<details class="kl"><summary>الكليشة الجاهزة للتطبيق</summary><div class="sub">كل تفاصيل التطبيق في نص واحد (النص الإنجليزي en-US). اضغط نسخ ثم الصق.</div><button class="cp" data-i="${i}">نسخ الكليشة كاملة</button><details><summary>عرض النص</summary><pre>${esc(t)}</pre></details></details>`;
 }
@@ -178,8 +189,10 @@ function pvHtml(v){
   const ls=v.split("\n"),path=ls[0];let g="",h="",n=0;
   const cp=t=>`<button class="cp sm" data-i="${vals.push(t)-1}">نسخ</button>`;
   for(const L of ls){
-    if(/^DATA LINKED/.test(L)){g="l";h+=`<div class="gh l">مرتبطة بك (4)</div>`;continue}
-    if(/^DATA NOT LINKED/.test(L)){g="u";h+=`<div class="gh u">غير مرتبطة بك (4)</div>`;continue}
+    const cnt=(L.match(/tick (\d+)/)||[])[1];
+    if(/^DATA USED TO TRACK/.test(L)){g="l";h+=`<div class="gh l">تُستخدم للتتبع (${cnt||1})</div>`;continue}
+    if(/^DATA LINKED/.test(L)){g="l";h+=`<div class="gh l">مرتبطة بك (${cnt||4})</div>`+(cnt==="0"?`<div class="note">لا شيء — اترك هذا القسم فارغًا.</div>`:"");continue}
+    if(/^DATA NOT LINKED/.test(L)){g="u";h+=`<div class="gh u">غير مرتبطة بك (${cnt||4})</div>`;continue}
     const m=L.match(/^(.+?) \| Purposes: (.+?) \| Linked to you: (Yes|No) \| Tracking: (Yes|No)$/);if(!m)continue;
     n++;const ch=m[2].split(" + ").map(p=>`<span class="c p">${esc(p)}</span>`).join("")+`<span class="c ${m[3]=="Yes"?"lk":"nl"}">Linked: ${m[3]}</span><span class="c ${m[4]=="Yes"?"y":"no"}">Tracking: ${m[4]}</span>`;
     h+=`<div class="it ${g}"><div class="n">${n}</div><div class="bd"><div class="nm"><span>${esc(m[1])}</span>${cp(m[1])}</div><div class="ch">${ch}</div></div></div>`;
@@ -234,7 +247,7 @@ async function app(id){
   const apple=a.ios.map((x,i)=>`<details ${i===0?"open":""}><summary>${esc(ln(x.loc))}</summary><div>
     ${field("الاسم (Name)",x.name,{max:30})}${field("العنوان الفرعي (Subtitle)",x.subtitle,{max:30})}${field("النص الترويجي (Promotional text)",x.promotional_text,{max:170})}${field("الوصف (Description)",x.description,{max:4000})}${field("الكلمات المفتاحية (Keywords)",x.keywords,{max:100})}
     ${field("Support URL",a.support,{ltr:1})}${field("Marketing URL",a.marketing,{ltr:1})}</div></details>`).join("");
-  $("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(a.ar)}</h1>${noauth}${needSec(id)}
+  $("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(a.ar)}</h1>${noauth}${needSec(id)}${statusSec(a)}
   <details class="sec gen"><summary>بيانات عامة (للمتجرين)</summary>
     ${field("Privacy policy URL","https://roidnet.com/links/app-privacy.html",{ltr:1})}${field("Terms of use URL","https://roidnet.com/links/app-terms.html",{ltr:1})}<a class="dl" href="data-safety/${id}.csv" download="data_safety_${id}.csv">تحميل ملف Data safety (CSV)</a></details>
   <details class="sec play"><summary>🟢 Google Play Console</summary>
