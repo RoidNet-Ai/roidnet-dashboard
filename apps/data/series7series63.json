@@ -206,8 +206,8 @@
       "value": "Repo: https://github.com/RoidNet-Ai/series7series63\nApp Privacy answers: https://github.com/RoidNet-Ai/series7series63/blob/main/store/app_privacy.md\nPricing study: https://github.com/RoidNet-Ai/series7series63/blob/main/store/pricing-study-2026-12-12.md"
     },
     {
-      "label": "أصول المتاجر — فحص حي 2026-12-12",
-      "value": "Apple (asc inspect run 49003926146): en-US وar-SA — APP_IPHONE_67 ‏8/8 COMPLETE ‏1290x2796، وAPP_IPAD_PRO_3GEN_129 ‏5/5 COMPLETE ‏2064x2752 لكل لغة، بلا أخطاء. Google Play (play_images_state run 49004285886): en-US وar — icon ‏1، featureGraphic ‏1 ‏(1024x500، مطابقة للريبو)، phoneScreenshots ‏8 لكل لغة؛ لقطات التابلت 7/10 بوصة: 0 (اختيارية). لا نقص في الأصول المطلوبة."
+      "label": "أصول المتاجر — اكتمال الصور 2026-12-12",
+      "value": "Apple حيًا: en-US/ar-SA iPhone67 ‏8/8 + iPad129 ‏5/5 COMPLETE. جُهّزت 09/10 (بحث/وضع ليلي) في الريبو للوصول إلى 10/10 iPhone وiPad، لكن Apple رفض الإضافة أثناء WAITING_FOR_REVIEW ‏(409: Can't Create Screenshot while Waiting For Review) — تُرفع فور انتهاء المراجعة بأداة asc_add_screenshots. الهيدر 3840x1646 وصورة نتائج البحث 3840x2560 باللغتين رُفعتا إلى Asset Library ‏(CREATIVE_ASSETS ‏4، PREPARE_FOR_SUBMISSION) ورفض Apple وضعهما أثناء المراجعة ‏(409 placement not permitted) — يُوضعان بعد الموافقة بأداة asc_assets. Play حيًا: en-US/ar icon ‏1 + featureGraphic ‏1 + phoneScreenshots ‏8 (حد Play الأقصى 8؛ رفض 10 حرفيًا)؛ 09/10 جاهزتان في الريبو. الأدلة: runs 49003926146/49004285886/49005163069/49007134094/49007137505/49007384645."
     }
   ]
 }
