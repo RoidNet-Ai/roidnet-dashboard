@@ -4,7 +4,7 @@
   "name": "Bedtime Stories to Read Aloud",
   "ar": "حكايات قبل النوم",
   "package": "com.roidnet.bedtimestories",
-  "bundle": "com.roidnet.qisas",
+  "bundle": "com.roidnet.bedtimestories",
   "version": "1.0.0+1",
   "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=bedtimestories",
   "terms": "https://roidnet.com/links/app-terms.html?utm_source=bedtimestories",
