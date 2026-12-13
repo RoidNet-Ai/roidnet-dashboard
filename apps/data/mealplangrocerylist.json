@@ -1,0 +1,29 @@
+{
+  "id": "mealplangrocerylist",
+  "verifiedStorePage": true,
+  "name": "Meal Planner & Grocery List",
+  "ar": "خطة الوجبات وقائمة التسوق",
+  "package": "com.roidnet.mealplan.grocerylist",
+  "bundle": "com.roidnet.mealplan.grocerylist",
+  "version": "1.0.0+1",
+  "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=mealplan.grocerylist",
+  "terms": "https://roidnet.com/links/app-terms.html?utm_source=mealplan.grocerylist",
+  "android": [
+    {
+      "loc": "en-US",
+      "title": "Meal Planner & Grocery List",
+      "short": "Weekly family dinners and one grocery list, scaled to your table, offline.",
+      "full": "Plan the week’s dinners and shop once.\n\nTell the app how many people you are cooking for and how many nights you need. Choose the pantry you actually cook from - Levantine or Gulf - and whether you want to cook once and eat twice. You get the week's dinners and one grocery list, every quantity already scaled to your table.\n\nWHAT YOU GET\n- 36 original recipes written for this app, in English and Arabic: kabsa, maqluba, musakhan, machboos, mujadara, sayadieh, harees, thareed, salona, kafta, shish tawook, freekeh, mloukhiyeh, stuffed zucchini, baked kibbeh and more.\n- Portion scaling built in. Change from four people to seven and every quantity follows.\n- Leftovers planned, not accidental. A pot that feeds two nights is cooked once and counted twice.\n- One grocery list, grouped by aisle, with ticks you keep while you shop, and copy or share as text.\n- Levantine and Gulf pantry packs: the twelve or ten things a working kitchen keeps, and why each one matters.\n- 18 substitution cards for when something is missing: no tahini, no sumac, no loomi, no ghee, no lamb, no fresh tomatoes, and ways to stretch a meat stew.\n- Works offline. No account, no sign-in, no bank connection.\n\nWHO IT IS FOR\nFamilies and anyone cooking Levantine or Gulf food who is tired of deciding at 6pm. Recipes are written for beginners: temperatures, times, and what to do when it goes wrong.\n\nThis app is a cooking planner. It is not medical, nutritional or dietary advice and it does not check allergies for you. Always cook meat, poultry, eggs and fish to safe internal temperatures, and read labels if anyone at the table has an allergy."
+    },
+    {
+      "loc": "ar",
+      "title": "خطة الوجبات وقائمة التسوق",
+      "short": "عشاء الأسبوع وقائمة تسوق واحدة، بمقادير على قياس أهل البيت، وبلا إنترنت.",
+      "full": "خطّط عشاء الأسبوع واشترِ مرة واحدة.\n\nقل للتطبيق كم شخصًا تطبخ لهم وكم ليلة تحتاج. اختر المؤونة التي تطبخ منها فعلًا - شامي أو خليجي - وهل تريد أن تطبخ مرة وتأكل مرتين. تحصل على عشاء الأسبوع وقائمة تسوق واحدة، وكل كمية فيها مقاسة على عدد أهل البيت.\n\nما تحصل عليه\n- ٣٦ وصفة أصلية كُتبت لهذا التطبيق، بالعربية والإنجليزية: كبسة، مقلوبة، مسخّن، مجبوس، مجدرة، صيادية، هريس، ثريد، صالونة، كفتة، شيش طاووق، فريكة، ملوخية، كوسا محشي، كبة بالصينية وغيرها.\n- حساب المقادير مدمج. غيّر العدد من أربعة إلى سبعة وتتبع كل كمية.\n- البواقي مخططة لا صدفة. القدر الذي يكفي ليلتين يُطبخ مرة ويُحسب مرتين.\n- قائمة تسوق واحدة مرتبة حسب أقسام السوق، بعلامات تحفظها أثناء الشراء، ونسخ أو مشاركة كنص.\n- مؤونة المطبخ الشامي والخليجي: الاثنا عشر أو العشرة أشياء التي يحتفظ بها مطبخ عامل، ولماذا يهم كل منها.\n- ١٨ بطاقة بديل لما ينقصك: بلا طحينة، بلا سماق، بلا لومي، بلا سمنة، بلا لحم غنم، بلا بندورة طازجة، وأفكار لزيادة كمية يخنة اللحم.\n- يعمل بلا إنترنت. بلا حساب، بلا تسجيل، بلا ربط بنك.\n\nلمن هذا التطبيق\nللعائلات ولكل من يطبخ الشامي أو الخليجي وتعب من قرار السادسة مساءً. الوصفات مكتوبة للمبتدئ: حرارة، ووقت، وماذا تفعل إذا لم تنجح.\n\nهذا التطبيق منظّم طبخ. ليس نصيحة طبية أو غذائية ولا يفحص الحساسية عنك. اطهُ اللحم والدجاج والبيض والسمك دائمًا حتى حرارة آمنة، واقرأ المكونات إذا كان لدى أحد على الطاولة حساسية."
+    }
+  ],
+  "ios": [],
+  "playAnswers": [],
+  "appleAnswers": [],
+  "source": "https://github.com/RoidNet-Ai/mealplangrocerylist"
+}

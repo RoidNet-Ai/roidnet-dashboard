@@ -1,0 +1,16 @@
+{
+  "id": "securityplusprep",
+  "verifiedStorePage": true,
+  "name": "Security+ Prep",
+  "ar": "Security+ Prep",
+  "package": "com.roidnet.securityplusprep",
+  "bundle": "com.roidnet.securityplusprep",
+  "version": "1.0.0+1",
+  "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=securityplusprep",
+  "terms": "https://roidnet.com/links/app-terms.html?utm_source=securityplusprep",
+  "android": [],
+  "ios": [],
+  "playAnswers": [],
+  "appleAnswers": [],
+  "source": "https://github.com/RoidNet-Ai/securityplusprep"
+}

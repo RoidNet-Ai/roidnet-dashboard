@@ -1,0 +1,29 @@
+{
+  "id": "bedtimestories",
+  "verifiedStorePage": true,
+  "name": "Bedtime Stories to Read Aloud",
+  "ar": "حكايات قبل النوم",
+  "package": "com.roidnet.bedtimestories",
+  "bundle": "com.roidnet.qisas",
+  "version": "1.0.0+1",
+  "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=bedtimestories",
+  "terms": "https://roidnet.com/links/app-terms.html?utm_source=bedtimestories",
+  "android": [
+    {
+      "loc": "en-US",
+      "title": "Bedtime Stories to Read Aloud",
+      "shortNote": "الوصف الموجود يحتاج تحديثًا ومراجعة قبل استخدامه للنشر.",
+      "fullNote": "الوصف الموجود يحتاج تحديثًا ومراجعة قبل استخدامه للنشر."
+    },
+    {
+      "loc": "ar",
+      "title": "حكايات قبل النوم",
+      "shortNote": "الوصف الموجود يحتاج تحديثًا ومراجعة قبل استخدامه للنشر.",
+      "fullNote": "الوصف الموجود يحتاج تحديثًا ومراجعة قبل استخدامه للنشر."
+    }
+  ],
+  "ios": [],
+  "playAnswers": [],
+  "appleAnswers": [],
+  "source": "https://github.com/RoidNet-Ai/bedtimestories"
+}

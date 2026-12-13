@@ -1,0 +1,16 @@
+{
+  "id": "awscloudpractitioner",
+  "verifiedStorePage": true,
+  "name": "AWS Cloud Practitioner",
+  "ar": "AWS Cloud Practitioner",
+  "package": "com.roidnet.awscloudpractitioner",
+  "bundle": "com.roidnet.awscloudpractitioner",
+  "version": "1.0.0+1",
+  "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=awscloudpractitioner",
+  "terms": "https://roidnet.com/links/app-terms.html?utm_source=awscloudpractitioner",
+  "android": [],
+  "ios": [],
+  "playAnswers": [],
+  "appleAnswers": [],
+  "source": null
+}

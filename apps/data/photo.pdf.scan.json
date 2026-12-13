@@ -1,0 +1,16 @@
+{
+  "id": "photo.pdf.scan",
+  "verifiedStorePage": true,
+  "name": "Photo to PDF & Compress",
+  "ar": "تحويل الصور إلى بي دي إف",
+  "package": "com.roidnet.photo.pdf.scan",
+  "bundle": "com.roidnet.photo.pdf.scan",
+  "version": "0.1.0+1",
+  "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=photo.pdf.scan",
+  "terms": "https://roidnet.com/links/app-terms.html?utm_source=photo.pdf.scan",
+  "android": [],
+  "ios": [],
+  "playAnswers": [],
+  "appleAnswers": [],
+  "source": "https://github.com/RoidNet-Ai/photo.pdf.scan"
+}

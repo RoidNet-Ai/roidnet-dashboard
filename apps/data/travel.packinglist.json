@@ -1,0 +1,16 @@
+{
+  "id": "travel.packinglist",
+  "verifiedStorePage": true,
+  "name": "Travel Packing List",
+  "ar": "قائمة تجهيز السفر",
+  "package": "com.roidnet.travel.packinglist",
+  "bundle": "com.roidnet.travel.packinglist",
+  "version": "1.0.0+1",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html",
+  "android": [],
+  "ios": [],
+  "playAnswers": [],
+  "appleAnswers": [],
+  "source": "https://github.com/RoidNet-Ai/travel.packinglist"
+}

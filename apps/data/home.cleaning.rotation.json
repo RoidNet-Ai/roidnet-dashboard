@@ -1,0 +1,16 @@
+{
+  "id": "home.cleaning.rotation",
+  "verifiedStorePage": true,
+  "name": "Room-by-Room Cleaning",
+  "ar": "جدول تنظيف البيت",
+  "package": "com.roidnet.home.cleaning.rotation",
+  "bundle": "com.roidnet.home.cleaning.rotation",
+  "version": "0.1.0+1",
+  "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=home.cleaning.rotation",
+  "terms": "https://roidnet.com/links/app-terms.html?utm_source=home.cleaning.rotation",
+  "android": [],
+  "ios": [],
+  "playAnswers": [],
+  "appleAnswers": [],
+  "source": "https://github.com/RoidNet-Ai/home.cleaning.rotation"
+}

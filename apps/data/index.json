@@ -152,5 +152,85 @@
   "package": "com.roidnet.quitvaping.vapefree",
   "icon": "",
   "current": false
+ },
+ {
+  "id": "mealplangrocerylist",
+  "ar": "خطة الوجبات وقائمة التسوق",
+  "name": "Meal Planner & Grocery List",
+  "package": "com.roidnet.mealplan.grocerylist",
+  "version": "1.0.0+1",
+  "current": true
+ },
+ {
+  "id": "budgetplanner",
+  "ar": "Budget Planner",
+  "name": "Budget Planner",
+  "package": "com.roidnet.budgetplanner",
+  "version": "1.0.0+1",
+  "current": true
+ },
+ {
+  "id": "travel.packinglist",
+  "ar": "قائمة تجهيز السفر",
+  "name": "Travel Packing List",
+  "package": "com.roidnet.travel.packinglist",
+  "version": "1.0.0+1",
+  "current": true
+ },
+ {
+  "id": "photo.pdf.scan",
+  "ar": "تحويل الصور إلى بي دي إف",
+  "name": "Photo to PDF & Compress",
+  "package": "com.roidnet.photo.pdf.scan",
+  "version": "0.1.0+1",
+  "current": true
+ },
+ {
+  "id": "home.cleaning.rotation",
+  "ar": "جدول تنظيف البيت",
+  "name": "Room-by-Room Cleaning",
+  "package": "com.roidnet.home.cleaning.rotation",
+  "version": "0.1.0+1",
+  "current": true
+ },
+ {
+  "id": "walkingplan",
+  "ar": "خطة المشي",
+  "name": "Walking Plan: Start From Zero",
+  "package": "com.roidnet.walkingplan",
+  "version": "1.0.0+1",
+  "current": true
+ },
+ {
+  "id": "bedtimestories",
+  "ar": "حكايات قبل النوم",
+  "name": "Bedtime Stories to Read Aloud",
+  "package": "com.roidnet.bedtimestories",
+  "version": "1.0.0+1",
+  "current": true
+ },
+ {
+  "id": "islamicquiz",
+  "ar": "Islamic Quiz",
+  "name": "Islamic Quiz",
+  "package": "com.roidnet.islamicquiz",
+  "version": "1.0.0+1",
+  "current": true
+ },
+ {
+  "id": "securityplusprep",
+  "ar": "Security+ Prep",
+  "name": "Security+ Prep",
+  "package": "com.roidnet.securityplusprep",
+  "version": "1.0.0+1",
+  "current": true
+ },
+ {
+  "id": "awscloudpractitioner",
+  "ar": "AWS Cloud Practitioner",
+  "name": "AWS Cloud Practitioner",
+  "package": "com.roidnet.awscloudpractitioner",
+  "version": "1.0.0+1",
+  "current": true
  }
 ]

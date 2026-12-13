@@ -1,0 +1,29 @@
+{
+  "id": "budgetplanner",
+  "verifiedStorePage": true,
+  "name": "Budget Planner",
+  "ar": "Budget Planner",
+  "package": "com.roidnet.budgetplanner",
+  "bundle": "com.roidnet.budgetplanner",
+  "version": "1.0.0+1",
+  "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=budgetplanner",
+  "terms": "https://roidnet.com/links/app-terms.html?utm_source=budgetplanner",
+  "android": [
+    {
+      "loc": "en-US",
+      "title": "Budget Planner",
+      "short": "Split a monthly income into needs, wants and savings.",
+      "fullNote": "الوصف الموجود يحتاج تحديثًا ومراجعة قبل استخدامه للنشر."
+    },
+    {
+      "loc": "ar-SA",
+      "title": "مخطط الميزانية",
+      "short": "قسم الدخل الشهري إلى حاجات ورغبات وادخار.",
+      "fullNote": "الوصف الموجود يحتاج تحديثًا ومراجعة قبل استخدامه للنشر."
+    }
+  ],
+  "ios": [],
+  "playAnswers": [],
+  "appleAnswers": [],
+  "source": null
+}

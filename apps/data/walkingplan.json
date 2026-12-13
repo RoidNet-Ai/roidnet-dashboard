@@ -1,0 +1,29 @@
+{
+  "id": "walkingplan",
+  "verifiedStorePage": true,
+  "name": "Walking Plan: Start From Zero",
+  "ar": "خطة المشي",
+  "package": "com.roidnet.walkingplan",
+  "bundle": "com.roidnet.walkingplan",
+  "version": "1.0.0+1",
+  "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=walkingplan",
+  "terms": "https://roidnet.com/links/app-terms.html?utm_source=walkingplan",
+  "android": [
+    {
+      "loc": "en-US",
+      "title": "Walking Plan: Start From Zero",
+      "short": "A simple walking plan for beginners: today's walk, a timer, no numbers.",
+      "full": "A walking plan for people who are starting from zero.\n\nOpen the app and it tells you one thing: today's walk, and how long it takes. Start the timer, walk, and it tells you when to stop. That is the whole app.\n\nWHAT IS INSIDE\n- Three plans, written for this app: Starting from zero (8 weeks, 3 walks a week, 5 to 25 minutes), I walk a little (6 weeks, 4 walks a week, 10 to 35 minutes), and I walk most days (4 weeks, 4 walks a week, 20 to 45 minutes).\n- 66 walks in total. Every walk has a pace, an outdoor route note, an indoor alternative for rainy days, and one line that explains why the plan is shaped that way.\n- A missed week does not restart you. If it has been a while, the app offers to pick up where you stopped, or to step back one week for an easier return.\n- Works offline. No account. No ads.\n\nWHAT THIS APP DOES NOT DO\nNo calorie counting. No weight promises. No numbers about your body. It gives you a walk, and that is all.\n\nHEALTH NOTE\nThis is a plan, not medical advice. It does not diagnose or treat anything. If you have a heart condition, high blood pressure, diabetes, joint or back problems, you are pregnant, or you have not been active for a long time, check with a doctor before you start. Stop and rest if you feel chest pain, dizziness, or unusual shortness of breath, and seek medical help.\n\nArabic and English are both included."
+    },
+    {
+      "loc": "ar",
+      "title": "خطة المشي: ابدأ من الصفر",
+      "short": "خطة مشي بسيطة للمبتدئين: مشية اليوم، مؤقت، وبلا أرقام عن جسمك.",
+      "full": "خطة مشي لمن يبدأ من الصفر.\n\nتفتح التطبيق فيخبرك بشيء واحد: مشية اليوم، وكم تستغرق. تبدأ المؤقت، تمشي، ويخبرك متى تتوقف. هذا هو التطبيق كله.\n\nما في الداخل\n- ثلاث خطط مكتوبة لهذا التطبيق: أبدأ من الصفر (٨ أسابيع، ٣ مشيات أسبوعيًا، من ٥ إلى ٢٥ دقيقة)، أمشي قليلًا (٦ أسابيع، ٤ مشيات أسبوعيًا، من ١٠ إلى ٣٥ دقيقة)، وأمشي معظم الأيام (٤ أسابيع، ٤ مشيات أسبوعيًا، من ٢٠ إلى ٤٥ دقيقة).\n- ٦٦ مشية في المجموع. لكل مشية سرعة، وملاحظة طريق في الخارج، وبديل داخلي لأيام المطر، وسطر واحد يشرح لماذا بُنيت الخطة بهذا الشكل.\n- إذا فوّت أسبوعًا لا تعود من الصفر: يعرض عليك التطبيق أن تكمل من حيث توقفت، أو أن ترجع أسبوعًا واحدًا لعودة أسهل.\n- يعمل دون إنترنت. بلا حساب. بلا إعلانات.\n\nما لا يفعله التطبيق\nلا يحسب السعرات. لا يَعِد بالوزن. لا يعطيك أرقامًا عن جسمك. يعطيك مشية، وهذا كل شيء.\n\nملاحظة صحية\nهذه خطة، وليست نصيحة طبية. لا تشخّص ولا تعالج شيئًا. إن كان لديك مرض في القلب أو ضغط مرتفع أو سكري أو مشاكل في المفاصل أو الظهر، أو كنت حاملًا، أو لم تكن نشيطًا منذ مدة طويلة، فاستشر طبيبًا قبل أن تبدأ. توقف واسترح إن شعرت بألم في الصدر أو دوخة أو ضيق نفس غير معتاد، واطلب المساعدة الطبية.\n\nالتطبيق بالعربية والإنجليزية."
+    }
+  ],
+  "ios": [],
+  "playAnswers": [],
+  "appleAnswers": [],
+  "source": "https://github.com/RoidNet-Ai/walkingplan"
+}

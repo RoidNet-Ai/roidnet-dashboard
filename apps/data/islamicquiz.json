@@ -1,0 +1,29 @@
+{
+  "id": "islamicquiz",
+  "verifiedStorePage": true,
+  "name": "Islamic Quiz",
+  "ar": "Islamic Quiz",
+  "package": "com.roidnet.islamicquiz",
+  "bundle": "com.roidnet.islamicquiz",
+  "version": "1.0.0+1",
+  "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=islamicquiz",
+  "terms": "https://roidnet.com/links/app-terms.html?utm_source=islamicquiz",
+  "android": [
+    {
+      "loc": "en-US",
+      "title": "Islamic Quiz: Daily Challenge",
+      "short": "Arabic Islamic quiz: prophets, Quran, sira, fiqh, with daily duels.",
+      "full": "Islamic Quiz: Daily Challenge\n\nTest your Islamic knowledge with questions written for this app, each with a clear explanation.\n\nFeatures:\n• Six categories: Prophets, Quran, Sira (the Prophet's biography), Fiqh, Aqida and Manners\n• Every question comes with an explanation so you learn as you play\n• Every question shows the source it is checked against\n• Daily challenge: ten new questions every day from all categories\n• Duel mode: pass-and-play with a friend on the same device\n• Works fully offline\n• Arabic and English interface\n\nEvery question is checked against its cited source before it ships."
+    },
+    {
+      "loc": "ar",
+      "title": "أسئلة دينية: مسابقة إسلامية",
+      "short": "أسئلة دينية مع إجاباتها ومصادرها: أنبياء وقرآن وسيرة وفقه وتحدٍ يومي.",
+      "full": "أسئلة دينية: مسابقة إسلامية\n\nاختبر معلوماتك الدينية بأسئلة مكتوبة لهذا التطبيق، مع شرح لكل إجابة.\n\nالمميزات:\n• ست فئات: الأنبياء، القرآن الكريم، السيرة النبوية، الفقه، العقيدة، الأخلاق\n• شرح مرفق بكل سؤال لتتعلم وأنت تلعب\n• مصدر مذكور مع كل سؤال\n• تحدي اليوم: عشرة أسئلة جديدة كل يوم من جميع الفئات\n• تحدي ثنائي: العب مع صديق على نفس الجهاز\n• يعمل دون اتصال بالإنترنت\n• واجهة عربية وإنجليزية\n\nتُراجع كل الأسئلة مقابل مصادرها المذكورة قبل النشر."
+    }
+  ],
+  "ios": [],
+  "playAnswers": [],
+  "appleAnswers": [],
+  "source": "https://github.com/RoidNet-Ai/islamicquiz"
+}
