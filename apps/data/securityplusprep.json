@@ -85,5 +85,6 @@
     "confirm": "عند الرفع: افحص تفعيل AdMob وRevenueCat وتقرير الخصوصية في أرشيف iOS النهائي؛ ملف Android الاختباري لا يثبت سلوك iOS."
   },
   "playType": "App",
-  "playCategoryRecommendation": "Education"
+  "playCategoryRecommendation": "Education",
+  "playDataSafetySource": "https://github.com/RoidNet-Ai/securityplusprep/blob/main/docs/store/data-safety.md"
 }
