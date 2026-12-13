@@ -399,3 +399,14 @@ textarea{width:100%;background:#101014;border:1px solid var(--line2);border-radi
 body:has([data-space="instinct"].on) .reading-line-break{display:initial}
 body:has([data-space="instinct"].on) .app .t{flex-wrap:wrap}
 body:has([data-space="instinct"].on) .app .t em{flex-basis:100%}
+
+body:not(:has([data-space="instinct"].on)) .owner-link{display:none}
+#ownerpage{max-width:850px;margin:auto}
+.owner-required h1,.owner-required h2,.owner-work h2{margin:0 0 10px}
+.owner-app{display:grid;gap:8px;text-decoration:none;color:inherit}
+.owner-app span{color:var(--mut)}
+.owner-field{display:grid;gap:5px;margin:14px 0}
+.owner-field input{width:100%;min-height:42px}
+#ownerstatus{margin-inline-start:10px}
+.owner-work dd{margin:4px 0 10px;overflow-wrap:anywhere;text-align:start}
+.owner-copy{display:grid;gap:5px;margin:16px 0}.owner-copy code{overflow-wrap:anywhere}.owner-copy button{justify-self:start}

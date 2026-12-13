@@ -1,4 +1,4 @@
-const BUILD = "65";
+const BUILD = "67";
 (async () => { try { const v = (await (await fetch("version.txt?t=" + Date.now(), { cache: "no-store" })).text()).trim(); if (v && v !== BUILD && !sessionStorage.getItem("rn_reload_" + v)) { sessionStorage.setItem("rn_reload_" + v, "1"); location.replace(location.pathname + "?r=" + Date.now() + location.hash); } } catch (e) {} })();
 (() => {
 const API = (window.ROID_API || "").replace(/\/$/, "");
@@ -148,13 +148,14 @@ function itemCard(c, r, pid) {
   const name = showWork && r.displayName ? r.displayName : key;
   const packages = showWork && r.androidPackage ? `<div class="miss"><span class="tag" dir="ltr">${r.iosBundle ? "Android: " : ""}${esc(r.androidPackage)}</span>${r.iosBundle ? `<span class="tag" dir="ltr">iOS: ${esc(r.iosBundle)}</span>` : ""}</div>` : "";
   const pv = ((state.projects.find(p => p.id === pid) || {}).previews || []).find(v => v.pkg === key);
-  const page = showWork && r.workStatus === "active" ? key : pgid(key, sv);
+  const privateApp = showWork && r.workStatus === "active";
+  const page = privateApp ? key : pgid(key, sv);
   const tryrow = pv ? (pv.url ? `<a class="trybtn" href="${esc(pv.url)}" target="_blank" rel="noopener">جرّب التطبيق ‹</a>${pv.expiry ? `<span class="tryexp">ينتهي: ${esc(pv.expiry)}</span>` : ""}` : `<span class="trybtn pending">الرابط يُنشأ عند الطلب</span>`) : "";
   return `<article class="card app" data-n="${esc(key)}" data-pid="${esc(pid)}" data-pv="${pv ? 1 : 0}"><div class="t"><span class="ring s${sv}"></span>${name !== key ? `<b dir="auto">${esc(name)}</b>` : isLatin(key) ? ltr(key) : esc(key)}${sc && (sv || !work) ? `<em>${esc((sc.options || {})[sv] || "")}</em>` : ""}</div>
     ${work ? `<div class="miss"><span class="tag ${r.workStatus === "finished" ? "good" : ""}">${work}</span></div>` : ""}${packages}
     ${sc && (sv || !work) ? `<div class="bar" style="grid-template-columns:repeat(${smax},1fr)">${bar}</div>` : ""}${tags ? `<div class="miss">${tags}</div>` : ""}
     ${tryrow ? `<div class="tryrow">${tryrow}</div>` : ""}
-    ${page ? `<a class="pgbtn" href="apps/#${encodeURIComponent(page)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">صفحة التطبيق ‹</a>` : ""}
+    ${page ? `<a class="pgbtn" href="${privateApp ? ownerUrl(page) : `apps/#${encodeURIComponent(page)}`}" ${privateApp ? "" : `target="_blank" rel="noopener"`} onclick="event.stopPropagation()">${privateApp ? "صفحة التطبيق الخاصة" : "صفحة التطبيق"} ‹</a>` : ""}
     ${rest.length ? `<details class="cdet"><summary>تفاصيل</summary><dl class="detail">${rest.map(x => `<dt>${esc(x.label)}</dt><dd>${cellVal(x, r[x.key])}</dd>`).join("")}</dl></details>` : ""}
     ${cardTasks(key, sv)}
     </article>`;
@@ -351,6 +352,7 @@ function rulesTab() {
 function render() {
   if (!state) return;
   stats(); projects(); accomp(); onyou(); badges(); rulesTab(); nowSec();
+  if (ownerKey() !== null && space === "instinct") { showTab("owner"); renderOwner(); }
   if (projId) renderProj();
 }
 async function accessmem() {
@@ -392,8 +394,70 @@ function openProjDlg(mode, id) {
 }
 function openNote(t, re) { tgt = t; $("#pnamewrap").hidden = t.type !== "newproject"; $("#pname").required = t.type === "newproject"; $("#pname").value = ""; $("#dlgtitle").textContent = t.type === "newproject" ? "أضف مشروعًا" : t.type === "general" ? "ملاحظة عامة" : (t.type === "project" ? "ملاحظة على مشروع" : t.type === "item" ? "ملاحظة على عنصر" : "ملاحظة على تطبيق"); $("#dlgsub").textContent = t.type === "newproject" ? "سمّه واكتب ما تريد. وكلاؤك يبدؤونه." : t.type === "general" ? "لوكلاءك. أي شيء." : t.label; $("#notetext").value = re ? "ردًا على: " + re + "\n" : ""; $("#dlg").showModal(); $("#notetext").focus(); }
 $("#dlgcancel").addEventListener("click", () => $("#dlg").close());
+/* Private owner requests. The prompts and responses live in the scoped backend. */
+const ownerKey = () => {
+  const m = location.hash.match(/^#\/my-apps(?:\/([a-z0-9.]+))?$/);
+  return m ? (m[1] || '') : null;
+};
+let ownerView = null;
+const ownerUrl = key => '#/my-apps/' + encodeURIComponent(key);
+const ownerScope = key => 'app:owner.' + key;
+async function renderOwner(force = false) {
+  const key = ownerKey(), section = $('#ownerpage');
+  if (space !== 'instinct' || !state || key === null) { ownerView = null; section.replaceChildren(); return; }
+  if (!force && ownerView?.key === key) return;
+  const view = ownerView = {key};
+  const valid = () => ownerView === view && space === 'instinct' && ownerKey() === key;
+  section.innerHTML = '<div class="card muted">جارٍ التحميل…</div>';
+  try {
+    const data = await api('/api/items?project=pr2');
+    if (!valid()) return;
+    const rows = data.rows.filter(r => r.workStatus === 'active');
+    if (!key) {
+      section.innerHTML = `<h1>تطبيقاتي الخاصة</h1><p class="muted">اختر التطبيق لرؤية المطلوب منك ومتابعة العمل عليه.</p><div class="grid projects">${rows.map(r=>`<a class="card owner-app" href="${ownerUrl(r.n)}"><b dir="auto">${esc(r.displayName || r.n)}</b><span>افتح صفحة التطبيق الخاصة</span></a>`).join('')}</div>`;
+      return;
+    }
+    const row = rows.find(r => r.n === key);
+    if (!row) { section.innerHTML = '<div class="card">هذا التطبيق غير موجود في الدفعة الحالية. <a href="#/my-apps">العودة إلى التطبيقات</a></div>'; return; }
+    const box = await api('/api/box?scope=' + encodeURIComponent(ownerScope(key)));
+    if (!valid()) return;
+    const config = box.notes ? JSON.parse(box.notes) : null;
+    const t = (state.tasks || {})['app-' + key.replace(/[^a-z0-9]/g, '').slice(0,30)] || [];
+    const taskList = t.filter(x=>!x.hidden).map(x=>`<li>${esc(x.text)}${x.done?' ✓':''}</li>`).join('');
+    section.innerHTML = `<article class="card owner-required"><h1>ما هو المطلوب منك</h1><h2 dir="auto">${esc(row.displayName || row.n)}</h2>${config ? `<p class="muted">ألصق القيم فقط. لا تضع كلمات المرور أو مفاتيح التوقيع هنا.</p><div class="owner-copy"><span>معرّف الحزمة لسجل آبل</span><code dir="ltr">${esc(config.bundle)}</code><button class="btn sm" type="button" id="ownercopy">نسخ</button></div><form id="ownerform">${config.fields.map(f=>`<label class="owner-field"><span>${esc(f.label)}</span><input class="search" name="${esc(f.id)}" value="${esc(f.value || '')}" dir="ltr" inputmode="${f.type==='number'?'numeric':'text'}" autocomplete="off" spellcheck="false" maxlength="80"></label>`).join('')}<div><button class="btn primary" type="submit">حفظ</button><span id="ownerstatus" class="muted" role="status"></span></div></form>` : '<p class="muted">لا توجد طلبات مسجّلة لهذا التطبيق الآن.</p>'}</article><p class="backrow"><a class="backlink" href="#/my-apps">⟵ كل التطبيقات الخاصة</a></p><article class="card owner-work"><h2>العمل على التطبيق</h2><dl><dt>معرّف حزمة أندرويد</dt><dd dir="ltr">${esc(row.androidPackage)}</dd><dt>معرّف حزمة آيفون</dt><dd dir="ltr">${esc(config?.bundle || row.iosBundle || row.androidPackage)}</dd></dl>${taskList?`<ul>${taskList}</ul>`:'<p class="muted">لا توجد مهام على بطاقة التطبيق الآن.</p>'}<a class="btn sm" href="apps/#${encodeURIComponent(key)}">بيانات النشر العامة</a></article>`;
+    const form = $('#ownerform');
+    if (!form) return;
+    $("#ownercopy").addEventListener("click", async e => { const btn=e.currentTarget; try { await navigator.clipboard.writeText(config.bundle); btn.textContent="تم النسخ"; } catch (_) { btn.textContent="انسخ المعرّف من السطر أعلاه"; } });
+    form.addEventListener('submit', async e => {
+      e.preventDefault(); if (!valid()) return;
+      const status = $('#ownerstatus'), button = form.querySelector('button');
+      const clean = f => form.elements.namedItem(f.id).value.trim().replace(/[٠-٩]/g, c=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(c))).replace(/[۰-۹]/g,c=>String('۰۱۲۳۴۵۶۷۸۹'.indexOf(c)));
+      const fields = config.fields.map(f=>({...f,value:clean(f)}));
+      const good = f => !f.value || (f.type==='number' ? /^[0-9]{5,20}$/.test(f.value) : f.type==='app-id' ? /^ca-app-pub-\d{16}~\d{10}$/.test(f.value) : /^ca-app-pub-\d{16}\/\d{10}$/.test(f.value));
+      const wrong = fields.find(f=>!good(f)||f.value.includes('3940256099942544'));
+      if (wrong) { status.textContent='تحقّق من القيمة في هذا الحقل. لا تستخدم معرّفات الاختبار.'; form.elements.namedItem(wrong.id).focus(); return; }
+      button.disabled=true; status.textContent='جارٍ الحفظ…';
+      try {
+        const cur = await api('/api/box?scope=' + encodeURIComponent(ownerScope(key)));
+        if (!valid()) return;
+        if (cur.notes !== box.notes) { status.textContent='تغيّرت القيم في جلسة أخرى. أعد فتح الصفحة قبل الحفظ.'; return; }
+        const notes = JSON.stringify({...config,fields});
+        await api('/api/box',{method:'PUT',body:JSON.stringify({scope:ownerScope(key),notes})});
+        if (!valid()) return;
+        const saved = await api('/api/box?scope=' + encodeURIComponent(ownerScope(key)));
+        if (!valid()) return;
+        if (saved.notes !== notes) throw Error('Save not verified');
+        box.notes=notes; status.textContent='تم الحفظ في اللوحة الخاصة.';
+      } catch (_) { if(valid()) status.textContent='تعذّر تأكيد الحفظ. أعد فتح الصفحة للتحقّق.'; }
+      finally { if(valid()) button.disabled=false; }
+    });
+  } catch (_) { if(valid()) section.innerHTML='<div class="card muted">تعذّر تحميل صفحة التطبيق الخاصة. <a href="#/my-apps">العودة إلى التطبيقات</a></div>'; }
+}
+
 /* ---- routing ---- */
 function route() {
+  if (ownerKey() !== null && space === "instinct") { projId = null; showTab("owner"); if (state) renderOwner(true); return; }
+  ownerView = null; $("#ownerpage").replaceChildren();
   const m = location.hash.match(/#\/p\/([\w-]+)/);
   projId = m ? m[1] : null;
   if (projId) { showTab("project"); if (state) renderProj(); }
@@ -485,7 +549,7 @@ document.addEventListener("click", async e => {
   if (e.target.id === "newgen") { openNote({ type: "general", id: "", label: "عامة" }); return; }
   const nd = e.target.closest(".ndel"); if (nd) { const id = nd.dataset.id; try { await api("/api/notes/delete", { method: "POST", body: JSON.stringify({ id }) }); notes = notes.filter(x => x.id !== id); render(); toast("حُذفت الملاحظة."); } catch (er) { toast("تعذر الحذف."); } return; }
   const db = e.target.closest(".donebtn"); if (db) { api("/api/notes/done", { method: "POST", body: JSON.stringify({ id: db.dataset.id, done: db.dataset.done === "1" }) }).then(r => { const n = notes.find(x => x.id === r.note.id); Object.assign(n, r.note); render(); }).catch(() => toast("تعذر تحديث الملاحظة.")); return; }
-  const sp = e.target.closest("[data-space]"); if (sp && sp.dataset.space !== space) { space = sp.dataset.space; $$("[data-space]").forEach(b => b.classList.toggle("on", b === sp)); state = null; notes = []; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab = "overview"); skeleton(); sync(true, "جارٍ التحميل"); load(true); return; }
+  const sp = e.target.closest("[data-space]"); if (sp && sp.dataset.space !== space) { space = sp.dataset.space; ownerView = null; $("#ownerpage").replaceChildren(); $$("[data-space]").forEach(b => b.classList.toggle("on", b === sp)); state = null; notes = []; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab = "overview"); skeleton(); sync(true, "جارٍ التحميل"); load(true); return; }
   const t = e.target.closest(".navbtn"); if (t) { tab = t.dataset.tab; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab); window.scrollTo({ top: 0 }); return; }
   const tb2 = e.target.closest("[data-tab]"); if (tb2) { tab = tb2.dataset.tab; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab); window.scrollTo({ top: 0 }); return; }
   const g = e.target.closest(".tgl"); if (g) { toggle(g.dataset.id); return; }

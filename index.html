@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="style.css?v=66">
+<link rel="stylesheet" href="style.css?v=67">
 </head>
 <body>
 <div class="glow" aria-hidden="true"></div>
@@ -35,6 +35,7 @@
 <main id="app" hidden>
   <section id="tab-overview" class="tab">
     <div id="needs"></div>
+    <p><a class="btn primary owner-link" href="#/my-apps">صفحات تطبيقاتي الخاصة</a></p>
     <div class="strip" id="statstrip" aria-label="إحصائيات"></div>
     <div class="sechead"><h2>المشاريع</h2><span class="count" id="pcount"></span><span class="sub">مفاتيحك. التشغيل يعني أن وكلاءك يواصلون العمل حتى يكتمل المشروع.</span></div>
     <div class="grid projects" id="projects"></div>
@@ -51,6 +52,8 @@
     <div id="accomp" class="acclist"></div>
     <p class="reach"><b>كيف تصل إلي.</b> أي شيء تكتبه هنا، على مشروع أو مهمة أو بند أو في تبويب الملاحظات، يصل وكلاءك خلال 15 دقيقة. المفاتيح توجّه العمل فقط. النشر والدفع وتغيير الحسابات تبقى بانتظار موافقتك.</p>
   </section>
+
+  <section id="tab-owner" class="tab" hidden><div id="ownerpage"></div></section>
 
   <section id="tab-project" class="tab" hidden>
     <div id="projpage"></div>
@@ -122,7 +125,7 @@
 
 <div id="toast" class="toast" hidden></div>
 <script src="config.js?v=26"></script>
-<script src="app.js?v=65"></script>
+<script src="app.js?v=67"></script>
 <script src="reading-lines.js?v=1"></script>
 </body>
 </html>
