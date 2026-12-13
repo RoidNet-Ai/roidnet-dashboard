@@ -70,6 +70,10 @@
   "buildLabel": "1.0.0+2",
   "status": [
     {
+      "label": "Apple Guideline 2.1 — 2026-12-13",
+      "value": "Apple طلبت معلومات إضافية (Guideline 2.1): تسجيل شاشة + شرح الغرض/الجمهور/الوصول/الخدمات الخارجية/الفروق الإقليمية/المواد المحمية/المشتريات. النسخة 1.0.6 بناء 24 REJECTED، الإرسال 2662dc18 UNRESOLVED_ISSUES، المنتجات READY_FOR_REVIEW. ملاحظات App Review Information مُلئت بالكامل عبر API وتُحقق منها (run 49108538121، 3620 حرفًا، هاتف +905510185488، لا حساب تجريبي). إخلاء عدم الارتباط بـMEB موجود في وصف المتجر باللغات الأربع. نص رد Resolution Center الجاهز + قائمة تصوير الآيفون في ريبو التطبيق docs/store/app-review-reply.md. تسجيل محاكي رسمي (GitHub macOS) يُجهَّز كقالب؛ خطوة محمد: لصق الرد + إرفاق التسجيل (يفضل تصوير آيفون فعلي 60-90 ثانية) ثم Resubmit. Google Play لم يُلمس (production completed)."
+    },
+    {
       "label": "حالة المراجعة 2026-12-13",
       "value": "النسخة 1.0.6 (Apple 24 / Play 22) — Apple: REJECTED — submission UNRESOLVED_ISSUES (workflow 49080064409 / تأكيد 49080718348). Google Play: production completed (workflow 49080074975 / تأكيد 49080809674)، بعد أن كانت draft بتاريخ 2026-12-12. سبب رفض Apple غير مكشوف بالـAPI؛ النص في Resolution Center/الإيميل هو الدليل."
     },
