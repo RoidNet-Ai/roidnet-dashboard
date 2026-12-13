@@ -65,5 +65,7 @@
     "release": "لم نجد APK أو AAB للإصدار في نتائج GitHub؛ Android وiOS: أدلة المصدر فقط.",
     "sourceCommit": "d890b72",
     "confirm": "عند الرفع: طابق إعداد RevenueCat وتكاملاته مع تقرير خصوصية نسخة iOS الفعلية."
-  }
+  },
+  "playType": "App",
+  "playCategoryRecommendation": "Health & Fitness"
 }

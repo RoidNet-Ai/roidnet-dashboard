@@ -65,5 +65,7 @@
     "sourceCommit": "a675ff1",
     "confirm": "عند الرفع: تحقّق من تفعيل RevenueCat وحفظ بيانات التنزيل لدى مزوّد الاستضافة في النسخة الفعلية.",
     "reference": "https://developer.apple.com/app-store/app-privacy-details/"
-  }
+  },
+  "playType": "App",
+  "playCategoryRecommendation": "Books & Reference"
 }

@@ -77,5 +77,7 @@
     "release": "Android فقط: فُحص APK اختباري من GitHub (b3aa283). يحتوي بيان Android المدمج على AD_ID وAdServices وBilling وInternet، وفي الحزمة فئات AdMob وRevenueCat وPlay Billing. لم يُفحص إصدار متجر أو بناء iOS.",
     "sourceCommit": "409a212",
     "confirm": "عند الرفع: افحص تفعيل AdMob وRevenueCat وتقرير الخصوصية في أرشيف iOS النهائي؛ ملف Android الاختباري لا يثبت سلوك iOS."
-  }
+  },
+  "playType": "App",
+  "playCategoryRecommendation": "Education"
 }
