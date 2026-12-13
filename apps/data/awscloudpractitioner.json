@@ -40,7 +40,23 @@
       "keywordsNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر."
     }
   ],
-  "playAnswers": [],
+  "playAnswers": [
+    {
+      "key": "ads",
+      "value": "Yes",
+      "note": "الإعلانات مفعّلة في المصدر، وAD_ID ومكوّنات AdMob موجودة في بيان الإصدار المدمج."
+    },
+    {
+      "key": "notifications",
+      "value": "Yes",
+      "note": "تذكيرات محلية؛ بيان الإصدار يتضمن مستقبل إعادة الجدولة بعد الإقلاع."
+    },
+    {
+      "key": "purchases",
+      "value": "Yes",
+      "note": "Play Billing وRevenueCat موجودان في بيان الإصدار وشجرة التبعيات."
+    }
+  ],
   "appleAnswers": [
     {
       "key": "encryption",
@@ -74,10 +90,17 @@
     "notLinked": [
       "إذا فُعّل RevenueCat في نسخة iOS وبقي المعرّف مجهولًا ومن دون تكامل يربطه بالهوية، فسجل المشتريات (Purchase History) يُستخدم لوظائف التطبيق. الدليل: `purchases_flutter` و`PurchasesConfiguration(key)` دون معرّف خاص. تحقّق من البنية وإعدادات التكامل قبل الإجابة."
     ],
-    "release": "مصدر فقط حتى فحص ملف البناء وإعدادات الإعلانات الفعلية. لم نجد APK أو AAB للإصدار في نتائج GitHub.",
+    "release": "مراجعة iOS تستند إلى المصدر فقط؛ بيان Android المدمج وشجرة تبعياته لا يتحققان من نسخة iOS.",
     "sourceCommit": "b89960e",
     "confirm": "عند الرفع: افحص حقول Google Mobile Ads وRevenueCat وتكاملاتهما في تقرير خصوصية نسخة iOS الفعلية."
   },
   "playType": "App",
-  "playCategoryRecommendation": "Education"
+  "playCategoryRecommendation": "Education",
+  "androidAudit": {
+    "title": "com.roidnet.awscloudpractitioner · بيان إصدار Android المدمج",
+    "manifest": "أخرج Gradle بيان الإصدار المدمج. الأذونات: INTERNET, POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED, VIBRATE, ACCESS_NETWORK_STATE, BILLING, AD_ID, ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS, WAKE_LOCK, FOREGROUND_SERVICE, DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION. لا إذن موقع أو كاميرا أو ميكروفون أو جهات اتصال أو تخزين أو حالة الهاتف. توجد مكوّنات AdMob مثل AdActivity وMobileAdsInitProvider، ومكوّنات الدفع وتذكيرات محلية تُعاد جدولتها عند الإقلاع.",
+    "graph": "شجرة تبعيات الإصدار: Play Services Ads 25.5.0 وAds Identifier 18.0.0؛ Play Billing 9.1.0؛ RevenueCat 11.4.3 مع تكامل دفع Amazon وAmazon Appstore SDK 3.0.5. تأتي مكتبة القياس ومكتبة الموقع تبعيًا، من دون إذن موقع. لم تظهر مكتبة منفصلة للإبلاغ عن الأعطال؛ قد يجمع SDK الإعلانات بيانات تشخيصية.",
+    "dex": "لم يكتمل بناء APK بسبب حد ذاكرة بيئة البناء، فلا توجد قائمة DEX مدقَّقة ولا نتيجة عما أبقاه R8.",
+    "checkpoint": "عند الرفع، تحقّق من ملف الإصدار النهائي وإعدادات AdMob الإنتاجية. البيان المدقّق استخدم معرّف اختبار Google. هذا ليس تصريح Data Safety كاملًا."
+  }
 }
