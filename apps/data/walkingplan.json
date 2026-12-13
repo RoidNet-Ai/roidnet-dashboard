@@ -32,5 +32,38 @@
     }
   ],
   "playUploadNote": "يوثّق RELEASE.md بناء ملف AAB موقّع من خلال سير عمل الإصدار. لم يُتحقق هنا من وجود ملف رفع جاهز أو سجل على Google Play.",
-  "source": "https://github.com/RoidNet-Ai/walkingplan"
+  "source": "https://github.com/RoidNet-Ai/walkingplan",
+  "playTags": [
+    {
+      "label": "Health & fitness",
+      "reason": "خطط مشي متدرجة للمبتدئين."
+    },
+    {
+      "label": "Workout",
+      "reason": "جلسات مشي موجهة."
+    },
+    {
+      "label": "Activity tracker",
+      "reason": "يسجّل الجلسات المكتملة والتقدّم في الخطة."
+    },
+    {
+      "label": "Clock, alarm & timer",
+      "reason": "مؤقت يعدّ الوقت المتبقي لجلسة المشي."
+    }
+  ],
+  "appPrivacy": {
+    "tracking": [
+      "لم نجد تتبّعًا أو SDK إعلانات في المصدر. `PrivacyInfo.xcprivacy` يصرّح بعدم التتبّع."
+    ],
+    "linked": [
+      "لم نجد تسجيل دخول أو معرّف حساب مخصص. افحص تكاملات الإصدار الفعلية."
+    ],
+    "notLinked": [
+      "إذا فُعّل RevenueCat في نسخة iOS وبقي المعرّف مجهولًا ومن دون تكامل يربطه بالهوية، فسجل المشتريات (Purchase History) يُستخدم لوظائف التطبيق. الدليل: `purchases_flutter` و`PurchasesConfiguration(key)` دون معرّف خاص. تحقّق من البنية وإعدادات التكامل قبل الإجابة.",
+      "ملف `PrivacyInfo.xcprivacy` يصرّح بسجل المشتريات غير المرتبط بالهوية، لغرض وظائف التطبيق."
+    ],
+    "release": "لم نجد APK أو AAB للإصدار في نتائج GitHub؛ Android وiOS: أدلة المصدر فقط.",
+    "sourceCommit": "d890b72",
+    "confirm": "عند الرفع: طابق إعداد RevenueCat وتكاملاته مع تقرير خصوصية نسخة iOS الفعلية."
+  }
 }

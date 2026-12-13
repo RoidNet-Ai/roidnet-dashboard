@@ -48,5 +48,34 @@
       "note": "إعداد المستودع: ITSAppUsesNonExemptEncryption = false (ios/Runner/Info.plist). تحقّق من البناء المرفوع قبل الإرسال."
     }
   ],
-  "source": "https://github.com/RoidNet-Ai/securityplusprep"
+  "source": "https://github.com/RoidNet-Ai/securityplusprep",
+  "playTags": [
+    {
+      "label": "Test preparation",
+      "reason": "اختبارات محاكاة لشهادة Security+."
+    },
+    {
+      "label": "Study guide",
+      "reason": "تدريبات بحسب مجال الاختبار مع شرح الإجابات."
+    },
+    {
+      "label": "Education",
+      "reason": "محتوى دراسي منظّم بحسب أهداف الشهادة."
+    }
+  ],
+  "appPrivacy": {
+    "tracking": [
+      "ملف `PrivacyInfo.xcprivacy` يسجّل معرّف الجهاز (Device ID) وبيانات الإعلانات (Advertising Data) والتفاعل مع المنتج (Product Interaction) لأغراض إعلانات الطرف الثالث.",
+      "الإعلانات معطّلة في إعداد المصدر المطابق لملف Android الاختباري (`adsEnabled=false`)، لكن SDK ومهيّئه موجودان في الحزمة؛ لم يثبت تتبّع فعلي أو غيابه في iOS."
+    ],
+    "linked": [
+      "غير محسوم. تحقّق من سلوك SDK المضمّن وتوليفته في الإصدار النهائي."
+    ],
+    "notLinked": [
+      "إذا فُعّل RevenueCat في نسخة iOS وبقي المعرّف مجهولًا ومن دون تكامل يربطه بالهوية، فسجل المشتريات (Purchase History) يُستخدم لوظائف التطبيق. الدليل: `purchases_flutter` و`PurchasesConfiguration(key)` دون معرّف خاص. تحقّق من البنية وإعدادات التكامل قبل الإجابة."
+    ],
+    "release": "Android فقط: فُحص APK اختباري من GitHub (b3aa283). يحتوي بيان Android المدمج على AD_ID وAdServices وBilling وInternet، وفي الحزمة فئات AdMob وRevenueCat وPlay Billing. لم يُفحص إصدار متجر أو بناء iOS.",
+    "sourceCommit": "409a212",
+    "confirm": "عند الرفع: افحص تفعيل AdMob وRevenueCat وتقرير الخصوصية في أرشيف iOS النهائي؛ ملف Android الاختباري لا يثبت سلوك iOS."
+  }
 }
