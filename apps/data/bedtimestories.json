@@ -23,7 +23,18 @@
     }
   ],
   "ios": [],
-  "playAnswers": [],
+  "playAnswers": [
+    {
+      "key": "notifications",
+      "value": "Yes",
+      "note": "تذكيرات محلية؛ بيان الإصدار يتضمن مستقبل الجدولة بعد إعادة التشغيل."
+    },
+    {
+      "key": "ads",
+      "value": "No",
+      "note": "لا SDK لعرض الإعلانات في شجرة الإصدار، ولا AD_ID أو نشاط AdMob في البيان المدمج للبناء المدقّق."
+    }
+  ],
   "appleAnswers": [
     {
       "key": "encryption",
@@ -61,11 +72,19 @@
     "notLinked": [
       "إذا فُعّل RevenueCat في نسخة iOS وبقي المعرّف مجهولًا ومن دون تكامل يربطه بالهوية، فسجل المشتريات (Purchase History) يُستخدم لوظائف التطبيق. الدليل: `purchases_flutter` و`PurchasesConfiguration(key)` دون معرّف خاص. تحقّق من البنية وإعدادات التكامل قبل الإجابة."
     ],
-    "release": "`http` يجلب التسجيلات ويخزّنها على الجهاز. لم نجد APK أو AAB للإصدار في نتائج GitHub؛ لا دليل بناء لـ iOS أيضًا.",
+    "release": "مراجعة iOS تستند إلى المصدر فقط؛ لا تُعد نتائج بناء Android تحققًا من نسخة iOS.",
     "sourceCommit": "a675ff1",
     "confirm": "عند الرفع: تحقّق من تفعيل RevenueCat وحفظ بيانات التنزيل لدى مزوّد الاستضافة في النسخة الفعلية.",
     "reference": "https://developer.apple.com/app-store/app-privacy-details/"
   },
   "playType": "App",
-  "playCategoryRecommendation": "Books & Reference"
+  "playCategoryRecommendation": "Books & Reference",
+  "androidAudit": {
+    "title": "com.roidnet.bedtimestories · 1.0.0 (1) · 55f4595",
+    "run": "https://github.com/RoidNet-Ai/bedtimestories/actions/runs/49091418453",
+    "manifest": "بيان الإصدار المدمج: android.permission.INTERNET, android.permission.POST_NOTIFICATIONS, android.permission.RECEIVE_BOOT_COMPLETED, android.permission.ACCESS_NETWORK_STATE, com.android.vending.BILLING, com.roidnet.bedtimestories.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION. لا ميزات عتاد إلزامية، ولا AD_ID أو AdActivity. يصرّح بتذكيرات محلية ويعيد جدولتها بعد إعادة التشغيل. مستقبل Amazon IAP المصدَّر تابع لمكتبة Amazon، وليس منطقًا مضافًا في التطبيق.",
+    "graph": "شجرة تبعيات الإصدار: RevenueCat وPlay Billing، بلا SDK لـ AdMob أو تحليلات أو تقارير أعطال. ads-identifier تبعية لا تعرض إعلانات، وFirebase encoders تبعية ترميز ضمن Play Billing، لا Firebase Analytics.",
+    "dex": "قوائم DEX: بقيت مكوّنات RevenueCat وPlay Billing وPlay Core وبعض مراجع Google Sign-In بعد R8. الأسماء الأوسع في بناء التصحيح ليست دليلًا على استخدام الإعلانات أو تسجيل الدخول.",
+    "checkpoint": "تحقق من تطابق النسخة التي ترفعها مع هذا البناء قبل اعتماد الإجابات. لا يُعد هذا فحصًا لتشغيل خدمات الشبكة أو تصريح Data Safety كاملًا."
+  }
 }

@@ -23,7 +23,18 @@
     }
   ],
   "ios": [],
-  "playAnswers": [],
+  "playAnswers": [
+    {
+      "key": "notifications",
+      "value": "No",
+      "note": "لا يصرّح البيان المدمج بإذن إشعارات أو مستقبل لإعادة جدولتها."
+    },
+    {
+      "key": "ads",
+      "value": "No",
+      "note": "لا SDK لعرض الإعلانات في شجرة الإصدار، ولا AD_ID أو نشاط AdMob في البيان المدمج للبناء المدقّق."
+    }
+  ],
   "appleAnswers": [
     {
       "key": "encryption",
@@ -62,10 +73,18 @@
       "إذا فُعّل RevenueCat في نسخة iOS وبقي المعرّف مجهولًا ومن دون تكامل يربطه بالهوية، فسجل المشتريات (Purchase History) يُستخدم لوظائف التطبيق. الدليل: `purchases_flutter` و`PurchasesConfiguration(key)` دون معرّف خاص. تحقّق من البنية وإعدادات التكامل قبل الإجابة.",
       "ملف `PrivacyInfo.xcprivacy` يصرّح بسجل المشتريات غير المرتبط بالهوية، لغرض وظائف التطبيق."
     ],
-    "release": "لم نجد APK أو AAB للإصدار في نتائج GitHub؛ Android وiOS: أدلة المصدر فقط.",
+    "release": "مراجعة iOS تستند إلى المصدر فقط؛ لا تُعد نتائج بناء Android تحققًا من نسخة iOS.",
     "sourceCommit": "d890b72",
     "confirm": "عند الرفع: طابق إعداد RevenueCat وتكاملاته مع تقرير خصوصية نسخة iOS الفعلية."
   },
   "playType": "App",
-  "playCategoryRecommendation": "Health & Fitness"
+  "playCategoryRecommendation": "Health & Fitness",
+  "androidAudit": {
+    "title": "com.roidnet.walkingplan · 1.0.0 (1) · 6a4ae45",
+    "run": "https://github.com/RoidNet-Ai/walkingplan/actions/runs/49091420646",
+    "manifest": "بيان الإصدار المدمج: android.permission.INTERNET, android.permission.ACCESS_NETWORK_STATE, com.android.vending.BILLING, com.roidnet.walkingplan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION. لا ميزات عتاد إلزامية، ولا AD_ID أو AdActivity. لا إذن للإشعارات ولا مستقبل لإعادة جدولتها عند الإقلاع.",
+    "graph": "شجرة تبعيات الإصدار: RevenueCat وPlay Billing، بلا SDK لـ AdMob أو تحليلات أو تقارير أعطال. ads-identifier تبعية لا تعرض إعلانات، وFirebase encoders تبعية ترميز ضمن Play Billing، لا Firebase Analytics.",
+    "dex": "قوائم DEX: بقيت مكوّنات RevenueCat وPlay Billing وPlay Core وبعض مراجع Google Sign-In بعد R8. الأسماء الأوسع في بناء التصحيح ليست دليلًا على استخدام الإعلانات أو تسجيل الدخول.",
+    "checkpoint": "تحقق من تطابق النسخة التي ترفعها مع هذا البناء قبل اعتماد الإجابات. لا يُعد هذا فحصًا لتشغيل خدمات الشبكة أو تصريح Data Safety كاملًا."
+  }
 }
