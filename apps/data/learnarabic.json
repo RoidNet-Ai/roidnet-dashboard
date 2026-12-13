@@ -72,6 +72,10 @@
   "phone": "+905510185488",
   "status": [
     {
+      "label": "App Review Notes (Apple) 2026-12-13",
+      "value": "عُبّئت ملاحظات مراجعة Apple كاملة استباقيًا (الغرض/الجمهور/الوصول للمجاني والمدفوع/ماذا يفتح كل منتج/الخدمات الخارجية/لا فروق إقليمية) عبر PATCH appStoreReviewDetails أثناء WAITING_FOR_REVIEW — رد 200 وتحقق بإعادة القراءة (run 49108786002)، والنسخة 1.1.1 build 21 بقيت WAITING_FOR_REVIEW. النص الجاهز في ريبو learnarabic: docs/store/app-review-notes.md (PR #46)."
+    },
+    {
       "label": "حالة المراجعة 2026-12-13",
       "value": "النسخة 1.1.1 (Apple 21 / Play 20) — Apple: WAITING_FOR_REVIEW (workflow 49079993750). Google Play: production completed (workflow 49080005692 / تأكيد 49080773965)، بعد أن كانت draft بتاريخ 2026-12-12."
     },
