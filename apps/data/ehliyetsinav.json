@@ -1,76 +1,89 @@
 {
- "id": "ehliyetsinav",
- "ar": "امتحان رخصة القيادة في تركيا",
- "name": "Turkey Driving Test 2027",
- "short": "800+ original questions for the Turkish driving licence exam, with mock tests.",
- "package": "com.roidnet.ehliyetsinav",
- "bundle": "com.roidnet.ehliyetsinav",
- "playCat": "Education",
- "tags": [
-  "Driver's education",
-  "Test preparation",
-  "Education",
-  "Auto & vehicles",
-  "Study guide"
- ],
- "appleCat": "Education",
- "privacy": "https://roidnet.com/links/app-privacy.html",
- "support": "https://roidnet.com",
- "marketing": "https://roidnet.com",
- "email": "info@roidnet.com",
- "android": [
-  {
-   "loc": "en-US",
-   "title": "Turkey Driving Test 2027",
-   "short": "800+ original questions for the Turkish driving licence exam, with mock tests.",
-   "full": "Prepare for the Turkish driving licence written exam with original questions.\n\n800+ questions: Traffic and Environment, First Aid, Vehicle Technique, Traffic Etiquette. The interface is in Turkish, Arabic and English; the questions are in Turkish.\n\n- Explained answers and topic notes\n- First aid content here is exam preparation, not medical advice\n- 50-question timed mock exam\n- Review your wrong answers\n- Works offline, no account\n\nFree: 60% of every section (503 of 839 questions) with explanations, 50 practice answers a day and 1 mock exam a day, with ads. Pro: the full question bank, unlimited practice and mock exams, mistakes retry, and all ads removed.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (weekly, monthly or yearly) renew automatically at the same price for the period you chose. To avoid the next charge, cancel at least 24 hours before the renewal date. You can cancel any time in Google Play, Payments and subscriptions; if you cancel, Pro stays active until the end of the period you already paid for.\n\nQuestions are original, not official exam questions. Not affiliated with MEB or ÖSYM. Check official sources for current rules."
+  "id": "ehliyetsinav",
+  "ar": "امتحان رخصة القيادة في تركيا",
+  "name": "Turkey Driving Test 2027",
+  "short": "800+ original questions for the Turkish driving licence exam, with mock tests.",
+  "package": "com.roidnet.ehliyetsinav",
+  "bundle": "com.roidnet.ehliyetsinav",
+  "playCat": "Education",
+  "tags": [
+    "Driver's education",
+    "Test preparation",
+    "Education",
+    "Auto & vehicles",
+    "Study guide"
+  ],
+  "appleCat": "Education",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "support": "https://roidnet.com",
+  "marketing": "https://roidnet.com",
+  "email": "info@roidnet.com",
+  "android": [
+    {
+      "loc": "en-US",
+      "title": "Turkey Driving Test 2027",
+      "short": "800+ original questions for the Turkish driving licence exam, with mock tests.",
+      "full": "Prepare for the Turkish driving licence written exam with original questions.\n\n800+ questions: Traffic and Environment, First Aid, Vehicle Technique, Traffic Etiquette. The interface is in Turkish, Arabic and English; the questions are in Turkish.\n\n- Explained answers and topic notes\n- First aid content here is exam preparation, not medical advice\n- 50-question timed mock exam\n- Review your wrong answers\n- Works offline, no account\n\nFree: 60% of every section (503 of 839 questions) with explanations, 50 practice answers a day and 1 mock exam a day, with ads. Pro: the full question bank, unlimited practice and mock exams, mistakes retry, and all ads removed.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (weekly, monthly or yearly) renew automatically at the same price for the period you chose. To avoid the next charge, cancel at least 24 hours before the renewal date. You can cancel any time in Google Play, Payments and subscriptions; if you cancel, Pro stays active until the end of the period you already paid for.\n\nQuestions are original, not official exam questions. Not affiliated with MEB or ÖSYM. Check official sources for current rules."
+    },
+    {
+      "loc": "ar",
+      "title": "امتحان رخصة القيادة في تركيا",
+      "short": "أكثر من 800 سؤال أصلي لامتحان رخصة القيادة التركي مع اختبارات تجريبية.",
+      "full": "حضّر للامتحان النظري لرخصة القيادة في تركيا بأسئلة أصلية.\n\nأكثر من 800 سؤال: المرور والبيئة، الإسعافات الأولية، تقنية المركبة، آداب المرور. واجهة التطبيق بالتركية والعربية والإنجليزية، والأسئلة باللغة التركية.\n\n- إجابات مشروحة وملاحظات لكل موضوع\n- معلومات الإسعافات الأولية للامتحان فقط وليست نصيحة طبية\n- اختبار تجريبي من 50 سؤالاً بوقت محدد\n- راجع أخطاءك\n- يعمل بدون إنترنت وبدون حساب\n\nمجاني: 60٪ من كل قسم (503 من 839 سؤالًا) مع الشروح، و50 إجابة تدريبية يومياً، واختبار تجريبي واحد يومياً، مع إعلانات. Pro: بنك الأسئلة كاملاً، وتدريب واختبارات تجريبية غير محدودة، وإعادة حل الأخطاء، وإزالة كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (أسبوعي، شهري أو سنوي) تتجدد تلقائيًا بالسعر نفسه للمدة التي اخترتها. ولتفادي تحصيل الدفعة التالية يجب الإلغاء قبل موعد التجديد بـ 24 ساعة على الأقل. يمكنك الإلغاء في أي وقت من Google Play، قسم المدفوعات والاشتراكات؛ وإذا ألغيت يبقى Pro مفعّلًا حتى نهاية المدة المدفوعة.\n\nالأسئلة أصلية وليست أسئلة الامتحان الرسمي. التطبيق غير تابع لـ MEB أو ÖSYM. راجع المصادر الرسمية لمعرفة القواعد الحالية."
+    },
+    {
+      "loc": "tr-TR",
+      "title": "Ehliyet Sınavı Soruları 2027",
+      "short": "Ehliyet sınavı için 800+ özgün soru, deneme ve konu notları. İnternetsiz.",
+      "full": "Ehliyet yazılı sınavına özgün sorularla hazırlan.\n\n800'den fazla soru: Trafik ve Çevre, İlk Yardım, Araç Tekniği, Trafik Adabı. Arayüz Türkçe, Arapça ve İngilizce; sorular Türkçe.\n\n- Açıklamalı cevaplar ve konu notları\n- İlk yardım içeriği sınav hazırlığı içindir, tıbbi tavsiye değildir.\n- 50 soruluk süreli deneme\n- Yanlışlarını tekrar et\n- İnternetsiz, hesap yok\n\nÜcretsiz: her konunun %35'i (en fazla 100 soru) açıklamalarıyla, günde 50 soru cevaplama ve günde 1 deneme sınavı; reklamlı. Pro: tüm soru bankası, sınırsız soru çözme ve deneme sınavı, yanlışları tekrar çözme ve tüm reklamların kaldırılması.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (haftalık, aylık veya yıllık) seçtiğin süreyle ve aynı ücretle otomatik yenilenir. Bir sonraki ödemenin alınmaması için aboneliği yenilenme tarihinden en az 24 saat önce iptal etmen gerekir. Google Play'de Ödemeler ve abonelikler bölümünden istediğin zaman iptal edebilirsin; iptal edersen ödediğin dönemin sonuna kadar Pro açık kalır.\n\nSorular özgündür, resmî sınav sorusu değildir. MEB veya ÖSYM ile bağlantılı değildir. Güncel kurallar için resmî kaynaklara bakın."
+    }
+  ],
+  "ios": [],
+  "admob": {
+    "android": [],
+    "ios": []
   },
-  {
-   "loc": "ar",
-   "title": "امتحان رخصة القيادة في تركيا",
-   "short": "أكثر من 800 سؤال أصلي لامتحان رخصة القيادة التركي مع اختبارات تجريبية.",
-   "full": "حضّر للامتحان النظري لرخصة القيادة في تركيا بأسئلة أصلية.\n\nأكثر من 800 سؤال: المرور والبيئة، الإسعافات الأولية، تقنية المركبة، آداب المرور. واجهة التطبيق بالتركية والعربية والإنجليزية، والأسئلة باللغة التركية.\n\n- إجابات مشروحة وملاحظات لكل موضوع\n- معلومات الإسعافات الأولية للامتحان فقط وليست نصيحة طبية\n- اختبار تجريبي من 50 سؤالاً بوقت محدد\n- راجع أخطاءك\n- يعمل بدون إنترنت وبدون حساب\n\nمجاني: 60٪ من كل قسم (503 من 839 سؤالًا) مع الشروح، و50 إجابة تدريبية يومياً، واختبار تجريبي واحد يومياً، مع إعلانات. Pro: بنك الأسئلة كاملاً، وتدريب واختبارات تجريبية غير محدودة، وإعادة حل الأخطاء، وإزالة كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (أسبوعي، شهري أو سنوي) تتجدد تلقائيًا بالسعر نفسه للمدة التي اخترتها. ولتفادي تحصيل الدفعة التالية يجب الإلغاء قبل موعد التجديد بـ 24 ساعة على الأقل. يمكنك الإلغاء في أي وقت من Google Play، قسم المدفوعات والاشتراكات؛ وإذا ألغيت يبقى Pro مفعّلًا حتى نهاية المدة المدفوعة.\n\nالأسئلة أصلية وليست أسئلة الامتحان الرسمي. التطبيق غير تابع لـ MEB أو ÖSYM. راجع المصادر الرسمية لمعرفة القواعد الحالية."
-  },
-  {
-   "loc": "tr-TR",
-   "title": "Ehliyet Sınavı Soruları 2027",
-   "short": "Ehliyet sınavı için 800+ özgün soru, deneme ve konu notları. İnternetsiz.",
-   "full": "Ehliyet yazılı sınavına özgün sorularla hazırlan.\n\n800'den fazla soru: Trafik ve Çevre, İlk Yardım, Araç Tekniği, Trafik Adabı. Arayüz Türkçe, Arapça ve İngilizce; sorular Türkçe.\n\n- Açıklamalı cevaplar ve konu notları\n- İlk yardım içeriği sınav hazırlığı içindir, tıbbi tavsiye değildir.\n- 50 soruluk süreli deneme\n- Yanlışlarını tekrar et\n- İnternetsiz, hesap yok\n\nÜcretsiz: her konunun %35'i (en fazla 100 soru) açıklamalarıyla, günde 50 soru cevaplama ve günde 1 deneme sınavı; reklamlı. Pro: tüm soru bankası, sınırsız soru çözme ve deneme sınavı, yanlışları tekrar çözme ve tüm reklamların kaldırılması.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (haftalık, aylık veya yıllık) seçtiğin süreyle ve aynı ücretle otomatik yenilenir. Bir sonraki ödemenin alınmaması için aboneliği yenilenme tarihinden en az 24 saat önce iptal etmen gerekir. Google Play'de Ödemeler ve abonelikler bölümünden istediğin zaman iptal edebilirsin; iptal edersen ödediğin dönemin sonuna kadar Pro açık kalır.\n\nSorular özgündür, resmî sınav sorusu değildir. MEB veya ÖSYM ile bağlantılı değildir. Güncel kurallar için resmî kaynaklara bakın."
-  }
- ],
- "ios": [],
- "admob": {
-  "android": [],
-  "ios": []
- },
- "plans": [],
- "appPrivacy": "App Store Connect > Apps > Turkey Driving Test 2027 > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
- "versionName": "1.0.6",
- "versionCode": 22,
- "pubspecName": "ehliyetsinav",
- "pubspecDescription": "Ehliyet sınavı hazırlık: 839 özgün soru, açıklamalı cevaplar, konu notları ve 50 soruluk süreli deneme.",
- "manifestLabel": "Driving Test",
- "manifestLabelRef": "@string/app_name",
- "icon": "img/ehliyetsinav/icon.png",
- "feature": "img/ehliyetsinav/feature.png",
- "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
- "screenshots": [
-  "img/ehliyetsinav/shot-1.png",
-  "img/ehliyetsinav/shot-2.png",
-  "img/ehliyetsinav/shot-3.png"
- ],
- "playCatSource": "board",
- "appleCatSource": "board",
- "tagsUnverified": [],
- "tagsRepoDeclared": [],
- "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
- "repoUrl": "https://github.com/RoidNet-Ai/ehliyetsinav",
- "dataSafetyCsv": false,
- "priceTable": true,
- "buildLabel": "1.0.0+2",
- "status": {
-  "apple": "WAITING_FOR_REVIEW 1.0.6 build 24, submission 2662dc18-4c83-4cf3-8b16-c2a4630df390 submitted 2026-12-12T20:03:04Z (7 items: version+remove_ads+group+4 subs). Previous build 23 INVALID_BINARY; fixed PrivacyInfo tracking domains.",
-  "play": "Production draft 1.0.6 (22), release notes tr-TR/en-US/ar set, validate 200, committed changesNotSentForReview=false (run 49018053229), products ACTIVE.",
-  "updated": "2026-12-12"
- }
+  "plans": [],
+  "appPrivacy": "App Store Connect > Apps > Turkey Driving Test 2027 > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
+  "versionName": "1.0.6",
+  "versionCode": 22,
+  "pubspecName": "ehliyetsinav",
+  "pubspecDescription": "Ehliyet sınavı hazırlık: 839 özgün soru, açıklamalı cevaplar, konu notları ve 50 soruluk süreli deneme.",
+  "manifestLabel": "Driving Test",
+  "manifestLabelRef": "@string/app_name",
+  "icon": "img/ehliyetsinav/icon.png",
+  "feature": "img/ehliyetsinav/feature.png",
+  "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
+  "screenshots": [
+    "img/ehliyetsinav/shot-1.png",
+    "img/ehliyetsinav/shot-2.png",
+    "img/ehliyetsinav/shot-3.png"
+  ],
+  "playCatSource": "board",
+  "appleCatSource": "board",
+  "tagsUnverified": [],
+  "tagsRepoDeclared": [],
+  "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
+  "repoUrl": "https://github.com/RoidNet-Ai/ehliyetsinav",
+  "dataSafetyCsv": false,
+  "priceTable": true,
+  "buildLabel": "1.0.0+2",
+  "status": [
+    {
+      "label": "حالة المراجعة 2026-12-13",
+      "value": "النسخة 1.0.6 (Apple 24 / Play 22) — Apple: REJECTED — submission UNRESOLVED_ISSUES (workflow 49080064409 / تأكيد 49080718348). Google Play: production completed (workflow 49080074975 / تأكيد 49080809674)، بعد أن كانت draft بتاريخ 2026-12-12. سبب رفض Apple غير مكشوف بالـAPI؛ النص في Resolution Center/الإيميل هو الدليل."
+    },
+    {
+      "label": "apple",
+      "value": "WAITING_FOR_REVIEW 1.0.6 build 24, submission 2662dc18-4c83-4cf3-8b16-c2a4630df390 submitted 2026-12-12T20:03:04Z (7 items: version+remove_ads+group+4 subs). Previous build 23 INVALID_BINARY; fixed PrivacyInfo tracking domains."
+    },
+    {
+      "label": "play",
+      "value": "Production draft 1.0.6 (22), release notes tr-TR/en-US/ar set, validate 200, committed changesNotSentForReview=false (run 49018053229), products ACTIVE."
+    },
+    {
+      "label": "updated",
+      "value": "2026-12-12"
+    }
+  ]
 }
