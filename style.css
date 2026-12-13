@@ -400,8 +400,6 @@ body:has([data-space="instinct"].on) .reading-line-break{display:initial}
 body:has([data-space="instinct"].on) .app .t{flex-wrap:wrap}
 body:has([data-space="instinct"].on) .app .t em{flex-basis:100%}
 
-body:not(:has([data-space="instinct"].on)) .owner-link{display:none}
-#ownerpage{max-width:850px;margin:auto}
 .owner-required h1,.owner-required h2,.owner-work h2{margin:0 0 10px}
 .owner-app{display:grid;gap:8px;text-decoration:none;color:inherit}
 .owner-app span{color:var(--mut)}
@@ -410,3 +408,15 @@ body:not(:has([data-space="instinct"].on)) .owner-link{display:none}
 #ownerstatus{margin-inline-start:10px}
 .owner-work dd{margin:4px 0 10px;overflow-wrap:anywhere;text-align:start}
 .owner-copy{display:grid;gap:5px;margin:16px 0}.owner-copy code{overflow-wrap:anywhere}.owner-copy button{justify-self:start}
+
+/* per-app needs block on the app cards */
+.needblock{margin:12px 0;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:0 12px 10px}
+.needblock>summary{cursor:pointer;padding:10px 0;font-weight:700;display:flex;gap:8px;align-items:center;list-style:none}
+.needblock>summary::-webkit-details-marker{display:none}
+.needbody{display:grid;gap:10px}
+.needcopy{display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:center}
+.needcopy span{grid-column:1;grid-row:1;color:var(--mut);font-size:12.5px;line-height:1.5}
+.needcopy button{grid-column:2;grid-row:1;justify-self:end}
+.needcopy code{grid-column:1/-1;grid-row:2;overflow-wrap:anywhere;font-size:14px}
+.needform .dlgbtn{align-items:center;gap:10px;flex-wrap:wrap}
+.needstatus{font-size:13px}
