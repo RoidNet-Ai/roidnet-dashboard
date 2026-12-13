@@ -1,4 +1,4 @@
-const BUILD = "70";
+const BUILD = "71";
 (async () => { try { const v = (await (await fetch("version.txt?t=" + Date.now(), { cache: "no-store" })).text()).trim(); if (v && v !== BUILD && !sessionStorage.getItem("rn_reload_" + v)) { sessionStorage.setItem("rn_reload_" + v, "1"); location.replace(location.pathname + "?r=" + Date.now() + location.hash); } } catch (e) {} })();
 (() => {
 const API = (window.ROID_API || "").replace(/\/$/, "");
@@ -415,13 +415,15 @@ function needBlock(key, row) {
   const cfg = ownerConfigs[key]; if (!cfg) return '';
   const pending = ownerPending(cfg);
   const bundle = cfg.bundle || (row && row.iosBundle) || (row && row.androidPackage) || '';
-  const name = admobName(row && row.androidPackage);
+  const name = String((row && row.n) || key);
+  const derived = admobName(row && row.androidPackage);
   const fields = (cfg.fields || []).map(f => `<label class="owner-field"><span>${esc(f.label)}</span><input class="search" name="${esc(f.id)}" value="${esc(f.value || '')}" dir="ltr" inputmode="${f.type === 'number' ? 'numeric' : 'text'}" autocomplete="off" spellcheck="false" maxlength="80"></label>`).join('');
   return `<details class="needblock"${pending ? ' open' : ''}><summary>ما هو المطلوب منك${pending ? ` <span class="nbadge">${pending}</span>` : ' ✓'}</summary><div class="needbody">
     <p class="muted">${pending ? 'ألصق القيم فقط. لا تضع كلمات المرور أو مفاتيح التوقيع هنا.' : 'لا شيء مطلوب منك الآن في هذا التطبيق.'}</p>
     ${needCopyRow('معرّف الحزمة لسجل آبل', bundle)}
     ${needCopyRow('اسم التطبيق في AdMob', name)}
-    <p class="muted small">اسم التطبيق في AdMob هو نفسه معرّف حزمة أندرويد، بدون البادئة<br><code dir="ltr">com.roidnet</code></p>
+    <p class="muted small">اسم التطبيق في AdMob هو اسم المستودع على GitHub.</p>
+    ${derived && derived !== name ? '<p class="muted small">اسم المستودع يختلف عن معرّف الحزمة في هذا التطبيق؛ استخدم اسم المستودع.</p>' : ''}
     ${fields ? `<form class="needform" data-key="${esc(key)}">${fields}<div class="dlgbtn"><button class="btn primary" type="submit">حفظ</button><span class="needstatus muted" role="status"></span></div></form>` : ''}
   </div></details>`;
 }
