@@ -72,6 +72,10 @@
   "phone": "+905510185488",
   "status": [
     {
+      "label": "حالة المراجعة 2026-12-13",
+      "value": "النسخة 1.1.1 (Apple 21 / Play 20) — Apple: WAITING_FOR_REVIEW (workflow 49079993750). Google Play: production completed (workflow 49080005692 / تأكيد 49080773965)، بعد أن كانت draft بتاريخ 2026-12-12."
+    },
+    {
       "label": "الحالة العامة (2026-12-12)",
       "value": "الإصدار 1.1.1+21 (60 درسًا/720 بندًا/480 سؤالًا، 22 مجانيًا). Apple: أُعيد التقديم 18:17Z بإرسال واحد (النسخة + منتجان مدى الحياة + مجموعة الاشتراك + 4 اشتراكات) WAITING_FOR_REVIEW، بناء 21 VALID؛ لقطات 10/لغة/حجم COMPLETE، header وsearch موضوعان لكل لغة. Google Play: production draft 1.1.1(20) قيد المراجعة، المنتجات ACTIVE، صور: أيقونة+feature+هاتف/تابلت 8 لكل لغة (حد Play الأقصى 8)."
     },
