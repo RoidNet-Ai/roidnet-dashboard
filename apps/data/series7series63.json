@@ -158,6 +158,10 @@
   "phone": "+905510185488",
   "status": [
     {
+      "label": "حالة المراجعة 2026-12-13",
+      "value": "النسخة 1.0.1 (18) — Apple: REJECTED — submission UNRESOLVED_ISSUES (workflow 49079944072 / تأكيد 49080674749). Google Play: production completed (workflow 49079957013 / تأكيد 49080752367)، بعد أن كانت draft بتاريخ 2026-12-12. سبب رفض Apple غير مكشوف بالـAPI؛ النص في Resolution Center/الإيميل هو الدليل."
+    },
+    {
       "label": "الحالة العامة (2026-12-12)",
       "value": "الإصدار 1.0.1+18 — المتجران الآن في المراجعة: Google Play أُرسل، وApple أُرسل بعد نشر إجابات App Privacy."
     },
