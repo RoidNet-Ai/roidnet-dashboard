@@ -42,5 +42,7 @@
     "release": "المصدر لا يُظهر جمع بيانات داخل التطبيق. لم يُفحص بناء iOS أو بيان Android المدمج للإصدار.",
     "sourceCommit": "ed4ebe6",
     "confirm": "عند الرفع: راجع تقرير خصوصية نسخة iOS الفعلية للتأكد من عدم إضافة SDK أو مسار جمع بيانات."
-  }
+  },
+  "playType": "App",
+  "playCategoryRecommendation": "Travel & Local"
 }

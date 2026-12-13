@@ -59,5 +59,7 @@
     "release": "المصدر لا يُظهر جمع بيانات داخل التطبيق. لم يُفحص بناء iOS أو بيان Android المدمج للإصدار.",
     "sourceCommit": "d9a26f2",
     "confirm": "عند الرفع: راجع تقرير خصوصية نسخة iOS الفعلية للتأكد من عدم إضافة SDK أو مسار جمع بيانات."
-  }
+  },
+  "playType": "App",
+  "playCategoryRecommendation": "Food & Drink"
 }

@@ -77,5 +77,7 @@
     "release": "مصدر فقط حتى فحص ملف البناء وإعدادات الإعلانات الفعلية. لم نجد APK أو AAB للإصدار في نتائج GitHub.",
     "sourceCommit": "b89960e",
     "confirm": "عند الرفع: افحص حقول Google Mobile Ads وRevenueCat وتكاملاتهما في تقرير خصوصية نسخة iOS الفعلية."
-  }
+  },
+  "playType": "App",
+  "playCategoryRecommendation": "Education"
 }
