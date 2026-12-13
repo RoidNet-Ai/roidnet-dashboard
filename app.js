@@ -1,4 +1,4 @@
-const BUILD = "64";
+const BUILD = "65";
 (async () => { try { const v = (await (await fetch("version.txt?t=" + Date.now(), { cache: "no-store" })).text()).trim(); if (v && v !== BUILD && !sessionStorage.getItem("rn_reload_" + v)) { sessionStorage.setItem("rn_reload_" + v, "1"); location.replace(location.pathname + "?r=" + Date.now() + location.hash); } } catch (e) {} })();
 (() => {
 const API = (window.ROID_API || "").replace(/\/$/, "");
@@ -148,12 +148,13 @@ function itemCard(c, r, pid) {
   const name = showWork && r.displayName ? r.displayName : key;
   const packages = showWork && r.androidPackage ? `<div class="miss"><span class="tag" dir="ltr">${r.iosBundle ? "Android: " : ""}${esc(r.androidPackage)}</span>${r.iosBundle ? `<span class="tag" dir="ltr">iOS: ${esc(r.iosBundle)}</span>` : ""}</div>` : "";
   const pv = ((state.projects.find(p => p.id === pid) || {}).previews || []).find(v => v.pkg === key);
+  const page = showWork && r.workStatus === "active" ? key : pgid(key, sv);
   const tryrow = pv ? (pv.url ? `<a class="trybtn" href="${esc(pv.url)}" target="_blank" rel="noopener">جرّب التطبيق ‹</a>${pv.expiry ? `<span class="tryexp">ينتهي: ${esc(pv.expiry)}</span>` : ""}` : `<span class="trybtn pending">الرابط يُنشأ عند الطلب</span>`) : "";
   return `<article class="card app" data-n="${esc(key)}" data-pid="${esc(pid)}" data-pv="${pv ? 1 : 0}"><div class="t"><span class="ring s${sv}"></span>${name !== key ? `<b dir="auto">${esc(name)}</b>` : isLatin(key) ? ltr(key) : esc(key)}${sc && (sv || !work) ? `<em>${esc((sc.options || {})[sv] || "")}</em>` : ""}</div>
     ${work ? `<div class="miss"><span class="tag ${r.workStatus === "finished" ? "good" : ""}">${work}</span></div>` : ""}${packages}
     ${sc && (sv || !work) ? `<div class="bar" style="grid-template-columns:repeat(${smax},1fr)">${bar}</div>` : ""}${tags ? `<div class="miss">${tags}</div>` : ""}
     ${tryrow ? `<div class="tryrow">${tryrow}</div>` : ""}
-    ${pgid(key, sv) ? `<a class="pgbtn" href="apps/#${pgid(key, sv)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">صفحة التطبيق ‹</a>` : ""}
+    ${page ? `<a class="pgbtn" href="apps/#${encodeURIComponent(page)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">صفحة التطبيق ‹</a>` : ""}
     ${rest.length ? `<details class="cdet"><summary>تفاصيل</summary><dl class="detail">${rest.map(x => `<dt>${esc(x.label)}</dt><dd>${cellVal(x, r[x.key])}</dd>`).join("")}</dl></details>` : ""}
     ${cardTasks(key, sv)}
     </article>`;

@@ -11,6 +11,12 @@
   "android": [],
   "ios": [],
   "playAnswers": [],
-  "appleAnswers": [],
+  "appleAnswers": [
+    {
+      "key": "encryption",
+      "value": "No",
+      "note": "إعداد المستودع: ITSAppUsesNonExemptEncryption = false (ios/Runner/Info.plist). تحقّق من البناء المرفوع قبل الإرسال."
+    }
+  ],
   "source": "https://github.com/RoidNet-Ai/travel.packinglist"
 }

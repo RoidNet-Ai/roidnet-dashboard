@@ -242,7 +242,7 @@ function verifiedPage(a){
   const block=(cls,title,content,open=false)=>`<details class="sec ${cls}" ${open?"open":""}><summary>${title}</summary><div>${content}</div></details>`;
   const missingListing="لا توجد ملفات إدراج مؤكدة لهذا المتجر جاهزة للنسخ.";
   const lists=(entries,defs)=>entries.length ? entries.map(x=>`<details open><summary>${esc(ln(x.loc))}</summary><div>${defs.map(([k,l,max])=>f(l,x[k],{max},x[k+"Note"])).join("")}</div></details>`).join("") : defs.map(([,l])=>empty(l,missingListing)).join("");
-  const answers=(entries,defs)=>defs.map(([k,label])=>f(label,entries.find(x=>x.key===k)?.value,{},"لا توجد إجابة موثقة جاهزة للنسخ. يلزم التحقق قبل الإرسال.")).join("");
+  const answers=(entries,defs)=>defs.map(([k,label])=>{const a=entries.find(x=>x.key===k);return f(label,a?.value,{},"لا توجد إجابة موثقة جاهزة للنسخ. يلزم التحقق قبل الإرسال.")+(a?.note?`<div class="note">${esc(a.note)}</div>`:"")}).join("");
   const name=f("الاسم في التطبيق (App name)",a.ar);
   const ids=f("معرّف Android (Package name)",a.package,{ltr:1})+f("معرّف iOS (Bundle ID)",a.bundle,{ltr:1});
   const version=f("الإصدار في المستودع (Version + build)",a.version,{ltr:1});
@@ -250,8 +250,8 @@ function verifiedPage(a){
   const play=lists(a.android,[["title","العنوان (Title)",30],["short","وصف قصير (Short description)",80],["full","وصف كامل (Full description)",4000]])+f("الفئة (Category)",a.playCat)+f("الوسوم (Tags)",a.playTags);
   const apple=lists(a.ios,[["name","الاسم (Name)",30],["subtitle","العنوان الفرعي (Subtitle)",30],["promotional_text","النص الترويجي (Promotional text)",170],["description","الوصف (Description)",4000],["keywords","الكلمات المفتاحية (Keywords)",100]])+f("Support URL",a.support)+f("Marketing URL",a.marketing)+f("الفئة الأساسية (Primary category)",a.appleCat);
   const playAnswers=answers(a.playAnswers,[["dataSafety","أمان البيانات (Data Safety)"],["ads","إقرار الإعلانات (Ads)"],["access","الوصول للتطبيق (App access)"],["contentRating","تصنيف المحتوى (Content rating)"],["targetAudience","الفئة العمرية المستهدفة (Target audience)"]]);
-  const appleAnswers=answers(a.appleAnswers,[["privacy","خصوصية التطبيق (App Privacy)"],["ageRating","التصنيف العمري (Age rating)"],["encryption","التشفير والامتثال للتصدير (Export compliance)"],["review","معلومات مراجعة التطبيق (App Review)"]]);
-  const steps=`<div class="note">استخدم الاسم والمعرّفات أعلاه عند إنشاء سجل التطبيق أو مراجعته. لا تفترض أن سجل المتجر موجود أو أن نسخة الرفع جاهزة.</div>${empty("Google Play: حالة إنشاء السجل ورفع AAB","لم تُتحقق حالة سجل Play أو نسخة الرفع من سجل المتجر.")}${empty("App Store Connect: حالة إنشاء السجل ورفع البناء","لم تُتحقق حالة سجل Apple أو نسخة الرفع من سجل المتجر.")}`;
+  const appleAnswers=answers(a.appleAnswers,[["privacy","خصوصية التطبيق (App Privacy)"],["ageRating","التصنيف العمري (Age rating)"],["encryption","هل يستخدم التطبيق تشفيرًا غير معفى؟ (Non-exempt encryption)"],["review","معلومات مراجعة التطبيق (App Review)"]]);
+  const steps=`<div class="note">استخدم الاسم والمعرّفات أعلاه عند إنشاء سجل التطبيق أو مراجعته. لا تفترض أن سجل المتجر موجود أو أن نسخة الرفع جاهزة.</div>${empty("Google Play: حالة إنشاء السجل ورفع AAB",a.playUploadNote || "لم تُتحقق حالة سجل Play أو نسخة الرفع من سجل المتجر.")}${empty("App Store Connect: حالة إنشاء السجل ورفع البناء","لم تُتحقق حالة سجل Apple أو نسخة الرفع من سجل المتجر.")}`;
   return `<a class="back" href="#">← كل التطبيقات</a><h1>${esc(a.ar)}</h1>${block("gen","بيانات عامة (للمتجرين)",general,true)}${block("play","🟢 Google Play Console",play)}${block("apple","🔵 App Store Connect",apple)}${block("gen","خطوات إنشاء سجل التطبيق والرفع",steps)}${block("play","إجابات جاهزة · Google Play Console",playAnswers)}${block("apple","إجابات جاهزة · App Store Connect",appleAnswers)}`;
 }
 async function app(id){
