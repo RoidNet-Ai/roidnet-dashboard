@@ -241,7 +241,7 @@ function verifiedPage(a){
   const f=(label,val,opt={},note)=>val ? field(label,val,opt) : empty(label,note);
   const block=(cls,title,content,open=false)=>`<details class="sec ${cls}" ${open?"open":""}><summary>${title}</summary><div>${content}</div></details>`;
   const missingListing="لا توجد ملفات إدراج مؤكدة لهذا المتجر جاهزة للنسخ.";
-  const lists=(entries,defs)=>entries.length ? entries.map(x=>`<details open><summary>${esc(ln(x.loc))}</summary><div>${defs.map(([k,l,max])=>f(l,x[k],{max},x[k+"Note"])).join("")}</div></details>`).join("") : defs.map(([,l])=>empty(l,missingListing)).join("");
+  const lists=(entries,defs)=>entries.length ? entries.map(x=>`<details open><summary>${esc(ln(x.loc))}</summary><div>${defs.map(([k,l,max])=>f(l,x[k],{max,ltr:!x.loc.startsWith("ar")},x[k+"Note"])).join("")}</div></details>`).join("") : defs.map(([,l])=>empty(l,missingListing)).join("");
   const answers=(entries,defs)=>defs.map(([k,label])=>{const a=entries.find(x=>x.key===k);return f(label,a?.value,{},"لا توجد إجابة موثقة جاهزة للنسخ. يلزم التحقق قبل الإرسال.")+(a?.note?`<div class="note">${esc(a.note)}</div>`:"")}).join("");
   const name=f("الاسم في التطبيق (App name)",a.ar);
   const ids=f("معرّف Android (Package name)",a.package,{ltr:1})+f("معرّف iOS (Bundle ID)",a.bundle,{ltr:1});
