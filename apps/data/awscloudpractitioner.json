@@ -48,5 +48,34 @@
       "note": "إعداد المستودع: ITSAppUsesNonExemptEncryption = false (ios/Runner/Info.plist). تحقّق من البناء المرفوع قبل الإرسال."
     }
   ],
-  "source": null
+  "source": null,
+  "playTags": [
+    {
+      "label": "Test preparation",
+      "reason": "اختبارات محاكاة لشهادة CLF-C02."
+    },
+    {
+      "label": "Study guide",
+      "reason": "تدريبات على خدمات AWS ومجالات الشهادة."
+    },
+    {
+      "label": "Education",
+      "reason": "أربعة مجالات تعليمية مع شروح للأسئلة."
+    }
+  ],
+  "appPrivacy": {
+    "tracking": [
+      "ملف `PrivacyInfo.xcprivacy` يسجّل معرّف الجهاز (Device ID) وبيانات الإعلانات (Advertising Data) والتفاعل مع المنتج (Product Interaction) لأغراض إعلانات الطرف الثالث.",
+      "الإعلانات مفعّلة في المصدر؛ `main.dart` يستخدم UMP وATT. يشير دليل Google إلى احتمال جمع بيانات تشخيص أو موقع تقريبي/IP أيضًا، فلا تعتمد الملف وحده."
+    ],
+    "linked": [
+      "غير محسوم. تحقّق من سلوك SDK المضمّن وتوليفته في الإصدار النهائي."
+    ],
+    "notLinked": [
+      "إذا فُعّل RevenueCat في نسخة iOS وبقي المعرّف مجهولًا ومن دون تكامل يربطه بالهوية، فسجل المشتريات (Purchase History) يُستخدم لوظائف التطبيق. الدليل: `purchases_flutter` و`PurchasesConfiguration(key)` دون معرّف خاص. تحقّق من البنية وإعدادات التكامل قبل الإجابة."
+    ],
+    "release": "مصدر فقط حتى فحص ملف البناء وإعدادات الإعلانات الفعلية. لم نجد APK أو AAB للإصدار في نتائج GitHub.",
+    "sourceCommit": "b89960e",
+    "confirm": "عند الرفع: افحص حقول Google Mobile Ads وRevenueCat وتكاملاتهما في تقرير خصوصية نسخة iOS الفعلية."
+  }
 }

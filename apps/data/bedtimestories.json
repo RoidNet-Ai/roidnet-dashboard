@@ -32,5 +32,38 @@
     }
   ],
   "playUploadNote": "يوثّق RELEASE.md بناء ملف AAB موقّع من خلال سير عمل الإصدار. لم يُتحقق هنا من وجود ملف رفع جاهز أو سجل على Google Play.",
-  "source": "https://github.com/RoidNet-Ai/bedtimestories"
+  "source": "https://github.com/RoidNet-Ai/bedtimestories",
+  "playTags": [
+    {
+      "label": "Children's literature",
+      "reason": "حكايات عربية أصلية للأطفال."
+    },
+    {
+      "label": "Audiobook",
+      "reason": "تشغيل تسجيلات الحكايات داخل التطبيق."
+    },
+    {
+      "label": "E-reader",
+      "reason": "قراءة نص الحكاية صفحةً صفحة."
+    },
+    {
+      "label": "Parenting",
+      "reason": "قراءة مشتركة وأسئلة للنقاش مع الطفل."
+    }
+  ],
+  "appPrivacy": {
+    "tracking": [
+      "لم نجد إعلانات أو SDK تتبّع. لا يوجد ملف `PrivacyInfo.xcprivacy` في المصدر للفحص."
+    ],
+    "linked": [
+      "لم نجد إرسالًا إلى خادم يديره مطوّر التطبيق، ولا وصولًا لسجل IP من داخل التطبيق. تنزيل تسجيل عام بطلب GET لا يعني بحد ذاته جمع بيانات: وفق تعريف Apple، يلزم أن تتمكن أنت أو جهة خارجية من الوصول إلى البيانات بعد وقت الطلب. أي إرسال لاحق للبيانات، أو احتفاظ مزوّد الاستضافة ببيانات الطلب بعد تقديم الملف، يستلزم مراجعة الإجابة."
+    ],
+    "notLinked": [
+      "إذا فُعّل RevenueCat في نسخة iOS وبقي المعرّف مجهولًا ومن دون تكامل يربطه بالهوية، فسجل المشتريات (Purchase History) يُستخدم لوظائف التطبيق. الدليل: `purchases_flutter` و`PurchasesConfiguration(key)` دون معرّف خاص. تحقّق من البنية وإعدادات التكامل قبل الإجابة."
+    ],
+    "release": "`http` يجلب التسجيلات ويخزّنها على الجهاز. لم نجد APK أو AAB للإصدار في نتائج GitHub؛ لا دليل بناء لـ iOS أيضًا.",
+    "sourceCommit": "a675ff1",
+    "confirm": "عند الرفع: تحقّق من تفعيل RevenueCat وحفظ بيانات التنزيل لدى مزوّد الاستضافة في النسخة الفعلية.",
+    "reference": "https://developer.apple.com/app-store/app-privacy-details/"
+  }
 }
