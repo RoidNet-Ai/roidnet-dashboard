@@ -1,4 +1,4 @@
-const BUILD = "69";
+const BUILD = "70";
 (async () => { try { const v = (await (await fetch("version.txt?t=" + Date.now(), { cache: "no-store" })).text()).trim(); if (v && v !== BUILD && !sessionStorage.getItem("rn_reload_" + v)) { sessionStorage.setItem("rn_reload_" + v, "1"); location.replace(location.pathname + "?r=" + Date.now() + location.hash); } } catch (e) {} })();
 (() => {
 const API = (window.ROID_API || "").replace(/\/$/, "");
@@ -421,7 +421,7 @@ function needBlock(key, row) {
     <p class="muted">${pending ? 'ألصق القيم فقط. لا تضع كلمات المرور أو مفاتيح التوقيع هنا.' : 'لا شيء مطلوب منك الآن في هذا التطبيق.'}</p>
     ${needCopyRow('معرّف الحزمة لسجل آبل', bundle)}
     ${needCopyRow('اسم التطبيق في AdMob', name)}
-    <p class="muted small">اسم التطبيق في AdMob هو نفسه معرّف الحزمة، بدون البادئة<br><code dir="ltr">com.roidnet</code></p>
+    <p class="muted small">اسم التطبيق في AdMob هو نفسه معرّف حزمة أندرويد، بدون البادئة<br><code dir="ltr">com.roidnet</code></p>
     ${fields ? `<form class="needform" data-key="${esc(key)}">${fields}<div class="dlgbtn"><button class="btn primary" type="submit">حفظ</button><span class="needstatus muted" role="status"></span></div></form>` : ''}
   </div></details>`;
 }
