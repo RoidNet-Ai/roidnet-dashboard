@@ -1,4 +1,4 @@
-const BUILD = "68";
+const BUILD = "69";
 (async () => { try { const v = (await (await fetch("version.txt?t=" + Date.now(), { cache: "no-store" })).text()).trim(); if (v && v !== BUILD && !sessionStorage.getItem("rn_reload_" + v)) { sessionStorage.setItem("rn_reload_" + v, "1"); location.replace(location.pathname + "?r=" + Date.now() + location.hash); } } catch (e) {} })();
 (() => {
 const API = (window.ROID_API || "").replace(/\/$/, "");
@@ -156,7 +156,8 @@ function itemCard(c, r, pid) {
     ${work ? `<div class="miss"><span class="tag ${r.workStatus === "finished" ? "good" : ""}">${work}</span></div>` : ""}${packages}
     ${sc && (sv || !work) ? `<div class="bar" style="grid-template-columns:repeat(${smax},1fr)">${bar}</div>` : ""}${tags ? `<div class="miss">${tags}</div>` : ""}
     ${tryrow ? `<div class="tryrow">${tryrow}</div>` : ""}
-    ${page ? `<a class="pgbtn" href="${privateApp ? ownerUrl(page) : `apps/#${encodeURIComponent(page)}`}" ${privateApp ? "" : `target="_blank" rel="noopener"`} onclick="event.stopPropagation()">${privateApp ? "صفحة التطبيق الخاصة" : "صفحة التطبيق"} ‹</a>` : ""}
+    ${privateApp ? needBlock(key, r) : ""}
+    ${page ? `<a class="pgbtn" href="apps/#${encodeURIComponent(page)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${privateApp ? "بيانات النشر العامة" : "صفحة التطبيق"} ‹</a>` : ""}
     ${rest.length ? `<details class="cdet"><summary>تفاصيل</summary><dl class="detail">${rest.map(x => `<dt>${esc(x.label)}</dt><dd>${cellVal(x, r[x.key])}</dd>`).join("")}</dl></details>` : ""}
     ${cardTasks(key, sv)}
     </article>`;
@@ -188,6 +189,7 @@ function renderColl() {
     ${sc ? `<div class="seg">${seg}</div>` : ""}
     ${c.meta && c.meta.method ? `<p class="method">${esc(c.meta.method)}</p>` : ""}
     <p id="collcap" class="muted"></p>
+    ${batch ? `<p><a class="backlink" href="#/older-requests">قائمة المهام القديمة، لم تُراجع اليوم</a></p>` : ""}
     <input id="collq" class="search" type="search" placeholder="ابحث في ${esc(c.title)}" autocomplete="off" value="${esc(cui.q)}">
     ${chips ? `<div class="chips" id="chips">${chips}</div>` : ""}
     <div class="grid apps" id="collist"></div><div class="more"><button id="collmore" class="btn" hidden>أظهر المزيد</button></div>`;
@@ -356,7 +358,7 @@ function rulesTab() {
 function render() {
   if (!state) return;
   stats(); projects(); accomp(); onyou(); badges(); rulesTab(); nowSec();
-  if (space === "instinct") { refreshOwnerCount(); if (ownerKey() !== null) { showTab("owner"); renderOwner(); } }
+  if (space === "instinct") refreshOwnerCount();
   if (projId) renderProj();
 }
 async function accessmem() {
@@ -398,21 +400,38 @@ function openProjDlg(mode, id) {
 }
 function openNote(t, re) { tgt = t; $("#pnamewrap").hidden = t.type !== "newproject"; $("#pname").required = t.type === "newproject"; $("#pname").value = ""; $("#dlgtitle").textContent = t.type === "newproject" ? "أضف مشروعًا" : t.type === "general" ? "ملاحظة عامة" : (t.type === "project" ? "ملاحظة على مشروع" : t.type === "item" ? "ملاحظة على عنصر" : "ملاحظة على تطبيق"); $("#dlgsub").textContent = t.type === "newproject" ? "سمّه واكتب ما تريد. وكلاؤك يبدؤونه." : t.type === "general" ? "لوكلاءك. أي شيء." : t.label; $("#notetext").value = re ? "ردًا على: " + re + "\n" : ""; $("#dlg").showModal(); $("#notetext").focus(); }
 $("#dlgcancel").addEventListener("click", () => $("#dlg").close());
-/* Private owner requests. The prompts and responses live in the scoped backend. */
-const ownerKey = () => {
-  const m = location.hash.match(/^#\/my-apps(?:\/([a-z0-9.]+))?$/);
-  return m ? (m[1] || '') : null;
-};
-let ownerView = null;
-let ownerCount = null, ownerLoad = null, ownerEpoch = 0;
-const ownerPending = config => config.fields.filter(f => !String(f.value || '').trim()).length;
+/* Private per-app needs. Prompts and values live in the scoped backend and render on each app card. */
+const ownerScope = key => 'app:owner.' + key;
+let ownerConfigs = {}, ownerCount = null, ownerLoad = null, ownerEpoch = 0;
+const ownerPending = config => (config.fields || []).filter(f => !String(f.value || '').trim()).length;
+const admobName = pkg => String(pkg || '').split('.').slice(2).join('.');
+const cleanVal = v => String(v).trim().replace(/[\u0660-\u0669]/g, c => String('\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669'.indexOf(c))).replace(/[\u06F0-\u06F9]/g, c => String('\u06F0\u06F1\u06F2\u06F3\u06F4\u06F5\u06F6\u06F7\u06F8\u06F9'.indexOf(c)));
+const goodVal = f => !f.value || (f.type === 'number' ? /^[0-9]{5,20}$/.test(f.value) : f.type === 'app-id' ? /^ca-app-pub-\d{16}~\d{10}$/.test(f.value) : /^ca-app-pub-\d{16}\/\d{10}$/.test(f.value));
+function needCopyRow(label, val) {
+  if (!val) return '';
+  return `<div class="needcopy"><span>${esc(label)}</span><button class="btn sm needcopybtn" type="button" data-val="${esc(val)}">نسخ</button><code dir="ltr">${esc(val)}</code></div>`;
+}
+function needBlock(key, row) {
+  const cfg = ownerConfigs[key]; if (!cfg) return '';
+  const pending = ownerPending(cfg);
+  const bundle = cfg.bundle || (row && row.iosBundle) || (row && row.androidPackage) || '';
+  const name = admobName(row && row.androidPackage);
+  const fields = (cfg.fields || []).map(f => `<label class="owner-field"><span>${esc(f.label)}</span><input class="search" name="${esc(f.id)}" value="${esc(f.value || '')}" dir="ltr" inputmode="${f.type === 'number' ? 'numeric' : 'text'}" autocomplete="off" spellcheck="false" maxlength="80"></label>`).join('');
+  return `<details class="needblock"${pending ? ' open' : ''}><summary>ما هو المطلوب منك${pending ? ` <span class="nbadge">${pending}</span>` : ' ✓'}</summary><div class="needbody">
+    <p class="muted">${pending ? 'ألصق القيم فقط. لا تضع كلمات المرور أو مفاتيح التوقيع هنا.' : 'لا شيء مطلوب منك الآن في هذا التطبيق.'}</p>
+    ${needCopyRow('معرّف الحزمة لسجل آبل', bundle)}
+    ${needCopyRow('اسم التطبيق في AdMob', name)}
+    <p class="muted small">اسم التطبيق في AdMob هو نفسه معرّف الحزمة، بدون البادئة<br><code dir="ltr">com.roidnet</code></p>
+    ${fields ? `<form class="needform" data-key="${esc(key)}">${fields}<div class="dlgbtn"><button class="btn primary" type="submit">حفظ</button><span class="needstatus muted" role="status"></span></div></form>` : ''}
+  </div></details>`;
+}
 function showOwnerCount() {
-  const label = ownerCount === 0 ? 'لا شيء مطلوب منك الآن في التطبيقات الخاصة.' : ownerCount === null ? 'لم يُتحقّق بعد من عدد الطلبات الحالية.' : `${ownerCount} حقول بانتظارك في التطبيقات الخاصة.`;
+  const label = ownerCount === 0 ? 'لا شيء مطلوب منك الآن في بطاقات التطبيقات.' : ownerCount === null ? 'لم يُتحقّق بعد من عدد الحقول المطلوبة.' : `${ownerCount} حقول بانتظارك في بطاقات التطبيقات.`;
   $$('.b-onyou').forEach(b => { b.hidden = ownerCount === null; b.textContent = ownerCount ?? ''; b.title = label; });
-  const info = $('#owner-current-count'); if (info) info.textContent = label;
   const stat = $('#statstrip .c-hold');
-  if (stat) { stat.removeAttribute('data-tab'); stat.dataset.ownerNav = ''; stat.querySelector('.v').textContent = ownerCount ?? '…'; stat.querySelector('.s').textContent = 'حقول التطبيقات الخاصة'; }
-  const banner = $('#needs'); if (banner) banner.innerHTML = `<div class="card needs" data-owner-nav role="button" tabindex="0"><span class="ic">⚡</span><div><b>${label}</b></div><span class="btn primary sm go">افتح التطبيقات الخاصة</span></div>`;
+  if (stat) { stat.removeAttribute('data-tab'); stat.dataset.ownerNav = ''; stat.querySelector('.v').textContent = ownerCount ?? '…'; stat.querySelector('.s').textContent = 'حقول التطبيقات'; }
+  const banner = $('#needs');
+  if (banner) banner.innerHTML = `<div class="card needs" data-owner-nav role="button" tabindex="0"><span class="ic">⚡</span><div><b>${label}</b></div><span class="btn primary sm go">افتح بطاقات التطبيقات</span></div>`;
 }
 async function refreshOwnerCount(again = false) {
   if (space !== 'instinct' || !state) return;
@@ -422,77 +441,23 @@ async function refreshOwnerCount(again = false) {
     try {
       const {rows} = await api('/api/items?project=pr2');
       if (ticket !== ownerEpoch || space !== 'instinct') return;
-      const configs = await Promise.all(rows.filter(r => r.workStatus === 'active').map(async r => {
+      const active = rows.filter(r => r.workStatus === 'active');
+      const loaded = await Promise.all(active.map(async r => {
         const box = await api('/api/box?scope=' + encodeURIComponent(ownerScope(r.n)));
-        return box.notes ? JSON.parse(box.notes) : {fields:[]};
+        return [r.n, box.notes ? JSON.parse(box.notes) : {fields: []}];
       }));
       if (ticket !== ownerEpoch || space !== 'instinct') return;
-      ownerCount = configs.reduce((n,c)=>n+ownerPending(c),0);
-    } catch (_) { if(ticket===ownerEpoch) ownerCount=null; }
-    finally { if(ticket===ownerEpoch){ownerLoad=null; if(space==='instinct') showOwnerCount();} }
+      ownerConfigs = Object.fromEntries(loaded);
+      ownerCount = loaded.reduce((n, pair) => n + ownerPending(pair[1]), 0);
+    } catch (_) { if (ticket === ownerEpoch) { ownerCount = null; ownerConfigs = {}; } }
+    finally { if (ticket === ownerEpoch) { ownerLoad = null; if (space === 'instinct') { showOwnerCount(); if (projId === 'pr2') collList(); } } }
   })();
   ownerLoad = pending;
   return pending;
 }
-const ownerUrl = key => '#/my-apps/' + encodeURIComponent(key);
-const ownerScope = key => 'app:owner.' + key;
-async function renderOwner(force = false) {
-  const key = ownerKey(), section = $('#ownerpage');
-  if (space !== 'instinct' || !state || key === null) { ownerView = null; section.replaceChildren(); return; }
-  if (!force && ownerView?.key === key) return;
-  const view = ownerView = {key};
-  const valid = () => ownerView === view && space === 'instinct' && ownerKey() === key;
-  section.innerHTML = '<div class="card muted">جارٍ التحميل…</div>';
-  try {
-    const data = await api('/api/items?project=pr2');
-    if (!valid()) return;
-    const rows = data.rows.filter(r => r.workStatus === 'active');
-    if (!key) {
-      section.innerHTML = `<h1>تطبيقاتي الخاصة</h1><p id="owner-current-count" class="muted" role="status"></p><p><a class="backlink" href="#/older-requests">قائمة المهام القديمة، لم تُراجع اليوم</a></p><div class="grid projects">${rows.map(r=>`<a class="card owner-app" href="${ownerUrl(r.n)}"><b dir="auto">${esc(r.displayName || r.n)}</b><span>افتح صفحة التطبيق الخاصة</span></a>`).join('')}</div>`;
-      showOwnerCount();
-      return;
-    }
-    const row = rows.find(r => r.n === key);
-    if (!row) { section.innerHTML = '<div class="card">هذا التطبيق غير موجود في الدفعة الحالية. <a href="#/my-apps">العودة إلى التطبيقات</a></div>'; return; }
-    const box = await api('/api/box?scope=' + encodeURIComponent(ownerScope(key)));
-    if (!valid()) return;
-    const config = box.notes ? JSON.parse(box.notes) : null;
-    const t = (state.tasks || {})['app-' + key.replace(/[^a-z0-9]/g, '').slice(0,30)] || [];
-    const taskList = t.filter(x=>!x.hidden).map(x=>`<li>${esc(x.text)}${x.done?' ✓':''}</li>`).join('');
-    section.innerHTML = `<article class="card owner-required"><h1>ما هو المطلوب منك</h1><h2 dir="auto">${esc(row.displayName || row.n)}</h2>${config ? `<p class="muted">ألصق القيم فقط. لا تضع كلمات المرور أو مفاتيح التوقيع هنا.</p><div class="owner-copy"><span>معرّف الحزمة لسجل آبل</span><code dir="ltr">${esc(config.bundle)}</code><button class="btn sm" type="button" id="ownercopy">نسخ</button></div><form id="ownerform">${config.fields.map(f=>`<label class="owner-field"><span>${esc(f.label)}</span><input class="search" name="${esc(f.id)}" value="${esc(f.value || '')}" dir="ltr" inputmode="${f.type==='number'?'numeric':'text'}" autocomplete="off" spellcheck="false" maxlength="80"></label>`).join('')}<div><button class="btn primary" type="submit">حفظ</button><span id="ownerstatus" class="muted" role="status"></span></div></form>` : '<p class="muted">لا توجد طلبات مسجّلة لهذا التطبيق الآن.</p>'}</article><p class="backrow"><a class="backlink" href="#/my-apps">⟵ كل التطبيقات الخاصة</a></p><article class="card owner-work"><h2>العمل على التطبيق</h2><dl><dt>معرّف حزمة أندرويد</dt><dd dir="ltr">${esc(row.androidPackage)}</dd><dt>معرّف حزمة آيفون</dt><dd dir="ltr">${esc(config?.bundle || row.iosBundle || row.androidPackage)}</dd></dl>${taskList?`<ul>${taskList}</ul>`:'<p class="muted">لا توجد مهام على بطاقة التطبيق الآن.</p>'}<a class="btn sm" href="apps/#${encodeURIComponent(key)}">بيانات النشر العامة</a></article>`;
-    const form = $('#ownerform');
-    if (!form) return;
-    $("#ownercopy").addEventListener("click", async e => { const btn=e.currentTarget; try { await navigator.clipboard.writeText(config.bundle); btn.textContent="تم النسخ"; } catch (_) { btn.textContent="انسخ المعرّف من السطر أعلاه"; } });
-    form.addEventListener('submit', async e => {
-      e.preventDefault(); if (!valid()) return;
-      const status = $('#ownerstatus'), button = form.querySelector('button');
-      const clean = f => form.elements.namedItem(f.id).value.trim().replace(/[٠-٩]/g, c=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(c))).replace(/[۰-۹]/g,c=>String('۰۱۲۳۴۵۶۷۸۹'.indexOf(c)));
-      const fields = config.fields.map(f=>({...f,value:clean(f)}));
-      const good = f => !f.value || (f.type==='number' ? /^[0-9]{5,20}$/.test(f.value) : f.type==='app-id' ? /^ca-app-pub-\d{16}~\d{10}$/.test(f.value) : /^ca-app-pub-\d{16}\/\d{10}$/.test(f.value));
-      const wrong = fields.find(f=>!good(f)||f.value.includes('3940256099942544'));
-      if (wrong) { status.textContent='تحقّق من القيمة في هذا الحقل. لا تستخدم معرّفات الاختبار.'; form.elements.namedItem(wrong.id).focus(); return; }
-      button.disabled=true; status.textContent='جارٍ الحفظ…';
-      try {
-        const cur = await api('/api/box?scope=' + encodeURIComponent(ownerScope(key)));
-        if (!valid()) return;
-        if (cur.notes !== box.notes) { status.textContent='تغيّرت القيم في جلسة أخرى. أعد فتح الصفحة قبل الحفظ.'; return; }
-        const notes = JSON.stringify({...config,fields});
-        await api('/api/box',{method:'PUT',body:JSON.stringify({scope:ownerScope(key),notes})});
-        if (!valid()) return;
-        const saved = await api('/api/box?scope=' + encodeURIComponent(ownerScope(key)));
-        if (!valid()) return;
-        if (saved.notes !== notes) throw Error('Save not verified');
-        box.notes=notes; status.textContent='تم الحفظ في اللوحة الخاصة.'; refreshOwnerCount(true);
-      } catch (_) { if(valid()) status.textContent='تعذّر تأكيد الحفظ. أعد فتح الصفحة للتحقّق.'; }
-      finally { if(valid()) button.disabled=false; }
-    });
-  } catch (_) { if(valid()) section.innerHTML='<div class="card muted">تعذّر تحميل صفحة التطبيق الخاصة. <a href="#/my-apps">العودة إلى التطبيقات</a></div>'; }
-}
 
 /* ---- routing ---- */
 function route() {
-  if (ownerKey() !== null && space === "instinct") { projId = null; showTab("owner"); if (state) renderOwner(true); return; }
-  ownerView = null; $("#ownerpage").replaceChildren();
   const m = location.hash.match(/#\/p\/([\w-]+)/);
   projId = m ? m[1] : null;
   if (location.hash === "#/older-requests" && space === "instinct") { tab="onyou"; showTab("onyou"); return; }
@@ -585,8 +550,13 @@ document.addEventListener("click", async e => {
   if (e.target.id === "newgen") { openNote({ type: "general", id: "", label: "عامة" }); return; }
   const nd = e.target.closest(".ndel"); if (nd) { const id = nd.dataset.id; try { await api("/api/notes/delete", { method: "POST", body: JSON.stringify({ id }) }); notes = notes.filter(x => x.id !== id); render(); toast("حُذفت الملاحظة."); } catch (er) { toast("تعذر الحذف."); } return; }
   const db = e.target.closest(".donebtn"); if (db) { api("/api/notes/done", { method: "POST", body: JSON.stringify({ id: db.dataset.id, done: db.dataset.done === "1" }) }).then(r => { const n = notes.find(x => x.id === r.note.id); Object.assign(n, r.note); render(); }).catch(() => toast("تعذر تحديث الملاحظة.")); return; }
-  const sp = e.target.closest("[data-space]"); if (sp && sp.dataset.space !== space) { space = sp.dataset.space; ownerCount=null; ownerLoad=null; ownerEpoch++; ownerView = null; $("#ownerpage").replaceChildren(); $$("[data-space]").forEach(b => b.classList.toggle("on", b === sp)); state = null; notes = []; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab = "overview"); skeleton(); sync(true, "جارٍ التحميل"); load(true); return; }
-  if (space === "instinct" && e.target.closest("[data-owner-nav], .navbtn[data-tab=onyou]")) { if (location.hash !== "#/my-apps") location.hash = "#/my-apps"; window.scrollTo({top:0}); return; }
+  const sp = e.target.closest("[data-space]"); if (sp && sp.dataset.space !== space) { space = sp.dataset.space; ownerCount=null; ownerConfigs={}; ownerLoad=null; ownerEpoch++; $$("[data-space]").forEach(b => b.classList.toggle("on", b === sp)); state = null; notes = []; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab = "overview"); skeleton(); sync(true, "جارٍ التحميل"); load(true); return; }
+  if (space === "instinct" && e.target.closest("[data-owner-nav], .navbtn[data-tab=onyou]")) {
+    if (location.hash === "#/p/pr2" && projId === "pr2") { cui.stage = -1; cui.shown = 60; renderColl(); }
+    else location.hash = "#/p/pr2";
+    window.scrollTo({ top: 0 });
+    return;
+  }
   const t = e.target.closest(".navbtn"); if (t) { tab = t.dataset.tab; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab); window.scrollTo({ top: 0 }); return; }
   const tb2 = e.target.closest("[data-tab]"); if (tb2) { tab = tb2.dataset.tab; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab); window.scrollTo({ top: 0 }); return; }
   const g = e.target.closest(".tgl"); if (g) { toggle(g.dataset.id); return; }
@@ -648,6 +618,34 @@ document.addEventListener("pointerup", async () => {
   ids.push(...doneT.map(x => x.id));
   try { await api("/api/tasks/reorder", { method: "POST", body: JSON.stringify({ project: projId, ids }) }); toast("أُعيد الترتيب. يصل ذلك الوكلاء خلال 15 دقيقة."); }
   catch (er) { toast("تعذر حفظ الترتيب."); load(true); }
+});
+document.addEventListener("submit", async e => {
+  const f = e.target.closest(".needform"); if (!f) return; e.preventDefault();
+  const key = f.dataset.key, cfg = ownerConfigs[key]; if (!cfg) return;
+  const status = f.querySelector(".needstatus"), btn = f.querySelector('button[type="submit"]');
+  const fields = (cfg.fields || []).map(x => ({ ...x, value: cleanVal(f.elements.namedItem(x.id).value || "") }));
+  const wrong = fields.find(x => !goodVal(x) || x.value.includes("3940256099942544"));
+  if (wrong) { status.textContent = "تحقّق من القيمة في هذا الحقل. لا تستخدم معرّفات الاختبار."; f.elements.namedItem(wrong.id).focus(); return; }
+  btn.disabled = true; status.textContent = "جارٍ الحفظ…";
+  try {
+    const cur = await api("/api/box?scope=" + encodeURIComponent(ownerScope(key)));
+    if ((cur.notes || "") !== JSON.stringify(cfg)) { status.textContent = "تغيّرت القيم في جلسة أخرى. أعد تحميل الصفحة قبل الحفظ."; return; }
+    const notes = JSON.stringify({ ...cfg, fields });
+    await api("/api/box", { method: "PUT", body: JSON.stringify({ scope: ownerScope(key), notes }) });
+    const saved = await api("/api/box?scope=" + encodeURIComponent(ownerScope(key)));
+    if (saved.notes !== notes) throw Error("Save not verified");
+    ownerConfigs[key] = JSON.parse(notes);
+    status.textContent = "تم الحفظ في اللوحة الخاصة.";
+    toast("حُفظت القيم في اللوحة الخاصة.");
+    await refreshOwnerCount(true);
+  } catch (_) { if (status.isConnected) status.textContent = "تعذّر تأكيد الحفظ. أعد تحميل الصفحة للتحقّق."; }
+  finally { if (btn.isConnected) btn.disabled = false; }
+});
+document.addEventListener("click", e => {
+  const b = e.target.closest(".needcopybtn"); if (!b) return;
+  const val = b.dataset.val || "", done = () => { const t = b.textContent; b.textContent = "نُسخ ✓"; setTimeout(() => { if (b.isConnected) b.textContent = t; }, 1500); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(val).then(done, () => {});
+  else done();
 });
 document.addEventListener("input", e => { if (e.target.id === "collq") { cui.q = e.target.value; cui.shown = 60; collList(); } });
 document.addEventListener("keydown", e => { if (e.key !== "Enter" && e.key !== " ") return; const b = e.target && e.target.closest && e.target.closest(".needs"); if (b) { e.preventDefault(); b.click(); } });
