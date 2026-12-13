@@ -393,3 +393,9 @@ textarea{width:100%;background:#101014;border:1px solid var(--line2);border-radi
 .m-ok{border-inline-start-color:var(--ok)}
 .m-gap{border-inline-start-color:var(--bad)}
 .m-part{border-inline-start-color:#d9a441}
+
+/* Separate Arabic prose and Latin identifiers in our space only. */
+.reading-line-break{display:none}
+body:has([data-space="instinct"].on) .reading-line-break{display:initial}
+body:has([data-space="instinct"].on) .app .t{flex-wrap:wrap}
+body:has([data-space="instinct"].on) .app .t em{flex-basis:100%}
