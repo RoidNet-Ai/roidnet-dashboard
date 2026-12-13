@@ -1,4 +1,4 @@
-const BUILD = "67";
+const BUILD = "68";
 (async () => { try { const v = (await (await fetch("version.txt?t=" + Date.now(), { cache: "no-store" })).text()).trim(); if (v && v !== BUILD && !sessionStorage.getItem("rn_reload_" + v)) { sessionStorage.setItem("rn_reload_" + v, "1"); location.replace(location.pathname + "?r=" + Date.now() + location.hash); } } catch (e) {} })();
 (() => {
 const API = (window.ROID_API || "").replace(/\/$/, "");
@@ -38,7 +38,7 @@ const sinceTxt = iso => { if (!iso) return ""; const d = Math.floor((Date.now() 
 
 function blockerList() {
   const out = [], oy = state.onYou || [], openOy = oy.filter(x => !x.done);
-  openOy.forEach(x => out.push({ what: x.blocks || x.title, why: x.title, who: "عليك", since: x.since }));
+  if (space !== "instinct") openOy.forEach(x => out.push({ what: x.blocks || x.title, why: x.title, who: "عليك", since: x.since }));
   state.projects.forEach(p => {
     const subs = (p.sub || []).filter(x => x.status === "blocked" || x.status === "waiting");
     subs.forEach(x => { const lnk = x.oy && oy.some(o => o.id === x.oy); if (!lnk) out.push({ what: x.title, why: x.reason || x.detail || "", who: "", since: "" }); });
@@ -64,6 +64,7 @@ function stats() {
   $("#blockerslist").innerHTML = bs.length ? bs.map(b => `<div class="brow"><div class="bwhat">${esc(b.what)}</div><div class="bwhy">بانتظار: ${esc(b.why)}</div><div class="bmeta">${b.who ? `<span class="who you">${esc(b.who)}</span>` : ""}${b.since ? `<span>${sinceTxt(b.since)}</span>` : ""}</div></div>`).join("") : `<div class="muted">لا شيء مؤخّر.</div>`;
   const oy = (state.onYou || []).filter(x => !x.done), ut2 = utList(), needN = oy.length + ut2.length;
   $("#needs").innerHTML = needN ? `<div class="card needs" data-tab="onyou" role="button" tabindex="0"><span class="ic">⚡</span><div><b>${amr(needN)}</b><p>${esc(oy.concat(ut2.map(u => ({ title: u.text }))).slice(0, 3).map(x => x.title).join(" · "))}${needN > 3 ? " · وغيرها" : ""}</p></div><span class="btn primary sm go">اطلع عليها</span></div>` : "";
+  if (space === "instinct") showOwnerCount();
   const pc = $("#pcount"); if (pc) pc.textContent = state.projects.length ? state.projects.length : "";
 }
 const dayKey = iso => new Date(iso).toLocaleDateString("en-CA", { timeZone: "Europe/Istanbul" });
@@ -216,8 +217,10 @@ function oyCard(x) {
 function utList() { const out = []; for (const pid in (state.tasks || {})) (state.tasks[pid] || []).forEach(x => { if (x.assignee === "user" && !x.done && !x.hidden) out.push({ ...x, pid }); }); return out; }
 function utCard(u) { const p = state.projects.find(x => x.id === u.pid); return `<article class="card oy"><div class="head"><button class="tchk utchk" data-p="${esc(u.pid)}" data-id="${esc(u.id)}" data-done="1" role="checkbox" aria-checked="false" aria-label="تم"></button><div class="oyt"><span class="pill st-waiting"><i></i>عليك</span><h3 style="margin-top:10px">${esc(u.text)}</h3><div class="why2">مهمة من مشروع: ${p ? esc(p.title) : esc(u.pid)}</div></div></div></article>`; }
 function onyou() {
+  $("#older-back").hidden = space !== "instinct";
   const oy = state.onYou || [], open = oy.filter(x => !x.done), dn = oy.filter(x => x.done), ut = utList(), total = open.length + ut.length;
-  $("#oycap").textContent = total ? `${total} أمور لا يستطيع غيرك فعلها. علّم ✓ عند الانتهاء أو اكتب ملاحظة على أي بند.` : "لا شيء بانتظارك في هذه المساحة.";
+  $("#oyheading").textContent = space === "instinct" ? "قائمة المهام القديمة" : "عليك";
+  $("#oycap").textContent = space === "instinct" ? "هذه القائمة القديمة لم تُراجع اليوم. ليست جزءًا من المطلوب الحالي في صفحات التطبيقات الخاصة." : total ? `${total} أمور لا يستطيع غيرك فعلها. علّم ✓ عند الانتهاء أو اكتب ملاحظة على أي بند.` : "لا شيء بانتظارك في هذه المساحة.";
   $("#onyou").innerHTML = open.map(oyCard).join("") + ut.map(utCard).join("") + (dn.length ? `<details class="donearea"><summary>خلصت (${dn.length})</summary><div class="grid projects">${dn.map(oyCard).join("")}</div></details>` : "");
 }
 function notesTab() {
@@ -229,8 +232,9 @@ function notesTab() {
     ${n.reply ? `<div class="reply"><b>الوكلاء:</b> ${esc(n.reply)}</div>` : ""}</article>`).join("") : `<div class="card muted">لا ملاحظات بعد. استخدم «أضف ملاحظة أو مهمة» على أي بطاقة.</div>`;
 }
 function badges() {
-  const oy = (state.onYou || []).filter(x => !x.done).length + utList().length;
-  $$(".b-onyou").forEach(b => { b.hidden = !oy; b.textContent = oy; });
+  if (space === "instinct") showOwnerCount();
+  else { const oy = (state.onYou || []).filter(x => !x.done).length + utList().length;
+    $$(".b-onyou").forEach(b => { b.hidden = !oy; b.textContent = oy; }); }
   const open = notes.filter(n => n.status !== "done").length;
   $$(".b-notes").forEach(b => { b.hidden = !open; b.textContent = open; });
 }
@@ -352,7 +356,7 @@ function rulesTab() {
 function render() {
   if (!state) return;
   stats(); projects(); accomp(); onyou(); badges(); rulesTab(); nowSec();
-  if (ownerKey() !== null && space === "instinct") { showTab("owner"); renderOwner(); }
+  if (space === "instinct") { refreshOwnerCount(); if (ownerKey() !== null) { showTab("owner"); renderOwner(); } }
   if (projId) renderProj();
 }
 async function accessmem() {
@@ -400,6 +404,36 @@ const ownerKey = () => {
   return m ? (m[1] || '') : null;
 };
 let ownerView = null;
+let ownerCount = null, ownerLoad = null, ownerEpoch = 0;
+const ownerPending = config => config.fields.filter(f => !String(f.value || '').trim()).length;
+function showOwnerCount() {
+  const label = ownerCount === 0 ? 'لا شيء مطلوب منك الآن في التطبيقات الخاصة.' : ownerCount === null ? 'لم يُتحقّق بعد من عدد الطلبات الحالية.' : `${ownerCount} حقول بانتظارك في التطبيقات الخاصة.`;
+  $$('.b-onyou').forEach(b => { b.hidden = ownerCount === null; b.textContent = ownerCount ?? ''; b.title = label; });
+  const info = $('#owner-current-count'); if (info) info.textContent = label;
+  const stat = $('#statstrip .c-hold');
+  if (stat) { stat.removeAttribute('data-tab'); stat.dataset.ownerNav = ''; stat.querySelector('.v').textContent = ownerCount ?? '…'; stat.querySelector('.s').textContent = 'حقول التطبيقات الخاصة'; }
+  const banner = $('#needs'); if (banner) banner.innerHTML = `<div class="card needs" data-owner-nav role="button" tabindex="0"><span class="ic">⚡</span><div><b>${label}</b></div><span class="btn primary sm go">افتح التطبيقات الخاصة</span></div>`;
+}
+async function refreshOwnerCount(again = false) {
+  if (space !== 'instinct' || !state) return;
+  if (ownerLoad && !again) return ownerLoad;
+  const ticket = ++ownerEpoch;
+  const pending = (async () => {
+    try {
+      const {rows} = await api('/api/items?project=pr2');
+      if (ticket !== ownerEpoch || space !== 'instinct') return;
+      const configs = await Promise.all(rows.filter(r => r.workStatus === 'active').map(async r => {
+        const box = await api('/api/box?scope=' + encodeURIComponent(ownerScope(r.n)));
+        return box.notes ? JSON.parse(box.notes) : {fields:[]};
+      }));
+      if (ticket !== ownerEpoch || space !== 'instinct') return;
+      ownerCount = configs.reduce((n,c)=>n+ownerPending(c),0);
+    } catch (_) { if(ticket===ownerEpoch) ownerCount=null; }
+    finally { if(ticket===ownerEpoch){ownerLoad=null; if(space==='instinct') showOwnerCount();} }
+  })();
+  ownerLoad = pending;
+  return pending;
+}
 const ownerUrl = key => '#/my-apps/' + encodeURIComponent(key);
 const ownerScope = key => 'app:owner.' + key;
 async function renderOwner(force = false) {
@@ -414,7 +448,8 @@ async function renderOwner(force = false) {
     if (!valid()) return;
     const rows = data.rows.filter(r => r.workStatus === 'active');
     if (!key) {
-      section.innerHTML = `<h1>تطبيقاتي الخاصة</h1><p class="muted">اختر التطبيق لرؤية المطلوب منك ومتابعة العمل عليه.</p><div class="grid projects">${rows.map(r=>`<a class="card owner-app" href="${ownerUrl(r.n)}"><b dir="auto">${esc(r.displayName || r.n)}</b><span>افتح صفحة التطبيق الخاصة</span></a>`).join('')}</div>`;
+      section.innerHTML = `<h1>تطبيقاتي الخاصة</h1><p id="owner-current-count" class="muted" role="status"></p><p><a class="backlink" href="#/older-requests">قائمة المهام القديمة، لم تُراجع اليوم</a></p><div class="grid projects">${rows.map(r=>`<a class="card owner-app" href="${ownerUrl(r.n)}"><b dir="auto">${esc(r.displayName || r.n)}</b><span>افتح صفحة التطبيق الخاصة</span></a>`).join('')}</div>`;
+      showOwnerCount();
       return;
     }
     const row = rows.find(r => r.n === key);
@@ -447,7 +482,7 @@ async function renderOwner(force = false) {
         const saved = await api('/api/box?scope=' + encodeURIComponent(ownerScope(key)));
         if (!valid()) return;
         if (saved.notes !== notes) throw Error('Save not verified');
-        box.notes=notes; status.textContent='تم الحفظ في اللوحة الخاصة.';
+        box.notes=notes; status.textContent='تم الحفظ في اللوحة الخاصة.'; refreshOwnerCount(true);
       } catch (_) { if(valid()) status.textContent='تعذّر تأكيد الحفظ. أعد فتح الصفحة للتحقّق.'; }
       finally { if(valid()) button.disabled=false; }
     });
@@ -460,6 +495,7 @@ function route() {
   ownerView = null; $("#ownerpage").replaceChildren();
   const m = location.hash.match(/#\/p\/([\w-]+)/);
   projId = m ? m[1] : null;
+  if (location.hash === "#/older-requests" && space === "instinct") { tab="onyou"; showTab("onyou"); return; }
   if (projId) { showTab("project"); if (state) renderProj(); }
   else if (location.hash === "#/rules") { tab = "rules"; showTab("rules"); }
   else if (state) showTab(tab);
@@ -549,7 +585,8 @@ document.addEventListener("click", async e => {
   if (e.target.id === "newgen") { openNote({ type: "general", id: "", label: "عامة" }); return; }
   const nd = e.target.closest(".ndel"); if (nd) { const id = nd.dataset.id; try { await api("/api/notes/delete", { method: "POST", body: JSON.stringify({ id }) }); notes = notes.filter(x => x.id !== id); render(); toast("حُذفت الملاحظة."); } catch (er) { toast("تعذر الحذف."); } return; }
   const db = e.target.closest(".donebtn"); if (db) { api("/api/notes/done", { method: "POST", body: JSON.stringify({ id: db.dataset.id, done: db.dataset.done === "1" }) }).then(r => { const n = notes.find(x => x.id === r.note.id); Object.assign(n, r.note); render(); }).catch(() => toast("تعذر تحديث الملاحظة.")); return; }
-  const sp = e.target.closest("[data-space]"); if (sp && sp.dataset.space !== space) { space = sp.dataset.space; ownerView = null; $("#ownerpage").replaceChildren(); $$("[data-space]").forEach(b => b.classList.toggle("on", b === sp)); state = null; notes = []; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab = "overview"); skeleton(); sync(true, "جارٍ التحميل"); load(true); return; }
+  const sp = e.target.closest("[data-space]"); if (sp && sp.dataset.space !== space) { space = sp.dataset.space; ownerCount=null; ownerLoad=null; ownerEpoch++; ownerView = null; $("#ownerpage").replaceChildren(); $$("[data-space]").forEach(b => b.classList.toggle("on", b === sp)); state = null; notes = []; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab = "overview"); skeleton(); sync(true, "جارٍ التحميل"); load(true); return; }
+  if (space === "instinct" && e.target.closest("[data-owner-nav], .navbtn[data-tab=onyou]")) { if (location.hash !== "#/my-apps") location.hash = "#/my-apps"; window.scrollTo({top:0}); return; }
   const t = e.target.closest(".navbtn"); if (t) { tab = t.dataset.tab; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab); window.scrollTo({ top: 0 }); return; }
   const tb2 = e.target.closest("[data-tab]"); if (tb2) { tab = tb2.dataset.tab; projId = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); showTab(tab); window.scrollTo({ top: 0 }); return; }
   const g = e.target.closest(".tgl"); if (g) { toggle(g.dataset.id); return; }
