@@ -1,4 +1,4 @@
-const BUILD = "55";
+const BUILD = "64";
 (async () => { try { const v = (await (await fetch("version.txt?t=" + Date.now(), { cache: "no-store" })).text()).trim(); if (v && v !== BUILD && !sessionStorage.getItem("rn_reload_" + v)) { sessionStorage.setItem("rn_reload_" + v, "1"); location.replace(location.pathname + "?r=" + Date.now() + location.hash); } } catch (e) {} })();
 (() => {
 const API = (window.ROID_API || "").replace(/\/$/, "");
@@ -111,6 +111,8 @@ function pending() {
     <div class="pc-foot"><span class="nst ${n.status}">${n.status === "new" ? "أُرسل. يستلمه الوكلاء خلال 15 دقيقة" : "اطّلع عليه الوكلاء"}</span><span>${when(n.ts)}</span></div>${n.reply ? `<div class="reply">${esc(n.reply)}</div>` : ""}</article>`).join("");
 }
 /* ---- generic project collections ---- */
+const workBatch = pid => space === "instinct" && pid === "pr2";
+const hasWorkBatch = (c, pid) => workBatch(pid) && c.rows.some(r => r.workStatus === "active");
 const NEW10 = ["ykstytdeneme","kpssales","ekpssprep","learnarabic","nooraniqaida.learnquran","ehliyetsinav","series7series63","dgsprep","yds","turkishforarabic"];
 const coll = {}; let cui = { pid: null, stage: 0, q: "", shown: 60 };
 const nTarget = (pid, key) => pid === "pr2" ? { type: "app", id: key } : { type: "item", id: pid + ":" + key };
@@ -139,13 +141,17 @@ function itemCard(c, r, pid) {
   const smax = sc ? Object.keys(sc.options || {}).length || 5 : 0, sv = sc ? +r[sc.key] || 0 : 0;
   const bar = sc ? Array.from({ length: smax }, (_, i) => `<span class="${i + 1 <= sv ? "f" : ""}"></span>`).join("") : "";
   const lv = lc ? (Array.isArray(r[lc.key]) ? r[lc.key] : (r[lc.key] ? [r[lc.key]] : [])) : null;
-  const tags = lc ? (lv.length ? lv.map(x => `<span class="tag bad">${esc((lc.options || {})[x] || x)}</span>`).join("") : (lc.empty ? `<span class="tag good">${esc(lc.empty)}</span>` : "")) : "";
+  const tags = lc && (r[lc.key] !== undefined || !workBatch(pid) || !r.workStatus) ? (lv.length ? lv.map(x => `<span class="tag bad">${esc((lc.options || {})[x] || x)}</span>`).join("") : (lc.empty ? `<span class="tag good">${esc(lc.empty)}</span>` : "")) : "";
   const rest = c.columns.filter(x => x !== tc && x !== sc && x !== lc && r[x.key] !== undefined && r[x.key] !== null && r[x.key] !== "");
-  const nt = nTarget(pid, key);
+  const showWork = workBatch(pid);
+  const work = !showWork ? "" : r.workStatus === "active" ? "نعمل عليه الآن" : r.workStatus === "finished" ? "تم" : "";
+  const name = showWork && r.displayName ? r.displayName : key;
+  const packages = showWork && r.androidPackage ? `<div class="miss"><span class="tag" dir="ltr">${r.iosBundle ? "Android: " : ""}${esc(r.androidPackage)}</span>${r.iosBundle ? `<span class="tag" dir="ltr">iOS: ${esc(r.iosBundle)}</span>` : ""}</div>` : "";
   const pv = ((state.projects.find(p => p.id === pid) || {}).previews || []).find(v => v.pkg === key);
   const tryrow = pv ? (pv.url ? `<a class="trybtn" href="${esc(pv.url)}" target="_blank" rel="noopener">جرّب التطبيق ‹</a>${pv.expiry ? `<span class="tryexp">ينتهي: ${esc(pv.expiry)}</span>` : ""}` : `<span class="trybtn pending">الرابط يُنشأ عند الطلب</span>`) : "";
-  return `<article class="card app" data-n="${esc(key)}" data-pid="${esc(pid)}" data-pv="${pv ? 1 : 0}"><div class="t"><span class="ring s${sv}"></span>${isLatin(key) ? ltr(key) : esc(key)}${sc ? `<em>${esc((sc.options || {})[sv] || "")}</em>` : ""}</div>
-    ${sc ? `<div class="bar" style="grid-template-columns:repeat(${smax},1fr)">${bar}</div>` : ""}${tags ? `<div class="miss">${tags}</div>` : ""}
+  return `<article class="card app" data-n="${esc(key)}" data-pid="${esc(pid)}" data-pv="${pv ? 1 : 0}"><div class="t"><span class="ring s${sv}"></span>${name !== key ? `<b dir="auto">${esc(name)}</b>` : isLatin(key) ? ltr(key) : esc(key)}${sc && (sv || !work) ? `<em>${esc((sc.options || {})[sv] || "")}</em>` : ""}</div>
+    ${work ? `<div class="miss"><span class="tag ${r.workStatus === "finished" ? "good" : ""}">${work}</span></div>` : ""}${packages}
+    ${sc && (sv || !work) ? `<div class="bar" style="grid-template-columns:repeat(${smax},1fr)">${bar}</div>` : ""}${tags ? `<div class="miss">${tags}</div>` : ""}
     ${tryrow ? `<div class="tryrow">${tryrow}</div>` : ""}
     ${pgid(key, sv) ? `<a class="pgbtn" href="apps/#${pgid(key, sv)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">صفحة التطبيق ‹</a>` : ""}
     ${rest.length ? `<details class="cdet"><summary>تفاصيل</summary><dl class="detail">${rest.map(x => `<dt>${esc(x.label)}</dt><dd>${cellVal(x, r[x.key])}</dd>`).join("")}</dl></details>` : ""}
@@ -154,8 +160,9 @@ function itemCard(c, r, pid) {
 }
 function collRows(c) {
   const sc = cStage(c), tc = cTitle(c), q = cui.q.trim().toLowerCase();
-  const isN = r => NEW10.includes(String(r[tc.key])) && cui.pid === "pr2";
-  const out = c.rows.filter(r => (!cui.stage || (cui.stage === -1 ? isN(r) : (sc && +r[sc.key] === cui.stage))) && (!q || String(r[tc.key]).toLowerCase().includes(q)));
+  const batch = hasWorkBatch(c, cui.pid);
+  const isN = r => cui.pid === "pr2" && (batch ? r.workStatus === "active" : NEW10.includes(String(r[tc.key])));
+  const out = c.rows.filter(r => (!cui.stage || (cui.stage === -1 ? isN(r) : cui.stage === -2 ? batch && r.workStatus === "finished" : (sc && +r[sc.key] === cui.stage))) && (!q || [r[tc.key], ...(batch ? [r.displayName, r.androidPackage, r.iosBundle] : [])].some(v => String(v ?? "").toLowerCase().includes(q))));
   return cui.pid === "pr2" ? [...out.filter(isN), ...out.filter(r => !isN(r))] : out;
 }
 function collList() {
@@ -171,7 +178,9 @@ function renderColl() {
   const sc = cStage(c), cnt = {}; if (sc) c.rows.forEach(r => { cnt[r[sc.key]] = (cnt[r[sc.key]] || 0) + 1; });
   const keys = sc ? Object.keys(sc.options || {}).sort((a, b) => b - a) : [];
   const seg = sc ? keys.map(k => `<span class="s${k}" style="flex:${Math.max(cnt[k] || 0, 1)}" title="${esc(sc.options[k])} ${cnt[k] || 0}"></span>`).join("") : "";
-  const chips = sc ? [...(cui.pid === "pr2" ? [[-1, "10 جديدة"]] : []), [0, "الكل " + c.rows.length], ...keys.map(k => [+k, sc.options[k] + " " + (cnt[k] || 0)])].map(([k, l]) => `<button class="chip ${cui.stage === k ? "on" : ""}" data-s="${k}">${esc(l)}</button>`).join("") : "";
+  const batch = hasWorkBatch(c, cui.pid);
+  const workChips = batch ? [[-1, "نعمل عليها الآن " + c.rows.filter(r => r.workStatus === "active").length], [-2, "تمت " + c.rows.filter(r => r.workStatus === "finished").length]] : cui.pid === "pr2" ? [[-1, "10 جديدة"]] : [];
+  const chips = sc ? [...workChips, [0, "الكل " + c.rows.length], ...keys.map(k => [+k, sc.options[k] + " " + (cnt[k] || 0)])].map(([k, l]) => `<button class="chip ${cui.stage === k ? "on" : ""}" data-s="${k}">${esc(l)}</button>`).join("") : "";
   host.innerHTML = `<h3 class="sect">${esc(c.title)} <span class="muted">(${c.rows.length.toLocaleString("en")})</span></h3>
     ${sc ? `<div class="seg">${seg}</div>` : ""}
     ${c.meta && c.meta.method ? `<p class="method">${esc(c.meta.method)}</p>` : ""}
