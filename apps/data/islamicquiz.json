@@ -98,5 +98,23 @@
         "url": "https://raw.githubusercontent.com/RoidNet-Ai/islamicquiz/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
       }
     ]
-  }
+  },
+  "plans": [],
+  "tags": [
+    "Lifestyle",
+    "Islamic",
+    "Quiz",
+    "Religion",
+    "Trivia"
+  ],
+  "playCat": "Lifestyle",
+  "appleCat": "Lifestyle",
+  "admob": {
+    "android": [],
+    "ios": []
+  },
+  "short": "Arabic Islamic quiz: prophets, Quran, sira, fiqh, with daily duels.",
+  "support": "info@roidnet.com",
+  "email": "info@roidnet.com",
+  "repoUrl": "https://github.com/RoidNet-Ai/islamicquiz"
 }
