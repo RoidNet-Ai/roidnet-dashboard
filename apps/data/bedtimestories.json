@@ -1,7 +1,7 @@
 {
   "id": "bedtimestories",
   "verifiedStorePage": true,
-  "name": "Bedtime Stories to Read Aloud",
+  "name": "Bedtime Stories in Arabic",
   "ar": "حكايات قبل النوم",
   "deviceName": {
     "android": "حكايات قبل النوم",
@@ -120,7 +120,8 @@
         "pro_lifetime"
       ],
       "credentials": "app_store ASC key + vendor 91129713 pushed by API (skill CI route skipped: repos frozen)"
-    }
+    },
+    "name": "Bedtime Stories in Arabic"
   },
   "status": [
     {
@@ -184,5 +185,6 @@
   "short": "70 calm bedtime stories in Arabic, written for this app, with narration.",
   "support": "info@roidnet.com",
   "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/bedtimestories"
+  "repoUrl": "https://github.com/RoidNet-Ai/bedtimestories",
+  "playName": "Bedtime Stories in Arabic"
 }
