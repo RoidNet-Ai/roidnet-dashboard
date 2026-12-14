@@ -1,48 +1,48 @@
 {
- "app": "mealplangrocerylist",
- "bg": "#FAF7EF",
- "accent": "#4C6B3C",
- "text": "#2B3524",
- "text_soft": "#5F6E55",
- "pill_ink": "#FFFFFF",
- "screen_aspect": 0.460252,
- "name_en": "Meal Planner",
- "name_ar": "مخطط الوجبات",
- "tagline_en": "Four dinners for four people, one grocery basket grouped by aisle, and pantry packs that tell you what to keep in.",
- "tagline_ar": "أربع وجبات لأربعة أشخاص، سلة تسوّق واحدة مرتبة حسب الرف، ومخزون يخبرك بما تحتفظ به.",
- "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
- "font_ar": "/home/sandbox/repos/mealplangrocerylist/assets/fonts/Almarai-Bold.ttf",
- "icon_file": "/home/sandbox/repos/mealplangrocerylist/fastlane/metadata/android/en-US/images/icon.png",
- "shot_dir": "/tmp/ml-final",
- "hero_file": "01-home.png",
- "screens": [
-  {
-   "file": "01-home.png",
-   "en": "FOUR DINNERS, ONE LIST",
-   "ar": "أربع وجبات وقائمة واحدة",
-   "pill_en": "THIS WEEK",
-   "pill_ar": "هذا الأسبوع"
-  },
-  {
-   "file": "02-plan.png",
-   "en": "SWAP ANY DINNER",
-   "ar": "بدّل أي وجبة",
-   "pill_en": "4 DINNERS",
-   "pill_ar": "٤ وجبات"
-  },
-  {
-   "file": "03-grocery.png",
-   "en": "ONE BASKET, BY AISLE",
-   "ar": "سلة واحدة حسب الرف",
-   "pill_en": "25 ITEMS",
-   "pill_ar": "٢٥ صنفاً"
-  },
-  {
-   "file": "04-recipes.png",
-   "en": "PANTRY PACKS BUILT IN",
-   "ar": "مخزون جاهز داخل التطبيق",
-   "pill_en": "LEVANTINE AND GULF",
-   "pill_ar": "شامي وخليجي"
-  }
- ]
+  "app": "mealplangrocerylist",
+  "bg": "#FAF7EF",
+  "accent": "#4C6B3C",
+  "text": "#2B3524",
+  "text_soft": "#5F6E55",
+  "pill_ink": "#FFFFFF",
+  "screen_aspect": 0.460252,
+  "name_en": "Meal Planner",
+  "name_ar": "مخطط الوجبات",
+  "tagline_en": "Four dinners for four people, one grocery basket grouped by aisle, and pantry packs that tell you what to keep in.",
+  "tagline_ar": "أربع وجبات لأربعة أشخاص، سلة تسوّق واحدة مرتبة حسب الرف، ومخزون يخبرك بما تحتفظ به.",
+  "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
+  "font_ar": "/home/sandbox/repos/mealplangrocerylist/assets/fonts/Almarai-Bold.ttf",
+  "icon_file": "/home/sandbox/repos/mealplangrocerylist/fastlane/metadata/android/en-US/images/icon.png",
+  "shot_dir": "/tmp/ml-final",
+  "hero_file": "01-home.png",
+  "screens": [
+    {
+      "file": "01-home.png",
+      "en": "FOUR DINNERS, ONE LIST",
+      "ar": "أربع وجبات وقائمة واحدة",
+      "pill_en": "THIS WEEK",
+      "pill_ar": "هذا الأسبوع"
+    },
+    {
+      "file": "02-plan.png",
+      "en": "SWAP ANY DINNER",
+      "ar": "بدّل أي وجبة",
+      "pill_en": "4 DINNERS",
+      "pill_ar": "٤ وجبات"
+    },
+    {
+      "file": "03-grocery.png",
+      "en": "ONE BASKET, BY AISLE",
+      "ar": "سلة واحدة حسب الرف",
+      "pill_en": "BY AISLE",
+      "pill_ar": "حسب القسم"
+    },
+    {
+      "file": "04-recipes.png",
+      "en": "PANTRY PACKS BUILT IN",
+      "ar": "مخزون جاهز داخل التطبيق",
+      "pill_en": "LEVANTINE AND GULF",
+      "pill_ar": "شامي وخليجي"
+    }
+  ]
 }
