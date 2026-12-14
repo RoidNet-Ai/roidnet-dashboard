@@ -102,7 +102,7 @@
   "status": [
     {
       "label": "Apple store state - 2026-12-14 evening",
-      "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 4 screenshots per locale, the designed set that replaced the earlier raw frames, all COMPLETE. No in-app purchases; app is free with no paywall. App Review notes written. Play blocked on the per-app grant."
+      "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 4 screenshots per locale, the current designed set, all COMPLETE. No in-app purchases; app is free with no paywall. App Review notes written. Play blocked on the per-app grant."
     },
     {
       "label": "Play Data Safety - 2026-12-14",
@@ -119,6 +119,10 @@
     {
       "label": "What is still waiting on Muhammad - 2026-12-14",
       "value": "- Play: the per-app service-account grant (every Play call returns 403 until it lands)\n- Play: his word on the upload keys\n- Apple: a glance at the Paid Applications agreement, tax and banking (the API cannot confirm it)\n- Apple: placing the product page header and search results asset in the console (no API resource; links are on this page)"
+    },
+    {
+      "label": "Screenshots re-uploaded - final pass",
+      "value": "Apple holds 4 screenshots per locale after the final pass: old set deleted, new frames uploaded in filename order, all COMPLETE. What changed: the count is unchanged but the basket frame was re-cut to show 3 of 24 picked and its pill no longer states a fixed number of items, so the whole set was replaced."
     }
   ],
   "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/mealplangrocerylist.csv",
