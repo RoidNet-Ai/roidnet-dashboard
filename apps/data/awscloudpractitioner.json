@@ -178,5 +178,36 @@
         "url": "https://raw.githubusercontent.com/RoidNet-Ai/awscloudpractitioner/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
       }
     ]
-  }
+  },
+  "plans": [
+    {
+      "n": "اشتراك شهري",
+      "p": "$6.99 / شهر"
+    },
+    {
+      "n": "اشتراك سنوي",
+      "p": "$24.99 / سنة"
+    },
+    {
+      "n": "Pro مدى الحياة",
+      "p": "$49.99"
+    }
+  ],
+  "tags": [
+    "Education",
+    "Test preparation",
+    "Cloud computing",
+    "Study guide",
+    "AWS"
+  ],
+  "playCat": "Education",
+  "appleCat": "Education",
+  "admob": {
+    "android": [],
+    "ios": []
+  },
+  "short": "AWS Cloud Practitioner CLF-C02 practice tests with explanations.",
+  "support": "info@roidnet.com",
+  "email": "info@roidnet.com",
+  "repoUrl": "https://github.com/RoidNet-Ai/awscloudpractitioner"
 }
