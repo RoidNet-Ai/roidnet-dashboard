@@ -84,5 +84,23 @@
         "url": "https://raw.githubusercontent.com/RoidNet-Ai/photo.pdf.scan/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
       }
     ]
-  }
+  },
+  "plans": [],
+  "tags": [
+    "Utilities",
+    "PDF",
+    "Scanner",
+    "Documents",
+    "Convert"
+  ],
+  "playCat": "Utilities",
+  "appleCat": "Utilities",
+  "admob": {
+    "android": [],
+    "ios": []
+  },
+  "short": "Photos to one PDF: reorder, edit, cap the size, then save or share.",
+  "support": "info@roidnet.com",
+  "email": "info@roidnet.com",
+  "repoUrl": "https://github.com/RoidNet-Ai/photo.pdf.scan"
 }
