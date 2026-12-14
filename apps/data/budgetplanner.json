@@ -98,5 +98,23 @@
         "url": "https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
       }
     ]
-  }
+  },
+  "plans": [],
+  "tags": [
+    "Finance",
+    "Budgeting",
+    "Personal finance",
+    "Money",
+    "Savings"
+  ],
+  "playCat": "Finance",
+  "appleCat": "Finance",
+  "admob": {
+    "android": [],
+    "ios": []
+  },
+  "short": "50/30/20 budget planner: split income into needs, wants and savings.",
+  "support": "info@roidnet.com",
+  "email": "info@roidnet.com",
+  "repoUrl": "https://github.com/RoidNet-Ai/budgetplanner"
 }
