@@ -90,5 +90,23 @@
         "url": "https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
       }
     ]
-  }
+  },
+  "plans": [],
+  "tags": [
+    "Lifestyle",
+    "Cleaning",
+    "Chores",
+    "Home",
+    "Schedule"
+  ],
+  "playCat": "Lifestyle",
+  "appleCat": "Lifestyle",
+  "admob": {
+    "android": [],
+    "ios": []
+  },
+  "short": "Cleaning schedule by room: pick 10, 20 or 40 minutes and clean what's due.",
+  "support": "info@roidnet.com",
+  "email": "info@roidnet.com",
+  "repoUrl": "https://github.com/RoidNet-Ai/home.cleaning.rotation"
 }
