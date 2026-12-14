@@ -4,7 +4,10 @@
   "name": "AWS Cloud Practitioner",
   "ar": "AWS Cloud Practitioner",
   "storeTitle": "AWS Cloud Practitioner",
-  "deviceName": {"android": "AWS Cloud Practitioner", "ios": "AWS Cloud Practitioner"},
+  "deviceName": {
+    "android": "AWS Cloud Practitioner",
+    "ios": "AWS Cloud Practitioner"
+  },
   "package": "com.roidnet.awscloudpractitioner",
   "bundle": "com.roidnet.awscloudpractitioner",
   "version": "1.0.0+1",
@@ -104,5 +107,56 @@
     "graph": "شجرة تبعيات الإصدار: Play Services Ads 25.5.0 وAds Identifier 18.0.0؛ Play Billing 9.1.0؛ RevenueCat 11.4.3 مع تكامل دفع Amazon وAmazon Appstore SDK 3.0.5. تأتي مكتبة القياس ومكتبة الموقع تبعيًا، من دون إذن موقع. لم تظهر مكتبة منفصلة للإبلاغ عن الأعطال؛ قد يجمع SDK الإعلانات بيانات تشخيصية.",
     "dex": "لم يكتمل بناء APK بسبب حد ذاكرة بيئة البناء، فلا توجد قائمة DEX مدقَّقة ولا نتيجة عما أبقاه R8.",
     "checkpoint": "عند الرفع، تحقّق من ملف الإصدار النهائي وإعدادات AdMob الإنتاجية. البيان المدقّق استخدم معرّف اختبار Google. هذا ليس تصريح Data Safety كاملًا."
-  }
+  },
+  "appleStore": {
+    "bundleId": "com.roidnet.awscloudpractitioner",
+    "appId": "6847135948",
+    "state": "PREPARE_FOR_SUBMISSION",
+    "ageRating": "FOUR_PLUS",
+    "locales": [
+      "en-US",
+      "ar-SA"
+    ],
+    "screenshots": "4 per locale, APP_IPHONE_67, COMPLETE",
+    "products": [
+      {
+        "store": "app_store",
+        "id": "com.roidnet.awscloudpractitioner.pro_monthly",
+        "price": "US$6.99",
+        "state": "READY_TO_SUBMIT"
+      },
+      {
+        "store": "app_store",
+        "id": "com.roidnet.awscloudpractitioner.pro_yearly",
+        "price": "US$24.99",
+        "state": "READY_TO_SUBMIT"
+      },
+      {
+        "store": "app_store",
+        "id": "com.roidnet.awscloudpractitioner.pro_lifetime",
+        "price": "US$49.99",
+        "state": "READY_TO_SUBMIT"
+      }
+    ],
+    "reviewNotes": "set on appStoreReviewDetails",
+    "knownDebt": "Apple: 4 of 10 screenshots per locale (APP_IPHONE_67), no 3840x1646 product page header, no 3840x2560 search results asset. Play: prepared, blocked on the per-app grant (403 on every call); the description bullet-style rewrite (skill wants emoji bullets on Play, dashes on Apple) is queued until the grant lands.",
+    "updatedAt": "2026-12-14",
+    "revenuecat": {
+      "project": "proj56fb58a2",
+      "entitlement": "pro",
+      "offering": "default",
+      "packages": [
+        "pro_monthly",
+        "pro_yearly",
+        "pro_lifetime"
+      ],
+      "credentials": "app_store ASC key + vendor 91129713 pushed by API (skill CI route skipped: repos frozen)"
+    }
+  },
+  "status": [
+    {
+      "label": "Apple store state - 2026-12-14 evening",
+      "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 4 screenshots per locale. Products READY_TO_SUBMIT: pro_monthly US$6.99, pro_yearly US$24.99, pro_lifetime US$49.99. App Review notes written. Play blocked on the per-app grant."
+    }
+  ]
 }
