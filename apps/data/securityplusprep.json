@@ -184,5 +184,36 @@
         "url": "https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
       }
     ]
-  }
+  },
+  "plans": [
+    {
+      "n": "اشتراك شهري",
+      "p": "$9.99 / شهر"
+    },
+    {
+      "n": "اشتراك سنوي",
+      "p": "$39.99 / سنة"
+    },
+    {
+      "n": "Pro مدى الحياة",
+      "p": "$79.99"
+    }
+  ],
+  "tags": [
+    "Education",
+    "Test preparation",
+    "Security",
+    "Study guide",
+    "Cybersecurity"
+  ],
+  "playCat": "Education",
+  "appleCat": "Education",
+  "admob": {
+    "android": [],
+    "ios": []
+  },
+  "short": "CompTIA Security+ SY0-801 practice tests with explanations.",
+  "support": "info@roidnet.com",
+  "email": "info@roidnet.com",
+  "repoUrl": "https://github.com/RoidNet-Ai/securityplusprep"
 }
