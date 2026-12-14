@@ -1,30 +1,83 @@
 {
- "app": "awscloudpractitioner",
- "bg": "#12100E",
- "accent": "#E65100",
- "text": "#FFFFFF",
- "text_soft": "#C9B8AC",
- "pill_ink": "#1A0A00",
- "screen_aspect": 0.460252,
- "name_en": "AWS Cloud Practitioner",
- "name_ar": "تحضير AWS Cloud Practitioner",
- "tagline_en": "1,247 original CLF-C02 questions across the four exam domains, each with an explanation and a source reference.",
- "tagline_ar": "١٢٤٧ سؤالاً أصلياً على امتحان CLF-C02 موزّعة على المجالات الأربعة، مع شرح ومرجع لكل سؤال.",
- "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
- "font_ar": "/home/sandbox/repos/awscloudpractitioner/assets/fonts/Almarai-Bold.ttf",
- "icon_file": "/home/sandbox/repos/awscloudpractitioner/fastlane/metadata/android/en-US/images/icon.png",
- "shot_dir": "/tmp/aw-final",
- "hero_file": "01.png",
- "screens": [
-  {"file": "01.png", "en": "1,247 QUESTIONS ACROSS FOUR DOMAINS", "ar": "١٢٤٧ سؤالاً على أربعة مجالات", "pill_en": "CLF-C02", "pill_ar": "CLF-C02"},
-  {"file": "02.png", "en": "IT RE-TESTS WHAT YOU GET WRONG", "ar": "يعيد اختبار ما تخطئ فيه", "pill_en": "WEAK SPOTS", "pill_ar": "نقاط الضعف"},
-  {"file": "03.png", "en": "AN EXPLANATION AND A SOURCE ON EVERY QUESTION", "ar": "شرح ومرجع على كل سؤال", "pill_en": "EXPLAINED", "pill_ar": "الشرح"},
-  {"file": "04.png", "en": "SEE WHY THE ANSWER IS RIGHT", "ar": "اعرف لماذا الإجابة صحيحة", "pill_en": "FEEDBACK", "pill_ar": "التصحيح"},
-  {"file": "05.png", "en": "65 QUESTIONS, 90 MINUTES, 70% TO PASS", "ar": "٦٥ سؤالاً في ٩٠ دقيقة ونسبة النجاح ٧٠٪", "pill_en": "EXAM SIM", "pill_ar": "المحاكي"},
-  {"file": "06.png", "en": "A SHORT GUIDE BEFORE EACH DOMAIN", "ar": "دليل قصير قبل كل مجال", "pill_en": "STUDY GUIDES", "pill_ar": "الأدلة"},
-  {"file": "07.png", "en": "ACCURACY BY DOMAIN, EXAM HISTORY", "ar": "دقتك في كل مجال وسجل امتحاناتك", "pill_en": "PROGRESS", "pill_ar": "التقدم"},
-  {"file": "08.png", "en": "SEARCH ALL 1,247 QUESTIONS", "ar": "ابحث في ١٢٤٧ سؤالاً", "pill_en": "SEARCH", "pill_ar": "البحث"},
-  {"file": "09.png", "en": "WRITTEN FOR CLF-C02, NOT SCRAPED", "ar": "مكتوب لامتحان CLF-C02 لا منسوخ", "pill_en": "ORIGINAL", "pill_ar": "أصلي"},
-  {"file": "10.png", "en": "SET A DAILY GOAL OF 20 QUESTIONS", "ar": "هدف يومي ٢٠ سؤالاً", "pill_en": "DAILY GOAL", "pill_ar": "الهدف"}
- ]
+  "app": "awscloudpractitioner",
+  "bg": "#12100E",
+  "accent": "#E65100",
+  "text": "#FFFFFF",
+  "text_soft": "#C9B8AC",
+  "pill_ink": "#1A0A00",
+  "screen_aspect": 0.460252,
+  "name_en": "AWS Cloud Practitioner",
+  "name_ar": "تحضير AWS Cloud Practitioner",
+  "tagline_en": "1,247 original CLF-C02 questions across the four exam domains, each with an explanation and a source reference.",
+  "tagline_ar": "١٢٤٧ سؤالاً أصلياً على امتحان CLF-C02 موزّعة على المجالات الأربعة، مع شرح ومرجع لكل سؤال.",
+  "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
+  "font_ar": "/home/sandbox/repos/awscloudpractitioner/assets/fonts/Almarai-Bold.ttf",
+  "icon_file": "/home/sandbox/repos/awscloudpractitioner/fastlane/metadata/android/en-US/images/icon.png",
+  "shot_dir": "/tmp/aw-final",
+  "hero_file": "01.png",
+  "screens": [
+    {
+      "file": "01.png",
+      "en": "1,247 QUESTIONS ACROSS FOUR DOMAINS",
+      "ar": "١٢٤٧ سؤالاً على أربعة مجالات",
+      "pill_en": "CLF-C02",
+      "pill_ar": "CLF-C02"
+    },
+    {
+      "file": "02.png",
+      "en": "IT RE-TESTS WHAT YOU GET WRONG",
+      "ar": "يعيد اختبار ما تخطئ فيه",
+      "pill_en": "WEAK SPOTS",
+      "pill_ar": "نقاط الضعف"
+    },
+    {
+      "file": "03.png",
+      "en": "AN EXPLANATION AND A SOURCE ON EVERY QUESTION",
+      "ar": "شرح ومرجع على كل سؤال",
+      "pill_en": "EXPLAINED",
+      "pill_ar": "الشرح"
+    },
+    {
+      "file": "04.png",
+      "en": "SEE WHY THE ANSWER IS RIGHT",
+      "ar": "اعرف لماذا الإجابة صحيحة",
+      "pill_en": "FEEDBACK",
+      "pill_ar": "التصحيح"
+    },
+    {
+      "file": "05.png",
+      "en": "65 QUESTIONS, 90 MINUTES, 70% TO PASS",
+      "ar": "٦٥ سؤالاً في ٩٠ دقيقة ونسبة النجاح ٧٠٪",
+      "pill_en": "EXAM SIM",
+      "pill_ar": "المحاكي"
+    },
+    {
+      "file": "06.png",
+      "en": "A SHORT GUIDE BEFORE EACH DOMAIN",
+      "ar": "دليل قصير قبل كل مجال",
+      "pill_en": "STUDY GUIDES",
+      "pill_ar": "الأدلة"
+    },
+    {
+      "file": "08.png",
+      "en": "SEARCH ALL 1,247 QUESTIONS",
+      "ar": "ابحث في ١٢٤٧ سؤالاً",
+      "pill_en": "SEARCH",
+      "pill_ar": "البحث"
+    },
+    {
+      "file": "09.png",
+      "en": "WRITTEN FOR CLF-C02, NOT SCRAPED",
+      "ar": "مكتوب لامتحان CLF-C02 لا منسوخ",
+      "pill_en": "ORIGINAL",
+      "pill_ar": "أصلي"
+    },
+    {
+      "file": "10.png",
+      "en": "SET A DAILY GOAL OF 20 QUESTIONS",
+      "ar": "هدف يومي ٢٠ سؤالاً",
+      "pill_en": "DAILY GOAL",
+      "pill_ar": "الهدف"
+    }
+  ]
 }
