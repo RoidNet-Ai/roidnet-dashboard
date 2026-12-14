@@ -1,7 +1,7 @@
 {
   "id": "travel.packinglist",
   "verifiedStorePage": true,
-  "name": "Travel Packing List",
+  "name": "Packing List & Trip Templates",
   "ar": "قائمة تجهيز السفر",
   "deviceName": {
     "android": "Travel Packing List",
@@ -68,7 +68,8 @@
     "products": [],
     "reviewNotes": "set on appStoreReviewDetails",
     "knownDebt": "Header and search assets are NOT placed: the App Store Connect API does not expose them (appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource), so they need the console. Remaining screenshot gap is a product fact, not a missing asset: five apps have four screens each.",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "name": "Packing List & Trip Templates"
   },
   "status": [
     {
@@ -127,5 +128,6 @@
   "short": "Offline travel checklist for family trips, by bag and by traveller.",
   "support": "info@roidnet.com",
   "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/travel.packinglist"
+  "repoUrl": "https://github.com/RoidNet-Ai/travel.packinglist",
+  "playName": "Packing List for Every Trip"
 }
