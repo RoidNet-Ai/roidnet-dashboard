@@ -156,23 +156,23 @@
  {
   "id": "mealplangrocerylist",
   "ar": "خطة الوجبات وقائمة التسوق",
-  "name": "Meal Planner & Grocery List",
+  "name": "Meal Plan & Grocery List",
   "package": "com.roidnet.mealplan.grocerylist",
   "version": "1.0.0+1",
   "current": true
  },
  {
   "id": "budgetplanner",
-  "ar": "Budget Planner",
-  "name": "Budget Planner",
+  "ar": "مخطط الميزانية 50/30/20",
+  "name": "50/30/20 Budget Planner",
   "package": "com.roidnet.budgetplanner",
   "version": "1.0.0+1",
   "current": true
  },
  {
   "id": "travel.packinglist",
-  "ar": "قائمة تجهيز السفر",
-  "name": "Travel Packing List",
+  "ar": "قائمة التجهيز لكل رحلة",
+  "name": "Packing List & Trip Templates",
   "package": "com.roidnet.travel.packinglist",
   "version": "1.0.0+1",
   "current": true
@@ -188,15 +188,15 @@
  {
   "id": "home.cleaning.rotation",
   "ar": "جدول تنظيف البيت",
-  "name": "Room-by-Room Cleaning",
+  "name": "Cleaning Schedule by Room",
   "package": "com.roidnet.home.cleaning.rotation",
   "version": "0.1.0+1",
   "current": true
  },
  {
   "id": "walkingplan",
-  "ar": "خطة المشي",
-  "name": "Walking Plan: Start From Zero",
+  "ar": "خطة المشي: ابدأ من الصفر",
+  "name": "Walking Plan for Beginners",
   "package": "com.roidnet.walkingplan",
   "version": "1.0.0+1",
   "current": true
@@ -204,14 +204,14 @@
  {
   "id": "bedtimestories",
   "ar": "حكايات قبل النوم",
-  "name": "Bedtime Stories to Read Aloud",
+  "name": "Bedtime Stories in Arabic",
   "package": "com.roidnet.bedtimestories",
   "version": "1.0.0+1",
   "current": true
  },
  {
   "id": "islamicquiz",
-  "ar": "أسئلة دينية: مسابقة إسلامية",
+  "ar": "أسئلة دينية يومية",
   "name": "Islamic Quiz: Daily Challenge",
   "package": "com.roidnet.islamicquiz",
   "version": "1.0.0+1",
@@ -219,16 +219,16 @@
  },
  {
   "id": "securityplusprep",
-  "ar": "Security+ Prep",
-  "name": "Security+ Prep",
+  "ar": "تحضير Security+‎",
+  "name": "Security+ SY0-801 Exam Prep",
   "package": "com.roidnet.securityplusprep",
   "version": "1.0.0+1",
   "current": true
  },
  {
   "id": "awscloudpractitioner",
-  "ar": "AWS Cloud Practitioner",
-  "name": "AWS Cloud Practitioner",
+  "ar": "تحضير AWS Cloud Practitioner",
+  "name": "AWS CLF-C02 Practice Tests",
   "package": "com.roidnet.awscloudpractitioner",
   "version": "1.0.0+1",
   "current": true
