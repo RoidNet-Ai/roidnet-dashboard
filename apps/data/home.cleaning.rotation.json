@@ -74,7 +74,7 @@
       "en-US",
       "ar-SA"
     ],
-    "screenshots": "en-US 9, ar-SA 9, APP_IPHONE_67, all COMPLETE (designed set, replaced not appended)",
+    "screenshots": "en-US 8, ar-SA 8, APP_IPHONE_67, all COMPLETE (designed set, replaced not appended)",
     "products": [],
     "reviewNotes": "set on appStoreReviewDetails",
     "knownDebt": "Header and search assets are NOT placed: the App Store Connect API does not expose them (appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource), so they need the console. Remaining screenshot gap is a product fact, not a missing asset: five apps have four screens each.",
@@ -85,7 +85,7 @@
   "status": [
     {
       "label": "Apple store state - 2026-12-14 evening",
-      "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 9 screenshots per locale, the designed set that replaced the earlier raw frames, all COMPLETE. No in-app purchases; app is free with no paywall. App Review notes written. Play blocked on the per-app grant."
+      "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 8 screenshots per locale, the current designed set, all COMPLETE. No in-app purchases; app is free with no paywall. App Review notes written. Play blocked on the per-app grant."
     },
     {
       "label": "Store name - 2026-12-14 evening",
@@ -106,6 +106,10 @@
     {
       "label": "What is still waiting on Muhammad - 2026-12-14",
       "value": "- Play: the per-app service-account grant (every Play call returns 403 until it lands)\n- Play: his word on the upload keys\n- Apple: a glance at the Paid Applications agreement, tax and banking (the API cannot confirm it)\n- Apple: placing the product page header and search results asset in the console (no API resource; links are on this page)"
+    },
+    {
+      "label": "Screenshots re-uploaded - final pass",
+      "value": "Apple holds 8 screenshots per locale after the final pass: old set deleted, new frames uploaded in filename order, all COMPLETE. What changed: the done-today frame was removed."
     }
   ],
   "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/home.cleaning.rotation.csv",
