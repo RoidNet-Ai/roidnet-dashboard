@@ -63,6 +63,11 @@
     {
       "label": "Apple store state - 2026-12-14 evening",
       "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 4 screenshots per locale. No in-app purchases; app is free with no paywall. App Review notes written. Play blocked on the per-app grant."
+    },
+    {
+      "label": "Play Data Safety - 2026-12-14",
+      "value": "Play Data Safety answers in apps/data-safety/islamicquiz.csv, ready for the console export. Data types: Device or other IDs, App interactions, Crash logs, Diagnostics. No location, no account, no user IDs. Account creation: none. Data deletion: not applicable. Encrypted in transit: yes. Cross-checked against the Apple App Privacy block on this page: Apple declares Device ID, Advertising Data, Product Interaction, Crash Data, Performance Data, no purchase history, and Play declares Device or other IDs (which covers Apple's Device ID and Advertising Data), App interactions, Crash logs, Diagnostics, no purchase history. Same facts, same purposes, so the two forms do not disagree."
     }
-  ]
+  ],
+  "dataSafetyCsv": "apps/data-safety/islamicquiz.csv"
 }
