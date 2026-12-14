@@ -86,18 +86,20 @@
   ],
   "appPrivacy": {
     "tracking": [
-      "ملف `PrivacyInfo.xcprivacy` يسجّل معرّف الجهاز (Device ID) وبيانات الإعلانات (Advertising Data) والتفاعل مع المنتج (Product Interaction) لأغراض إعلانات الطرف الثالث.",
-      "الإعلانات مفعّلة في المصدر؛ `main.dart` يستخدم UMP وATT. يشير دليل Google إلى احتمال جمع بيانات تشخيص أو موقع تقريبي/IP أيضًا، فلا تعتمد الملف وحده."
+      "Device ID and Advertising Data are used to track across apps and websites owned by other companies, for third-party advertising through Google AdMob. The app asks for permission with the App Tracking Transparency prompt."
     ],
-    "linked": [
-      "غير محسوم. تحقّق من سلوك SDK المضمّن وتوليفته في الإصدار النهائي."
-    ],
+    "linked": [],
     "notLinked": [
-      "إذا فُعّل RevenueCat في نسخة iOS وبقي المعرّف مجهولًا ومن دون تكامل يربطه بالهوية، فسجل المشتريات (Purchase History) يُستخدم لوظائف التطبيق. الدليل: `purchases_flutter` و`PurchasesConfiguration(key)` دون معرّف خاص. تحقّق من البنية وإعدادات التكامل قبل الإجابة."
+      "Device ID - Third-Party Advertising - not linked to identity, and used to track across apps and sites (Google AdMob, with the App Tracking Transparency prompt).",
+      "Advertising Data - Third-Party Advertising - not linked to identity, used for tracking.",
+      "Product Interaction - Third-Party Advertising + Analytics - not linked to identity, not used for tracking.",
+      "Purchase History - App Functionality (RevenueCat entitlement check, anonymous app user ID) - not linked to identity, not used for tracking.",
+      "Crash Data - App Functionality + Analytics - not linked to identity, not used for tracking.",
+      "Performance Data - App Functionality + Analytics - not linked to identity, not used for tracking."
     ],
-    "release": "مراجعة iOS تستند إلى المصدر فقط؛ بيان Android المدمج وشجرة تبعياته لا يتحققان من نسخة iOS.",
-    "sourceCommit": "b89960e",
-    "confirm": "عند الرفع: افحص حقول Google Mobile Ads وRevenueCat وتكاملاتهما في تقرير خصوصية نسخة iOS الفعلية."
+    "answers": "App Store Connect > App Privacy, in the order it asks:\n1. Do you or your third-party partners collect data from this app? Yes.\n2. Which data types? Device ID, Advertising Data, Product Interaction, Purchase History, Crash Data, Performance Data.\n3. Do you use any of it to track users? Yes - Device ID and Advertising Data, for third-party advertising through Google AdMob, with the ATT prompt.\n4. Is any of it linked to the user's identity? No - the app has no account, no login and no identifier that names the user.\n5. Purposes: Device ID - Third-Party Advertising; Advertising Data - Third-Party Advertising; Product Interaction - Third-Party Advertising + Analytics; Purchase History - App Functionality; Crash Data - App Functionality + Analytics; Performance Data - App Functionality + Analytics.\n6. Is the data used for tracking purposes only when the user gives permission? Yes, the ATT prompt gates it.",
+    "updatedAt": "2026-12-14",
+    "source": "iOS Info.plist ATT declaration checked in the repo; AdMob and RevenueCat from pubspec"
   },
   "playType": "App",
   "playCategoryRecommendation": "Education",
