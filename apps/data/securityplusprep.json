@@ -137,12 +137,18 @@
         "pro_lifetime"
       ],
       "credentials": "app_store ASC key + vendor 91129713 pushed by API (skill CI route skipped: repos frozen)"
-    }
+    },
+    "name": "Security+ SY0-801 Exam Prep",
+    "nameAcceptedOnBothStores": true
   },
   "status": [
     {
       "label": "Apple store state - 2026-12-14 evening",
       "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 4 screenshots per locale. Products READY_TO_SUBMIT: pro_monthly US$9.99, pro_yearly US$39.99, pro_lifetime US$79.99. App Review notes written. Play blocked on the per-app grant."
+    },
+    {
+      "label": "Store name - 2026-12-14 evening",
+      "value": "Apple accepted the Play title, so both stores now read \"Security+ SY0-801 Exam Prep\". Subtitle and keyword field rewritten because the new name repeated them. Feature graphic claim stays a floor (see generator), so the listing does not state two different totals."
     }
   ]
 }
