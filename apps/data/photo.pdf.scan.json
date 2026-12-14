@@ -3,7 +3,10 @@
   "verifiedStorePage": true,
   "name": "Photo to PDF & Compress",
   "ar": "تحويل الصور إلى بي دي إف",
-  "deviceName": {"android": "تحويل الصور إلى بي دي إف", "ios": "Photo to PDF & Compress"},
+  "deviceName": {
+    "android": "تحويل الصور إلى بي دي إف",
+    "ios": "Photo to PDF & Compress"
+  },
   "package": "com.roidnet.photo.pdf.scan",
   "bundle": "com.roidnet.photo.pdf.scan",
   "version": "0.1.0+1",
@@ -39,5 +42,26 @@
     "confirm": "عند الرفع: راجع تقرير خصوصية نسخة iOS الفعلية للتأكد من عدم إضافة SDK أو مسار جمع بيانات."
   },
   "playType": "App",
-  "playCategoryRecommendation": "Tools"
+  "playCategoryRecommendation": "Tools",
+  "appleStore": {
+    "bundleId": "com.roidnet.photo.pdf.scan",
+    "appId": "6847138170",
+    "state": "PREPARE_FOR_SUBMISSION",
+    "ageRating": "FOUR_PLUS",
+    "locales": [
+      "en-US",
+      "ar-SA"
+    ],
+    "screenshots": "4 per locale, APP_IPHONE_67, COMPLETE",
+    "products": [],
+    "reviewNotes": "set on appStoreReviewDetails",
+    "knownDebt": "Apple: 4 of 10 screenshots per locale (APP_IPHONE_67), no 3840x1646 product page header, no 3840x2560 search results asset. Play: prepared, blocked on the per-app grant (403 on every call); the description bullet-style rewrite (skill wants emoji bullets on Play, dashes on Apple) is queued until the grant lands.",
+    "updatedAt": "2026-12-14"
+  },
+  "status": [
+    {
+      "label": "Apple store state - 2026-12-14 evening",
+      "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 4 screenshots per locale. No in-app purchases; app is free with no paywall. App Review notes written. Play blocked on the per-app grant."
+    }
+  ]
 }
