@@ -4,7 +4,10 @@
   "name": "Security+ Prep",
   "ar": "Security+ Prep",
   "storeTitle": "Security+ Prep",
-  "deviceName": {"android": "Security+ Prep", "ios": "Security+ Prep"},
+  "deviceName": {
+    "android": "Security+ Prep",
+    "ios": "Security+ Prep"
+  },
   "package": "com.roidnet.securityplusprep",
   "bundle": "com.roidnet.securityplusprep",
   "version": "1.0.0+1",
@@ -88,5 +91,56 @@
   },
   "playType": "App",
   "playCategoryRecommendation": "Education",
-  "playDataSafetySource": "https://github.com/RoidNet-Ai/securityplusprep/blob/main/docs/store/data-safety.md"
+  "playDataSafetySource": "https://github.com/RoidNet-Ai/securityplusprep/blob/main/docs/store/data-safety.md",
+  "appleStore": {
+    "bundleId": "com.roidnet.securityplusprep",
+    "appId": "6847134881",
+    "state": "PREPARE_FOR_SUBMISSION",
+    "ageRating": "FOUR_PLUS",
+    "locales": [
+      "en-US",
+      "ar-SA"
+    ],
+    "screenshots": "4 per locale, APP_IPHONE_67, COMPLETE",
+    "products": [
+      {
+        "store": "app_store",
+        "id": "com.roidnet.securityplusprep.pro_monthly",
+        "price": "US$9.99",
+        "state": "READY_TO_SUBMIT"
+      },
+      {
+        "store": "app_store",
+        "id": "com.roidnet.securityplusprep.pro_yearly",
+        "price": "US$39.99",
+        "state": "READY_TO_SUBMIT"
+      },
+      {
+        "store": "app_store",
+        "id": "com.roidnet.securityplusprep.pro_lifetime",
+        "price": "US$79.99",
+        "state": "READY_TO_SUBMIT"
+      }
+    ],
+    "reviewNotes": "set on appStoreReviewDetails",
+    "knownDebt": "Apple: 4 of 10 screenshots per locale (APP_IPHONE_67), no 3840x1646 product page header, no 3840x2560 search results asset. Play: prepared, blocked on the per-app grant (403 on every call); the description bullet-style rewrite (skill wants emoji bullets on Play, dashes on Apple) is queued until the grant lands.",
+    "updatedAt": "2026-12-14",
+    "revenuecat": {
+      "project": "proj1c333b1a",
+      "entitlement": "pro",
+      "offering": "default",
+      "packages": [
+        "pro_monthly",
+        "pro_yearly",
+        "pro_lifetime"
+      ],
+      "credentials": "app_store ASC key + vendor 91129713 pushed by API (skill CI route skipped: repos frozen)"
+    }
+  },
+  "status": [
+    {
+      "label": "Apple store state - 2026-12-14 evening",
+      "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 4 screenshots per locale. Products READY_TO_SUBMIT: pro_monthly US$9.99, pro_yearly US$39.99, pro_lifetime US$79.99. App Review notes written. Play blocked on the per-app grant."
+    }
+  ]
 }
