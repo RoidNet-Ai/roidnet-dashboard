@@ -32,6 +32,7 @@ a{color:#0b57d0}
 .f .v.ltr{direction:ltr;text-align:left}
 .f .m{font-size:14px;color:#555;margin-top:4px}
 .f .m.bad{color:#b00020;font-weight:700}
+.f .dv{margin-top:10px}.f .dv .dl{font-size:14px;color:#555;font-weight:700;margin-bottom:4px}
 button.cp{display:block;width:100%;margin-top:8px;min-height:52px;font:700 20px "Almarai",system-ui,sans-serif;border:0;border-radius:10px;background:#111;color:#fff;cursor:pointer}
 button.cp.ok{background:#0f9d58}
 details{margin:10px 0;border:1px solid #c9ced6;border-radius:12px;background:#fff}
@@ -84,6 +85,7 @@ const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",
 const LN={"en-US":"English (US)","ar":"العربية","ar-SA":"العربية","fr-FR":"Français","id":"Indonesia","tr":"Türkçe","tr-TR":"Türkçe","ur":"اردو","ms":"Melayu","bn-BD":"বাংলা","es-US":"Español (US)","es-MX":"Español (México)","es-ES":"Español (España)","es-419":"Español (Latinoamérica)","de-DE":"Deutsch","pt-BR":"Português (Brasil)","hi":"हिन्दी","ko-KR":"한국어","ko":"한국어","tl":"Tagalog","vi":"Tiếng Việt","zh-CN":"中文 (简体)","zh-TW":"中文 (繁體)","zh-Hans":"中文 (简体)","zh-Hant":"中文 (繁體)","en-GB":"English (UK)"};
 const ln=l=>(LN[l]||l)+" · "+l;
 let n=0;const vals=[];
+const DATA_V="74";
 function field(label,val,o={}){
   if(val==null||val==="")return "";
   const i=vals.push(val)-1;
@@ -103,7 +105,7 @@ document.addEventListener("click",async e=>{
   setTimeout(()=>{b.textContent="نسخ";b.classList.remove("ok")},1800);
 });
 async function home(){
-  const idx=await (await fetch("data/index.json")).json();
+  const idx=await (await fetch("data/index.json?v="+DATA_V)).json();
   $("#root").innerHTML=`<h1>بيانات المتاجر وAdMob</h1><p>اختر التطبيق. كل قيمة فيها زر نسخ.</p><div class="apps">${idx.map(a=>`<a class="appbtn" href="#${a.id}"><b>${esc(a.ar)}</b><span>${esc(a.name)}</span></a>`).join("")}</div>`;
 }
 const API="https://roidnet-dash.roidnet.workers.dev";
@@ -226,7 +228,7 @@ document.addEventListener("click",async e=>{
   b.disabled=false;
 });
 let IDX=null;
-async function indexList(){try{if(!IDX){const r=await fetch("data/index.json");IDX=r.ok?await r.json():[]}return IDX}catch(e){return []}}
+async function indexList(){try{if(!IDX){const r=await fetch("data/index.json?v="+DATA_V);IDX=r.ok?await r.json():[]}return IDX}catch(e){return []}}
 const normId=s=>String(s).toLowerCase().replace(/[^a-z0-9]/g,"");
 // Some ids carry a dot (nooraniqaida.learnquran) and links that pass through
 // chat apps lose it. Match on letters and digits so those links still land on
@@ -243,7 +245,9 @@ function verifiedPage(a){
   const missingListing="لا توجد ملفات إدراج مؤكدة لهذا المتجر جاهزة للنسخ.";
   const lists=(entries,defs)=>entries.length ? entries.map(x=>`<details open><summary>${esc(ln(x.loc))}</summary><div>${defs.map(([k,l,max])=>f(l,x[k],{max,ltr:!x.loc.startsWith("ar")},x[k+"Note"])).join("")}</div></details>`).join("") : defs.map(([,l])=>empty(l,missingListing)).join("");
   const answers=(entries,defs)=>defs.map(([k,label])=>{const a=entries.find(x=>x.key===k);return f(label,a?.value,{},"لا توجد إجابة موثقة جاهزة للنسخ. يلزم التحقق قبل الإرسال.")+(a?.note?`<div class="note">${esc(a.note)}</div>`:"")}).join("");
-  const name=f("الاسم في التطبيق (App name)",a.ar);
+  const devRow=(platform,val)=>val?`<div class="dv"><div class="dl">${esc(platform)}</div><div class="v ${/^[\x00-\x7f]+$/.test(val)?"ltr":""}">${esc(val)}</div><button class="cp" data-i="${vals.push(val)-1}">نسخ</button></div>`:"";
+  const deviceNames=a.deviceName&&(a.deviceName.android||a.deviceName.ios)?`<div class="f"><div class="l">الاسم على الجهاز</div>${devRow("Android",a.deviceName.android)}${devRow("iOS",a.deviceName.ios)}</div>`:empty("الاسم على الجهاز","لا يوجد اسم مؤكد مبني في التطبيق.");
+  const name=f("اسم المتجر",a.storeTitle,{},"لا يوجد عنوان متجر في مستودع التطبيق بعد.")+deviceNames;
   const ids=f("معرّف Android (Package name)",a.package,{ltr:1})+f("معرّف iOS (Bundle ID)",a.bundle,{ltr:1});
   const version=f("الإصدار في المستودع (Version + build)",a.version,{ltr:1});
   const general=name+ids+version+f("Privacy policy URL",a.privacy,{ltr:1})+f("Terms of use URL",a.terms,{ltr:1})+(a.dataSafetyCsv?`<a class="dl" href="${esc(a.dataSafetyCsv)}" download>تحميل ملف Data safety (CSV)</a>`:empty("Google Play Data Safety (CSV)","لا يوجد ملف CSV معتمد لهذا التطبيق في المستودع."));
@@ -262,7 +266,7 @@ function verifiedPage(a){
 async function app(id){
   const real=await canonicalId(id);
   if(real!==id){id=real;try{history.replaceState(null,"","#"+id)}catch(e){}}
-  const rs=await fetch("data/"+id+".json");
+  const rs=await fetch("data/"+id+".json?v="+DATA_V);
   if(!rs.ok){vals.length=0;await loadNd();window.__rerender=()=>app(id);$("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(NM[id]||id)}</h1>${needSec(id)}<div class="note">لا بيانات متجر لهذا التطبيق بعد. تظهر هنا المهام المطلوبة منك فقط.</div><div class="note">إن كنت وصلت من رابط قديم، افتح التطبيق من <a href="#">قائمة التطبيقات</a>.</div>`;scrollTo(0,0);return}
   const a=await rs.json();vals.length=0;
   if(a.verifiedStorePage){$("#root").innerHTML=verifiedPage(a);scrollTo(0,0);return}

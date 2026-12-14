@@ -3,6 +3,7 @@
   "verifiedStorePage": true,
   "name": "Travel Packing List",
   "ar": "قائمة تجهيز السفر",
+  "deviceName": {"android": "Travel Packing List", "ios": "Travel Packing List"},
   "package": "com.roidnet.travel.packinglist",
   "bundle": "com.roidnet.travel.packinglist",
   "version": "1.0.0+1",

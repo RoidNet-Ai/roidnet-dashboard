@@ -3,6 +3,8 @@
   "verifiedStorePage": true,
   "name": "Security+ Prep",
   "ar": "Security+ Prep",
+  "storeTitle": "Security+ Prep",
+  "deviceName": {"android": "Security+ Prep", "ios": "Security+ Prep"},
   "package": "com.roidnet.securityplusprep",
   "bundle": "com.roidnet.securityplusprep",
   "version": "1.0.0+1",
