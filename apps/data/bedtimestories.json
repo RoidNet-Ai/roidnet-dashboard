@@ -66,7 +66,21 @@
       "reason": "قراءة مشتركة وأسئلة للنقاش مع الطفل."
     }
   ],
-  "appPrivacy": "App Store Connect > Apps > Bedtime Stories in Arabic > App Privacy\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No\nNo tracking declared: no NSUserTrackingUsageDescription in the iOS app, so the advertising identifier is not used to track.\nCoarse Location is not declared - no location permission in the iOS app.\nNo advertising and no third-party analytics, so no Device ID, Advertising Data or Product Interaction is declared.",
+  "appPrivacy": {
+    "tracking": [
+      "None. Nothing the app collects is used to track across apps or websites."
+    ],
+    "linked": [
+      "None. The app has no account, no login and no identifier that names the user."
+    ],
+    "notLinked": [
+      "Purchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No"
+    ],
+    "release": "Checked against the iOS Info.plist and AppConfig in the repo on 2026-12-14; re-verify against the uploaded build before submitting.",
+    "confirm": "Before submitting: confirm the UMP iOS ATT setting on the two apps that declare tracking, and that no analytics SDK was added to the build.",
+    "sourceCommit": "repo HEAD 2026-12-14",
+    "paste": "App Store Connect > Apps > Bedtime Stories in Arabic > App Privacy\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No\nNo tracking declared: no NSUserTrackingUsageDescription in the iOS app, so the advertising identifier is not used to track.\nCoarse Location is not declared - no location permission in the iOS app.\nNo advertising and no third-party analytics, so no Device ID, Advertising Data or Product Interaction is declared."
+  },
   "playType": "App",
   "playCategoryRecommendation": "Books & Reference",
   "androidAudit": {
