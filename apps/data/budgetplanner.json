@@ -8,8 +8,8 @@
   "package": "com.roidnet.budgetplanner",
   "bundle": "com.roidnet.budgetplanner",
   "version": "1.0.0+1",
-  "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=budgetplanner",
-  "terms": "https://roidnet.com/links/app-terms.html?utm_source=budgetplanner",
+  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-privacy.html?utm_source=budgetplanner",
+  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-terms.html?utm_source=budgetplanner",
   "android": [
     {
       "loc": "en-US",

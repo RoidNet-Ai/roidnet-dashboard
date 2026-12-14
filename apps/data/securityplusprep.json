@@ -8,8 +8,8 @@
   "package": "com.roidnet.securityplusprep",
   "bundle": "com.roidnet.securityplusprep",
   "version": "1.0.0+1",
-  "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=securityplusprep",
-  "terms": "https://roidnet.com/links/app-terms.html?utm_source=securityplusprep",
+  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-privacy.html?utm_source=securityplusprep",
+  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-terms.html?utm_source=securityplusprep",
   "android": [
     {
       "loc": "en-US",

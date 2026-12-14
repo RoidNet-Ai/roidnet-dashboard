@@ -7,8 +7,8 @@
   "package": "com.roidnet.bedtimestories",
   "bundle": "com.roidnet.bedtimestories",
   "version": "1.0.0+1",
-  "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=bedtimestories",
-  "terms": "https://roidnet.com/links/app-terms.html?utm_source=bedtimestories",
+  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-privacy.html?utm_source=bedtimestories",
+  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-terms.html?utm_source=bedtimestories",
   "android": [
     {
       "loc": "en-US",

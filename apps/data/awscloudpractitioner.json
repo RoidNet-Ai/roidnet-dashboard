@@ -8,8 +8,8 @@
   "package": "com.roidnet.awscloudpractitioner",
   "bundle": "com.roidnet.awscloudpractitioner",
   "version": "1.0.0+1",
-  "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=awscloudpractitioner",
-  "terms": "https://roidnet.com/links/app-terms.html?utm_source=awscloudpractitioner",
+  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-privacy.html?utm_source=awscloudpractitioner",
+  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-terms.html?utm_source=awscloudpractitioner",
   "android": [
     {
       "loc": "en-US",

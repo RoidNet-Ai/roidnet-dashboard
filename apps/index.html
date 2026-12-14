@@ -175,7 +175,7 @@ function klish(a){
   const en=a.android.find(x=>x.loc==="en-US")||a.android[0];
   const rec=CL[a.id]||{};
   const st=(CLI||[]).map(it=>{const r=rec[it.id];const ic=!r?"? غير متحقق":r.status==="done"?"✔ جاهز":r.status==="blocked"?"✖ متوقف":r.status==="todo"?"… ناقص":"? غير متحقق";return "- "+it.ar+": "+ic+(r&&(r.value||r.n!==undefined)?" ("+(r.value||(r.n+"/"+(it.of||"")))+")":"")+(r&&r.who==="user"?" [عليك]":r&&r.who==="agent"?" [علينا]":"")}).join("\n");
-  const t=["App: "+a.name+" ("+a.ar+")","Android package: "+a.package,"iOS bundle ID: "+a.bundle,"","Store title (en-US): "+en.title,"Short description (en-US): "+en.short,"Full description (en-US):",en.full,"","Play category: "+a.playCat,"App Store category: "+a.appleCat,"Tags: "+a.tags.join(", "),"","Privacy policy: https://roidnet.com/links/app-privacy.html","Terms of use: https://roidnet.com/links/app-terms.html","Phone: +905510185488","","الحالة (من لوحة الجاهزية):",st||"- لا توجد بيانات جاهزية بعد (افتح اللوحة وأدخل الرمز)",...(Array.isArray(a.status)?a.status:[]).map(s=>s.label+": "+s.value)].join("\n");
+  const t=["App: "+a.name+" ("+a.ar+")","Android package: "+a.package,"iOS bundle ID: "+a.bundle,"","Store title (en-US): "+en.title,"Short description (en-US): "+en.short,"Full description (en-US):",en.full,"","Play category: "+a.playCat,"App Store category: "+a.appleCat,"Tags: "+a.tags.join(", "),"","Privacy policy: "+(a.privacy||"https://roidnet.com/links/app-privacy.html"),"Terms of use: "+(a.terms||"https://roidnet.com/links/app-terms.html"),"Phone: +905510185488","","الحالة (من لوحة الجاهزية):",st||"- لا توجد بيانات جاهزية بعد (افتح اللوحة وأدخل الرمز)",...(Array.isArray(a.status)?a.status:[]).map(s=>s.label+": "+s.value)].join("\n");
   const i=vals.push(t)-1;
   return `<details class="kl"><summary>الكليشة الجاهزة للتطبيق</summary><div class="sub">كل تفاصيل التطبيق في نص واحد (النص الإنجليزي en-US). اضغط نسخ ثم الصق.</div><button class="cp" data-i="${i}">نسخ الكليشة كاملة</button><details><summary>عرض النص</summary><pre>${esc(t)}</pre></details></details>`;
 }
@@ -278,7 +278,7 @@ async function app(id){
     ${field("Support URL",a.support,{ltr:1})}${field("Marketing URL",a.marketing,{ltr:1})}</div></details>`).join("");
   $("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(a.ar)}</h1>${noauth}${needSec(id)}${statusSec(a)}
   <details class="sec gen"><summary>بيانات عامة (للمتجرين)</summary>
-    ${field("Privacy policy URL","https://roidnet.com/links/app-privacy.html",{ltr:1})}${field("Terms of use URL","https://roidnet.com/links/app-terms.html",{ltr:1})}<a class="dl" href="data-safety/${id}.csv" download="data_safety_${id}.csv">تحميل ملف Data safety (CSV)</a></details>
+    ${field("Privacy policy URL",a.privacy||"https://roidnet.com/links/app-privacy.html",{ltr:1})}${field("Terms of use URL",a.terms||"https://roidnet.com/links/app-terms.html",{ltr:1})}<a class="dl" href="data-safety/${id}.csv" download="data_safety_${id}.csv">تحميل ملف Data safety (CSV)</a></details>
   <details class="sec play"><summary>🟢 Google Play Console</summary>
     ${field("الفئة (Category)",a.playCat,{ltr:1})}
     ${a.tags.map((t,i)=>field("الوسم "+(i+1)+" من "+a.tags.length+" (Tag)",t,{ltr:1,max:30})).join("")}

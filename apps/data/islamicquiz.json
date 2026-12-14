@@ -8,8 +8,8 @@
   "package": "com.roidnet.islamicquiz",
   "bundle": "com.roidnet.islamicquiz",
   "version": "1.0.0+1",
-  "privacy": "https://roidnet.com/links/app-privacy.html?utm_source=islamicquiz",
-  "terms": "https://roidnet.com/links/app-terms.html?utm_source=islamicquiz",
+  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-privacy.html?utm_source=islamicquiz",
+  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-terms.html?utm_source=islamicquiz",
   "android": [
     {
       "loc": "en-US",
