@@ -1,7 +1,7 @@
 {
   "id": "home.cleaning.rotation",
   "verifiedStorePage": true,
-  "name": "Room-by-Room Cleaning",
+  "name": "Cleaning Schedule by Room",
   "ar": "جدول تنظيف البيت",
   "deviceName": {
     "android": "جدول تنظيف البيت",
