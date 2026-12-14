@@ -76,7 +76,7 @@
   ],
   "appPrivacy": {
     "tracking": [
-      "Device ID and Advertising Data are used to track across apps and websites owned by other companies, for third-party advertising through Google AdMob. The app asks for permission with the App Tracking Transparency prompt."
+      "Device ID and Advertising Data are declared as used to track across apps and websites owned by other companies, for third-party advertising through Google AdMob. Checked in the repo: ios/Runner/Info.plist carries NSUserTrackingUsageDescription and AppConfig.adsEnabled is true, so the advertising identifier is available to the ad SDK; the code calls the Google UMP consent flow but does not itself call requestTrackingAuthorization, so whether the ATT alert appears depends on the iOS ATT setting inside the UMP message in the AdMob console. Confirm that setting is ON before submitting; if it is off, either turn it on or drop the tracking declaration to match."
     ],
     "linked": [],
     "notLinked": [
@@ -87,9 +87,9 @@
       "Crash Data - App Functionality + Analytics - not linked to identity, not used for tracking.",
       "Performance Data - App Functionality + Analytics - not linked to identity, not used for tracking."
     ],
-    "answers": "App Store Connect > App Privacy, in the order it asks:\n1. Do you or your third-party partners collect data from this app? Yes.\n2. Which data types? Device ID, Advertising Data, Product Interaction, Purchase History, Crash Data, Performance Data.\n3. Do you use any of it to track users? Yes - Device ID and Advertising Data, for third-party advertising through Google AdMob, with the ATT prompt.\n4. Is any of it linked to the user's identity? No - the app has no account, no login and no identifier that names the user.\n5. Purposes: Device ID - Third-Party Advertising; Advertising Data - Third-Party Advertising; Product Interaction - Third-Party Advertising + Analytics; Purchase History - App Functionality; Crash Data - App Functionality + Analytics; Performance Data - App Functionality + Analytics.\n6. Is the data used for tracking purposes only when the user gives permission? Yes, the ATT prompt gates it.",
+    "answers": "App Store Connect > App Privacy, in the order it asks:\n1. Do you or your third-party partners collect data from this app? Yes.\n2. Which data types? Device ID, Advertising Data, Product Interaction, Purchase History, Crash Data, Performance Data.\n3. Do you use any of it to track users? Yes - Device ID and Advertising Data, for third-party advertising through Google AdMob, with the ATT prompt, whose appearance depends on the UMP iOS ATT setting (verify in the AdMob console).\n4. Is any of it linked to the user's identity? No - the app has no account, no login and no identifier that names the user.\n5. Purposes: Device ID - Third-Party Advertising; Advertising Data - Third-Party Advertising; Product Interaction - Third-Party Advertising + Analytics; Purchase History - App Functionality; Crash Data - App Functionality + Analytics; Performance Data - App Functionality + Analytics.\n6. Is the data used for tracking purposes only when the user gives permission? Yes, the ATT prompt gates it.",
     "updatedAt": "2026-12-14",
-    "source": "iOS Info.plist ATT declaration checked in the repo; AdMob and RevenueCat from pubspec"
+    "source": "iOS Info.plist ATT key + AppConfig.adsEnabled checked 2026-12-14; no requestTrackingAuthorization call in lib/"
   },
   "playType": "App",
   "playCategoryRecommendation": "Education",
