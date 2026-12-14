@@ -55,6 +55,11 @@
     {
       "label": "Store name - 2026-12-14 evening",
       "value": "Apple accepted the Play title, so both stores now read \"Cleaning Schedule by Room\". Subtitle and keyword field rewritten because the new name repeated them. Feature graphic claim stays a floor (see generator), so the listing does not state two different totals."
+    },
+    {
+      "label": "Play Data Safety - 2026-12-14",
+      "value": "Play Data Safety answers in apps/data-safety/home.cleaning.rotation.csv, ready for the console export. Data types: Device or other IDs, App interactions, Crash logs, Diagnostics. No location, no account, no user IDs. Account creation: none. Data deletion: not applicable. Encrypted in transit: yes. Cross-checked against the Apple App Privacy block on this page: Apple declares Device ID, Advertising Data, Product Interaction, Crash Data, Performance Data, no purchase history, and Play declares Device or other IDs (which covers Apple's Device ID and Advertising Data), App interactions, Crash logs, Diagnostics, no purchase history. Same facts, same purposes, so the two forms do not disagree."
     }
-  ]
+  ],
+  "dataSafetyCsv": "apps/data-safety/home.cleaning.rotation.csv"
 }
