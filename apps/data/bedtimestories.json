@@ -112,6 +112,11 @@
     {
       "label": "Apple store state - 2026-12-14 evening",
       "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 4 screenshots per locale. Products READY_TO_SUBMIT: pro_lifetime US$14.99. App Review notes written. Play blocked on the per-app grant."
+    },
+    {
+      "label": "Play Data Safety - 2026-12-14",
+      "value": "Play Data Safety answers in apps/data-safety/bedtimestories.csv, ready for the console export. Data types: Purchase history. No location, no account, no user IDs. Account creation: none. Data deletion: not applicable. Encrypted in transit: yes. Cross-checked against the Apple App Privacy block on this page: Apple declares Purchase History, and Play declares Purchase history. Same facts, same purposes, so the two forms do not disagree."
     }
-  ]
+  ],
+  "dataSafetyCsv": "apps/data-safety/bedtimestories.csv"
 }
