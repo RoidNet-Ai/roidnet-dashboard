@@ -1,9 +1,9 @@
 {
   "id": "awscloudpractitioner",
   "verifiedStorePage": true,
-  "name": "AWS Cloud Practitioner",
+  "name": "AWS CLF-C02 Practice Tests",
   "ar": "AWS Cloud Practitioner",
-  "storeTitle": "AWS Cloud Practitioner",
+  "storeTitle": "AWS CLF-C02 Practice Tests",
   "deviceName": {
     "android": "AWS Cloud Practitioner",
     "ios": "AWS Cloud Practitioner"
@@ -156,7 +156,8 @@
         "pro_lifetime"
       ],
       "credentials": "app_store ASC key + vendor 91129713 pushed by API (skill CI route skipped: repos frozen)"
-    }
+    },
+    "name": "AWS CLF-C02 Practice Tests"
   },
   "status": [
     {
@@ -228,5 +229,6 @@
   "short": "AWS Cloud Practitioner CLF-C02 practice tests with explanations.",
   "support": "info@roidnet.com",
   "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/awscloudpractitioner"
+  "repoUrl": "https://github.com/RoidNet-Ai/awscloudpractitioner",
+  "playName": "AWS Cloud Practitioner CLF-C02"
 }
