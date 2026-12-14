@@ -1,0 +1,24 @@
+{
+ "app": "travel.packinglist",
+ "bg": "#EAF6FC",
+ "accent": "#075864",
+ "text": "#0B3B44",
+ "text_soft": "#4A6E76",
+ "pill_ink": "#FFFFFF",
+ "screen_aspect": 0.460252,
+ "name_en": "Packing List",
+ "name_ar": "قائمة التجهيز",
+ "tagline_en": "One pass for the trip, one list per bag, and the same items grouped by traveller so nothing is packed twice.",
+ "tagline_ar": "بطاقة واحدة للرحلة، وقائمة لكل حقيبة، والأغراض نفسها مرتبة حسب المسافر حتى لا يتكرر شيء.",
+ "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
+ "font_ar": "/home/sandbox/repos/travel.packinglist/assets/fonts/Almarai-Bold.ttf",
+ "icon_file": "/home/sandbox/repos/travel.packinglist/fastlane/metadata/android/en-US/images/icon.png",
+ "shot_dir": "/tmp/am-trav",
+ "hero_file": "01-home.png",
+ "screens": [
+  {"file": "01-home.png", "en": "ONE PASS FOR THE WHOLE TRIP", "ar": "بطاقة واحدة للرحلة", "pill_en": "PACKING PASS", "pill_ar": "بطاقة التجهيز"},
+  {"file": "02-bag.png", "en": "EIGHT THINGS, TICKED OFF", "ar": "ثمانية أغراض تُعلَّم واحدة واحدة", "pill_en": "SUITCASE", "pill_ar": "الحقيبة"},
+  {"file": "03-departure.png", "en": "A DAY BAG OF ITS OWN", "ar": "حقيبة يوم منفصلة", "pill_en": "DAY BAG", "pill_ar": "حقيبة اليوم"},
+  {"file": "04-traveller.png", "en": "THE SAME LIST BY TRAVELLER", "ar": "القائمة نفسها حسب المسافر", "pill_en": "ADULT", "pill_ar": "بالغ"}
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "app": "securityplusprep",
+ "bg": "#0E131A",
+ "accent": "#00D1FF",
+ "text": "#FFFFFF",
+ "pill_ink": "#04141B",
+ "screen_aspect": 0.460252,
+ "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
+ "font_ar": "/home/sandbox/repos/securityplusprep/assets/fonts/Almarai-Bold.ttf",
+ "shot_dir": "/tmp/sp11",
+ "screens": [
+  {
+   "file": "01-home.png",
+   "en": "2,328 QUESTIONS ACROSS FIVE DOMAINS",
+   "ar": "٢٣٢٨ سؤالاً على خمسة مجالات",
+   "pill_en": "SECURITY+",
+   "pill_ar": "Security+"
+  },
+  {
+   "file": "02-practice.png",
+   "en": "IT RE-TESTS WHAT YOU GET WRONG",
+   "ar": "يعيد اختبار ما تخطئ فيه",
+   "pill_en": "WEAK SPOTS",
+   "pill_ar": "نقاط الضعف"
+  },
+  {
+   "file": "03-question.png",
+   "en": "AN EXPLANATION ON EVERY QUESTION",
+   "ar": "شرح على كل سؤال",
+   "pill_en": "EXPLAINED",
+   "pill_ar": "الشرح"
+  },
+  {
+   "file": "04-exam.png",
+   "en": "90 QUESTIONS, 90 MINUTES, 83% TO PASS",
+   "ar": "٩٠ سؤالاً في ٩٠ دقيقة ونسبة النجاح ٨٣٪",
+   "pill_en": "EXAM SIM",
+   "pill_ar": "المحاكي"
+  },
+  {
+   "file": "05-glossary.png",
+   "en": "EVERY ACRONYM DECODED",
+   "ar": "كل اختصار ومعه معناه",
+   "pill_en": "GLOSSARY",
+   "pill_ar": "المصطلحات"
+  },
+  {
+   "file": "06-guides.png",
+   "en": "A SHORT GUIDE BEFORE EACH DOMAIN",
+   "ar": "دليل قصير قبل كل مجال",
+   "pill_en": "STUDY GUIDES",
+   "pill_ar": "الأدلة"
+  },
+  {
+   "file": "07-stats.png",
+   "en": "ACCURACY BY DOMAIN, EXAM HISTORY",
+   "ar": "دقتك في كل مجال وسجل امتحاناتك",
+   "pill_en": "PROGRESS",
+   "pill_ar": "التقدم"
+  },
+  {
+   "file": "08-search.png",
+   "en": "SEARCH ALL 2,328 QUESTIONS",
+   "ar": "ابحث في ٢٣٢٨ سؤالاً",
+   "pill_en": "SEARCH",
+   "pill_ar": "البحث"
+  },
+  {
+   "file": "09-whatsnew.png",
+   "en": "REBUILT ON THE FIVE OFFICIAL DOMAINS",
+   "ar": "منظّم على المجالات الخمسة الرسمية",
+   "pill_en": "UPDATED",
+   "pill_ar": "محدّث"
+  },
+  {
+   "file": "10-settings.png",
+   "en": "SET A DAILY GOAL OF 20 QUESTIONS",
+   "ar": "هدف يومي ٢٠ سؤالاً",
+   "pill_en": "DAILY GOAL",
+   "pill_ar": "الهدف"
+  }
+ ],
+ "name_en": "Security+ Prep",
+ "name_ar": "تحضير Security+",
+ "tagline_en": "2,328 practice questions on the five official domains, with an explanation on every one.",
+ "tagline_ar": "٢٣٢٨ سؤال تدريب على المجالات الخمسة الرسمية، مع شرح على كل سؤال.",
+ "text_soft": "#9FB4C6",
+ "hero_file": "01-home.png",
+ "icon_file": "/home/sandbox/repos/securityplusprep/fastlane/metadata/android/en-US/images/icon.png"
+}

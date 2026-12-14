@@ -1,0 +1,8 @@
+{
+  "name": "roidnet-store-screens",
+  "private": true,
+  "description": "Store screenshot and store asset generator driven by one token sheet per app.",
+  "dependencies": {
+    "puppeteer-core": "^21.0.0"
+  }
+}

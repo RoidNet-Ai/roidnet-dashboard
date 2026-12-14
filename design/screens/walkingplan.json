@@ -1,0 +1,26 @@
+{
+ "app": "walkingplan",
+ "bg": "#FFF6EE",
+ "accent": "#E2562F",
+ "text": "#14251C",
+ "text_soft": "#6B5B4E",
+ "pill_ink": "#FFFFFF",
+ "screen_aspect": 0.460252,
+ "name_en": "Walking Plan",
+ "name_ar": "خطة المشي",
+ "tagline_en": "A walking plan for beginners: today's walk written for you, a timer that tells you when to stop, no counting.",
+ "tagline_ar": "خطة مشي للمبتدئين: مشية اليوم مكتوبة لك، ومؤقت يقول لك متى تتوقف، وبلا عدّ.",
+ "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
+ "font_ar": "/home/sandbox/repos/walkingplan/assets/fonts/almarai/Almarai-Bold.ttf",
+ "icon_file": "/home/sandbox/repos/walkingplan/fastlane/metadata/android/en-US/images/icon.png",
+ "shot_dir": "/tmp/wp-final",
+ "hero_file": "01.png",
+ "screens": [
+  {"file": "01.png", "en": "TODAY'S WALK, WRITTEN FOR YOU", "ar": "مشية اليوم مكتوبة لك", "pill_en": "WALKING", "pill_ar": "المشي"},
+  {"file": "02.png", "en": "THREE LEVELS, FOUR TO EIGHT WEEKS", "ar": "ثلاثة مستويات من ٤ إلى ٨ أسابيع", "pill_en": "LEVELS", "pill_ar": "المستويات"},
+  {"file": "03.png", "en": "NO COUNTING, NO NUMBERS ABOUT YOUR BODY", "ar": "بلا عدّ وبلا أرقام عن جسمك", "pill_en": "GENTLE", "pill_ar": "بلا أرقام"},
+  {"file": "04.png", "en": "TWO MINUTES MORE EACH WEEK", "ar": "دقيقتان أكثر كل أسبوع", "pill_en": "PROGRESS", "pill_ar": "التقدم"},
+  {"file": "05.png", "en": "CHANGE LEVEL ANY TIME", "ar": "غيّر المستوى في أي وقت", "pill_en": "SETTINGS", "pill_ar": "الإعدادات"},
+  {"file": "06.png", "en": "A SAFETY CHECK BEFORE YOU START", "ar": "تنبيه سلامة قبل أن تبدأ", "pill_en": "BEFORE YOU START", "pill_ar": "قبل البدء"}
+ ]
+}

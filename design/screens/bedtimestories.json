@@ -1,0 +1,24 @@
+{
+ "app": "bedtimestories",
+ "bg": "#FBF4EA",
+ "accent": "#6E2A4E",
+ "text": "#3A2230",
+ "text_soft": "#6E5563",
+ "pill_ink": "#FFFFFF",
+ "screen_aspect": 0.460252,
+ "name_en": "Bedtime Stories",
+ "name_ar": "حكايات ما قبل النوم",
+ "tagline_en": "One Arabic story a night, two to four minutes each, with questions to talk about at the end.",
+ "tagline_ar": "حكاية عربية كل ليلة، من دقيقتين إلى أربع دقائق، وفي نهايتها أسئلة تتحدثان عنها معاً.",
+ "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
+ "font_ar": "/home/sandbox/repos/bedtimestories/assets/fonts/almarai/Almarai-Bold.ttf",
+ "icon_file": "/home/sandbox/repos/bedtimestories/fastlane/metadata/android/en-US/images/icon.png",
+ "shot_dir": "/tmp/am-bed",
+ "hero_file": "01-home.png",
+ "screens": [
+  {"file": "01-home.png", "en": "A STORY A NIGHT", "ar": "حكاية كل ليلة", "pill_en": "TWO TO FOUR MINUTES", "pill_ar": "من دقيقتين إلى أربع"},
+  {"file": "02-reader.png", "en": "ONE STORY, EVERY NIGHT", "ar": "حكاية واحدة كل ليلة", "pill_en": "NO SIGN-UP", "pill_ar": "بلا تسجيل"},
+  {"file": "03-library.png", "en": "PICK BY AGE OR TOPIC", "ar": "اختر بالعمر أو الموضوع", "pill_en": "IN ARABIC", "pill_ar": "بالعربية"},
+  {"file": "04-settings.png", "en": "LARGE, CLEAR TYPE", "ar": "خط كبير وواضح", "pill_en": "LIGHT OR DARK", "pill_ar": "فاتح أو داكن"}
+ ]
+}

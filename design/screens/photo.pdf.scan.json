@@ -1,0 +1,28 @@
+{
+ "app": "photo.pdf.scan",
+ "bg": "#F6F9FB",
+ "accent": "#123A5C",
+ "text": "#17242E",
+ "text_soft": "#5C6E7C",
+ "pill_ink": "#FFFFFF",
+ "screen_aspect": 0.460252,
+ "name_en": "Photos to PDF",
+ "name_ar": "صور إلى PDF",
+ "tagline_en": "Photograph your pages, set the order, pick a size, and get one PDF that stays on your device.",
+ "tagline_ar": "صوّر أوراقك، رتّبها، اختر الحجم، واحصل على ملف PDF واحد يبقى على جهازك.",
+ "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
+ "font_ar": "/home/sandbox/repos/photo.pdf.scan/assets/fonts/Almarai-Bold.ttf",
+ "icon_file": "/home/sandbox/repos/photo.pdf.scan/fastlane/metadata/android/en-US/images/icon.png",
+ "shot_dir": "/tmp/ph-final",
+ "hero_file": "01.png",
+ "screens": [
+  {"file": "01.png", "en": "PHOTOS IN, ONE PDF OUT", "ar": "صور تدخل وملف واحد يخرج", "pill_en": "NO ACCOUNT", "pill_ar": "بلا حساب"},
+  {"file": "02.png", "en": "START WITH YOUR PAGES", "ar": "ابدأ بأوراقك", "pill_en": "STEP 1 OF 4", "pill_ar": "الخطوة ١ من ٤"},
+  {"file": "03.png", "en": "PUT THE PAGES IN ORDER", "ar": "رتّب الصفحات", "pill_en": "REORDER", "pill_ar": "ترتيب"},
+  {"file": "04.png", "en": "CHOOSE THE FILE SIZE", "ar": "اختر حجم الملف", "pill_en": "1 TO 10 MB", "pill_ar": "١ إلى ١٠ م.ب"},
+  {"file": "05.png", "en": "PAPERWORK GUIDES BUILT IN", "ar": "أدلة الأوراق جاهزة", "pill_en": "SIX GUIDES", "pill_ar": "ستة أدلة"},
+  {"file": "06.png", "en": "KNOW WHAT TO BRING FIRST", "ar": "اعرف المطلوب قبل ما تبدأ", "pill_en": "IQAMA RENEWAL", "pill_ar": "تجديد الإقامة"},
+  {"file": "07.png", "en": "ENGLISH OR ARABIC", "ar": "عربي أو إنجليزي", "pill_en": "BOTH DIRECTIONS", "pill_ar": "الاتجاهان"},
+  {"file": "08.png", "en": "THE PDF STAYS ON YOUR DEVICE", "ar": "الملف يبقى على جهازك", "pill_en": "NO UPLOAD", "pill_ar": "بلا رفع"}
+ ]
+}

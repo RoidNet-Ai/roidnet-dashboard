@@ -1,0 +1,48 @@
+{
+ "app": "budgetplanner",
+ "bg": "#FCF1E7",
+ "accent": "#4A3524",
+ "text": "#2E2318",
+ "text_soft": "#6B5A48",
+ "pill_ink": "#FFFFFF",
+ "screen_aspect": 0.460252,
+ "name_en": "Budget Planner",
+ "name_ar": "مخطط الميزانية",
+ "tagline_en": "Set a monthly income, split it into needs, wants and savings, and see each envelope against its plan.",
+ "tagline_ar": "حدّد دخلك الشهري، قسّمه إلى احتياجات ورغبات ومدخرات، وشاهد كل مغلف مقابل خطته.",
+ "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
+ "font_ar": "/home/sandbox/repos/budgetplanner/assets/fonts/Almarai-Bold.ttf",
+ "icon_file": "/home/sandbox/repos/budgetplanner/fastlane/metadata/android/en-US/images/icon.png",
+ "shot_dir": "/tmp/bd-final",
+ "hero_file": "01-home.png",
+ "screens": [
+  {
+   "file": "01-home.png",
+   "en": "BILLS AND ENVELOPES IN ONE VIEW",
+   "ar": "الفواتير والمغلفات في شاشة واحدة",
+   "pill_en": "PAY PERIOD",
+   "pill_ar": "الفترة"
+  },
+  {
+   "file": "02-course.png",
+   "en": "TWELVE SHORT LESSONS",
+   "ar": "اثنا عشر درساً قصيراً",
+   "pill_en": "THE SPLIT",
+   "pill_ar": "التقسيم"
+  },
+  {
+   "file": "03-lesson.png",
+   "en": "READ ONE IDEA AT A TIME",
+   "ar": "اقرأ فكرة واحدة في كل مرة",
+   "pill_en": "LESSON 1",
+   "pill_ar": "الدرس ١"
+  },
+  {
+   "file": "04-calculator.png",
+   "en": "SPLIT A MONTHLY INCOME",
+   "ar": "قسّم دخلاً شهرياً",
+   "pill_en": "50 / 30 / 20",
+   "pill_ar": "٥٠ / ٣٠ / ٢٠"
+  }
+ ]
+}
