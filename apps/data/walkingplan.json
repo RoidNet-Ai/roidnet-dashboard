@@ -154,5 +154,28 @@
         "url": "https://raw.githubusercontent.com/RoidNet-Ai/walkingplan/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
       }
     ]
-  }
+  },
+  "plans": [
+    {
+      "n": "Pro مدى الحياة",
+      "p": "$12.99"
+    }
+  ],
+  "tags": [
+    "Health & Fitness",
+    "Walking",
+    "Habit",
+    "Steps",
+    "Fitness"
+  ],
+  "playCat": "Health & Fitness",
+  "appleCat": "Health & Fitness",
+  "admob": {
+    "android": [],
+    "ios": []
+  },
+  "short": "A simple walking plan for beginners: today's walk, a timer, no numbers.",
+  "support": "info@roidnet.com",
+  "email": "info@roidnet.com",
+  "repoUrl": "https://github.com/RoidNet-Ai/walkingplan"
 }
