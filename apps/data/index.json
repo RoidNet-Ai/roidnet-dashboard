@@ -211,8 +211,8 @@
  },
  {
   "id": "islamicquiz",
-  "ar": "Islamic Quiz",
-  "name": "Islamic Quiz",
+  "ar": "أسئلة دينية: مسابقة إسلامية",
+  "name": "Islamic Quiz: Daily Challenge",
   "package": "com.roidnet.islamicquiz",
   "version": "1.0.0+1",
   "current": true
