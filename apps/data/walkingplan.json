@@ -87,7 +87,7 @@
       "en-US",
       "ar-SA"
     ],
-    "screenshots": "4 per locale, APP_IPHONE_67, COMPLETE",
+    "screenshots": "en-US 6, ar-SA 6, APP_IPHONE_67, all COMPLETE (designed set, replaced not appended)",
     "products": [
       {
         "store": "app_store",
@@ -97,7 +97,7 @@
       }
     ],
     "reviewNotes": "set on appStoreReviewDetails",
-    "knownDebt": "Apple: 4 of 10 screenshots per locale (APP_IPHONE_67), no 3840x1646 product page header, no 3840x2560 search results asset. Play: prepared, blocked on the per-app grant (403 on every call); the description bullet-style rewrite (skill wants emoji bullets on Play, dashes on Apple) is queued until the grant lands.",
+    "knownDebt": "Header and search assets are NOT placed: the App Store Connect API does not expose them (appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource), so they need the console. Remaining screenshot gap is a product fact, not a missing asset: five apps have four screens each.",
     "updatedAt": "2026-12-14",
     "revenuecat": {
       "project": "proj899eda79",
@@ -123,6 +123,10 @@
     {
       "label": "Play Data Safety - 2026-12-14",
       "value": "Play Data Safety answers in apps/data-safety/walkingplan.csv, ready for the console export. Data types: Device or other IDs, App interactions, Crash logs, Diagnostics, Purchase history. No location, no account, no user IDs. Account creation: none. Data deletion: not applicable. Encrypted in transit: yes. Cross-checked against the Apple App Privacy block on this page: Apple declares Device ID, Advertising Data, Product Interaction, Crash Data, Performance Data, Purchase History, and Play declares Device or other IDs (which covers Apple's Device ID and Advertising Data), App interactions, Crash logs, Diagnostics, Purchase history. Same facts, same purposes, so the two forms do not disagree."
+    },
+    {
+      "label": "Screenshots - designed set uploaded 2026-12-14",
+      "value": "Apple now holds 6 screenshots in en-US and 6 in ar-SA, the designed frames in 01..06 order, all COMPLETE. The four old frames were deleted first, so the set is the design order. Header (3840x1646) and search (3840x2560) assets are prepared in the repo but cannot be placed by API; they are a console step. The five four-screen apps stay at four: that is how many screens the app has."
     }
   ],
   "dataSafetyCsv": "apps/data-safety/walkingplan.csv"
