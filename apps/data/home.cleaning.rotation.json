@@ -63,7 +63,32 @@
     {
       "label": "Screenshots - designed set uploaded 2026-12-14",
       "value": "Apple now holds 9 screenshots in en-US and 9 in ar-SA, the designed frames in 01..09 order, all COMPLETE. The four old frames were deleted first, so the set is the design order. Header (3840x1646) and search (3840x2560) assets are prepared in the repo but cannot be placed by API; they are a console step. The five four-screen apps stay at four: that is how many screens the app has."
+    },
+    {
+      "label": "App Store assets to place in the console (download from here)",
+      "value": "Product page header, English - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png\nProduct page header, Arabic - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png\nSearch results asset, English - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png\nSearch results asset, Arabic - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png\nThese two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version."
     }
   ],
-  "dataSafetyCsv": "apps/data-safety/home.cleaning.rotation.csv"
+  "dataSafetyCsv": "apps/data-safety/home.cleaning.rotation.csv",
+  "appStoreAssets": {
+    "note": "These two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version.",
+    "files": [
+      {
+        "label": "Product page header, English - 3840x1646",
+        "url": "https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
+      },
+      {
+        "label": "Product page header, Arabic - 3840x1646",
+        "url": "https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
+      },
+      {
+        "label": "Search results asset, English - 3840x2560",
+        "url": "https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
+      },
+      {
+        "label": "Search results asset, Arabic - 3840x2560",
+        "url": "https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
+      }
+    ]
+  }
 }
