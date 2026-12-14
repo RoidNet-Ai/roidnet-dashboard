@@ -74,7 +74,26 @@
       "reason": "محتوى دراسي منظّم بحسب أهداف الشهادة."
     }
   ],
-  "appPrivacy": "App Store Connect > Apps > Security+ SY0-801 Exam Prep > App Privacy\nDATA USED TO TRACK YOU (tick 2 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 5 boxes):\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No\nNone. The app has no account, no login and no identifier that names the user.\nTracking is declared on Device ID and Advertising Data because the iOS app carries NSUserTrackingUsageDescription and runs AdMob; confirm the UMP iOS ATT setting is ON before submitting.\nCoarse Location is not declared - no location permission in the iOS app.",
+  "appPrivacy": {
+    "tracking": [
+      "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+      "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes"
+    ],
+    "linked": [
+      "None. The app has no account, no login and no identifier that names the user."
+    ],
+    "notLinked": [
+      "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+      "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+      "Purchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No"
+    ],
+    "release": "Checked against the iOS Info.plist and AppConfig in the repo on 2026-12-14; re-verify against the uploaded build before submitting.",
+    "confirm": "Before submitting: confirm the UMP iOS ATT setting on the two apps that declare tracking, and that no analytics SDK was added to the build.",
+    "sourceCommit": "repo HEAD 2026-12-14",
+    "paste": "App Store Connect > Apps > Security+ SY0-801 Exam Prep > App Privacy\nDATA USED TO TRACK YOU (tick 2 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 5 boxes):\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No\nNone. The app has no account, no login and no identifier that names the user.\nTracking is declared on Device ID and Advertising Data because the iOS app carries NSUserTrackingUsageDescription and runs AdMob; confirm the UMP iOS ATT setting is ON before submitting.\nCoarse Location is not declared - no location permission in the iOS app."
+  },
   "playType": "App",
   "playCategoryRecommendation": "Education",
   "playDataSafetySource": "https://github.com/RoidNet-Ai/securityplusprep/blob/main/docs/store/data-safety.md",
