@@ -29,7 +29,23 @@
   ],
   "ios": [],
   "playAnswers": [],
-  "appleAnswers": [],
+  "appleAnswers": [
+    {
+      "key": "ageRating",
+      "value": "4+",
+      "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
+    },
+    {
+      "key": "encryption",
+      "value": "No",
+      "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
+    },
+    {
+      "key": "review",
+      "value": "Filled",
+      "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
+    }
+  ],
   "source": null,
   "playTags": [
     {
@@ -95,6 +111,10 @@
     {
       "label": "App Store assets to place in the console (download from here)",
       "value": "Product page header, English - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png\nProduct page header, Arabic - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png\nSearch results asset, English - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png\nSearch results asset, Arabic - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png\nThese two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version."
+    },
+    {
+      "label": "What is still waiting on Muhammad - 2026-12-14",
+      "value": "- Play: the per-app service-account grant (every Play call returns 403 until it lands)\n- Play: his word on the upload keys\n- Apple: a glance at the Paid Applications agreement, tax and banking (the API cannot confirm it)\n- Apple: placing the product page header and search results asset in the console (no API resource; links are on this page)"
     }
   ],
   "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/budgetplanner.csv",
