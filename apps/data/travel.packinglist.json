@@ -35,17 +35,19 @@
   ],
   "appPrivacy": {
     "tracking": [
-      "لم نجد SDK للإعلانات أو التحليلات أو تتبّع الأعطال، ولا تسجيل دخول أو مسار إرسال للبيانات من التطبيق في المصدر الذي فحصناه."
+      "None. Nothing the app collects is used to track across apps or websites."
     ],
-    "linked": [
-      "لم تظهر في الفحص بيانات يجمعها التطبيق وترتبط بهوية المستخدم. قوائم التجهيز والملاحظات محفوظة على الجهاز. التصدير اختياري عبر ورقة مشاركة النظام. ملف `PrivacyInfo.xcprivacy` يصرّح بعدم جمع البيانات أو التتبّع."
-    ],
+    "linked": [],
     "notLinked": [
-      "لم تظهر بيانات يجمعها التطبيق دون ربطها بالهوية. افحص تقرير خصوصية البناء المرفوع قبل تثبيت الإجابة."
+      "Device ID - Third-Party Advertising - not linked to identity, and not used to track; the app shows no App Tracking Transparency prompt and does not access the advertising identifier for tracking.",
+      "Advertising Data - Third-Party Advertising - not linked to identity, not used for tracking.",
+      "Product Interaction - Third-Party Advertising + Analytics - not linked to identity, not used for tracking.",
+      "Crash Data - App Functionality + Analytics - not linked to identity, not used for tracking.",
+      "Performance Data - App Functionality + Analytics - not linked to identity, not used for tracking."
     ],
-    "release": "المصدر لا يُظهر جمع بيانات داخل التطبيق. لم يُفحص بناء iOS أو بيان Android المدمج للإصدار.",
-    "sourceCommit": "ed4ebe6",
-    "confirm": "عند الرفع: راجع تقرير خصوصية نسخة iOS الفعلية للتأكد من عدم إضافة SDK أو مسار جمع بيانات."
+    "answers": "App Store Connect > App Privacy, in the order it asks:\n1. Do you or your third-party partners collect data from this app? Yes.\n2. Which data types? Device ID, Advertising Data, Product Interaction, Crash Data, Performance Data.\n3. Do you use any of it to track users? No.\n4. Is any of it linked to the user's identity? No - the app has no account, no login and no identifier that names the user.\n5. Purposes: Device ID - Third-Party Advertising; Advertising Data - Third-Party Advertising; Product Interaction - Third-Party Advertising + Analytics; Crash Data - App Functionality + Analytics; Performance Data - App Functionality + Analytics.\n6. Is the data used for tracking purposes only when the user gives permission? Not applicable - no tracking.",
+    "updatedAt": "2026-12-14",
+    "source": "iOS Info.plist ATT declaration checked in the repo; AdMob and RevenueCat from pubspec"
   },
   "playType": "App",
   "playCategoryRecommendation": "Travel & Local",
