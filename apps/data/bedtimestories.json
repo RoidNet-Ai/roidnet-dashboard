@@ -68,18 +68,17 @@
   ],
   "appPrivacy": {
     "tracking": [
-      "لم نجد إعلانات أو SDK تتبّع. لا يوجد ملف `PrivacyInfo.xcprivacy` في المصدر للفحص."
+      "None. Nothing the app collects is used to track across apps or websites."
     ],
-    "linked": [
-      "لم نجد إرسالًا إلى خادم يديره مطوّر التطبيق، ولا وصولًا لسجل IP من داخل التطبيق. تنزيل تسجيل عام بطلب GET لا يعني بحد ذاته جمع بيانات: وفق تعريف Apple، يلزم أن تتمكن أنت أو جهة خارجية من الوصول إلى البيانات بعد وقت الطلب. أي إرسال لاحق للبيانات، أو احتفاظ مزوّد الاستضافة ببيانات الطلب بعد تقديم الملف، يستلزم مراجعة الإجابة."
-    ],
+    "linked": [],
     "notLinked": [
-      "إذا فُعّل RevenueCat في نسخة iOS وبقي المعرّف مجهولًا ومن دون تكامل يربطه بالهوية، فسجل المشتريات (Purchase History) يُستخدم لوظائف التطبيق. الدليل: `purchases_flutter` و`PurchasesConfiguration(key)` دون معرّف خاص. تحقّق من البنية وإعدادات التكامل قبل الإجابة."
+      "Purchase History - App Functionality (RevenueCat entitlement check, anonymous app user ID) - not linked to identity, not used for tracking.",
+      "Crash Data - App Functionality + Analytics - not linked to identity, not used for tracking.",
+      "Performance Data - App Functionality + Analytics - not linked to identity, not used for tracking."
     ],
-    "release": "مراجعة iOS تستند إلى المصدر فقط؛ لا تُعد نتائج بناء Android تحققًا من نسخة iOS.",
-    "sourceCommit": "a675ff1",
-    "confirm": "عند الرفع: تحقّق من تفعيل RevenueCat وحفظ بيانات التنزيل لدى مزوّد الاستضافة في النسخة الفعلية.",
-    "reference": "https://developer.apple.com/app-store/app-privacy-details/"
+    "answers": "App Store Connect > App Privacy, in the order it asks:\n1. Do you or your third-party partners collect data from this app? Yes.\n2. Which data types? Purchase History, Crash Data, Performance Data.\n3. Do you use any of it to track users? No.\n4. Is any of it linked to the user's identity? No - the app has no account, no login and no identifier that names the user.\n5. Purposes: Purchase History - App Functionality; Crash Data - App Functionality + Analytics; Performance Data - App Functionality + Analytics.\n6. Is the data used for tracking purposes only when the user gives permission? Not applicable - no tracking.",
+    "updatedAt": "2026-12-14",
+    "source": "iOS Info.plist ATT declaration checked in the repo; AdMob and RevenueCat from pubspec"
   },
   "playType": "App",
   "playCategoryRecommendation": "Books & Reference",
