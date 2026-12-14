@@ -76,7 +76,8 @@
     "products": [],
     "reviewNotes": "set on appStoreReviewDetails",
     "knownDebt": "Header and search assets are NOT placed: the App Store Connect API does not expose them (appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource), so they need the console. Remaining screenshot gap is a product fact, not a missing asset: five apps have four screens each.",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "name": "Islamic Quiz: Daily Challenge"
   },
   "status": [
     {
@@ -135,5 +136,6 @@
   "short": "Arabic Islamic quiz: prophets, Quran, sira, fiqh, with daily duels.",
   "support": "info@roidnet.com",
   "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/islamicquiz"
+  "repoUrl": "https://github.com/RoidNet-Ai/islamicquiz",
+  "playName": "Islamic Quiz: Daily Challenge"
 }
