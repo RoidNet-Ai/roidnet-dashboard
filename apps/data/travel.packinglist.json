@@ -90,5 +90,23 @@
         "url": "https://raw.githubusercontent.com/RoidNet-Ai/travel.packinglist/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
       }
     ]
-  }
+  },
+  "plans": [],
+  "tags": [
+    "Travel",
+    "Packing",
+    "Checklist",
+    "Trip planner",
+    "Luggage"
+  ],
+  "playCat": "Travel",
+  "appleCat": "Travel",
+  "admob": {
+    "android": [],
+    "ios": []
+  },
+  "short": "Offline travel checklist for family trips, by bag and by traveller.",
+  "support": "info@roidnet.com",
+  "email": "info@roidnet.com",
+  "repoUrl": "https://github.com/RoidNet-Ai/travel.packinglist"
 }
