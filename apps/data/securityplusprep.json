@@ -145,6 +145,10 @@
     {
       "label": "Screenshots - designed set uploaded 2026-12-14",
       "value": "Apple now holds 10 screenshots in en-US and 10 in ar-SA, the designed frames in 01..10 order, all COMPLETE. The four old frames were deleted first, so the set is the design order. Header (3840x1646) and search (3840x2560) assets are prepared in the repo but cannot be placed by API; they are a console step. The five four-screen apps stay at four: that is how many screens the app has."
+    },
+    {
+      "label": "App Store assets to place in the console (download from here)",
+      "value": "Product page header, English - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png\nProduct page header, Arabic - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png\nSearch results asset, English - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png\nSearch results asset, Arabic - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png\nThese two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version."
     }
   ],
   "questionBank": {
@@ -159,5 +163,26 @@
     "verifiedFrom": "assets/questions/d*.json counted file by file, 2026-12-14",
     "note": "The repo store/listing.md breakdown still shows d2 as 533; its total 2,328 is right. 422+533+459+562+337 = 2,313, so the breakdown is the stale part. test/copy_consistency_test.dart recomputes the total but not the per-section figures, which is how it drifted."
   },
-  "dataSafetyCsv": "apps/data-safety/securityplusprep.csv"
+  "dataSafetyCsv": "apps/data-safety/securityplusprep.csv",
+  "appStoreAssets": {
+    "note": "These two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version.",
+    "files": [
+      {
+        "label": "Product page header, English - 3840x1646",
+        "url": "https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
+      },
+      {
+        "label": "Product page header, Arabic - 3840x1646",
+        "url": "https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
+      },
+      {
+        "label": "Search results asset, English - 3840x2560",
+        "url": "https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
+      },
+      {
+        "label": "Search results asset, Arabic - 3840x2560",
+        "url": "https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
+      }
+    ]
+  }
 }
