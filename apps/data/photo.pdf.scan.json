@@ -62,7 +62,8 @@
     "products": [],
     "reviewNotes": "set on appStoreReviewDetails",
     "knownDebt": "Header and search assets are NOT placed: the App Store Connect API does not expose them (appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource), so they need the console. Remaining screenshot gap is a product fact, not a missing asset: five apps have four screens each.",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "name": "Photo to PDF & Compress"
   },
   "status": [
     {
@@ -121,5 +122,6 @@
   "short": "Photos to one PDF: reorder, edit, cap the size, then save or share.",
   "support": "info@roidnet.com",
   "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/photo.pdf.scan"
+  "repoUrl": "https://github.com/RoidNet-Ai/photo.pdf.scan",
+  "playName": "Photo to PDF Converter"
 }
