@@ -1,9 +1,9 @@
 {
   "id": "mealplangrocerylist",
   "verifiedStorePage": true,
-  "name": "Meal Planner & Grocery List",
+  "name": "Meal Plan & Grocery List",
   "ar": "خطة الوجبات وقائمة التسوق",
-  "storeTitle": "Meal Planner & Grocery List",
+  "storeTitle": "Meal Plan & Grocery List",
   "deviceName": {
     "android": "Meal Planner & Grocery List",
     "ios": "Meal Planner"
@@ -86,7 +86,8 @@
     "products": [],
     "reviewNotes": "set on appStoreReviewDetails",
     "knownDebt": "Header and search assets are NOT placed: the App Store Connect API does not expose them (appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource), so they need the console. Remaining screenshot gap is a product fact, not a missing asset: five apps have four screens each.",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "name": "Meal Plan & Grocery List"
   },
   "status": [
     {
@@ -145,5 +146,6 @@
   "short": "Weekly family dinners and one grocery list, scaled to your table, offline.",
   "support": "info@roidnet.com",
   "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/mealplangrocerylist"
+  "repoUrl": "https://github.com/RoidNet-Ai/mealplangrocerylist",
+  "playName": "Meal Planner & Grocery List"
 }
