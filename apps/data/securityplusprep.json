@@ -149,6 +149,22 @@
     {
       "label": "Store name - 2026-12-14 evening",
       "value": "Apple accepted the Play title, so both stores now read \"Security+ SY0-801 Exam Prep\". Subtitle and keyword field rewritten because the new name repeated them. Feature graphic claim stays a floor (see generator), so the listing does not state two different totals."
+    },
+    {
+      "label": "Question counts - 2026-12-14",
+      "value": "Bank counted from assets/questions: 422 + 548 + 459 + 562 + 337 = 2,328. Every store field and both Apple descriptions state 2,328 and none of them carries a per-section breakdown, so nothing published is wrong. The stale figure is inside the repo doc only."
     }
-  ]
+  ],
+  "questionBank": {
+    "total": 2328,
+    "perSection": {
+      "d1": 422,
+      "d2": 548,
+      "d3": 459,
+      "d4": 562,
+      "d5": 337
+    },
+    "verifiedFrom": "assets/questions/d*.json counted file by file, 2026-12-14",
+    "note": "The repo store/listing.md breakdown still shows d2 as 533; its total 2,328 is right. 422+533+459+562+337 = 2,313, so the breakdown is the stale part. test/copy_consistency_test.dart recomputes the total but not the per-section figures, which is how it drifted."
+  }
 }
