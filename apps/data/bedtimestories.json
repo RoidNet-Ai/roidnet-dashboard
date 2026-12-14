@@ -147,5 +147,28 @@
         "url": "https://raw.githubusercontent.com/RoidNet-Ai/bedtimestories/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
       }
     ]
-  }
+  },
+  "plans": [
+    {
+      "n": "Pro مدى الحياة",
+      "p": "$14.99"
+    }
+  ],
+  "tags": [
+    "Books",
+    "Stories",
+    "Arabic",
+    "Bedtime",
+    "Reading"
+  ],
+  "playCat": "Books",
+  "appleCat": "Books",
+  "admob": {
+    "android": [],
+    "ios": []
+  },
+  "short": "70 calm bedtime stories in Arabic, written for this app, with narration.",
+  "support": "info@roidnet.com",
+  "email": "info@roidnet.com",
+  "repoUrl": "https://github.com/RoidNet-Ai/bedtimestories"
 }
