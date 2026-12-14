@@ -27,22 +27,7 @@
       "reason": "قصّ الصور وتدويرها وتسويتها قبل التصدير."
     }
   ],
-  "appPrivacy": {
-    "tracking": [
-      "None. Nothing the app collects is used to track across apps or websites."
-    ],
-    "linked": [],
-    "notLinked": [
-      "Device ID - Third-Party Advertising - not linked to identity, and not used to track; the app shows no App Tracking Transparency prompt and does not access the advertising identifier for tracking.",
-      "Advertising Data - Third-Party Advertising - not linked to identity, not used for tracking.",
-      "Product Interaction - Third-Party Advertising + Analytics - not linked to identity, not used for tracking.",
-      "Crash Data - App Functionality + Analytics - not linked to identity, not used for tracking.",
-      "Performance Data - App Functionality + Analytics - not linked to identity, not used for tracking."
-    ],
-    "answers": "App Store Connect > App Privacy, in the order it asks:\n1. Do you or your third-party partners collect data from this app? Yes.\n2. Which data types? Device ID, Advertising Data, Product Interaction, Crash Data, Performance Data.\n3. Do you use any of it to track users? No.\n4. Is any of it linked to the user's identity? No - the app has no account, no login and no identifier that names the user.\n5. Purposes: Device ID - Third-Party Advertising; Advertising Data - Third-Party Advertising; Product Interaction - Third-Party Advertising + Analytics; Crash Data - App Functionality + Analytics; Performance Data - App Functionality + Analytics.\n6. Is the data used for tracking purposes only when the user gives permission? Not applicable - no tracking.",
-    "updatedAt": "2026-12-14",
-    "source": "iOS Info.plist ATT declaration checked in the repo; AdMob and RevenueCat from pubspec"
-  },
+  "appPrivacy": "App Store Connect > Apps > Photo to PDF & Compress > App Privacy\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 6 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nNo tracking declared: no NSUserTrackingUsageDescription in the iOS app, so the advertising identifier is not used to track.\nCoarse Location is not declared - no location permission in the iOS app.\nCamera and photo access stay on the device and are not collected, so they are not declared.",
   "playType": "App",
   "playCategoryRecommendation": "Tools",
   "appleStore": {
