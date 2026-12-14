@@ -3,6 +3,8 @@
   "verifiedStorePage": true,
   "name": "Walking Plan: Start From Zero",
   "ar": "خطة المشي",
+  "storeTitle": "Walking Plan: Start From Zero",
+  "deviceName": {"android": "خطة المشي", "ios": "خطة المشي"},
   "package": "com.roidnet.walkingplan",
   "bundle": "com.roidnet.walkingplan",
   "version": "1.0.0+1",

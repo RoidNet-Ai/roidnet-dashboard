@@ -3,6 +3,8 @@
   "verifiedStorePage": true,
   "name": "Meal Planner & Grocery List",
   "ar": "خطة الوجبات وقائمة التسوق",
+  "storeTitle": "Meal Planner & Grocery List",
+  "deviceName": {"android": "Meal Planner & Grocery List", "ios": "Meal Planner"},
   "package": "com.roidnet.mealplan.grocerylist",
   "bundle": "com.roidnet.mealplan.grocerylist",
   "version": "1.0.0+1",

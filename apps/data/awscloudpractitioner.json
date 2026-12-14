@@ -3,6 +3,8 @@
   "verifiedStorePage": true,
   "name": "AWS Cloud Practitioner",
   "ar": "AWS Cloud Practitioner",
+  "storeTitle": "AWS Cloud Practitioner",
+  "deviceName": {"android": "AWS Cloud Practitioner", "ios": "AWS Cloud Practitioner"},
   "package": "com.roidnet.awscloudpractitioner",
   "bundle": "com.roidnet.awscloudpractitioner",
   "version": "1.0.0+1",

@@ -3,6 +3,7 @@
   "verifiedStorePage": true,
   "name": "Photo to PDF & Compress",
   "ar": "تحويل الصور إلى بي دي إف",
+  "deviceName": {"android": "تحويل الصور إلى بي دي إف", "ios": "Photo to PDF & Compress"},
   "package": "com.roidnet.photo.pdf.scan",
   "bundle": "com.roidnet.photo.pdf.scan",
   "version": "0.1.0+1",

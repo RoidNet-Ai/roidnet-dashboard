@@ -3,6 +3,7 @@
   "verifiedStorePage": true,
   "name": "Room-by-Room Cleaning",
   "ar": "جدول تنظيف البيت",
+  "deviceName": {"android": "جدول تنظيف البيت", "ios": "Room-by-Room Cleaning"},
   "package": "com.roidnet.home.cleaning.rotation",
   "bundle": "com.roidnet.home.cleaning.rotation",
   "version": "0.1.0+1",

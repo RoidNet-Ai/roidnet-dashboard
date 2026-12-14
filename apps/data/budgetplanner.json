@@ -3,6 +3,8 @@
   "verifiedStorePage": true,
   "name": "Budget Planner",
   "ar": "Budget Planner",
+  "storeTitle": "Budget Planner",
+  "deviceName": {"android": "Budget Planner", "ios": "Budget Planner"},
   "package": "com.roidnet.budgetplanner",
   "bundle": "com.roidnet.budgetplanner",
   "version": "1.0.0+1",

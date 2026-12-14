@@ -3,6 +3,8 @@
   "verifiedStorePage": true,
   "name": "Islamic Quiz: Daily Challenge",
   "ar": "أسئلة دينية: مسابقة إسلامية",
+  "storeTitle": "Islamic Quiz: Daily Challenge",
+  "deviceName": {"android": "Islamic Quiz", "ios": "Islamic Quiz"},
   "package": "com.roidnet.islamicquiz",
   "bundle": "com.roidnet.islamicquiz",
   "version": "1.0.0+1",

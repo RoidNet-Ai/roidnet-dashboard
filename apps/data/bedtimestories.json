@@ -3,6 +3,7 @@
   "verifiedStorePage": true,
   "name": "Bedtime Stories to Read Aloud",
   "ar": "حكايات قبل النوم",
+  "deviceName": {"android": "حكايات قبل النوم", "ios": "حكايات قبل النوم"},
   "package": "com.roidnet.bedtimestories",
   "bundle": "com.roidnet.bedtimestories",
   "version": "1.0.0+1",
