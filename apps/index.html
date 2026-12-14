@@ -85,7 +85,7 @@ const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",
 const LN={"en-US":"English (US)","ar":"العربية","ar-SA":"العربية","fr-FR":"Français","id":"Indonesia","tr":"Türkçe","tr-TR":"Türkçe","ur":"اردو","ms":"Melayu","bn-BD":"বাংলা","es-US":"Español (US)","es-MX":"Español (México)","es-ES":"Español (España)","es-419":"Español (Latinoamérica)","de-DE":"Deutsch","pt-BR":"Português (Brasil)","hi":"हिन्दी","ko-KR":"한국어","ko":"한국어","tl":"Tagalog","vi":"Tiếng Việt","zh-CN":"中文 (简体)","zh-TW":"中文 (繁體)","zh-Hans":"中文 (简体)","zh-Hant":"中文 (繁體)","en-GB":"English (UK)"};
 const ln=l=>(LN[l]||l)+" · "+l;
 let n=0;const vals=[];
-const DATA_V="78";
+const DATA_V="79";
 function field(label,val,o={}){
   if(val==null||val==="")return "";
   const i=vals.push(val)-1;
