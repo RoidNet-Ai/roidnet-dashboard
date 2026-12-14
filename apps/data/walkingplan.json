@@ -197,5 +197,6 @@
   "short": "A simple walking plan for beginners: today's walk, a timer, no numbers.",
   "support": "info@roidnet.com",
   "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/walkingplan"
+  "repoUrl": "https://github.com/RoidNet-Ai/walkingplan",
+  "playName": "Walking Plan for Beginners"
 }
