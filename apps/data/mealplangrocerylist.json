@@ -108,5 +108,23 @@
         "url": "https://raw.githubusercontent.com/RoidNet-Ai/mealplangrocerylist/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
       }
     ]
-  }
+  },
+  "plans": [],
+  "tags": [
+    "Food & Drink",
+    "Meal planning",
+    "Recipes",
+    "Shopping list",
+    "Cooking"
+  ],
+  "playCat": "Food & Drink",
+  "appleCat": "Food & Drink",
+  "admob": {
+    "android": [],
+    "ios": []
+  },
+  "short": "Weekly family dinners and one grocery list, scaled to your table, offline.",
+  "support": "info@roidnet.com",
+  "email": "info@roidnet.com",
+  "repoUrl": "https://github.com/RoidNet-Ai/mealplangrocerylist"
 }
