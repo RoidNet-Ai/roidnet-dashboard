@@ -70,6 +70,10 @@
  "buildLabel": "1.0.0+1",
  "status": [
   {
+   "label": "حالة النشر 2026-12-15",
+   "value": "النسخة 1.0.7 (بناء 22) — Apple: READY_FOR_SALE / READY_FOR_DISTRIBUTION، المنتجات الستة APPROVED. كان يظهر Removed لأن appAvailability غير موجود (0 دولة)؛ أُنشئ التوفر لكل الدول عبر ASC API (apply run 49505217536، POST 201) وتُحقق مستقلًا (inspect run 49505337464): 175/175 دولة متاحة منها TUR وUSA، availableInNewTerritories=true. Google Play: production completed سابقًا."
+  },
+  {
    "label": "حالة المراجعة 2026-12-14 22:00",
    "value": "النسخة 1.0.7 — Apple: مقبولة PENDING_DEVELOPER_RELEASE (منتجاتها APPROVED)، بانتظار قرار إصدار محمد، لم يُنشر شيء (workflow 49367595591 / تأكيد 49368019297). Google Play: production completed سابقًا."
   },
