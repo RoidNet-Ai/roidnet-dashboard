@@ -9,7 +9,7 @@
   },
   "package": "com.roidnet.travel.packinglist",
   "bundle": "com.roidnet.travel.packinglist",
-  "version": "1.0.0+3",
+  "version": "1.0.2+5",
   "privacy": "https://roidnet.com/links/app-privacy.html",
   "terms": "https://roidnet.com/links/app-terms.html",
   "android": [],
@@ -81,7 +81,7 @@
     "updatedAt": "2026-12-14",
     "name": "Packing List & Trip Templates"
   },
-  "status": "APK 1.0.0+3 ready for Muhammad test (Telegram); no upload before his test/order. Play: 6 products + listings + 8 screenshots/locale + feature + icon committed, production empty. Apple 1.0 PREPARE_FOR_SUBMISSION MANUAL, availability 175/175, 10 iPhone + 10 iPad screenshots/locale, review notes filled. RevenueCat projc35d44ab aligned, credentials configured.",
+  "status": "APK 1.0.2+5 sent to Telegram 2026-12-15 (msg 27668), old 1.0.0+3 deleted from group, one remains. Release emulator run 49650052211 success TAP_MISSES 0. Awaiting Muhammad test; no store upload/review before his order. RevenueCat projc35d44ab keys fetched in CI; prices numeric proof needs his Play device.",
   "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/travel.packinglist.csv",
   "appStoreAssets": {
     "note": "These two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version.",
