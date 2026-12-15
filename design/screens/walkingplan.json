@@ -45,25 +45,11 @@
       "pill_ar": "التقدم"
     },
     {
-      "file": "05.png",
-      "en": "CHANGE LEVEL ANY TIME",
-      "ar": "غيّر المستوى في أي وقت",
-      "pill_en": "SETTINGS",
-      "pill_ar": "الإعدادات"
-    },
-    {
       "file": "06.png",
       "en": "A SAFETY CHECK BEFORE YOU START",
       "ar": "تنبيه سلامة قبل أن تبدأ",
       "pill_en": "BEFORE YOU START",
       "pill_ar": "قبل البدء"
-    },
-    {
-      "file": "07-home.png",
-      "en": "TEN MINUTES, READY WHEN YOU ARE",
-      "ar": "عشر دقائق، جاهزة عندما تكون",
-      "pill_en": "EASY PACE",
-      "pill_ar": "وتيرة سهلة"
     },
     {
       "file": "08-walk.png",
