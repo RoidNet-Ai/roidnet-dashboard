@@ -182,7 +182,7 @@
   "ar": "تحويل الصور إلى بي دي إف",
   "name": "Photo to PDF & Compress",
   "package": "com.roidnet.photo.pdf.scan",
-  "version": "0.1.0+1",
+  "version": "1.0.0+3",
   "current": true
  },
  {
