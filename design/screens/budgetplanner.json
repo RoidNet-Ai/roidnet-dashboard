@@ -17,6 +17,13 @@
   "hero_file": "02-course.png",
   "screens": [
     {
+      "file": "01-home.png",
+      "en": "EVERY BILL IN ONE MONTH VIEW",
+      "ar": "كل فاتورة في نظرة شهرية",
+      "pill_en": "ADD A BILL IN A TAP",
+      "pill_ar": "أضف فاتورة بلمسة"
+    },
+    {
       "file": "02-course.png",
       "en": "TWELVE SHORT LESSONS",
       "ar": "اثنا عشر درساً قصيراً",
