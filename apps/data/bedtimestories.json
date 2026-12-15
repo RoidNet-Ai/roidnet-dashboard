@@ -9,51 +9,111 @@
   },
   "package": "com.roidnet.bedtimestories",
   "bundle": "com.roidnet.bedtimestories",
-  "version": "1.0.0+1",
-  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-privacy.html?utm_source=bedtimestories",
-  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-terms.html?utm_source=bedtimestories",
+  "version": "1.0.0+2",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html",
   "android": [
     {
       "loc": "en-US",
-      "title": "Bedtime Stories to Read Aloud",
-      "shortNote": "الوصف الموجود يحتاج تحديثًا ومراجعة قبل استخدامه للنشر.",
-      "fullNote": "الوصف الموجود يحتاج تحديثًا ومراجعة قبل استخدامه للنشر."
+      "title": "Arabic Bedtime Stories to Read",
+      "short": "Arabic Bedtime Stories: read aloud or listen, then talk about the story.",
+      "shortNote": "Repo listing accepted in Play edit (run 49555074106); commit held: Play forces auto-send for review, awaiting Muhammad order after APK test.",
+      "fullNote": "Full description from repo fastlane/metadata/android/en-US, with Terms/Privacy footer and phone +905510185488."
     },
     {
       "loc": "ar",
-      "title": "حكايات قبل النوم",
-      "shortNote": "الوصف الموجود يحتاج تحديثًا ومراجعة قبل استخدامه للنشر.",
-      "fullNote": "الوصف الموجود يحتاج تحديثًا ومراجعة قبل استخدامه للنشر."
+      "title": "حكايات قبل النوم بصوت هادئ",
+      "short": "حكايات قبل النوم بالعربية: من ثلاث دقائق إلى ثمان، للقراءة والاستماع.",
+      "shortNote": "Repo listing accepted in Play edit (run 49555074106); commit held: Play forces auto-send for review, awaiting Muhammad order after APK test.",
+      "fullNote": "Full description from repo fastlane/metadata/android/ar, with Terms/Privacy footer and phone +905510185488."
     }
   ],
-  "ios": [],
+  "ios": [
+    {
+      "loc": "en-US",
+      "name": "Bedtime Stories in Arabic",
+      "subtitle": "70 Arabic stories, read aloud",
+      "keywords": "kids,narration,children,audio,toddler,story time,picture book,offline,family,illustrated"
+    },
+    {
+      "loc": "ar-SA",
+      "name": "حكايات قبل النوم",
+      "subtitle": "حكايات عربية للقراءة بصوت عالٍ",
+      "keywords": "قصص,أطفال,استماع,حكاية,سرد,تسجيل,رسوم,قارئ,عائلة,فصحى"
+    }
+  ],
   "playAnswers": [
+    {
+      "key": "ads",
+      "value": "Yes",
+      "note": "Optional rewarded ad only, behind parental gate, unlocks 1 story. No banner/interstitial/app-open shown; child-directed, G cap, non-personalised, UMP under-age tagging, AD_ID permission removed."
+    },
+    {
+      "key": "inAppPurchases",
+      "value": "Yes",
+      "note": "Six products ACTIVE: pro_weekly $2.99, pro_monthly $4.99, pro_yearly $19.99, pro_yrdisc $14.99 (Play id; Apple pro_yearly_discount), pro_lifetime $34.99, pro_lifetime_discount $24.99 USD base, 174 regions."
+    },
+    {
+      "key": "targetAudience",
+      "value": "Children / families (parent operates)",
+      "note": "Parent reads to child 3-9; purchases and external links behind parental gate. Designed for Families answers prepared in repo docs/store/store-forms.md."
+    },
+    {
+      "key": "contentRating",
+      "value": "Everyone / 4+ equivalent",
+      "note": "No violence/sexuality/profanity/drugs/gambling/UGC/user interaction/location sharing. Digital purchases Yes, ads Yes. IARC table in docs/store/store-forms.md."
+    },
+    {
+      "key": "dataSafety",
+      "value": "See dataSafetyCsv + status note",
+      "note": "Purchase history collected (app functionality), encrypted in transit, no account. Ads SDK: device/other IDs, IP-derived approximate location, product interactions, diagnostics per Google Mobile Ads disclosure; AAID No (AD_ID removed). CSV on this page predates ads and must be updated from docs/store/store-forms.md before console submission."
+    },
     {
       "key": "notifications",
       "value": "Yes",
-      "note": "تذكيرات محلية؛ بيان الإصدار يتضمن مستقبل الجدولة بعد إعادة التشغيل."
-    },
-    {
-      "key": "ads",
-      "value": "No",
-      "note": "لا SDK لعرض الإعلانات في شجرة الإصدار، ولا AD_ID أو نشاط AdMob في البيان المدمج للبناء المدقّق."
+      "note": "Local bedtime reminders; rescheduled after reboot."
     }
   ],
   "appleAnswers": [
     {
       "key": "ageRating",
       "value": "4+",
-      "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
+      "note": "Live appStoreAgeRating FOUR_PLUS verified run 49555086356."
     },
     {
       "key": "encryption",
       "value": "No",
-      "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
+      "note": "ITSAppUsesNonExemptEncryption = false."
+    },
+    {
+      "key": "copyright",
+      "value": "2026 ROID GRUP E-TICARET LIMITED SIRKETI",
+      "note": "Present live on version 1.0, verified run 49555086356."
+    },
+    {
+      "key": "releaseType",
+      "value": "MANUAL",
+      "note": "Changed AFTER_APPROVAL -> MANUAL run 49555080001; release after approval is Muhammad decision."
+    },
+    {
+      "key": "availability",
+      "value": "175/175 territories",
+      "note": "appAvailability created run 49555080001 (201), availableInNewTerritories=true, TUR+USA available. Free app price schedule set 201."
+    },
+    {
+      "key": "category",
+      "value": "Education (primary), no secondary",
+      "note": "Primary category was empty live; set EDUCATION run 49555086356."
     },
     {
       "key": "review",
       "value": "Filled",
-      "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
+      "note": "App Review notes from repo docs/store/app-review-notes.txt applied and read-back matched (2320 chars) run 49555097406; contact Muhammad Ramadan info@roidnet.com +905510185488, no demo account."
+    },
+    {
+      "key": "appPrivacy",
+      "value": "No tracking; see appPrivacy paste",
+      "note": "Child-directed non-personalised rewarded only, no IDFA/ATT. PrivacyInfo declares Device ID/Advertising Data/Product Interaction (not linked, not tracking, Third-Party Advertising) + Purchase History/User ID (App Functionality)."
     }
   ],
   "playUploadNote": "يوثّق RELEASE.md بناء ملف AAB موقّع من خلال سير عمل الإصدار. لم يُتحقق هنا من وجود ملف رفع جاهز أو سجل على Google Play.",
@@ -78,81 +138,110 @@
   ],
   "appPrivacy": {
     "tracking": [
-      "None. Nothing the app collects is used to track across apps or websites."
+      "None. No IDFA, no ATT prompt, child-directed non-personalised rewarded ads only."
     ],
     "linked": [
-      "None. The app has no account, no login and no identifier that names the user."
+      "None. No account, no login, no identifier that names the user."
     ],
     "notLinked": [
-      "Purchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No"
+      "Device ID | Purpose: Third-Party Advertising | Linked: No | Tracking: No",
+      "Advertising Data | Purpose: Third-Party Advertising | Linked: No | Tracking: No",
+      "Product Interaction | Purpose: Third-Party Advertising | Linked: No | Tracking: No",
+      "Purchase History | Purpose: App Functionality | Linked: No | Tracking: No",
+      "User ID (RevenueCat anonymous) | Purpose: App Functionality | Linked: No | Tracking: No"
     ],
-    "release": "Checked against the iOS Info.plist and AppConfig in the repo on 2026-12-14; re-verify against the uploaded build before submitting.",
-    "confirm": "Before submitting: confirm the UMP iOS ATT setting on the two apps that declare tracking, and that no analytics SDK was added to the build.",
-    "sourceCommit": "repo HEAD 2026-12-14",
-    "paste": "App Store Connect > Apps > Bedtime Stories in Arabic > App Privacy\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No\nNo tracking declared: no NSUserTrackingUsageDescription in the iOS app, so the advertising identifier is not used to track.\nCoarse Location is not declared - no location permission in the iOS app.\nNo advertising and no third-party analytics, so no Device ID, Advertising Data or Product Interaction is declared."
+    "release": "From repo docs/store/store-forms.md (updated 2026-12-15) + PrivacyInfo.xcprivacy declarations.",
+    "confirm": "App Privacy questionnaire has no API: paste answers in App Store Connect before submission.",
+    "sourceCommit": "bedtimestories main 2026-12-15",
+    "paste": "App Store Connect > Bedtime Stories in Arabic > App Privacy\nTRACKING: No (no IDFA/ATT)\nDATA LINKED TO YOU: None\nDATA NOT LINKED TO YOU:\n- Device ID | Third-Party Advertising\n- Advertising Data | Third-Party Advertising\n- Product Interaction | Third-Party Advertising\n- Purchase History | App Functionality\n- User ID (RevenueCat anonymous) | App Functionality"
   },
   "playType": "App",
-  "playCategoryRecommendation": "Books & Reference",
-  "androidAudit": {
-    "title": "com.roidnet.bedtimestories · 1.0.0 (1) · 55f4595",
-    "run": "https://github.com/RoidNet-Ai/bedtimestories/actions/runs/49091418453",
-    "manifest": "بيان الإصدار المدمج: android.permission.INTERNET, android.permission.POST_NOTIFICATIONS, android.permission.RECEIVE_BOOT_COMPLETED, android.permission.ACCESS_NETWORK_STATE, com.android.vending.BILLING, com.roidnet.bedtimestories.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION. لا ميزات عتاد إلزامية، ولا AD_ID أو AdActivity. يصرّح بتذكيرات محلية ويعيد جدولتها بعد إعادة التشغيل. مستقبل Amazon IAP المصدَّر تابع لمكتبة Amazon، وليس منطقًا مضافًا في التطبيق.",
-    "graph": "شجرة تبعيات الإصدار: RevenueCat وPlay Billing، بلا SDK لـ AdMob أو تحليلات أو تقارير أعطال. ads-identifier تبعية لا تعرض إعلانات، وFirebase encoders تبعية ترميز ضمن Play Billing، لا Firebase Analytics.",
-    "dex": "قوائم DEX: بقيت مكوّنات RevenueCat وPlay Billing وPlay Core وبعض مراجع Google Sign-In بعد R8. الأسماء الأوسع في بناء التصحيح ليست دليلًا على استخدام الإعلانات أو تسجيل الدخول.",
-    "checkpoint": "تحقق من تطابق النسخة التي ترفعها مع هذا البناء قبل اعتماد الإجابات. لا يُعد هذا فحصًا لتشغيل خدمات الشبكة أو تصريح Data Safety كاملًا."
-  },
+  "playCategoryRecommendation": "Education",
   "appleStore": {
     "bundleId": "com.roidnet.bedtimestories",
     "appId": "6847137332",
     "state": "PREPARE_FOR_SUBMISSION",
+    "version": "1.0",
+    "releaseType": "MANUAL",
+    "copyright": "2026 ROID GRUP E-TICARET LIMITED SIRKETI",
+    "availability": "175/175 territories, availableInNewTerritories=true",
     "ageRating": "FOUR_PLUS",
+    "category": "EDUCATION primary",
     "locales": [
       "en-US",
       "ar-SA"
     ],
-    "screenshots": "en-US 4, ar-SA 4, APP_IPHONE_67, all COMPLETE (designed set, replaced not appended)",
+    "screenshots": "4 per locale x APP_IPHONE_67 + APP_IPHONE_61, COMPLETE; gap 6 per set toward 10 (Omar)",
+    "headerSearch": "PRODUCT_PAGE_HEADER_ASSET + APP_STORE_SEARCH_RESULTS_ASSET placements exist en-US+ar-SA (verified run 49555637261)",
     "products": [
       {
         "store": "app_store",
-        "id": "com.roidnet.bedtimestories.pro_lifetime",
+        "id": "com.roidnet.bedtimestories.pro_weekly",
+        "price": "US$2.99",
+        "state": "READY_TO_SUBMIT"
+      },
+      {
+        "store": "app_store",
+        "id": "com.roidnet.bedtimestories.pro_monthly",
+        "price": "US$4.99",
+        "state": "READY_TO_SUBMIT"
+      },
+      {
+        "store": "app_store",
+        "id": "com.roidnet.bedtimestories.pro_yearly",
+        "price": "US$19.99",
+        "state": "READY_TO_SUBMIT"
+      },
+      {
+        "store": "app_store",
+        "id": "com.roidnet.bedtimestories.pro_yearly_discount",
         "price": "US$14.99",
+        "state": "READY_TO_SUBMIT"
+      },
+      {
+        "store": "app_store",
+        "id": "com.roidnet.bedtimestories.pro_lifetime",
+        "price": "US$34.99",
+        "state": "READY_TO_SUBMIT"
+      },
+      {
+        "store": "app_store",
+        "id": "com.roidnet.bedtimestories.pro_lifetime_discount",
+        "price": "US$24.99",
         "state": "READY_TO_SUBMIT"
       }
     ],
-    "reviewNotes": "set on appStoreReviewDetails",
-    "knownDebt": "Header and search assets are NOT placed: the App Store Connect API does not expose them (appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource), so they need the console. Remaining screenshot gap is a product fact, not a missing asset: five apps have four screens each.",
-    "updatedAt": "2026-12-14",
+    "reviewNotes": "Applied from repo and read-back matched, run 49555097406",
+    "knownDebt": "Screenshots 4/10 per locale/size (Omar). Build attach pending iOS build. Nothing submitted for review.",
+    "updatedAt": "2026-12-15",
     "revenuecat": {
       "project": "proj887309d9",
       "entitlement": "pro",
-      "offering": "default",
+      "offering": "default + welcome",
       "packages": [
-        "pro_lifetime"
+        "$rc_weekly",
+        "$rc_monthly",
+        "$rc_yearly",
+        "$rc_lifetime",
+        "pro_yearly_discount",
+        "pro_lifetime_discount"
       ],
-      "credentials": "app_store ASC key + vendor 91129713 pushed by API (skill CI route skipped: repos frozen)"
+      "credentials": "Play SA + ASC key + subscription key + vendor configured=true"
     },
     "name": "Bedtime Stories in Arabic"
   },
   "status": [
     {
-      "label": "Apple store state - 2026-12-14 evening",
-      "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 4 screenshots per locale, the designed set that replaced the earlier raw frames, all COMPLETE. Products READY_TO_SUBMIT: pro_lifetime US$14.99. App Review notes written. Play blocked on the per-app grant."
+      "label": "Store preparation - 2026-12-15 (no submission)",
+      "value": "Play: 6 products ACTIVE at decided prices (lifetime 9.99 -> 34.99). Apple: availability 175/175, MANUAL, copyright present, Education category, metadata en/ar with Terms of Use (EULA)+Privacy footer, 6 products READY_TO_SUBMIT at decided prices, review notes matched, header+search placed. RevenueCat: 12 products, entitlement pro, default+welcome, credentials configured. AdMob verified 5+5 units. NOT submitted: Play listing/image commit held because Play forces auto-send for review; Apple review not sent. Awaiting Muhammad APK test + order."
     },
     {
-      "label": "Play Data Safety - 2026-12-14",
-      "value": "Play Data Safety answers in apps/data-safety/bedtimestories.csv, ready for the console export. Data types: Purchase history. No location, no account, no user IDs. Account creation: none. Data deletion: not applicable. Encrypted in transit: yes. Cross-checked against the Apple App Privacy block on this page: Apple declares Purchase History, and Play declares Purchase history. Same facts, same purposes, so the two forms do not disagree."
+      "label": "Remaining gaps",
+      "value": "Images (Omar): Apple screenshots 4/10 per locale x 67/61; Play phone screenshots 4/8 per locale. Play listing/images commit + Apple review submission + production: after Muhammad test/order only. Data Safety CSV predates ads: update from docs/store/store-forms.md before console submission. App Privacy questionnaire: no API, paste-ready answers on this page."
     },
     {
-      "label": "Screenshots - designed set uploaded 2026-12-14",
-      "value": "Apple now holds 4 screenshots in en-US and 4 in ar-SA, the designed frames in 01..04 order, all COMPLETE. The four old frames were deleted first, so the set is the design order. Header (3840x1646) and search (3840x2560) assets are prepared in the repo but cannot be placed by API; they are a console step. bedtimestories uses its Arabic frames for en-US, as agreed. The five four-screen apps stay at four: that is how many screens the app has."
-    },
-    {
-      "label": "App Store assets to place in the console (download from here)",
-      "value": "Product page header, English - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/bedtimestories/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png\nProduct page header, Arabic - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/bedtimestories/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png\nSearch results asset, English - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/bedtimestories/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png\nSearch results asset, Arabic - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/bedtimestories/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png\nThese two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version."
-    },
-    {
-      "label": "What is still waiting on Muhammad - 2026-12-14",
-      "value": "- Play: the per-app service-account grant (every Play call returns 403 until it lands)\n- Play: his word on the upload keys\n- Apple: a glance at the Paid Applications agreement, tax and banking (the API cannot confirm it)\n- Apple: placing the product page header and search results asset in the console (no API resource; links are on this page)"
+      "label": "send_apk failure 49551861628",
+      "value": "Gradle/Maven 429 Too Many Requests resolving kotlin-gradle-plugins-bom (repo.maven.apache.org), retry also 429. Transient network, not code."
     }
   ],
   "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/bedtimestories.csv",
@@ -179,8 +268,28 @@
   },
   "plans": [
     {
-      "n": "Pro مدى الحياة",
-      "p": "$14.99"
+      "n": "pro_weekly — أسبوعي",
+      "p": "$2.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+    },
+    {
+      "n": "pro_monthly — شهري",
+      "p": "$4.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+    },
+    {
+      "n": "pro_yearly — سنوي",
+      "p": "$19.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+    },
+    {
+      "n": "pro_yearly_discount / Play pro_yrdisc — سنوي بعرض",
+      "p": "$14.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+    },
+    {
+      "n": "pro_lifetime — مدى الحياة",
+      "p": "$34.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+    },
+    {
+      "n": "pro_lifetime_discount — مدى الحياة بعرض",
+      "p": "$24.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
     }
   ],
   "tags": [
@@ -190,15 +299,82 @@
     "Bedtime",
     "Reading"
   ],
-  "playCat": "Books",
-  "appleCat": "Books",
+  "playCat": "Education",
+  "appleCat": "Education",
   "admob": {
-    "android": [],
-    "ios": []
+    "android": [
+      {
+        "format": "APP_ID",
+        "unit_id": "ca-app-pub-1953373847953177~9249176651"
+      },
+      {
+        "format": "BANNER",
+        "unit_id": "ca-app-pub-1953373847953177/6347681145"
+      },
+      {
+        "format": "INTERSTITIAL",
+        "unit_id": "ca-app-pub-1953373847953177/3721517800"
+      },
+      {
+        "format": "REWARDED",
+        "unit_id": "ca-app-pub-1953373847953177/3180968465"
+      },
+      {
+        "format": "NATIVE",
+        "unit_id": "ca-app-pub-1953373847953177/1861641227"
+      },
+      {
+        "format": "APP_OPEN",
+        "unit_id": "ca-app-pub-1953373847953177/8782272793"
+      }
+    ],
+    "ios": [
+      {
+        "format": "APP_ID",
+        "unit_id": "ca-app-pub-1953373847953177~4843027781"
+      },
+      {
+        "format": "BANNER",
+        "unit_id": "ca-app-pub-1953373847953177/1422657524"
+      },
+      {
+        "format": "INTERSTITIAL",
+        "unit_id": "ca-app-pub-1953373847953177/5964537767"
+      },
+      {
+        "format": "REWARDED",
+        "unit_id": "ca-app-pub-1953373847953177/2630304127"
+      },
+      {
+        "format": "NATIVE",
+        "unit_id": "ca-app-pub-1953373847953177/8239347314"
+      },
+      {
+        "format": "APP_OPEN",
+        "unit_id": "ca-app-pub-1953373847953177/5613183975"
+      }
+    ],
+    "verified": "Android+iOS apps and 5 units each verified live via AdMob API run 49557281311. Only REWARDED is shown in app (parental-gated); other units exist but are unused."
   },
   "short": "70 calm bedtime stories in Arabic, written for this app, with narration.",
   "support": "info@roidnet.com",
   "email": "info@roidnet.com",
   "repoUrl": "https://github.com/RoidNet-Ai/bedtimestories",
-  "playName": "Bedtime Stories in Arabic"
+  "playName": "Bedtime Stories in Arabic",
+  "phone": "+905510185488",
+  "freeTier": "24 of 70 stories free (35% per section: 17/49 five-minute, 7/21 ten-minute); rewarded ad behind parental gate unlocks 1 story; fail-closed if RevenueCat fails.",
+  "googlePlay": {
+    "package": "com.roidnet.bedtimestories",
+    "state": "Internal vc1 exists; production untouched, nothing sent for review",
+    "products": "6 ACTIVE (weekly 2.99 / monthly 4.99 / yearly 19.99 / pro_yrdisc 14.99 / lifetime 34.99 was 9.99 / lifetime_discount 24.99 USD, 174 regions) runs 49556103039+49556571328",
+    "listings": "en-US+ar repo listings and icon/feature/4 phone screenshots per locale accepted inside Play edits (runs 49555074106, 49556327849) but commit held: Play forces changes sent for review automatically (changesNotSentForReview rejected 400); awaiting Muhammad APK test + order. Screenshots gap: 4/8 per locale (Omar).",
+    "details": "In held edit: defaultLanguage ar, contact info@roidnet.com, +905510185488, https://roidnet.com/"
+  },
+  "revenueCat": {
+    "project": "proj887309d9",
+    "entitlement": "pro",
+    "offerings": "default $rc_weekly/$rc_monthly/$rc_yearly/$rc_lifetime + welcome pro_yearly_discount/pro_lifetime_discount, both platforms attached",
+    "products": "12 correct products attached to entitlement pro (Play yearly discount id pro_yrdisc:yearly-discount; 1 wrong-id product detached) run 49556566157",
+    "credentials": "Play service account configured=true, ASC API key=true, subscription key=true, vendor 91129713 (runs 49555102463, 49556566157)"
+  }
 }

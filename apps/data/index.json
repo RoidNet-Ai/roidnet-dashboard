@@ -1,236 +1,236 @@
 [
- {
-  "id": "ykstytdeneme",
-  "ar": "YKS TYT: اختبارات وبنك أسئلة",
-  "name": "YKS TYT Quiz & Mock Exams",
-  "package": "com.roidnet.ykstytdeneme",
-  "version": "1.0.0+2",
-  "icon": "img/ykstytdeneme/icon.png",
-  "current": true
- },
- {
-  "id": "kpssales",
-  "ar": "KPSS وALES: اختبارات تدريبية",
-  "name": "KPSS & ALES Practice Tests",
-  "package": "com.roidnet.kpssales",
-  "version": "1.0.0+1",
-  "icon": "img/kpssales/icon.png",
-  "current": true
- },
- {
-  "id": "ekpssprep",
-  "ar": "EKPSS: أسئلة واختبارات تجريبية",
-  "name": "EKPSS Prep: Questions & Mock",
-  "package": "com.roidnet.ekpssprep",
-  "version": "1.0.0+1",
-  "icon": "img/ekpssprep/icon.png",
-  "current": true
- },
- {
-  "id": "learnarabic",
-  "ar": "تعلم العربية للناطقين بغيرها",
-  "name": "Learn Arabic: Alphabet to Talk",
-  "package": "com.roidnet.learnarabic",
-  "version": "1.1.1+20",
-  "icon": "img/learnarabic/icon.png",
-  "current": true
- },
- {
-  "id": "nooraniqaida.learnquran",
-  "ar": "القاعدة النورانية: تعلم القرآن",
-  "name": "Learn Quran: Noorani Qaida",
-  "package": "com.roidnet.nooraniqaida.learnquran",
-  "version": "1.0.0+2",
-  "icon": "img/nooraniqaida.learnquran/icon.png",
-  "current": true
- },
- {
-  "id": "ehliyetsinav",
-  "ar": "امتحان رخصة القيادة في تركيا",
-  "name": "Turkey Driving Test 2027",
-  "package": "com.roidnet.ehliyetsinav",
-  "version": "1.0.0+2",
-  "icon": "img/ehliyetsinav/icon.png",
-  "current": true
- },
- {
-  "id": "series7series63",
-  "ar": "تحضير Series 7 و63 وSIE",
-  "name": "Series 7, 63 & SIE Prep",
-  "package": "com.roidnet.series7series63",
-  "version": "1.0.1+18",
-  "icon": "img/series7series63/icon.png",
-  "current": true
- },
- {
-  "id": "dgsprep",
-  "ar": "تحضير DGS: الانتقال العمودي",
-  "name": "DGS Prep: Dikey Geçiş",
-  "package": "com.roidnet.dgsprep",
-  "version": "1.0.4+8",
-  "icon": "img/dgsprep/icon.png",
-  "current": true
- },
- {
-  "id": "yds",
-  "ar": "YDS: مفردات وقواعد",
-  "name": "YDS & YÖKDİL Vocab Prep",
-  "package": "com.roidnet.yds",
-  "version": "1.0.0+1",
-  "icon": "img/yds/icon.png",
-  "current": true
- },
- {
-  "id": "turkishforarabic",
-  "ar": "تعلم التركية للعرب من الصفر",
-  "name": "Turkish for Arabic Speakers",
-  "package": "com.roidnet.turkishforarabic",
-  "version": "1.3.4+27",
-  "icon": "img/turkishforarabic/icon.png",
-  "current": true
- },
- {
-  "id": "sleep",
-  "ar": "أصوات النوم",
-  "name": "Sleep Sounds: White Noise",
-  "package": "com.roidnet.sleepsounds.whitenoise",
-  "icon": "",
-  "current": false
- },
- {
-  "id": "invoice",
-  "ar": "الفواتير",
-  "name": "Invoice Generator & Receipt",
-  "package": "com.roidnet.invoice",
-  "icon": "",
-  "current": false
- },
- {
-  "id": "cdl",
-  "ar": "CDL Prep",
-  "name": "CDL Practice Test Prep 2027",
-  "package": "com.roidnet.cdlprep",
-  "icon": "",
-  "current": false
- },
- {
-  "id": "citizen",
-  "ar": "الجنسية الأمريكية",
-  "name": "US Citizenship Test Prep 2027",
-  "package": "com.roidnet.citizenshiptest",
-  "icon": "",
-  "current": false
- },
- {
-  "id": "jamiya",
-  "ar": "جمعية (Jamiya)",
-  "name": "Jamiya - Savings Circle & Susu",
-  "package": "com.roidnet.savingscircle.organizer",
-  "icon": "",
-  "current": false
- },
- {
-  "id": "zakat",
-  "ar": "حاسبة الزكاة",
-  "name": "Zakat Calculator: Nisab & Gold",
-  "package": "com.roidnet.zakatcalculator",
-  "icon": "",
-  "current": false
- },
- {
-  "id": "hijri",
-  "ar": "العمر الهجري",
-  "name": "Age Calculator Hijri Gregorian",
-  "package": "com.roidnet.agecalculator.hijri",
-  "icon": "",
-  "current": false
- },
- {
-  "id": "vape",
-  "ar": "Vape Free",
-  "name": "Quit Vaping Tracker: VapeFree",
-  "package": "com.roidnet.quitvaping.vapefree",
-  "icon": "",
-  "current": false
- },
- {
-  "id": "mealplangrocerylist",
-  "ar": "خطة الوجبات وقائمة التسوق",
-  "name": "Meal Plan & Grocery List",
-  "package": "com.roidnet.mealplan.grocerylist",
-  "version": "1.0.0+1",
-  "current": true
- },
- {
-  "id": "budgetplanner",
-  "ar": "مخطط الميزانية 50/30/20",
-  "name": "50/30/20 Budget Planner",
-  "package": "com.roidnet.budgetplanner",
-  "version": "1.0.0+1",
-  "current": true
- },
- {
-  "id": "travel.packinglist",
-  "ar": "قائمة التجهيز لكل رحلة",
-  "name": "Packing List & Trip Templates",
-  "package": "com.roidnet.travel.packinglist",
-  "version": "1.0.0+1",
-  "current": true
- },
- {
-  "id": "photo.pdf.scan",
-  "ar": "تحويل الصور إلى بي دي إف",
-  "name": "Photo to PDF & Compress",
-  "package": "com.roidnet.photo.pdf.scan",
-  "version": "0.1.0+1",
-  "current": true
- },
- {
-  "id": "home.cleaning.rotation",
-  "ar": "جدول تنظيف البيت",
-  "name": "Cleaning Schedule by Room",
-  "package": "com.roidnet.home.cleaning.rotation",
-  "version": "0.1.0+1",
-  "current": true
- },
- {
-  "id": "walkingplan",
-  "ar": "خطة المشي: ابدأ من الصفر",
-  "name": "Walking Plan: Start From Zero",
-  "package": "com.roidnet.walkingplan",
-  "version": "1.0.0+1",
-  "current": true
- },
- {
-  "id": "bedtimestories",
-  "ar": "حكايات قبل النوم",
-  "name": "Bedtime Stories in Arabic",
-  "package": "com.roidnet.bedtimestories",
-  "version": "1.0.0+1",
-  "current": true
- },
- {
-  "id": "islamicquiz",
-  "ar": "أسئلة دينية يومية",
-  "name": "Islamic Quiz: Daily Challenge",
-  "package": "com.roidnet.islamicquiz",
-  "version": "1.0.0+1",
-  "current": true
- },
- {
-  "id": "securityplusprep",
-  "ar": "تحضير Security+‎",
-  "name": "Security+ SY0-801 Exam Prep",
-  "package": "com.roidnet.securityplusprep",
-  "version": "1.0.0+3",
-  "current": true
- },
- {
-  "id": "awscloudpractitioner",
-  "ar": "تحضير AWS Cloud Practitioner",
-  "name": "AWS CLF-C02 Practice Tests",
-  "package": "com.roidnet.awscloudpractitioner",
-  "version": "1.0.1+3",
-  "current": true
- }
+  {
+    "id": "ykstytdeneme",
+    "ar": "YKS TYT: اختبارات وبنك أسئلة",
+    "name": "YKS TYT Quiz & Mock Exams",
+    "package": "com.roidnet.ykstytdeneme",
+    "version": "1.0.0+2",
+    "icon": "img/ykstytdeneme/icon.png",
+    "current": true
+  },
+  {
+    "id": "kpssales",
+    "ar": "KPSS وALES: اختبارات تدريبية",
+    "name": "KPSS & ALES Practice Tests",
+    "package": "com.roidnet.kpssales",
+    "version": "1.0.0+1",
+    "icon": "img/kpssales/icon.png",
+    "current": true
+  },
+  {
+    "id": "ekpssprep",
+    "ar": "EKPSS: أسئلة واختبارات تجريبية",
+    "name": "EKPSS Prep: Questions & Mock",
+    "package": "com.roidnet.ekpssprep",
+    "version": "1.0.0+1",
+    "icon": "img/ekpssprep/icon.png",
+    "current": true
+  },
+  {
+    "id": "learnarabic",
+    "ar": "تعلم العربية للناطقين بغيرها",
+    "name": "Learn Arabic: Alphabet to Talk",
+    "package": "com.roidnet.learnarabic",
+    "version": "1.1.1+20",
+    "icon": "img/learnarabic/icon.png",
+    "current": true
+  },
+  {
+    "id": "nooraniqaida.learnquran",
+    "ar": "القاعدة النورانية: تعلم القرآن",
+    "name": "Learn Quran: Noorani Qaida",
+    "package": "com.roidnet.nooraniqaida.learnquran",
+    "version": "1.0.0+2",
+    "icon": "img/nooraniqaida.learnquran/icon.png",
+    "current": true
+  },
+  {
+    "id": "ehliyetsinav",
+    "ar": "امتحان رخصة القيادة في تركيا",
+    "name": "Turkey Driving Test 2027",
+    "package": "com.roidnet.ehliyetsinav",
+    "version": "1.0.0+2",
+    "icon": "img/ehliyetsinav/icon.png",
+    "current": true
+  },
+  {
+    "id": "series7series63",
+    "ar": "تحضير Series 7 و63 وSIE",
+    "name": "Series 7, 63 & SIE Prep",
+    "package": "com.roidnet.series7series63",
+    "version": "1.0.1+18",
+    "icon": "img/series7series63/icon.png",
+    "current": true
+  },
+  {
+    "id": "dgsprep",
+    "ar": "تحضير DGS: الانتقال العمودي",
+    "name": "DGS Prep: Dikey Geçiş",
+    "package": "com.roidnet.dgsprep",
+    "version": "1.0.4+8",
+    "icon": "img/dgsprep/icon.png",
+    "current": true
+  },
+  {
+    "id": "yds",
+    "ar": "YDS: مفردات وقواعد",
+    "name": "YDS & YÖKDİL Vocab Prep",
+    "package": "com.roidnet.yds",
+    "version": "1.0.0+1",
+    "icon": "img/yds/icon.png",
+    "current": true
+  },
+  {
+    "id": "turkishforarabic",
+    "ar": "تعلم التركية للعرب من الصفر",
+    "name": "Turkish for Arabic Speakers",
+    "package": "com.roidnet.turkishforarabic",
+    "version": "1.3.4+27",
+    "icon": "img/turkishforarabic/icon.png",
+    "current": true
+  },
+  {
+    "id": "sleep",
+    "ar": "أصوات النوم",
+    "name": "Sleep Sounds: White Noise",
+    "package": "com.roidnet.sleepsounds.whitenoise",
+    "icon": "",
+    "current": false
+  },
+  {
+    "id": "invoice",
+    "ar": "الفواتير",
+    "name": "Invoice Generator & Receipt",
+    "package": "com.roidnet.invoice",
+    "icon": "",
+    "current": false
+  },
+  {
+    "id": "cdl",
+    "ar": "CDL Prep",
+    "name": "CDL Practice Test Prep 2027",
+    "package": "com.roidnet.cdlprep",
+    "icon": "",
+    "current": false
+  },
+  {
+    "id": "citizen",
+    "ar": "الجنسية الأمريكية",
+    "name": "US Citizenship Test Prep 2027",
+    "package": "com.roidnet.citizenshiptest",
+    "icon": "",
+    "current": false
+  },
+  {
+    "id": "jamiya",
+    "ar": "جمعية (Jamiya)",
+    "name": "Jamiya - Savings Circle & Susu",
+    "package": "com.roidnet.savingscircle.organizer",
+    "icon": "",
+    "current": false
+  },
+  {
+    "id": "zakat",
+    "ar": "حاسبة الزكاة",
+    "name": "Zakat Calculator: Nisab & Gold",
+    "package": "com.roidnet.zakatcalculator",
+    "icon": "",
+    "current": false
+  },
+  {
+    "id": "hijri",
+    "ar": "العمر الهجري",
+    "name": "Age Calculator Hijri Gregorian",
+    "package": "com.roidnet.agecalculator.hijri",
+    "icon": "",
+    "current": false
+  },
+  {
+    "id": "vape",
+    "ar": "Vape Free",
+    "name": "Quit Vaping Tracker: VapeFree",
+    "package": "com.roidnet.quitvaping.vapefree",
+    "icon": "",
+    "current": false
+  },
+  {
+    "id": "mealplangrocerylist",
+    "ar": "خطة الوجبات وقائمة التسوق",
+    "name": "Meal Plan & Grocery List",
+    "package": "com.roidnet.mealplan.grocerylist",
+    "version": "1.0.0+1",
+    "current": true
+  },
+  {
+    "id": "budgetplanner",
+    "ar": "مخطط الميزانية 50/30/20",
+    "name": "50/30/20 Budget Planner",
+    "package": "com.roidnet.budgetplanner",
+    "version": "1.0.0+1",
+    "current": true
+  },
+  {
+    "id": "travel.packinglist",
+    "ar": "قائمة التجهيز لكل رحلة",
+    "name": "Packing List & Trip Templates",
+    "package": "com.roidnet.travel.packinglist",
+    "version": "1.0.0+1",
+    "current": true
+  },
+  {
+    "id": "photo.pdf.scan",
+    "ar": "تحويل الصور إلى بي دي إف",
+    "name": "Photo to PDF & Compress",
+    "package": "com.roidnet.photo.pdf.scan",
+    "version": "0.1.0+1",
+    "current": true
+  },
+  {
+    "id": "home.cleaning.rotation",
+    "ar": "جدول تنظيف البيت",
+    "name": "Cleaning Schedule by Room",
+    "package": "com.roidnet.home.cleaning.rotation",
+    "version": "0.1.0+1",
+    "current": true
+  },
+  {
+    "id": "walkingplan",
+    "ar": "خطة المشي: ابدأ من الصفر",
+    "name": "Walking Plan: Start From Zero",
+    "package": "com.roidnet.walkingplan",
+    "version": "1.0.0+1",
+    "current": true
+  },
+  {
+    "id": "bedtimestories",
+    "ar": "حكايات قبل النوم",
+    "name": "Bedtime Stories in Arabic",
+    "package": "com.roidnet.bedtimestories",
+    "version": "1.0.0+2",
+    "current": true
+  },
+  {
+    "id": "islamicquiz",
+    "ar": "أسئلة دينية يومية",
+    "name": "Islamic Quiz: Daily Challenge",
+    "package": "com.roidnet.islamicquiz",
+    "version": "1.0.0+1",
+    "current": true
+  },
+  {
+    "id": "securityplusprep",
+    "ar": "تحضير Security+‎",
+    "name": "Security+ SY0-801 Exam Prep",
+    "package": "com.roidnet.securityplusprep",
+    "version": "1.0.0+3",
+    "current": true
+  },
+  {
+    "id": "awscloudpractitioner",
+    "ar": "تحضير AWS Cloud Practitioner",
+    "name": "AWS CLF-C02 Practice Tests",
+    "package": "com.roidnet.awscloudpractitioner",
+    "version": "1.0.1+3",
+    "current": true
+  }
 ]
