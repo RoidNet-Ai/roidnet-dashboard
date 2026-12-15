@@ -230,7 +230,7 @@
   "ar": "تحضير AWS Cloud Practitioner",
   "name": "AWS CLF-C02 Practice Tests",
   "package": "com.roidnet.awscloudpractitioner",
-  "version": "1.0.0+1",
+  "version": "1.0.1+3",
   "current": true
  }
 ]
