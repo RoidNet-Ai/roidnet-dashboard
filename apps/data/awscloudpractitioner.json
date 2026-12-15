@@ -10,7 +10,7 @@
   },
   "package": "com.roidnet.awscloudpractitioner",
   "bundle": "com.roidnet.awscloudpractitioner",
-  "version": "1.0.1+3",
+  "version": "1.0.2+4",
   "privacy": "https://roidnet.com/links/app-privacy.html",
   "terms": "https://roidnet.com/links/app-terms.html",
   "android": [
@@ -43,6 +43,14 @@
       "promotional_textNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
       "descriptionNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
       "keywordsNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر."
+    },
+    {
+      "loc": "es-MX",
+      "nameNote": "كاملة 2026-12-15",
+      "subtitleNote": "كاملة",
+      "promotional_textNote": "كاملة",
+      "descriptionNote": "كاملة مع فوتر Terms of Use (EULA) + Privacy",
+      "keywordsNote": "100/100"
     }
   ],
   "playAnswers": [
@@ -120,13 +128,14 @@
   "appleStore": {
     "bundleId": "com.roidnet.awscloudpractitioner",
     "appId": "6847135948",
-    "state": "PREPARE_FOR_SUBMISSION — submission in progress 2026-12-15 (products READY_TO_SUBMIT)",
+    "state": "PREPARE_FOR_SUBMISSION — upload paused until Muhammad tests 1.0.2+4 (Telegram run 49561197742) and orders it",
     "ageRating": "FOUR_PLUS",
     "locales": [
       "en-US",
-      "ar-SA"
+      "ar-SA",
+      "es-MX"
     ],
-    "screenshots": "en-US 9, ar-SA 9, APP_IPHONE_67, all COMPLETE (designed set, replaced not appended)",
+    "screenshots": "per locale: 10x APP_IPHONE_67 + 10x APP_IPHONE_61 + 10x iPad, all COMPLETE",
     "products": [
       {
         "store": "app_store",
@@ -166,7 +175,7 @@
       }
     ],
     "reviewNotes": "set on appStoreReviewDetails",
-    "knownDebt": "Header and search assets are NOT placed: the App Store Connect API does not expose them (appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource), so they need the console. Remaining screenshot gap is a product fact, not a missing asset: five apps have four screens each.",
+    "knownDebt": "None for placed assets: header+search placed 6/6 per locale; screenshots complete per locale/size. No-API fields keep their ready-to-copy answers on this page as-is.",
     "updatedAt": "2026-12-15",
     "revenuecat": {
       "project": "proj56fb58a2",
@@ -190,9 +199,19 @@
     },
     "name": "AWS CLF-C02 Practice Tests",
     "availability": "175/175 territories",
-    "descriptions": "Terms of Use (EULA) + Privacy footer: https://roidnet.com/links/app-terms.html + https://roidnet.com/links/app-privacy.html"
+    "descriptions": "Terms of Use (EULA) + Privacy footer: https://roidnet.com/links/app-terms.html + https://roidnet.com/links/app-privacy.html",
+    "copyright": "2026 ROID GRUP E-TICARET LIMITED SIRKETI",
+    "releaseType": "MANUAL",
+    "contentRights": "DOES_NOT_USE_THIRD_PARTY_CONTENT",
+    "keywords": "100/100/100 chars (en-US/ar-SA/es-MX)",
+    "headerSearch": "header+search placed 6/6 per locale",
+    "pricing": "Free"
   },
   "status": [
+    {
+      "label": "الحالة 2026-12-15 — 1.0.2+4 لفحص محمد، الرفع موقوف",
+      "value": "النسخة 1.0.2+4 أُرسلت Telegram (run 49561197742) لفحص محمد؛ رفع المتاجر موقوف حتى أمره بعد الفحص.\nإصلاحات هذه النسخة: بانر فوق bottom bar، rewarded ظاهر قبل استنفاد المجاني، هوية برتقالية غيمة بيضاء مميزة.\nApple: copyright ‏2026 ROID GRUP E-TICARET LIMITED SIRKETI، release MANUAL، contentRights DOES_NOT_USE_THIRD_PARTY_CONTENT، es-MX كاملة، keywords 100/100/100، header+search موضوعة 6/6 كل locale، screenshots ‏10×6.7\" + 10×6.1\" + 10×iPad كل لغة COMPLETE، availability 175/175، pricing مجاني.\nGoogle Play: draft ‏1.0.1 vc3، listings/images كاملة، المنتجات 6 ACTIVE.\nحقول بلا API وإجاباتها الجاهزة للنسخ كما هي في هذه الصفحة (App Privacy / Data Safety / Declarations)."
+    },
     {
       "label": "الحالة 2026-12-15 — إصلاح كراش وإرسال جارٍ",
       "value": "بنك الأسئلة 1,247 (concepts 213، security 293، services 471، billing 270). مجاني 370 (75/100/100/95 — 35% لكل مجال بسقف 100)، rewarded يفتح +10، fail-closed عند فشل RevenueCat.\nGoogle Play production: 1.0.0 code 2 أُرسل ثم يُستبدل بـ 1.0.1 code 3 بعد إصلاح كراش R8/WorkDatabase_Impl. APK مصحّح Telegram run 49542338541، release verify run 49540579236.\nApple app 6847135948: المنتجات الستة READY_TO_SUBMIT، availability 175/175، الإرسال جارٍ 2026-12-15.\nPrivacy: https://roidnet.com/links/app-privacy.html\nTerms: https://roidnet.com/links/app-terms.html\nContact phone: +905510185488"
@@ -236,7 +255,7 @@
   ],
   "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/awscloudpractitioner.csv",
   "appStoreAssets": {
-    "note": "These two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version.",
+    "note": "Header+search assets placed 6/6 per locale (en-US/ar-SA/es-MX) 2026-12-15; files below kept as source copies.",
     "files": [
       {
         "label": "Product page header, English - 3840x1646",
@@ -351,9 +370,9 @@
   "email": "info@roidnet.com",
   "repoUrl": "https://github.com/RoidNet-Ai/awscloudpractitioner",
   "playName": "AWS Cloud Practitioner CLF-C02",
-  "versionName": "1.0.1",
-  "versionCode": 3,
-  "buildLabel": "1.0.1+3 — إصلاح كراش R8/WorkDatabase_Impl؛ APK مصحّح أُرسل Telegram (run 49542338541)، release verify run 49540579236. يستبدل 1.0.0 code 2 في Play production",
+  "versionName": "1.0.2",
+  "versionCode": 4,
+  "buildLabel": "1.0.2+4 — أُرسلت Telegram (run 49561197742) لفحص محمد؛ الرفع للمتاجر موقوف حتى أمره بعد الفحص. إصلاحات: بانر فوق bottom bar، rewarded ظاهر قبل استنفاد المجاني، هوية برتقالية غيمة بيضاء",
   "phone": "+905510185488",
   "questionBank": {
     "total": 1247,
@@ -369,38 +388,38 @@
   "freeTier": "370 free questions (concepts 75, security 100, services 100, billing 95 — 35% per domain capped at 100) of 1,247 total; rewarded ad unlocks +10 more questions; fail-closed if RevenueCat fails",
   "googlePlay": {
     "package": "com.roidnet.awscloudpractitioner",
-    "production": "1.0.0 code 2 sent for review, being replaced by 1.0.1 code 3 (R8/WorkDatabase crash fix)",
-    "productionNote": "APK 1.0.1+3 sent to Telegram run 49542338541; release-emulator verify run 49540579236.",
+    "production": "draft 1.0.1 vc3 — listings/images complete; 1.0.2+4 upload paused until Muhammad tests (Telegram run 49561197742) and orders it",
+    "productionNote": "Listings/images complete; products 6 ACTIVE. Store upload paused pending Muhammad's test/order.",
     "products": [
       {
         "id": "pro_weekly",
         "price": "US$4.99",
-        "state": "ACTIVE/matched"
+        "state": "ACTIVE"
       },
       {
         "id": "pro_monthly",
         "price": "US$9.99",
-        "state": "ACTIVE/matched"
+        "state": "ACTIVE"
       },
       {
         "id": "pro_yearly",
         "price": "US$39.99",
-        "state": "ACTIVE/matched"
+        "state": "ACTIVE"
       },
       {
         "id": "pro_yrdisc",
         "price": "US$24.99",
-        "state": "ACTIVE/matched"
+        "state": "ACTIVE"
       },
       {
         "id": "pro_lifetime",
         "price": "US$49.99",
-        "state": "ACTIVE/matched"
+        "state": "ACTIVE"
       },
       {
         "id": "pro_lifetime_discount",
         "price": "US$29.99",
-        "state": "ACTIVE/matched"
+        "state": "ACTIVE"
       }
     ],
     "updatedAt": "2026-12-15"
