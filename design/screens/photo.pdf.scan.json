@@ -13,46 +13,53 @@
   "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
   "font_ar": "/home/sandbox/repos/photo.pdf.scan/assets/fonts/Almarai-Bold.ttf",
   "icon_file": "/home/sandbox/repos/photo.pdf.scan/fastlane/metadata/android/en-US/images/icon.png",
-  "shot_dir": "/tmp/ph-final",
+  "shot_dir": "/home/sandbox/shots/photo.pdf.scan",
   "hero_file": "02.png",
   "screens": [
     {
-      "file": "02.png",
+      "file": "00-home.png",
+      "en": "TURN PHOTOS INTO A PDF",
+      "ar": "حوّل الصور إلى PDF",
+      "pill_en": "ON YOUR DEVICE",
+      "pill_ar": "على جهازك"
+    },
+    {
+      "file": "01.png",
       "en": "START WITH YOUR PAGES",
       "ar": "ابدأ بأوراقك",
       "pill_en": "STEP 1 OF 4",
       "pill_ar": "الخطوة ١ من ٤"
     },
     {
-      "file": "04.png",
+      "file": "02.png",
       "en": "CHOOSE THE FILE SIZE",
       "ar": "اختر حجم الملف",
       "pill_en": "1 TO 10 MB",
       "pill_ar": "١ إلى ١٠ م.ب"
     },
     {
-      "file": "05.png",
+      "file": "03.png",
       "en": "PAPERWORK GUIDES BUILT IN",
       "ar": "أدلة الأوراق جاهزة",
       "pill_en": "SIX GUIDES",
       "pill_ar": "ستة أدلة"
     },
     {
-      "file": "06.png",
+      "file": "04.png",
       "en": "KNOW WHAT TO BRING FIRST",
       "ar": "اعرف المطلوب قبل ما تبدأ",
       "pill_en": "IQAMA RENEWAL",
       "pill_ar": "تجديد الإقامة"
     },
     {
-      "file": "07.png",
+      "file": "05.png",
       "en": "ENGLISH OR ARABIC",
       "ar": "عربي أو إنجليزي",
       "pill_en": "BOTH DIRECTIONS",
       "pill_ar": "الاتجاهان"
     },
     {
-      "file": "08.png",
+      "file": "06.png",
       "en": "THE PDF STAYS ON YOUR DEVICE",
       "ar": "الملف يبقى على جهازك",
       "pill_en": "NO UPLOAD",

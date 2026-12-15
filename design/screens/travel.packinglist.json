@@ -13,29 +13,50 @@
   "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
   "font_ar": "/home/sandbox/repos/travel.packinglist/assets/fonts/Almarai-Bold.ttf",
   "icon_file": "/home/sandbox/repos/travel.packinglist/fastlane/metadata/android/en-US/images/icon.png",
-  "shot_dir": "/tmp/am-trav",
-  "hero_file": "02-bag.png",
+  "shot_dir": "/home/sandbox/shots/travel.packinglist",
+  "hero_file": "04-bag.png",
   "screens": [
     {
-      "file": "02-bag.png",
+      "file": "01-templates.png",
+      "en": "START FROM A TEMPLATE",
+      "ar": "ابدأ من قالب جاهز",
+      "pill_en": "BEACH, UMRAH, WORK TRIP",
+      "pill_ar": "بحر، عمرة، رحلة عمل"
+    },
+    {
+      "file": "02-travellers.png",
+      "en": "COUNT WHO IS COMING",
+      "ar": "حدد عدد المسافرين",
+      "pill_en": "ADULTS AND CHILDREN",
+      "pill_ar": "كبار وصغار"
+    },
+    {
+      "file": "03-conditions.png",
+      "en": "RAIN, HEAT, LAUNDRY",
+      "ar": "مطر، حرارة، غسيل",
+      "pill_en": "PICK WHAT APPLIES",
+      "pill_ar": "اختر ما ينطبق"
+    },
+    {
+      "file": "04-bag.png",
       "en": "EIGHT THINGS, TICKED OFF",
-      "ar": "ثمانية أغراض تُعلَّم واحدة واحدة",
-      "pill_en": "SUITCASE",
-      "pill_ar": "الحقيبة"
+      "ar": "ثمانية أشياء، مؤكَّدة",
+      "pill_en": "PACKED, NOT PACKED",
+      "pill_ar": "مؤكَّد وغير مؤكَّد"
     },
     {
-      "file": "03-departure.png",
+      "file": "05-departure.png",
       "en": "A DAY BAG OF ITS OWN",
-      "ar": "حقيبة يوم منفصلة",
-      "pill_en": "DAY BAG",
-      "pill_ar": "حقيبة اليوم"
+      "ar": "حقيبة يوم مستقل",
+      "pill_en": "SAME TRIP, SECOND BAG",
+      "pill_ar": "نفس الرحلة، حقيبة ثانية"
     },
     {
-      "file": "04-traveller.png",
+      "file": "06-traveller.png",
       "en": "THE SAME LIST BY TRAVELLER",
       "ar": "القائمة نفسها حسب المسافر",
-      "pill_en": "ADULT",
-      "pill_ar": "بالغ"
+      "pill_en": "NOTHING PACKED TWICE",
+      "pill_ar": "لا شيء يُحضَّر مرتين"
     }
   ],
   "deep": "#06424C"

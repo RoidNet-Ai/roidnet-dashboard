@@ -43,6 +43,20 @@
       "ar": "مخزون جاهز داخل التطبيق",
       "pill_en": "LEVANTINE AND GULF",
       "pill_ar": "شامي وخليجي"
+    },
+    {
+      "file": "12-household.png",
+      "en": "EVERY QUANTITY SCALES TO YOUR HOUSEHOLD",
+      "ar": "كل كمية تتغيّر حسب عدد أفراد البيت",
+      "pill_en": "STEP 1 OF 4",
+      "pill_ar": "الخطوة ١ من ٤"
+    },
+    {
+      "file": "13-diet.png",
+      "en": "VEGETARIAN, FISH, OR NO PREFERENCE",
+      "ar": "نباتي أو سمك أو بلا تفضيل",
+      "pill_en": "STEP 4 OF 4",
+      "pill_ar": "الخطوة ٤ من ٤"
     }
   ],
   "deep": "#2C4022"
