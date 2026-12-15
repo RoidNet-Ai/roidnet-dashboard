@@ -2,7 +2,7 @@
   "id": "budgetplanner",
   "verifiedStorePage": true,
   "name": "50/30/20 Budget Planner",
-  "ar": "مخطط الميزانية 50/30/20",
+  "ar": "مخطط الميزانية ٥٠/٣٠/٢٠",
   "storeTitle": "50/30/20 Budget Planner",
   "deviceName": {
     "android": "Budget Planner",
@@ -10,9 +10,9 @@
   },
   "package": "com.roidnet.budgetplanner",
   "bundle": "com.roidnet.budgetplanner",
-  "version": "1.0.0+1",
-  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-privacy.html?utm_source=budgetplanner",
-  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-terms.html?utm_source=budgetplanner",
+  "version": "1.0.0+2",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html",
   "android": [
     {
       "loc": "en-US",
@@ -96,6 +96,10 @@
     "name": "50/30/20 Budget Planner"
   },
   "status": [
+    {
+      "label": "Store images + fields redesign - 2026-12-15",
+      "value": "Apple 1.0 PREPARE_FOR_SUBMISSION, MANUAL release, availability 175/175 (created, run 49551457617), copyright '2026 ROID GRUP E-TICARET LIMITED SIRKETI' present, Finance/Education categories, age 4+. Screenshots redesigned 10/10 COMPLETE en-US+ar-SA APP_IPHONE_67 1320x2868 and APP_IPHONE_61 1179x2556 (run 49556059341). Header 3840x1646 + Search 3840x2560 placed both locales (run 49556712860, probe 49558578350). Promotional text 167/170 chars en-US and ar-SA; name/subtitle/keywords/description (Terms of Use (EULA)+Privacy footer)/support/marketing/privacy URLs read back (runs 49550464328, 49558764915). Review notes updated to Pro gate (lessons 1-4 free, 5-12 Pro/rewarded), 1860 chars match (run 49555949111). Play: icon 1 + featureGraphic 1 + phoneScreenshots 8 per language en-US/ar, listings + contact info@roidnet.com/+905510185488/https://roidnet.com/ read back (apply 49557852674, verify 49558463532). Play refused changesNotSentForReview (400: changes are sent for review automatically); edit committed with no track/release/production touched. Nothing submitted for Apple review; no build uploaded. App Privacy/Data Safety: no API, ready answers in repo docs/store/store-forms.md and this page."
+    },
     {
       "label": "Apple store state - 2026-12-14 evening",
       "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 3 screenshots per locale, the current designed set, all COMPLETE. No in-app purchases; app is free with no paywall. App Review notes written. Play blocked on the per-app grant."
