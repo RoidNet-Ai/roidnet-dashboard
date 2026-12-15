@@ -70,6 +70,10 @@
  "buildLabel": "1.0.0+2",
  "status": [
   {
+   "label": "Apple live 2026-12-15",
+   "value": "النسخة 1.0.6 بناء 24 — Apple: READY_FOR_SALE (منشورة/متاحة للبيع)، المنتجات الخمسة APPROVED. تحقق حي مزدوج: inspect 49495158650 و49495366310؛ كانت PENDING_DEVELOPER_RELEASE صباح اليوم (49484340866) ثم أُطلقت. قد يستغرق ظهورها في نتائج المتجر بعض الوقت للانتشار. Google Play لم يُلمس."
+  },
+  {
    "label": "حالة المراجعة 2026-12-14 22:00",
    "value": "النسخة 1.0.6 — Apple: مقبولة PENDING_DEVELOPER_RELEASE (منتجاتها APPROVED)، بانتظار قرار إصدار محمد، لم يُنشر شيء (workflow 49367672797 / تأكيد 49368076496). Google Play: production completed سابقًا."
   },
