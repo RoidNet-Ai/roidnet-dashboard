@@ -107,8 +107,8 @@
   },
   "status": [
     {
-      "label": "2026-12-15 upload 1.0.3+7 (Muhammad order: upload)",
-      "value": "Lessons rewritten as 12 full simple-language lessons (9 pages each, 4 free), full expense control + reset with backup, Syrian WhatsApp button only (no visible number). Play: production draft 1.0.3 code 7 committed and sent for review (commit changesNotSentForReview=false 200, read-back draft [7] with en/ar notes; run 49647656184), 6 products ACTIVE 174 regions (lifetime $49.99 + lifetime_discount $29.99 created after BILLING AAB), listings/images 8/8 + feature + icon en/ar read back. Apple: version 1.0.3 PREPARE_FOR_SUBMISSION MANUAL, availability 175/175 incl TUR/USA, screenshots 10/10 COMPLETE en/ar x iPhone 6.7/6.1/iPad, header+search placed, 6 products + group READY_TO_SUBMIT, review notes filled; iOS build queued on macOS runners, submit after attach. Release emulator PASS run 49640938946. APK 1.0.3+7 Telegram msg 27666, only copy remains."
+      "label": "2026-12-15 upload 1.0.3+7: Play sent for review; Apple blocked on owner forms",
+      "value": "Play: production 1.0.3 code 7 sent for review (commit changesNotSentForReview=false 200 run 49647656184, read-back draft [7] en/ar notes), 6 products ACTIVE 174 regions, listings/images 8/8+feature+icon en/ar. Apple: build 7 VALID attached to 1.0.3 MANUAL, availability 175/175 TUR/USA, screenshots 10/10 COMPLETE en/ar x 6.7/6.1/iPad, header+search placed, 6 products+group in review submission READY_FOR_REVIEW; version item blocked 409 APP_DATA_USAGES_REQUIRED + compliance forms SECURITYASF395E/AIGENERATEFD1DE (no API, probe 49670378870). Owner completes App Privacy + 2 forms in ASC (copy-ready: budgetplanner docs/store/app-privacy-owner-steps.md), then asc_submit submit 1.0.3. APK 1.0.3+7 Telegram msg 27666 only copy. Emulator PASS 49640938946."
     }
   ],
   "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/budgetplanner.csv",
