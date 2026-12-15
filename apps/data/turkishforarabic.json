@@ -173,7 +173,7 @@
  "status": [
   {
    "label": "حالة النشر 2026-12-15",
-   "value": "النسخة 1.3.5 (بناء 28) منشورة لايف على Apple: READY_FOR_SALE، المنتجات الستة ومجموعة الاشتراكات APPROVED (تحقق حي مزدوج: run 49495138675 و49495229966؛ كانت PENDING_DEVELOPER_RELEASE في فحص 49484290641). Google Play: production completed سابقًا."
+   "value": "النسخة 1.3.5 (بناء 28) منشورة لايف على Apple: READY_FOR_SALE / READY_FOR_DISTRIBUTION، المنتجات الستة ومجموعة الاشتراكات APPROVED. إصلاح التوفر 2026-12-15: كان appAvailability غير موجود (0 دولة) فظهر Removed؛ أُنشئ لكل الدول (POST 201 run 49505191713) وتُحقق مستقلًا 175/175 متاحة منها TUR/USA وavailableInNewTerritories=true (run 49505302857). Google Play: production completed سابقًا."
   },
   {
    "label": "رد Resolution Center جاهز للصق — Guideline 2.1 (2026-12-13)",
