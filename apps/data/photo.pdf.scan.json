@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.photo.pdf.scan",
  "bundle": "com.roidnet.photo.pdf.scan",
- "version": "1.0.0+3",
+ "version": "1.0.1+4",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -173,8 +173,8 @@
  },
  "status": [
   {
-   "label": "Status 2026-12-15 — APK awaiting Muhammad test",
-   "value": "Version 1.0.0+3. Release-emulator proof run 49566092144 success, no FATAL. APK sent to Telegram run 49571462880, awaiting Muhammad's test. NO store upload/review/production before his test and explicit upload order."
+   "label": "Status 2026-12-15 evening — generalizations applied, APK awaiting Muhammad test",
+   "value": "Version 1.0.1+4. Fleet generalizations applied (Latin digits, WhatsApp button only, discount paywall, 5 ad formats, new icon, competitor gaps docs/competitor-gaps.md). Release-emulator proof run 49604053663 success, no FATAL; banner/native/app-open loaded, interstitial/rewarded load on demand. APK sent Telegram run 49606789970 msg 27652, old +3 deleted, one remains. NO store upload/review/production before his test and explicit upload order."
   },
   {
    "label": "Free tier + rewarded",
@@ -182,7 +182,7 @@
   },
   {
    "label": "Products/prices (competitor study)",
-   "value": "pro_weekly $2.99, pro_monthly $4.99, pro_yearly $24.99, pro_lifetime $39.99, entitlement pro. Play ACTIVE 174 regions; Apple READY_TO_SUBMIT 175 territories; RevenueCat proj327a4ced, credentials all true, offering default 4 packages. Caution: RC Play bare identifiers confirmed at first sandbox purchase. Legacy photo_pdf_scan_lifetime detached (Play DRAFT / Apple READY_TO_SUBMIT) — do not submit."
+   "value": "pro_weekly $2.99, pro_monthly $4.99, pro_yearly $24.99, pro_yearly_discount $14.99, pro_lifetime $39.99, pro_lifetime_discount $24.99, entitlement pro. Play ACTIVE 174 regions (play_products run 49599488894); Apple READY_TO_SUBMIT 175 territories (asc_iap_align runs 49599597225/49600950463); RevenueCat proj327a4ced default 4 + welcome 2 discount packages (run 49601525644), credentials true. Legacy photo_pdf_scan_lifetime detached — do not submit."
   },
   {
    "label": "Google Play",
@@ -194,7 +194,7 @@
   },
   {
    "label": "AdMob",
-   "value": "Android ~9029684808, iOS ~4954708423, 5 units/platform (IDs in admob block)."
+   "value": "Android ~9029684808, iOS ~4954708423, 5 units/platform all shown: banner above bottom bar, interstitial after export, app-open on resume, native in guides labelled ad, rewarded entry on home before exhaustion. UMP form not configured (owner console step)."
   },
   {
    "label": "App Privacy / Data Safety (copy-ready)",
@@ -202,7 +202,7 @@
   },
   {
    "label": "Waiting on Muhammad",
-   "value": "Test APK 1.0.0+3 from Telegram, then explicit upload order. Only then: Play AAB/production + Apple build upload/combined submission, MANUAL release."
+   "value": "Test APK 1.0.1+4 from Telegram (only photo.pdf.scan APK in group), confirm paywall prices + discount offer on device, then explicit upload order."
   }
  ],
  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/photo.pdf.scan.csv",
@@ -241,8 +241,16 @@
    "p": "$24.99"
   },
   {
+   "n": "pro_yearly_discount",
+   "p": "$14.99"
+  },
+  {
    "n": "pro_lifetime",
    "p": "$39.99"
+  },
+  {
+   "n": "pro_lifetime_discount",
+   "p": "$24.99"
   }
  ],
  "tags": [
@@ -314,8 +322,8 @@
  "email": "info@roidnet.com",
  "repoUrl": "https://github.com/RoidNet-Ai/photo.pdf.scan",
  "playName": "Photo to PDF Converter",
- "versionName": "1.0.0",
- "versionCode": 3,
+ "versionName": "1.0.1",
+ "versionCode": 4,
  "buildLabel": "1.0.0+3",
  "phone": "+905510185488",
  "storeTitle": "Photo to PDF & Compress",
