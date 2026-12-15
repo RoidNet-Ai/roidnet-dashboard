@@ -14,12 +14,29 @@ function hex2rgb(h){ h=h.replace('#',''); return [0,2,4].map(i=>parseInt(h.slice
 function rgb2hex(r){ return '#'+r.map(v=>Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,'0')).join(''); }
 function mix(a,b,t){ const A=hex2rgb(a),B=hex2rgb(b); return rgb2hex(A.map((v,i)=>v+(B[i]-v)*t)); }
 function darken(c,t){ return mix(c,'#000000',t); }
-const bg = sheet.bg || '#101010';
-const deep = sheet.deep || darken(mix(bg, sheet.accent || bg, 0.22), 0.35);
-const panel = sheet.panel || darken(bg, 0.55);
-const blob = sheet.accent || '#ffffff';
+const baseBg = sheet.bg || '#101010';
+const acc = sheet.accent || '#ffffff';
+// A small palette per app: its own ground, a tint toward the accent, the accent
+// deepened, and the sheet's deep tone. Each frame takes one, chosen for its claim.
+function _lum(hex){ const [r,g,b]=hex2rgb(hex); return (0.2126*r+0.7152*g+0.0722*b)/255; }
+const baseLight = _lum(baseBg) > 0.55;
+const PAL = baseLight
+  ? [ baseBg, mix(baseBg, '#ffffff', 0.35), darken(acc, 0.12), sheet.deep || darken(mix(baseBg, acc, 0.30), 0.45) ]
+  : [ baseBg, darken(baseBg, 0.40), darken(acc, 0.55), sheet.deep || darken(mix(baseBg, acc, 0.30), 0.45) ];
+const CYCLE = [0, 2, 3, 1, 2, 0, 1, 3, 0, 2];
+function lum(hex){ const [r,g,b]=hex2rgb(hex); return (0.2126*r+0.7152*g+0.0722*b)/255; }
+function lighten(c,t){ return mix(c,'#ffffff',t); }
+let bg = baseBg, deep = PAL[3], panel = sheet.panel || darken(baseBg, 0.55), blob = acc, ink = sheet.text, subInk = acc;
 
-function html(W,H,s,sc,loc){
+function html(W,H,s,sc,loc,idx){
+  const gi = (typeof sc.g === 'number') ? sc.g : CYCLE[idx % CYCLE.length];
+  bg = sc.bg || PAL[gi] || baseBg;
+  deep = sc.deep || darken(mix(bg, PAL[3], 0.55), 0.28);
+  panel = sheet.panel || darken(bg, 0.55);
+  const L = lum(bg);
+  ink = sc.text || (L > 0.55 ? sheet.text : '#FFFFFF');
+  subInk = L > 0.55 ? sheet.accent : lighten(sheet.accent, 0.42);
+  blob = L > 0.55 ? sheet.accent : lighten(sheet.accent, 0.25);
   const fontData = fontUri(loc==='ar'? s.font_ar : s.font_en);
   return `<!doctype html><meta charset="utf-8">
 <style>
@@ -34,12 +51,12 @@ html,body{margin:0;padding:0;width:${W}px;height:${H}px;overflow:hidden;
   background:radial-gradient(circle, ${blob}33 0%, ${blob}00 70%);}
 #b3{width:${Math.round(W*1.1)}px;height:${Math.round(W*0.6)}px;left:${Math.round(-W*0.05)}px;bottom:${Math.round(-H*0.10)}px;
   background:radial-gradient(ellipse, ${blob}22 0%, ${blob}00 72%);}
-.vig{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 26%, rgba(255,255,255,0.05) 0%, rgba(0,0,0,0.28) 100%);}
+.vig{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 26%, rgba(255,255,255,0.05) 0%, rgba(0,0,0,${lum(bg)>0.55?0.12:0.26}) 100%);}
 #head{position:absolute;top:${Math.round(H*0.040)}px;left:${Math.round(W*0.06)}px;width:${Math.round(W*0.88)}px;
-  text-align:center;font-family:Head;font-weight:800;color:${s.text};font-size:${Math.round(H*0.058)}px;line-height:1.08;
+  text-align:center;font-family:Head;font-weight:800;color:${ink};font-size:${Math.round(H*0.058)}px;line-height:1.08;
   letter-spacing:-0.5px;}
 #sub{position:absolute;left:${Math.round(W*0.06)}px;width:${Math.round(W*0.88)}px;text-align:center;
-  font-family:Head;font-weight:800;color:${s.accent};font-size:${Math.round(H*0.030)}px;line-height:1.2;}
+  font-family:Head;font-weight:800;color:${subInk};font-size:${Math.round(H*0.030)}px;line-height:1.2;}
 #panel{position:absolute;left:50%;transform:translateX(-50%);background:${panel};overflow:hidden;
   border-radius:${Math.round(H*0.045)}px ${Math.round(H*0.045)}px 0 0;
   box-shadow:0 ${Math.round(H*0.010)}px ${Math.round(H*0.040)}px rgba(0,0,0,0.45);}
@@ -63,7 +80,7 @@ html,body{margin:0;padding:0;width:${W}px;height:${H}px;overflow:hidden;
       for (let i=0;i<sheet.screens.length;i++){
         const sc=sheet.screens[i];
         const hp=outdir+'/.frame.html';
-        fs.writeFileSync(hp, html(W,H,sheet,sc,loc));
+        fs.writeFileSync(hp, html(W,H,sheet,sc,loc,i));
         await page.goto('file://'+hp,{waitUntil:'load'});
         await page.evaluate(async()=>{await document.fonts.load('800 100px Head');await document.fonts.ready;});
         const box = await page.evaluate(()=>{
