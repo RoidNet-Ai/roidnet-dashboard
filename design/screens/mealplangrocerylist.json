@@ -17,46 +17,84 @@
   "hero_file": "01-home.png",
   "screens": [
     {
-      "file": "01-home.png",
-      "en": "FOUR DINNERS, ONE LIST",
-      "ar": "أربع وجبات وقائمة واحدة",
-      "pill_en": "THIS WEEK",
-      "pill_ar": "هذا الأسبوع"
+      "file": "m-01-home.png",
+      "file_ar": "ma-01-home.png",
+      "en": "FOUR DINNERS, ONE SHOP",
+      "ar": "أربع وجبات، تسوّق واحد",
+      "pill_en": "THE WEEK PLANNED IN A MINUTE",
+      "pill_ar": "خطة الأسبوع في دقيقة"
     },
     {
-      "file": "02-plan.png",
-      "en": "SWAP ANY DINNER",
-      "ar": "بدّل أي وجبة",
-      "pill_en": "4 DINNERS",
-      "pill_ar": "٤ وجبات"
+      "file": "m-02-plan.png",
+      "file_ar": "ma-02-plan.png",
+      "en": "SWAP ANY DINNER YOU DON'T FANCY",
+      "ar": "بدّل أي وجبة لا تشتهيها",
+      "pill_en": "THE LIST FOLLOWS THE PLAN",
+      "pill_ar": "القائمة تتبع الخطة"
     },
     {
-      "file": "03-grocery.png",
-      "en": "ONE BASKET, BY AISLE",
-      "ar": "سلة واحدة حسب الرف",
-      "pill_en": "BY AISLE",
-      "pill_ar": "حسب القسم"
+      "file": "m-03-grocery.png",
+      "file_ar": "ma-03-grocery.png",
+      "en": "SHOP THE AISLES IN ORDER",
+      "ar": "تسوّق الأقسام بالترتيب",
+      "pill_en": "EVERYTHING THE WEEK NEEDS",
+      "pill_ar": "كل ما يحتاجه الأسبوع"
     },
     {
-      "file": "04-recipes.png",
+      "file": "m-04-pantry.png",
+      "file_ar": "ma-04-pantry.png",
       "en": "PANTRY PACKS BUILT IN",
-      "ar": "مخزون جاهز داخل التطبيق",
-      "pill_en": "LEVANTINE AND GULF",
-      "pill_ar": "شامي وخليجي"
+      "ar": "مؤونة المطبخ مدمجة",
+      "pill_en": "NO SEPARATE SHOPPING TRIP",
+      "pill_ar": "بلا رحلة تسوق ثانية"
     },
     {
-      "file": "12-household.png",
-      "en": "EVERY QUANTITY SCALES TO YOUR HOUSEHOLD",
-      "ar": "كل كمية تتغيّر حسب عدد أفراد البيت",
-      "pill_en": "STEP 1 OF 4",
-      "pill_ar": "الخطوة ١ من ٤"
+      "file": "m-05-saved.png",
+      "file_ar": "ma-05-saved.png",
+      "en": "KEEP THE WEEKS THAT WORKED",
+      "ar": "احفظ الأسابيع التي نجحت",
+      "pill_en": "THE LAST TEN STAY ON YOUR PHONE",
+      "pill_ar": "آخر عشر خطط تبقى على هاتفك"
     },
     {
-      "file": "13-diet.png",
+      "file": "m-06-people.png",
+      "file_ar": "ma-06-people.png",
+      "en": "COOK FOR TWO OR FOR SIX",
+      "ar": "اطبخ لشخصين أو ستة",
+      "pill_en": "QUANTITIES FOLLOW YOUR HOUSEHOLD",
+      "pill_ar": "الكميات تتبع عدد أهل البيت"
+    },
+    {
+      "file": "m-07-diet.png",
+      "file_ar": "ma-07-diet.png",
       "en": "VEGETARIAN, FISH, OR NO PREFERENCE",
       "ar": "نباتي أو سمك أو بلا تفضيل",
-      "pill_en": "STEP 4 OF 4",
-      "pill_ar": "الخطوة ٤ من ٤"
+      "pill_en": "THE PLAN FOLLOWS YOUR DIET",
+      "pill_ar": "الخطة تتبع نظامك"
+    },
+    {
+      "file": "m-01-home.png",
+      "file_ar": "ma-01-home.png",
+      "en": "LAST WEEK'S PLAN, ONE TAP AWAY",
+      "ar": "خطة الأسبوع الماضي بلمسة",
+      "pill_en": "OPEN IT AND CHANGE NOTHING",
+      "pill_ar": "افتحها وغيّر ما تشاء"
+    },
+    {
+      "file": "m-02-plan.png",
+      "file_ar": "ma-02-plan.png",
+      "en": "EVERY DISH SHOWS ITS TIME AND SERVES",
+      "ar": "كل طبق بوقته وعدد أفراده",
+      "pill_en": "NO SURPRISES AT SEVEN",
+      "pill_ar": "بلا مفاجآت في المساء"
+    },
+    {
+      "file": "m-03-grocery.png",
+      "file_ar": "ma-03-grocery.png",
+      "en": "THE BASKET COUNTS WHAT IS LEFT",
+      "ar": "السلة تحسب ما بقي",
+      "pill_en": "TICK ITEMS AS YOU SHOP",
+      "pill_ar": "علّم ما تشتريه"
     }
   ],
   "deep": "#2C4022"
