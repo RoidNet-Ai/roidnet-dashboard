@@ -1,6 +1,6 @@
 {
   "app": "home.cleaning.rotation",
-  "bg": "#FFFAF1",
+  "bg": "#E9E2D4",
   "accent": "#233751",
   "text": "#362D23",
   "text_soft": "#6E6154",
@@ -52,6 +52,13 @@
       "pill_ar": "القائمة"
     },
     {
+      "file": "10-ticked.png",
+      "en": "TICK IT OFF, THE ROTATION KEEPS MOVING",
+      "ar": "علّم ما أنجزته والترتيب يتغيّر",
+      "pill_en": "3 OF 3 DONE",
+      "pill_ar": "٣ من ٣"
+    },
+    {
       "file": "06.png",
       "en": "GUEST ARRIVAL, MOVE-OUT, AND MORE",
       "ar": "استقبال ضيوف أو انتقال بيت",
@@ -71,6 +78,13 @@
       "ar": "بلا حساب وبلا تتبّع",
       "pill_en": "PRIVATE",
       "pill_ar": "خصوصية"
+    },
+    {
+      "file": "01.png",
+      "en": "TEN, TWENTY OR FORTY MINUTES, WHICHEVER YOUR DAY HAS",
+      "ar": "١٠ أو ٢٠ أو ٤٠ دقيقة، حسب وقت يومك",
+      "pill_en": "FITS YOUR DAY",
+      "pill_ar": "حسب وقتك"
     }
   ]
 }
