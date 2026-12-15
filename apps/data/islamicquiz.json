@@ -10,7 +10,7 @@
   },
   "package": "com.roidnet.islamicquiz",
   "bundle": "com.roidnet.islamicquiz",
-  "version": "1.0.0+1",
+  "version": "1.0.1+3",
   "privacy": "https://roidnet.com/links/app-privacy.html",
   "terms": "https://roidnet.com/links/app-terms.html",
   "android": [
@@ -117,6 +117,10 @@
   },
   "status": [
     {
+      "label": "Re-audit 1.0.1+3 — 2026-12-15 evening",
+      "value": "APK 1.0.1+3 to Telegram for Muhammad test; 1.0.0+2 superseded/do-not-test; upload/review STOPPED until his test + order. Fixed: Latin digits only everywhere, discount offer on first paywall close (real yearly_discount $14.99 + lifetime_discount $24.99), all 5 ad formats actually shown (banner above bottom bar, interstitial after finished round capped, app-open on return from background, native labeled in category list, rewarded +10), WhatsApp button only (no number as text, no second number), Islamic emerald/gold design (arch header, star pattern, medallions). Release emulator proof run 49617994076 success (onboarding, paywall, discount, home, categories Latin counts, free question, locked+rewarded, settings WhatsApp, launcher icon, no FATAL; paywall prices unavailable on emulator, confirm on device). Play lifetime + lifetime_discount blocked until first uploaded BILLING artifact; create at upload. Store screenshots/feature/header/search regeneration from new UI requested from Omar (musa #8), not uploaded while upload stopped. UMP form owner console step."
+    },
+    {
       "label": "Store prep — 2026-12-15",
       "value": "Ready for upload on Muhammad's order after APK test. No review submission/production/build upload in this prep. Play: listings en-US/ar (EULA+Privacy footer, phone +905510185488), 8 screenshots + feature graphic + icon per locale, subs pro_weekly $2.99/pro_monthly $5.99/pro_yearly $24.99 ACTIVE 174 regions; pro_lifetime $39.99 blocked: \"Can't create product. To fix, request billing permission.\" (first build upload, then play_products apply). Apple: 1.0 PREPARE_FOR_SUBMISSION MANUAL, availability 175/175, copyright 2026 RoidNet, EULA+Privacy footer en/ar, 10 shots/locale/size + header/search placed, 4 products READY_TO_SUBMIT, review notes filled. RevenueCat projab50171a: 8 products, entitlement pro, offering default, credentials configured. AdMob: apps + 5 units/platform live-verified. Pricing study + Data Safety/App Privacy answers in repo docs/store/."
     },
@@ -154,19 +158,27 @@
   "plans": [
     {
       "n": "pro_weekly — أسبوعي",
-      "p": "$2.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+      "p": "$2.99 · Play ACTIVE 174 regions · Apple READY_TO_SUBMIT"
     },
     {
       "n": "pro_monthly — شهري",
-      "p": "$5.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+      "p": "$5.99 · Play ACTIVE 174 regions · Apple READY_TO_SUBMIT"
     },
     {
       "n": "pro_yearly — سنوي",
-      "p": "$24.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+      "p": "$24.99 · Play ACTIVE 174 regions · Apple READY_TO_SUBMIT"
+    },
+    {
+      "n": "pro_yearly_discount — سنوي مخفض (عرض بعد إغلاق صفحة الشراء)",
+      "p": "$14.99 · Play ACTIVE 174 regions (base plan yearly-discount) · Apple READY_TO_SUBMIT 175 territories"
     },
     {
       "n": "pro_lifetime — مدى الحياة",
-      "p": "$39.99 · Apple READY_TO_SUBMIT · Play blocked: billing permission (needs first build upload)"
+      "p": "$39.99 · Apple READY_TO_SUBMIT · Play: ينتظر أول رفع فيه BILLING"
+    },
+    {
+      "n": "pro_lifetime_discount — مدى الحياة مخفض",
+      "p": "$24.99 · Apple READY_TO_SUBMIT · Play: ينتظر أول رفع فيه BILLING"
     }
   ],
   "tags": [
@@ -233,16 +245,18 @@
   "playName": "Islamic Quiz: Daily Challenge",
   "revenuecat": {
     "project": "projab50171a",
-    "products": 8,
-    "entitlement": "pro",
-    "offering": "default",
+    "products": 12,
+    "entitlement": "pro (12 attached)",
+    "offering": "default 4 packages + welcome (yearly_discount, lifetime_discount)",
     "packages": [
-      "$rc_weekly",
-      "$rc_monthly",
-      "$rc_yearly",
-      "$rc_lifetime"
+      "weekly",
+      "monthly",
+      "yearly",
+      "lifetime",
+      "yearly_discount",
+      "lifetime_discount"
     ],
-    "credentials": "All configured incl. vendor 91129713 (verified flags 2026-12-15, run 49555557668)",
+    "credentials": "Configured incl. vendor 91129713 (flags true; align run 49604613052)",
     "updatedAt": "2026-12-15"
   }
 }
