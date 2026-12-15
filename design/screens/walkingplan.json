@@ -71,6 +71,20 @@
       "ar": "فاتح أو داكن أو حسب نظامك",
       "pill_en": "APPEARANCE AND LANGUAGE",
       "pill_ar": "المظهر واللغة"
+    },
+    {
+      "file": "02.png",
+      "en": "START WHERE YOU ARE. CHANGE IT LATER.",
+      "ar": "ابدأ من حيث أنت، وغيّرها لاحقًا",
+      "pill_en": "THREE STARTING POINTS",
+      "pill_ar": "ثلاث نقاط بداية"
+    },
+    {
+      "file": "06.png",
+      "en": "A WALKING PLAN, NOT MEDICAL ADVICE",
+      "ar": "خطة مشي، لا نصيحة طبية",
+      "pill_en": "WHAT IT DOESN'T DO",
+      "pill_ar": "ما لا يفعله التطبيق"
     }
   ],
   "deep": "#4A2317"
