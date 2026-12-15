@@ -19,72 +19,82 @@
     {
       "file": "01.png",
       "en": "TODAY'S WALK IS ALREADY DECIDED",
-      "ar": "مشية اليوم محددة سلفًا",
+      "ar": "١٠ دقائق، سرعة سهلة، بلا عدّ",
       "pill_en": "15 MINUTES, AN EASY PACE, NO COUNTING",
-      "pill_ar": "١٥ دقيقة، سرعة سهلة، بلا عدّ"
+      "pill_ar": "١٥ دقيقة، سرعة سهلة، بلا عدّ",
+      "file_ar": "ar-home.png"
     },
     {
       "file": "09-plan.png",
       "en": "SEE EVERY WALK OF THE NEXT SIX WEEKS",
       "ar": "شاهد كل مشية في الأسابيع الستة القادمة",
       "pill_en": "WEEK BY WEEK, TWO MINUTES AT A TIME",
-      "pill_ar": "أسبوعًا بأسبوع، دقيقتان في كل مرة"
+      "pill_ar": "أسبوعًا بأسبوع، دقيقتان في كل مرة",
+      "file_ar": "ar-plan.png"
     },
     {
       "file": "08-walk.png",
       "en": "WALK WITHOUT WATCHING THE CLOCK",
       "ar": "امشِ بلا مراقبة الساعة",
       "pill_en": "IT TELLS YOU WHEN TO STOP",
-      "pill_ar": "هو يقول لك متى تتوقف"
+      "pill_ar": "هو يقول لك متى تتوقف",
+      "file_ar": "ar-timer.png"
     },
     {
       "file": "06.png",
       "en": "IT TELLS YOU WHEN NOT TO START",
       "ar": "يقول لك متى لا تبدأ",
       "pill_en": "A WALKING PLAN, NOT MEDICAL ADVICE",
-      "pill_ar": "خطة مشي، لا نصيحة طبية"
+      "pill_ar": "خطة مشي، لا نصيحة طبية",
+      "file_ar": "ar-safety.png"
     },
     {
       "file": "02.png",
       "en": "START FROM WHERE YOU ACTUALLY ARE",
       "ar": "ابدأ من حيث أنت فعلًا",
       "pill_en": "THREE LEVELS, CHANGE ANY TIME",
-      "pill_ar": "ثلاثة مستويات، غيّرها متى شئت"
+      "pill_ar": "ثلاثة مستويات، غيّرها متى شئت",
+      "file_ar": "ar-levels.png"
     },
     {
       "file": "04.png",
       "en": "TWO MINUTES MORE EACH WEEK",
       "ar": "دقيقتان أكثر كل أسبوع",
       "pill_en": "SMALL ENOUGH TO KEEP GOING",
-      "pill_ar": "قليلة بما يكفي للاستمرار"
+      "pill_ar": "قليلة بما يكفي للاستمرار",
+      "file_ar": "ar-plan2.png"
     },
     {
       "file": "10-settings.png",
       "en": "LIGHT, DARK, OR YOUR PHONE'S OWN",
       "ar": "فاتح أو داكن أو حسب نظامك",
       "pill_en": "APPEARANCE AND LANGUAGE",
-      "pill_ar": "المظهر واللغة"
+      "pill_ar": "المظهر واللغة",
+      "file_ar": "ar-settings.png"
     },
     {
-      "file": "03.png",
+      "file": "00-welcome.png",
       "en": "NO CALORIES, NO BODY NUMBERS",
       "ar": "بلا سعرات وبلا أرقام عن جسمك",
       "pill_en": "IT NEVER ASKS YOUR WEIGHT",
-      "pill_ar": "لا يسألك عن وزنك أبدًا"
+      "pill_ar": "لا يسألك عن وزنك أبدًا",
+      "file_ar": "ar-welcome.png"
     },
     {
       "file": "01.png",
       "en": "ELEVEN OF THE LAST FOURTEEN DAYS",
       "ar": "أحد عشر يومًا من أربعة عشر",
       "pill_en": "IT COUNTS THE WALKS, NOT THE MISSES",
-      "pill_ar": "يحسب المشيات، لا الغياب"
+      "pill_ar": "يحسب المشيات، لا الغياب",
+      "file_ar": "ar-home.png"
     },
     {
       "file": "08-walk.png",
       "en": "PAUSE IT AND COME BACK",
       "ar": "أوقفه وعُد متى شئت",
       "pill_en": "THE MINUTES YOU WALKED STILL COUNT",
-      "pill_ar": "الدقائق التي مشيتها تُحسب لك"
+      "pill_ar": "الدقائق التي مشيتها تُحسب لك",
+      "file_ar": "ar-timer2.png"
     }
   ],
   "deep": "#4A2317"
