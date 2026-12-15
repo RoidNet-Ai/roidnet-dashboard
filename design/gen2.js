@@ -88,12 +88,17 @@ html,body{margin:0;padding:0;width:${W}px;height:${H}px;overflow:hidden;
           return {hb:h.bottom, ht:h.height};
         });
         const subTop = Math.round(box.hb + H*0.016);
-        const subH = Math.round(H*0.030*1.25);
-        const panelTop = Math.round(subTop + subH + H*0.030);
+        // The subhead is measured, not assumed: a line that wraps is still a
+        // subhead, and a panel placed on a guessed height sits on top of it.
+        await page.evaluate(({subTop})=>{document.getElementById('sub').style.top=subTop+'px';},{subTop});
+        const sbox = await page.evaluate(()=>{
+          const r=document.getElementById('sub').getBoundingClientRect();
+          return {sb:r.bottom};
+        });
+        const panelTop = Math.round(sbox.sb + H*0.030);
         const panelH = Math.round(H - panelTop + H*0.05);
         const panelW = Math.round(W*0.86);
-        await page.evaluate(({subTop,panelTop,panelH,panelW})=>{
-          document.getElementById('sub').style.top=subTop+'px';
+        await page.evaluate(({panelTop,panelH,panelW})=>{
           const p=document.getElementById('panel');
           p.style.top=panelTop+'px'; p.style.height=panelH+'px'; p.style.width=panelW+'px';
         },{subTop,panelTop,panelH,panelW});

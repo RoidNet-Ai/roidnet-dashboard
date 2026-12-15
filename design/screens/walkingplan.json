@@ -18,73 +18,73 @@
   "screens": [
     {
       "file": "01.png",
-      "en": "TODAY'S WALK, WRITTEN FOR YOU",
-      "ar": "مشية اليوم مكتوبة لك",
-      "pill_en": "WALKING",
-      "pill_ar": "المشي"
+      "en": "TODAY'S WALK IS ALREADY DECIDED",
+      "ar": "مشية اليوم محددة سلفًا",
+      "pill_en": "15 MINUTES, AN EASY PACE, NO COUNTING",
+      "pill_ar": "١٥ دقيقة، سرعة سهلة، بلا عدّ"
+    },
+    {
+      "file": "09-plan.png",
+      "en": "SEE EVERY WALK OF THE NEXT SIX WEEKS",
+      "ar": "شاهد كل مشية في الأسابيع الستة القادمة",
+      "pill_en": "WEEK BY WEEK, TWO MINUTES AT A TIME",
+      "pill_ar": "أسبوعًا بأسبوع، دقيقتان في كل مرة"
+    },
+    {
+      "file": "08-walk.png",
+      "en": "WALK WITHOUT WATCHING THE CLOCK",
+      "ar": "امشِ بلا مراقبة الساعة",
+      "pill_en": "IT TELLS YOU WHEN TO STOP",
+      "pill_ar": "هو يقول لك متى تتوقف"
+    },
+    {
+      "file": "06.png",
+      "en": "IT TELLS YOU WHEN NOT TO START",
+      "ar": "يقول لك متى لا تبدأ",
+      "pill_en": "A WALKING PLAN, NOT MEDICAL ADVICE",
+      "pill_ar": "خطة مشي، لا نصيحة طبية"
     },
     {
       "file": "02.png",
-      "en": "THREE LEVELS, FOUR TO EIGHT WEEKS",
-      "ar": "ثلاثة مستويات من ٤ إلى ٨ أسابيع",
-      "pill_en": "LEVELS",
-      "pill_ar": "المستويات"
-    },
-    {
-      "file": "03.png",
-      "en": "NO COUNTING, NO NUMBERS ABOUT YOUR BODY",
-      "ar": "بلا عدّ وبلا أرقام عن جسمك",
-      "pill_en": "GENTLE",
-      "pill_ar": "بلا أرقام"
+      "en": "START FROM WHERE YOU ACTUALLY ARE",
+      "ar": "ابدأ من حيث أنت فعلًا",
+      "pill_en": "THREE LEVELS, CHANGE ANY TIME",
+      "pill_ar": "ثلاثة مستويات، غيّرها متى شئت"
     },
     {
       "file": "04.png",
       "en": "TWO MINUTES MORE EACH WEEK",
       "ar": "دقيقتان أكثر كل أسبوع",
-      "pill_en": "PROGRESS",
-      "pill_ar": "التقدم"
-    },
-    {
-      "file": "06.png",
-      "en": "A SAFETY CHECK BEFORE YOU START",
-      "ar": "تنبيه سلامة قبل أن تبدأ",
-      "pill_en": "BEFORE YOU START",
-      "pill_ar": "قبل البدء"
-    },
-    {
-      "file": "08-walk.png",
-      "en": "THE TIMER RUNS, YOU JUST WALK",
-      "ar": "المؤقت يعمل، وأنت تمشي",
-      "pill_en": "PAUSE ANY TIME",
-      "pill_ar": "أوقف متى شئت"
-    },
-    {
-      "file": "09-plan.png",
-      "en": "EVERY WALK, WEEK BY WEEK",
-      "ar": "كل مشي، أسبوعًا بأسبوع",
-      "pill_en": "FOUR TO EIGHT WEEKS",
-      "pill_ar": "من أربعة إلى ثمانية أسابيع"
+      "pill_en": "SMALL ENOUGH TO KEEP GOING",
+      "pill_ar": "قليلة بما يكفي للاستمرار"
     },
     {
       "file": "10-settings.png",
-      "en": "LIGHT, DARK OR YOUR SYSTEM",
+      "en": "LIGHT, DARK, OR YOUR PHONE'S OWN",
       "ar": "فاتح أو داكن أو حسب نظامك",
       "pill_en": "APPEARANCE AND LANGUAGE",
       "pill_ar": "المظهر واللغة"
     },
     {
-      "file": "02.png",
-      "en": "START WHERE YOU ARE. CHANGE IT LATER.",
-      "ar": "ابدأ من حيث أنت، وغيّرها لاحقًا",
-      "pill_en": "THREE STARTING POINTS",
-      "pill_ar": "ثلاث نقاط بداية"
+      "file": "03.png",
+      "en": "NO CALORIES, NO BODY NUMBERS",
+      "ar": "بلا سعرات وبلا أرقام عن جسمك",
+      "pill_en": "IT NEVER ASKS YOUR WEIGHT",
+      "pill_ar": "لا يسألك عن وزنك أبدًا"
     },
     {
-      "file": "06.png",
-      "en": "A WALKING PLAN, NOT MEDICAL ADVICE",
-      "ar": "خطة مشي، لا نصيحة طبية",
-      "pill_en": "WHAT IT DOESN'T DO",
-      "pill_ar": "ما لا يفعله التطبيق"
+      "file": "01.png",
+      "en": "ELEVEN OF THE LAST FOURTEEN DAYS",
+      "ar": "أحد عشر يومًا من أربعة عشر",
+      "pill_en": "IT COUNTS THE WALKS, NOT THE MISSES",
+      "pill_ar": "يحسب المشيات، لا الغياب"
+    },
+    {
+      "file": "08-walk.png",
+      "en": "PAUSE IT AND COME BACK",
+      "ar": "أوقفه وعُد متى شئت",
+      "pill_en": "THE MINUTES YOU WALKED STILL COUNT",
+      "pill_ar": "الدقائق التي مشيتها تُحسب لك"
     }
   ],
   "deep": "#4A2317"
