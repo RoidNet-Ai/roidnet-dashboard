@@ -1,6 +1,6 @@
 {
   "app": "awscloudpractitioner",
-  "bg": "#12100E",
+  "bg": "#1A120C",
   "accent": "#E65100",
   "text": "#FFFFFF",
   "text_soft": "#C9B8AC",
@@ -86,5 +86,6 @@
       "pill_en": "DAILY GOAL",
       "pill_ar": "الهدف"
     }
-  ]
+  ],
+  "deep": "#3A1A08"
 }

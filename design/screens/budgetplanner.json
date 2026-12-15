@@ -1,6 +1,6 @@
 {
   "app": "budgetplanner",
-  "bg": "#FCF1E7",
+  "bg": "#F3E4D3",
   "accent": "#4A3524",
   "text": "#2E2318",
   "text_soft": "#6B5A48",
@@ -37,5 +37,6 @@
       "pill_en": "50 / 30 / 20",
       "pill_ar": "٥٠ / ٣٠ / ٢٠"
     }
-  ]
+  ],
+  "deep": "#3A2415"
 }

@@ -1,6 +1,6 @@
 {
   "app": "mealplangrocerylist",
-  "bg": "#FAF7EF",
+  "bg": "#F1EFE0",
   "accent": "#4C6B3C",
   "text": "#2B3524",
   "text_soft": "#5F6E55",
@@ -44,5 +44,6 @@
       "pill_en": "LEVANTINE AND GULF",
       "pill_ar": "شامي وخليجي"
     }
-  ]
+  ],
+  "deep": "#2C4022"
 }

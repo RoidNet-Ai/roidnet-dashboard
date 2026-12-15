@@ -86,5 +86,6 @@
   "tagline_ar": "٢٣٢٨ سؤال تدريب على المجالات الخمسة الرسمية، مع شرح على كل سؤال.",
   "text_soft": "#9FB4C6",
   "hero_file": "01-home.png",
-  "icon_file": "/home/sandbox/repos/securityplusprep/fastlane/metadata/android/en-US/images/icon.png"
+  "icon_file": "/home/sandbox/repos/securityplusprep/fastlane/metadata/android/en-US/images/icon.png",
+  "deep": "#052029"
 }

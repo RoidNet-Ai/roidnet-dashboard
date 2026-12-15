@@ -1,6 +1,6 @@
 {
   "app": "photo.pdf.scan",
-  "bg": "#F6F9FB",
+  "bg": "#E6EFF5",
   "accent": "#123A5C",
   "text": "#17242E",
   "text_soft": "#5C6E7C",
@@ -58,5 +58,6 @@
       "pill_en": "NO UPLOAD",
       "pill_ar": "بلا رفع"
     }
-  ]
+  ],
+  "deep": "#10304A"
 }

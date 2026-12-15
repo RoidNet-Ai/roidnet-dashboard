@@ -1,24 +1,49 @@
 {
- "app": "islamicquiz",
- "bg": "#F9F6EE",
- "accent": "#084638",
- "text": "#123B31",
- "text_soft": "#4E6B60",
- "pill_ink": "#FFFFFF",
- "screen_aspect": 0.460252,
- "name_en": "Islamic Quiz",
- "name_ar": "مسابقة إسلامية",
- "tagline_en": "Six topics, 1,136 questions, ten at a time, with a daily review you can read in Arabic and English.",
- "tagline_ar": "ستة أقسام و١١٣٦ سؤالاً، عشرة في كل جولة، مع مراجعة يومية بالعربية والإنجليزية.",
- "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
- "font_ar": "/home/sandbox/repos/islamicquiz/assets/fonts/almarai/Almarai-Bold.ttf",
- "icon_file": "/home/sandbox/repos/islamicquiz/fastlane/metadata/android/en-US/images/icon.png",
- "shot_dir": "/tmp/am-iq",
- "hero_file": "01-home.png",
- "screens": [
-  {"file": "01-home.png", "en": "TEN QUESTIONS AT A TIME", "ar": "عشرة أسئلة في كل جولة", "pill_en": "LEARN AND REVIEW", "pill_ar": "تعلّم وراجع"},
-  {"file": "02-choose-category.png", "en": "1,136 QUESTIONS IN SIX TOPICS", "ar": "١١٣٦ سؤالاً في ستة أقسام", "pill_en": "PICK A TOPIC", "pill_ar": "اختر القسم"},
-  {"file": "03-question.png", "en": "ONE QUESTION, FOUR CHOICES", "ar": "سؤال واحد وأربعة اختيارات", "pill_en": "QURAN", "pill_ar": "القرآن"},
-  {"file": "04-daily.png", "en": "ARABIC WITH ENGLISH BELOW", "ar": "بالعربية وتحتها الإنجليزية", "pill_en": "DAILY REVIEW", "pill_ar": "مراجعة يومية"}
- ]
+  "app": "islamicquiz",
+  "bg": "#EFF0E4",
+  "accent": "#084638",
+  "text": "#123B31",
+  "text_soft": "#4E6B60",
+  "pill_ink": "#FFFFFF",
+  "screen_aspect": 0.460252,
+  "name_en": "Islamic Quiz",
+  "name_ar": "مسابقة إسلامية",
+  "tagline_en": "Six topics, 1,136 questions, ten at a time, with a daily review you can read in Arabic and English.",
+  "tagline_ar": "ستة أقسام و١١٣٦ سؤالاً، عشرة في كل جولة، مع مراجعة يومية بالعربية والإنجليزية.",
+  "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
+  "font_ar": "/home/sandbox/repos/islamicquiz/assets/fonts/almarai/Almarai-Bold.ttf",
+  "icon_file": "/home/sandbox/repos/islamicquiz/fastlane/metadata/android/en-US/images/icon.png",
+  "shot_dir": "/tmp/am-iq",
+  "hero_file": "01-home.png",
+  "screens": [
+    {
+      "file": "01-home.png",
+      "en": "TEN QUESTIONS AT A TIME",
+      "ar": "عشرة أسئلة في كل جولة",
+      "pill_en": "LEARN AND REVIEW",
+      "pill_ar": "تعلّم وراجع"
+    },
+    {
+      "file": "02-choose-category.png",
+      "en": "1,136 QUESTIONS IN SIX TOPICS",
+      "ar": "١١٣٦ سؤالاً في ستة أقسام",
+      "pill_en": "PICK A TOPIC",
+      "pill_ar": "اختر القسم"
+    },
+    {
+      "file": "03-question.png",
+      "en": "ONE QUESTION, FOUR CHOICES",
+      "ar": "سؤال واحد وأربعة اختيارات",
+      "pill_en": "QURAN",
+      "pill_ar": "القرآن"
+    },
+    {
+      "file": "04-daily.png",
+      "en": "ARABIC WITH ENGLISH BELOW",
+      "ar": "بالعربية وتحتها الإنجليزية",
+      "pill_en": "DAILY REVIEW",
+      "pill_ar": "مراجعة يومية"
+    }
+  ],
+  "deep": "#0C3328"
 }

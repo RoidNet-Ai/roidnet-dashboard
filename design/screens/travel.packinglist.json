@@ -1,6 +1,6 @@
 {
   "app": "travel.packinglist",
-  "bg": "#EAF6FC",
+  "bg": "#E2F1F8",
   "accent": "#075864",
   "text": "#0B3B44",
   "text_soft": "#4A6E76",
@@ -37,5 +37,6 @@
       "pill_en": "ADULT",
       "pill_ar": "بالغ"
     }
-  ]
+  ],
+  "deep": "#06424C"
 }
