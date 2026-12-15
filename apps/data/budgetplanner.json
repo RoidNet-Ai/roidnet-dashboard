@@ -2,7 +2,7 @@
   "id": "budgetplanner",
   "verifiedStorePage": true,
   "name": "50/30/20 Budget Planner",
-  "ar": "مخطط الميزانية ٥٠/٣٠/٢٠",
+  "ar": "مخطط الميزانية 50/30/20",
   "storeTitle": "50/30/20 Budget Planner",
   "deviceName": {
     "android": "Budget Planner",
@@ -10,7 +10,7 @@
   },
   "package": "com.roidnet.budgetplanner",
   "bundle": "com.roidnet.budgetplanner",
-  "version": "1.0.0+2",
+  "version": "1.0.1+5",
   "privacy": "https://roidnet.com/links/app-privacy.html",
   "terms": "https://roidnet.com/links/app-terms.html",
   "android": [
@@ -88,14 +88,28 @@
       "en-US",
       "ar-SA"
     ],
-    "screenshots": "en-US 3, ar-SA 3, APP_IPHONE_67, all COMPLETE (designed set, replaced not appended)",
-    "products": [],
-    "reviewNotes": "set on appStoreReviewDetails",
-    "knownDebt": "Header and search assets are NOT placed: the App Store Connect API does not expose them (appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource), so they need the console. Remaining screenshot gap is a product fact, not a missing asset: five apps have four screens each.",
-    "updatedAt": "2026-12-14",
-    "name": "50/30/20 Budget Planner"
+    "screenshots": "10/10 COMPLETE en-US+ar-SA (iPhone 6.7/6.1; header+search placed both locales)",
+    "products": [
+      "budgetplanner_weekly $2.99 READY_TO_SUBMIT",
+      "budgetplanner_monthly $4.99 READY_TO_SUBMIT",
+      "budgetplanner_yearly $24.99 READY_TO_SUBMIT",
+      "budgetplanner_yearly_discount $14.99 READY_TO_SUBMIT",
+      "budgetplanner_lifetime $49.99 READY_TO_SUBMIT",
+      "budgetplanner_lifetime_discount $29.99 READY_TO_SUBMIT"
+    ],
+    "reviewNotes": "Filled (purpose, free tier, rewarded, Pro products, external services)",
+    "knownDebt": "No build uploaded/submitted yet; upload only after Muhammad tests APK 1.0.1+5 and orders it. Play lifetime + lifetime_discount blocked by billing permission until first uploaded build declaring BILLING; create then via store_tool (idempotent).",
+    "updatedAt": "2026-12-15",
+    "name": "50/30/20 Budget Planner",
+    "releaseType": "MANUAL",
+    "copyright": "2026 RoidNet",
+    "availability": "175/175"
   },
   "status": [
+    {
+      "label": "2026-12-15 upgrade 1.0.1+5 awaiting Muhammad test",
+      "value": "Muhammad judged 1.0.0+3 weak/useless (UI below one-step large-font standard, no discount paywall on first close); +3 superseded and deleted from Telegram (msg 27646), only +5 remains (msg 27651). 1.0.1+5: daily safe-to-spend home, expense in 2 steps, 1 free savings goal (more Pro), month report + free CSV, forecast/debt plans Pro, onboarding one step per page, first paywall then welcome discount paywall on close, Latin digits 0-9 in Arabic UI/listings, free one-file JSON backup/restore (export-restore totals test), subscription transparency (full price/period/auto-renew, manage-or-cancel store link + restore in paywall and Settings, no countdown), phone number never displayed as text. Products: Play weekly/monthly/yearly/yearly_discount ACTIVE $2.99/$4.99/$24.99/$14.99; Play lifetime $49.99 + lifetime_discount $29.99 BLOCKED billing permission until first uploaded build. Apple six READY_TO_SUBMIT incl. discounts $14.99/$29.99. RevenueCat projabd73575 default+welcome offerings. Release emulator PASS run 49601604306 (clean install 1.0.1 code5, launcher icon in APK res/9w.png, onboarding, paywall X -> welcome, home banner Test Ad above nav, expense, goal + second goal locked, reports/CSV share, forecast locked, course native no-fill, interstitial shown after 3rd lesson, rewarded earned, settings backup/manage, Arabic RTL Latin digits, no FATAL; Billing ready pro=false). Paywall prices on emulator: NONE shown - 'Plans are not available yet' on both paywalls (no Play account / no uploaded build yet), so yearly_discount $14.99 and lifetime_discount are not visible on Android until store upload; do not claim otherwise. APK 1.0.1+5 release-signed 60.2MB sent Telegram run 49605129996 msg 27651 awaiting Muhammad test; old +3 deleted run 49607267802, list verify run 49607407769 one budgetplanner APK remains. Nothing uploaded/submitted for review/production; upload only after his test and order. Images: Apple 10/10 COMPLETE, Play 8/8 per language. CI: 157 tests passed, 1 failed art_manifest_test featureGraphic hash mismatch (images lane, not app code). App Privacy/Data Safety: no API; ready answers on this page + repo docs/store/store-forms.md. Competitor review gaps + table: repo docs/competitor-study.md section 5."
+    },
     {
       "label": "Store images + fields redesign - 2026-12-15",
       "value": "Apple 1.0 PREPARE_FOR_SUBMISSION, MANUAL release, availability 175/175 (created, run 49551457617), copyright '2026 ROID GRUP E-TICARET LIMITED SIRKETI' present, Finance/Education categories, age 4+. Screenshots redesigned 10/10 COMPLETE en-US+ar-SA APP_IPHONE_67 1320x2868 and APP_IPHONE_61 1179x2556 (run 49556059341). Header 3840x1646 + Search 3840x2560 placed both locales (run 49556712860, probe 49558578350). Promotional text 167/170 chars en-US and ar-SA; name/subtitle/keywords/description (Terms of Use (EULA)+Privacy footer)/support/marketing/privacy URLs read back (runs 49550464328, 49558764915). Review notes updated to Pro gate (lessons 1-4 free, 5-12 Pro/rewarded), 1860 chars match (run 49555949111). Play: icon 1 + featureGraphic 1 + phoneScreenshots 8 per language en-US/ar, listings + contact info@roidnet.com/+905510185488/https://roidnet.com/ read back (apply 49557852674, verify 49558463532). Play refused changesNotSentForReview (400: changes are sent for review automatically); edit committed with no track/release/production touched. Nothing submitted for Apple review; no build uploaded. App Privacy/Data Safety: no API, ready answers in repo docs/store/store-forms.md and this page."
@@ -147,7 +161,32 @@
       }
     ]
   },
-  "plans": [],
+  "plans": [
+    {
+      "id": "budgetplanner_weekly",
+      "price": "$2.99"
+    },
+    {
+      "id": "budgetplanner_monthly",
+      "price": "$4.99"
+    },
+    {
+      "id": "budgetplanner_yearly",
+      "price": "$24.99"
+    },
+    {
+      "id": "budgetplanner_yearly_discount",
+      "price": "$14.99"
+    },
+    {
+      "id": "budgetplanner_lifetime",
+      "price": "$49.99"
+    },
+    {
+      "id": "budgetplanner_lifetime_discount",
+      "price": "$29.99"
+    }
+  ],
   "tags": [
     "Finance",
     "Budgeting",
@@ -158,8 +197,13 @@
   "playCat": "Finance",
   "appleCat": "Finance",
   "admob": {
-    "android": [],
-    "ios": []
+    "android": [
+      "ca-app-pub-1953373847953177~5160264547"
+    ],
+    "ios": [
+      "ca-app-pub-1953373847953177~1787674949"
+    ],
+    "unitsPerPlatform": 5
   },
   "short": "50/30/20 budget planner: split income into needs, wants and savings.",
   "support": "info@roidnet.com",
