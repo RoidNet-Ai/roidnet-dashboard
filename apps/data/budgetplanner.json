@@ -10,7 +10,7 @@
   },
   "package": "com.roidnet.budgetplanner",
   "bundle": "com.roidnet.budgetplanner",
-  "version": "1.0.1+5",
+  "version": "1.0.3+7",
   "privacy": "https://roidnet.com/links/app-privacy.html",
   "terms": "https://roidnet.com/links/app-terms.html",
   "android": [
@@ -82,13 +82,13 @@
   "appleStore": {
     "bundleId": "com.roidnet.budgetplanner",
     "appId": "6847135510",
-    "state": "PREPARE_FOR_SUBMISSION",
+    "state": "PREPARE_FOR_SUBMISSION (1.0.3, MANUAL)",
     "ageRating": "FOUR_PLUS",
     "locales": [
       "en-US",
       "ar-SA"
     ],
-    "screenshots": "10/10 COMPLETE en-US+ar-SA (iPhone 6.7/6.1; header+search placed both locales)",
+    "screenshots": "10/10 COMPLETE en-US+ar-SA (iPhone 6.7/6.1 + iPad; header+search placed both locales)",
     "products": [
       "budgetplanner_weekly $2.99 READY_TO_SUBMIT",
       "budgetplanner_monthly $4.99 READY_TO_SUBMIT",
@@ -107,36 +107,8 @@
   },
   "status": [
     {
-      "label": "2026-12-15 upgrade 1.0.1+5 awaiting Muhammad test",
-      "value": "Muhammad judged 1.0.0+3 weak/useless (UI below one-step large-font standard, no discount paywall on first close); +3 superseded and deleted from Telegram (msg 27646), only +5 remains (msg 27651). 1.0.1+5: daily safe-to-spend home, expense in 2 steps, 1 free savings goal (more Pro), month report + free CSV, forecast/debt plans Pro, onboarding one step per page, first paywall then welcome discount paywall on close, Latin digits 0-9 in Arabic UI/listings, free one-file JSON backup/restore (export-restore totals test), subscription transparency (full price/period/auto-renew, manage-or-cancel store link + restore in paywall and Settings, no countdown), phone number never displayed as text. Products: Play weekly/monthly/yearly/yearly_discount ACTIVE $2.99/$4.99/$24.99/$14.99; Play lifetime $49.99 + lifetime_discount $29.99 BLOCKED billing permission until first uploaded build. Apple six READY_TO_SUBMIT incl. discounts $14.99/$29.99. RevenueCat projabd73575 default+welcome offerings. Release emulator PASS run 49601604306 (clean install 1.0.1 code5, launcher icon in APK res/9w.png, onboarding, paywall X -> welcome, home banner Test Ad above nav, expense, goal + second goal locked, reports/CSV share, forecast locked, course native no-fill, interstitial shown after 3rd lesson, rewarded earned, settings backup/manage, Arabic RTL Latin digits, no FATAL; Billing ready pro=false). Paywall prices on emulator: NONE shown - 'Plans are not available yet' on both paywalls (no Play account / no uploaded build yet), so yearly_discount $14.99 and lifetime_discount are not visible on Android until store upload; do not claim otherwise. APK 1.0.1+5 release-signed 60.2MB sent Telegram run 49605129996 msg 27651 awaiting Muhammad test; old +3 deleted run 49607267802, list verify run 49607407769 one budgetplanner APK remains. Nothing uploaded/submitted for review/production; upload only after his test and order. Images: Apple 10/10 COMPLETE, Play 8/8 per language. CI: 157 tests passed, 1 failed art_manifest_test featureGraphic hash mismatch (images lane, not app code). App Privacy/Data Safety: no API; ready answers on this page + repo docs/store/store-forms.md. Competitor review gaps + table: repo docs/competitor-study.md section 5."
-    },
-    {
-      "label": "Store images + fields redesign - 2026-12-15",
-      "value": "Apple 1.0 PREPARE_FOR_SUBMISSION, MANUAL release, availability 175/175 (created, run 49551457617), copyright '2026 ROID GRUP E-TICARET LIMITED SIRKETI' present, Finance/Education categories, age 4+. Screenshots redesigned 10/10 COMPLETE en-US+ar-SA APP_IPHONE_67 1320x2868 and APP_IPHONE_61 1179x2556 (run 49556059341). Header 3840x1646 + Search 3840x2560 placed both locales (run 49556712860, probe 49558578350). Promotional text 167/170 chars en-US and ar-SA; name/subtitle/keywords/description (Terms of Use (EULA)+Privacy footer)/support/marketing/privacy URLs read back (runs 49550464328, 49558764915). Review notes updated to Pro gate (lessons 1-4 free, 5-12 Pro/rewarded), 1860 chars match (run 49555949111). Play: icon 1 + featureGraphic 1 + phoneScreenshots 8 per language en-US/ar, listings + contact info@roidnet.com/+905510185488/https://roidnet.com/ read back (apply 49557852674, verify 49558463532). Play refused changesNotSentForReview (400: changes are sent for review automatically); edit committed with no track/release/production touched. Nothing submitted for Apple review; no build uploaded. App Privacy/Data Safety: no API, ready answers in repo docs/store/store-forms.md and this page."
-    },
-    {
-      "label": "Apple store state - 2026-12-14 evening",
-      "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 3 screenshots per locale, the current designed set, all COMPLETE. No in-app purchases; app is free with no paywall. App Review notes written. Play blocked on the per-app grant."
-    },
-    {
-      "label": "Play Data Safety - 2026-12-14",
-      "value": "Play Data Safety answers in apps/data-safety/budgetplanner.csv, ready for the console export. Data types: Device or other IDs, App interactions, Crash logs, Diagnostics. No location, no account, no user IDs. Account creation: none. Data deletion: not applicable. Encrypted in transit: yes. Cross-checked against the Apple App Privacy block on this page: Apple declares Device ID, Advertising Data, Product Interaction, Crash Data, Performance Data, no purchase history, and Play declares Device or other IDs (which covers Apple's Device ID and Advertising Data), App interactions, Crash logs, Diagnostics, no purchase history. Same facts, same purposes, so the two forms do not disagree."
-    },
-    {
-      "label": "Screenshots - designed set uploaded 2026-12-14",
-      "value": "Apple now holds 4 screenshots in en-US and 4 in ar-SA, the designed frames in 01..04 order, all COMPLETE. The four old frames were deleted first, so the set is the design order. Header (3840x1646) and search (3840x2560) assets are prepared in the repo but cannot be placed by API; they are a console step. The five four-screen apps stay at four: that is how many screens the app has."
-    },
-    {
-      "label": "App Store assets to place in the console (download from here)",
-      "value": "Product page header, English - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png\nProduct page header, Arabic - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png\nSearch results asset, English - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png\nSearch results asset, Arabic - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png\nThese two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version."
-    },
-    {
-      "label": "What is still waiting on Muhammad - 2026-12-14",
-      "value": "- Play: the per-app service-account grant (every Play call returns 403 until it lands)\n- Play: his word on the upload keys\n- Apple: a glance at the Paid Applications agreement, tax and banking (the API cannot confirm it)\n- Apple: placing the product page header and search results asset in the console (no API resource; links are on this page)"
-    },
-    {
-      "label": "Screenshots re-uploaded - final pass",
-      "value": "Apple holds 3 screenshots per locale after the final pass: old set deleted, new frames uploaded in filename order, all COMPLETE. What changed: the zeroed period frame was removed."
+      "label": "2026-12-15 upload 1.0.3+7 (Muhammad order: upload)",
+      "value": "Lessons rewritten as 12 full simple-language lessons (9 pages each, 4 free), full expense control + reset with backup, Syrian WhatsApp button only (no visible number). Play: production draft 1.0.3 code 7 committed and sent for review (commit changesNotSentForReview=false 200, read-back draft [7] with en/ar notes; run 49647656184), 6 products ACTIVE 174 regions (lifetime $49.99 + lifetime_discount $29.99 created after BILLING AAB), listings/images 8/8 + feature + icon en/ar read back. Apple: version 1.0.3 PREPARE_FOR_SUBMISSION MANUAL, availability 175/175 incl TUR/USA, screenshots 10/10 COMPLETE en/ar x iPhone 6.7/6.1/iPad, header+search placed, 6 products + group READY_TO_SUBMIT, review notes filled; iOS build queued on macOS runners, submit after attach. Release emulator PASS run 49640938946. APK 1.0.3+7 Telegram msg 27666, only copy remains."
     }
   ],
   "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/budgetplanner.csv",
