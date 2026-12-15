@@ -108,6 +108,10 @@
   },
   "status": [
     {
+      "label": "2026-12-15 fix 1.0.0+4",
+      "value": "APK 1.0.0+4 sent Telegram run 49633452384 msg 27661 awaiting Muhammad test; +3 deleted, one APK remains (verify list run 49634957885). Shuffle fixed (stale plan state), real launcher icon (adaptive+round, proven in APK + launcher screenshot), all 5 ad formats wired/shown (banner above buttons, native labelled, app-open on background return, interstitial natural breaks 150s cap, rewarded entry visible; Pro removes all), Latin digits everywhere with guard test. Release proof run 49631258630 OK (banner/native/app-open loaded, shuffle screenshot changed, no FATAL). No store upload before his test/order."
+    },
+    {
       "label": "2026-12-15 full check",
       "value": "APK 1.0.0+3 sent Telegram run 49585282455 awaiting Muhammad test; release emulator walk complete run 49579000432 (onboarding, paywall once + discount after close, free recipe, locked paywall, settings, no FATAL). Content 105 recipes EN/AR, 40 free (35%/cuisine). Products matched Play ACTIVE/Apple READY_TO_SUBMIT/RevenueCat proj62082882. AdMob Android ~5236286168 iOS ~9690536496, 5 units/platform. Play 8 screenshots+feature+icon per locale; Apple fields incl Promotional Text/Copyright filled and read back. Nothing submitted for review/production; upload after Muhammad test/order."
     }
