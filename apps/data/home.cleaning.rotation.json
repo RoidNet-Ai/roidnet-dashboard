@@ -1,16 +1,16 @@
 {
- "id": "islamicquiz",
+ "id": "home.cleaning.rotation",
  "verifiedStorePage": true,
- "name": "Islamic Quiz: Daily Challenge",
- "ar": "أسئلة دينية يومية",
- "storeTitle": "Islamic Quiz: Daily Challenge",
+ "name": "Cleaning Schedule: Room Tasks",
+ "ar": "جدول تنظيف البيت غرفة بغرفة",
+ "storeTitle": "Cleaning Schedule: Room Tasks",
  "deviceName": {
-  "android": "Islamic Quiz",
-  "ios": "Islamic Quiz"
+  "android": "Cleaning Schedule",
+  "ios": "Cleaning Schedule"
  },
- "package": "com.roidnet.islamicquiz",
- "bundle": "com.roidnet.islamicquiz",
- "version": "1.0.0+3",
+ "package": "com.roidnet.home.cleaning.rotation",
+ "bundle": "com.roidnet.home.cleaning.rotation",
+ "version": "1.1.0+4",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -36,7 +36,7 @@
  "playAnswers": [
   {
    "key": "ads",
-   "value": "Yes — AdMob banner + rewarded (free version); Pro removes ads",
+   "value": "Yes — AdMob banner (above bottom nav) + interstitial + app-open + rewarded; Pro removes all ads. Native deferred.",
    "note": "Copy-ready answers in repo docs/store/store-forms.md"
   },
   {
@@ -77,7 +77,7 @@
    "note": "appStoreReviewDetails verified live run 49548415834: contact info@roidnet.com, +905510185488, demoAccountRequired=false, notes 2678 chars matching repo docs/store/review_notes.txt (purpose, free/locked/rewarded access, all 6 products, RevenueCat/AdMob/UMP, regional consistency)."
   }
  ],
- "source": "https://github.com/RoidNet-Ai/islamicquiz",
+ "source": "https://github.com/RoidNet-Ai/home.cleaning.rotation",
  "playTags": [
   {
    "label": "Education",
@@ -186,8 +186,8 @@
  },
  "status": [
   {
-   "label": "Status 2026-12-15 — ready for Muhammad APK test",
-   "value": "Version 1.0.0+3 (Apple 1.0 build 3). Release-emulator proof run 49559303726. APK to Telegram run 49563190607. NO store upload/submission/production before Muhammad tests the APK and explicitly orders upload."
+   "label": "Status 2026-12-15 — REBUILD 1.1.0+4 ready for Muhammad APK test",
+   "value": "180 rebuild: 15 minutes is enough, one task at a time from the dirtiest room; guests-are-coming plan; family race; streak+reminder. PR #16 merged feaeb4c2. Release emulator run 49614395700 success (onboarding/task/done/home banner above nav/guests/rooms/family/settings/Arabic RTL; banner+interstitial+appopen+rewarded loaded, interstitial shown). Ads serve run 49582827579 success. APK v1.1.0-4 to Telegram run 49617645061. v1.0.0+3 do-not-test. NO store upload/review before Muhammad tests and orders it. Native ads deferred (iOS factories unverifiable without Mac). UMP form not configured in AdMob (publisher misconfiguration) — owner console step; ads still serve."
   },
   {
    "label": "Content + free tier",
@@ -200,10 +200,6 @@
   {
    "label": "Images",
    "value": "Play: icon + feature graphic + 8 screenshots/language en-US/ar (49548661002). Apple: 10 screenshots/locale x iPhone 6.7 + 6.1 + iPad 12.9 COMPLETE (49548394793) + header/search placed both locales (49549741767)."
-  },
-  {
-   "label": "Waiting on Muhammad",
-   "value": "Test APK 1.0.0+3 from Telegram, then explicit upload order. After that: Play AAB upload + production draft/send-for-review, iOS build 3 upload/attach, combined Apple review submission (version + 6 products + group), MANUAL release."
   }
  ],
  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/islamicquiz.csv",
@@ -321,12 +317,12 @@
  "short": "Arabic Islamic quiz: prophets, Quran, sira, fiqh, with daily duels.",
  "support": "info@roidnet.com",
  "email": "info@roidnet.com",
- "repoUrl": "https://github.com/RoidNet-Ai/islamicquiz",
+ "repoUrl": "https://github.com/RoidNet-Ai/home.cleaning.rotation",
  "playName": "Cleaning Schedule: Room Tasks",
  "phone": "+905510185488",
- "versionName": "1.0.0",
- "versionCode": 3,
- "buildLabel": "1.0.0+3",
+ "versionName": "1.1.0",
+ "versionCode": 4,
+ "buildLabel": "1.1.0+4",
  "freeTier": "Free: 4/10 routine rooms (46/103 tasks) + 2/6 checklists (12/39 tasks) = 58/142 tasks. Rewarded ad unlocks one locked room/checklist for 24 hours. Pro unlocks all 16 zones/142 tasks and removes ads.",
  "googlePlay": {
   "package": "com.roidnet.home.cleaning.rotation",
