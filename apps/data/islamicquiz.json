@@ -10,20 +10,20 @@
   },
   "package": "com.roidnet.islamicquiz",
   "bundle": "com.roidnet.islamicquiz",
-  "version": "1.0.1+3",
+  "version": "1.0.0+4",
   "privacy": "https://roidnet.com/links/app-privacy.html",
   "terms": "https://roidnet.com/links/app-terms.html",
   "android": [
     {
       "loc": "en-US",
       "title": "Islamic Quiz: Daily Challenge",
-      "short": "Arabic Islamic quiz: prophets, Quran, sira, fiqh, with daily duels.",
+      "short": "Islamic Quiz: answer questions, read the explanations and try the daily set.",
       "full": "Islamic Quiz lets you review Islamic knowledge with questions, answer explanations and references. Start with one subject, answer a daily mix or pass the device to a friend for a two-player round. After you answer, read why it was right or wrong before you move on.\n\n📚 Explore six subjects\n✅ Prophets: review familiar events and details from the stories of the prophets.\n✅ Quran: practice questions about verses, chapters and what they say.\n✅ Sira: revisit events in the biography of the Prophet Muhammad.\n✅ Fiqh: review questions about Islamic practice, with the explanation and source available after answering.\n✅ Aqida: review concepts about belief alongside the references shown in the app.\n✅ Manners: look at questions about conduct and character.\n\n📖 See the explanation and the reference\nAfter choosing an answer, you can read the explanation instead of moving straight to the next question. The reference gives you somewhere to start if you want to check the answer or read more. The citation text stays visible offline. Where an external source link is available, opening it needs a connection.\n\nPick a single category if you want to concentrate on a section you already study. If a question makes you curious about a source, read the explanation and note the reference before starting the next round. A score tells you how that round went, but it is the supporting explanation that helps you understand the answer.\n\n🗓️ Try the daily challenge\nThe daily challenge draws ten questions from the bank, mixing topics rather than putting the whole set in a single category. Use it when you want a short review without deciding what to study first. It is a daily selection from the existing collection; it does not require new material to be downloaded each day.\n\n🎲 Play together on one device\nUse the two-player mode to take turns on the same phone. One person answers and hands the device to the other. You do not need remote multiplayer to try the questions together. Use a subject round when you are studying alone and the two-player mode when somebody else wants to join.\n\n🔍 Compare questions with their sources\nKeep the subject of the question separate from the reference. A question listed under manners, for example, can still cite a verse. Read the explanation and the reference together and use the source to continue reading if you want more context than a short question can give you.\n\n🌐 Arabic and English, with offline rounds\nChoose Arabic or English for the quiz. The full question bank is in Arabic. English translations are available for part of the bank; questions without a translation remain in Arabic. You can use the question rounds without a connection. If you follow a link to check a source online, that site needs an internet connection.\n\nℹ️ A learning quiz, not a religious ruling\nThe questions are a way to review and learn, and the explanations are there to help you read further. They do not answer questions about your own situation or replace guidance from a qualified scholar. For a religious ruling, consult an appropriate source instead of relying on a quiz answer on its own.\n\n\n⭐ Islamic Quiz Pro\n✅ Unlock every question in all six categories\n✅ Remove all ads\n✅ Daily challenge and duel mode without limits\nPro is available as a weekly ($2.99), monthly ($5.99) or yearly ($24.99) auto-renewable subscription, or a one-time lifetime purchase ($39.99). Prices in USD; local prices may vary. Payment is charged to your store account at confirmation. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period; manage or cancel in your store account settings.\n\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\nFor support and inquiries: info@roidnet.com"
     },
     {
       "loc": "ar",
       "title": "أسئلة دينية: مسابقة إسلامية",
-      "short": "أسئلة دينية مع إجاباتها ومصادرها: أنبياء وقرآن وسيرة وفقه وتحدٍ يومي.",
+      "short": "أسئلة دينية مع الشرح والمصدر: تدرب حسب الموضوع وجرّب تحدي اليوم.",
       "full": "أسئلة دينية للمراجعة والتعلم في ست فئات. اختر موضوعا، أو حل مجموعة متنوعة في تحدي اليوم، أو تناوب على الإجابة مع صديق على الجهاز نفسه. بعد الإجابة اقرأ الشرح والمصدر قبل الانتقال إلى السؤال التالي.\n\n📚 اختر من ستة موضوعات\n✅ الأنبياء: راجع أحداثا وتفاصيل من قصص الأنبياء.\n✅ القرآن الكريم: أجب عن أسئلة في السور والآيات وما ورد فيها.\n✅ السيرة النبوية: راجع أحداثا من سيرة النبي محمد صلى الله عليه وسلم.\n✅ الفقه: راجع أسئلة في الأحكام والممارسات، واقرأ المصدر مع الشرح بعد الإجابة.\n✅ العقيدة: تعرف على المفاهيم الواردة في الأسئلة وراجع ما يورده التطبيق من مراجع.\n✅ الأخلاق: تدرب على أسئلة تتناول السلوك والآداب.\n\n📖 اقرأ سبب الإجابة وراجع مرجعها\nبعد الإجابة يمكنك قراءة الشرح بدلا من الانتقال مباشرة إلى السؤال التالي. تجد المرجع في الشاشة نفسها، فيكون عندك ما تبدأ به إن أردت التحقق من الإجابة أو القراءة بتوسع. يبقى نص المرجع ظاهرا دون اتصال، وإذا توفر رابط خارجي فإن فتحه يحتاج إلى الإنترنت.\n\nإذا كنت تدرس موضوعا بعينه فابدأ بفئته. وإذا أثار سؤال اهتمامك، توقف عند شرحه وسجّل المرجع الذي تريد الرجوع إليه قبل الجولة التالية. تظهر لك نتيجة الجولة، لكن قراءة الشرح تفيدك في معرفة ما فهمته وأين تحتاج إلى مراجعة.\n\n🗓️ جرّب تحدي اليوم\nيتكون التحدي من عشرة أسئلة يختارها التطبيق من بنك الأسئلة ويخلط فيها أكثر من موضوع. افتحه عندما ترغب في مراجعة قصيرة دون اختيار الفئة أولا. الأسئلة تأتي من المجموعة الموجودة في التطبيق ولا تحتاج إلى تنزيل مجموعة جديدة كل يوم.\n\n🎲 تناوب على اللعب مع صديق\nاختر التحدي الثنائي لتتبادلا الأدوار على الهاتف نفسه. يجيب الأول ثم يسلم الجهاز للثاني. لا تحتاجان إلى لعب عبر الإنترنت للمشاركة في الجولة. افتح جولة حسب الفئة حين تراجع وحدك، واستخدم التحدي الثنائي إذا أراد شخص آخر المشاركة.\n\n🔍 فرّق بين موضوع السؤال ومرجعه\nقد يندرج السؤال في فئة الأخلاق ويستشهد بآية من القرآن. الفئة تسهّل عليك مراجعة الموضوع، أما المرجع فيعينك على معرفة أصل المعلومة. اقرأ الشرح إلى جانب المرجع وارجع إليه إذا احتجت إلى سياق أوسع مما يتسع له السؤال القصير.\n\n🌐 اختر العربية أو الإنجليزية\nيمكنك استعمال المسابقة بالعربية أو الإنجليزية، بنك الأسئلة كامل بالعربية، ويتوفر جزء منه مترجما إلى الإنجليزية. عندما لا تتوفر ترجمة لسؤال يبقى نصه بالعربية. تعمل جولات الأسئلة دون اتصال. عند اختيار فتح رابط لمراجعة أحد المصادر على الويب، ستحتاج إلى اتصال بالإنترنت لعرض الموقع.\n\nℹ️ للتعلم والمراجعة لا للإفتاء\nالأسئلة طريق لمراجعة المعلومات، والشرح والمصدر يساعدان على متابعة القراءة. لا يجيب التطبيق عن حالتك الخاصة ولا يغني عن استشارة عالم مؤهل. إذا كنت تسأل عن حكم مسألة تخصك، فارجع إلى جهة مختصة ولا تعتمد على إجابة في المسابقة وحدها.\n\nللدعم والاستفسارات: info@roidnet.com\n\n⭐ الأسئلة الدينية Pro\n✅ افتح كل الأسئلة في الفئات الست\n✅ إزالة جميع الإعلانات\n✅ تحدي اليوم والتحدي الثنائي دون حدود\nيتوفر Pro كاشتراك يتجدد تلقائيًا أسبوعيًا (2.99$) أو شهريًا (5.99$) أو سنويًا (24.99$)، أو شراء مرة واحدة مدى الحياة (39.99$). الأسعار بالدولار الأمريكي وقد تختلف محليًا. يُخصم المبلغ من حساب المتجر عند التأكيد. تتجدد الاشتراكات تلقائيًا ما لم تُلغَ قبل 24 ساعة على الأقل من نهاية الفترة الحالية؛ يمكنك الإدارة أو الإلغاء من إعدادات حساب المتجر.\n\nشروط الاستخدام (EULA): https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html\nللدعم والاستفسارات: info@roidnet.com"
     }
   ],
@@ -108,14 +108,21 @@
       "com.roidnet.islamicquiz.pro_weekly $2.99 READY_TO_SUBMIT",
       "com.roidnet.islamicquiz.pro_monthly $5.99 READY_TO_SUBMIT",
       "com.roidnet.islamicquiz.pro_yearly $24.99 READY_TO_SUBMIT",
-      "com.roidnet.islamicquiz.pro_lifetime $39.99 READY_TO_SUBMIT"
+      "com.roidnet.islamicquiz.pro_yearly_discount $14.99 READY_TO_SUBMIT",
+      "com.roidnet.islamicquiz.pro_lifetime $39.99 READY_TO_SUBMIT",
+      "com.roidnet.islamicquiz.pro_lifetime_discount $24.99 READY_TO_SUBMIT"
     ],
     "reviewNotes": "Filled proactively 2026-12-15, verified by re-read (2306 chars)",
     "copyright": "2026 RoidNet",
-    "updatedAt": "2026-12-15",
-    "name": "Islamic Quiz: Daily Challenge"
+    "updatedAt": "2026-12-16",
+    "name": "Islamic Quiz: Daily Challenge",
+    "version": "1.0.0 build 4 VALID attached"
   },
   "status": [
+    {
+      "label": "Upload 1.0.0+4 — 2026-12-16",
+      "value": "Muhammad ordered upload. Google Play: production draft versionCode 4 (1.0.0), release notes en-US+ar, changes committed for review changesNotSentForReview=false 200 (send run 49655387060), independent play_state 49660475404 read-back draft ['4']; listings en-US/ar with labeled Terms of Use (EULA)+Privacy Policy footer, icon+feature+8 phone screenshots per locale; 6 products ACTIVE 174 regions (weekly 2.99, monthly 5.99, yearly 24.99, yearly_discount 14.99, lifetime 39.99, lifetime_discount 24.99). Apple: version 1.0.0 PREPARE_FOR_SUBMISSION, build 4 VALID attached (ios-build 49654180980, ios_publish 49659435853), MANUAL, availability 175/175, privacy URL https://roidnet.com/links/app-privacy.html en-US+ar-SA, EULA+Privacy footer both locales, screenshots 10/10/10 COMPLETE per locale (iPhone 6.7/6.1/iPad) + header/search placed, 6 products READY_TO_SUBMIT, review notes filled. Combined submit run 49660244120: draft reviewSubmission b338658b-3dd3-49f1-a411-3e83267b4f96 READY_FOR_REVIEW with 6 products+group items added 201; version item 409 blocked ONLY by no-API console items: publish App Privacy answers (appDataUsages) + compliance forms SECURITYASF395E and AIGENERATEFD1DE. Answers ready in repo docs/store/data-safety.md + store-forms.md and appPrivacy below. After console fill, rerun asc_submit submit. RevenueCat projab50171a 12 products, entitlement pro, default+welcome offerings, credentials true (inspect 49657147889). UMP form still owner console step. Arabic Apple name kept live (proposed name taken by another account, PR #42)."
+    },
     {
       "label": "Re-audit 1.0.1+3 — 2026-12-15 evening",
       "value": "APK 1.0.1+3 to Telegram for Muhammad test; 1.0.0+2 superseded/do-not-test; upload/review STOPPED until his test + order. Fixed: Latin digits only everywhere, discount offer on first paywall close (real yearly_discount $14.99 + lifetime_discount $24.99), all 5 ad formats actually shown (banner above bottom bar, interstitial after finished round capped, app-open on return from background, native labeled in category list, rewarded +10), WhatsApp button only (no number as text, no second number), Islamic emerald/gold design (arch header, star pattern, medallions). Release emulator proof run 49617994076 success (onboarding, paywall, discount, home, categories Latin counts, free question, locked+rewarded, settings WhatsApp, launcher icon, no FATAL; paywall prices unavailable on emulator, confirm on device). Play lifetime + lifetime_discount blocked until first uploaded BILLING artifact; create at upload. Store screenshots/feature/header/search regeneration from new UI requested from Omar (musa #8), not uploaded while upload stopped. UMP form owner console step."
@@ -135,7 +142,7 @@
   ],
   "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/islamicquiz.csv",
   "appStoreAssets": {
-    "note": "These two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version.",
+    "note": "Header + search assets placed per locale via ASC API and verified by placement read-back (creative run 49651855423).",
     "files": [
       {
         "label": "Product page header, English - 3840x1646",
@@ -174,11 +181,11 @@
     },
     {
       "n": "pro_lifetime — مدى الحياة",
-      "p": "$39.99 · Apple READY_TO_SUBMIT · Play: ينتظر أول رفع فيه BILLING"
+      "p": "$39.99 · Play ACTIVE 174 regions · Apple READY_TO_SUBMIT"
     },
     {
       "n": "pro_lifetime_discount — مدى الحياة مخفض",
-      "p": "$24.99 · Apple READY_TO_SUBMIT · Play: ينتظر أول رفع فيه BILLING"
+      "p": "$24.99 · Play ACTIVE 174 regions · Apple READY_TO_SUBMIT"
     }
   ],
   "tags": [
