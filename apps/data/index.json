@@ -196,7 +196,7 @@
  {
   "id": "walkingplan",
   "ar": "خطة المشي: ابدأ من الصفر",
-  "name": "Walking Plan for Beginners",
+  "name": "Walking Plan: Start From Zero",
   "package": "com.roidnet.walkingplan",
   "version": "1.0.0+1",
   "current": true
