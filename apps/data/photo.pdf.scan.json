@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.photo.pdf.scan",
  "bundle": "com.roidnet.photo.pdf.scan",
- "version": "1.0.1+4",
+ "version": "1.0.2+5",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -173,8 +173,8 @@
  },
  "status": [
   {
-   "label": "Status 2026-12-15 evening — generalizations applied, APK awaiting Muhammad test",
-   "value": "Version 1.0.1+4. Fleet generalizations applied (Latin digits, WhatsApp button only, discount paywall, 5 ad formats, new icon, competitor gaps docs/competitor-gaps.md). Release-emulator proof run 49604053663 success, no FATAL; banner/native/app-open loaded, interstitial/rewarded load on demand. APK sent Telegram run 49606789970 msg 27652, old +3 deleted, one remains. NO store upload/review/production before his test and explicit upload order."
+   "label": "Status 2026-12-15 late evening — generalizations proven, APK awaiting Muhammad test",
+   "value": "Version 1.0.2+5. Latin digits, WhatsApp button only (Syrian number, never shown), discount paywall with real yearly_discount $14.99/lifetime_discount $24.99 matched Play ACTIVE/Apple READY_TO_SUBMIT/RevenueCat welcome offering, 5 ad formats preloaded (banner above bottom bar, native labelled, interstitial after export, app-open on resume, rewarded entry on home) proven loaded on release emulator run 49621201504 (rewarded+app-open shown). New distinct icon, competitor gaps docs/competitor-gaps.md. Apple: iPhone 6.7+6.1 and iPad 10/locale, header+search placed en/ar, availability 175/175, MANUAL, copyright, EULA+Privacy footers, review notes updated. APK 1.0.2+5 to Telegram msg 27658, old deleted, one remains. No upload/review before Muhammad tests and orders."
   },
   {
    "label": "Free tier + rewarded",
@@ -183,26 +183,6 @@
   {
    "label": "Products/prices (competitor study)",
    "value": "pro_weekly $2.99, pro_monthly $4.99, pro_yearly $24.99, pro_yearly_discount $14.99, pro_lifetime $39.99, pro_lifetime_discount $24.99, entitlement pro. Play ACTIVE 174 regions (play_products run 49599488894); Apple READY_TO_SUBMIT 175 territories (asc_iap_align runs 49599597225/49600950463); RevenueCat proj327a4ced default 4 + welcome 2 discount packages (run 49601525644), credentials true. Legacy photo_pdf_scan_lifetime detached — do not submit."
-  },
-  {
-   "label": "Google Play",
-   "value": "Listings en/ar with EULA/Privacy footer + phone +905510185488; images icon1+feature1+phone8 per language (run 49556057505); production empty, internal vc2 old. Note: Play auto-sends listing changes for review by its own policy."
-  },
-  {
-   "label": "Apple",
-   "value": "appId 6847138170, 1.0 PREPARE_FOR_SUBMISSION, MANUAL, copyright 2026 RoidNet, availability 175/175, products READY_TO_SUBMIT, screenshots 10x2 sizes x2 locales COMPLETE, header+search placed both locales (probe 49557671116), review notes complete, no build uploaded, no submission."
-  },
-  {
-   "label": "AdMob",
-   "value": "Android ~9029684808, iOS ~4954708423, 5 units/platform all shown: banner above bottom bar, interstitial after export, app-open on resume, native in guides labelled ad, rewarded entry on home before exhaustion. UMP form not configured (owner console step)."
-  },
-  {
-   "label": "App Privacy / Data Safety (copy-ready)",
-   "value": "On-device photo/PDF processing, never uploaded. Play: Advertising ID collected+shared (AdMob/UMP), Purchase history + Device/other IDs collected not shared (RevenueCat), rest not collected, encrypted in transit, deletion via info@roidnet.com. Apple: Device ID advertising, User ID + Purchase History app functionality, Tracking No. Full paste text in appPrivacy/playAnswers; source repo docs/store/data-safety.md. Privacy https://roidnet.com/links/app-privacy.html Terms https://roidnet.com/links/app-terms.html Phone +905510185488"
-  },
-  {
-   "label": "Waiting on Muhammad",
-   "value": "Test APK 1.0.1+4 from Telegram (only photo.pdf.scan APK in group), confirm paywall prices + discount offer on device, then explicit upload order."
   }
  ],
  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/photo.pdf.scan.csv",
@@ -322,16 +302,16 @@
  "email": "info@roidnet.com",
  "repoUrl": "https://github.com/RoidNet-Ai/photo.pdf.scan",
  "playName": "Photo to PDF Converter",
- "versionName": "1.0.1",
- "versionCode": 4,
- "buildLabel": "1.0.0+3",
+ "versionName": "1.0.2",
+ "versionCode": 5,
+ "buildLabel": "1.0.2+5",
  "phone": "+905510185488",
  "storeTitle": "Photo to PDF & Compress",
  "freeTier": "Free: 2 of 6 paperwork guides + 10 pages per document. Rewarded ad: +1 guide (max 2/day) and +10 pages. Fail-closed if RevenueCat fails; Pro unlocks all guides/pages and removes ads.",
  "googlePlay": {
   "package": "com.roidnet.photo.pdf.scan",
   "production": [],
-  "productionNote": "Production empty; internal track has old vc2 only. NO upload/submission before Muhammad tests APK 1.0.0+3 and explicitly orders upload. Note: Play auto-sends listing changes for review by its own policy.",
+  "productionNote": "Production empty. NO upload/submission before Muhammad tests APK 1.0.2+5 and explicitly orders upload. Note: Play auto-sends listing changes for review by its own policy.",
   "listings": "en-US + ar live with labeled Terms of Use (EULA) + Privacy footer, contact info@roidnet.com / +905510185488",
   "images": "icon 1 + feature graphic 1 + phone screenshots 8 per language en/ar (verified run 49556057505)",
   "products": [
@@ -362,8 +342,8 @@
  "revenueCat": {
   "project": "proj327a4ced",
   "entitlement": "pro",
-  "offering": "default (4 packages: weekly/monthly/yearly/lifetime)",
-  "products": "pro_weekly $2.99 / pro_monthly $4.99 / pro_yearly $24.99 / pro_lifetime $39.99 (competitor study)",
+  "offering": "default (4 packages: weekly/monthly/yearly/lifetime) + welcome (yearly_discount/lifetime_discount)",
+  "products": "pro_weekly $2.99 / pro_monthly $4.99 / pro_yearly $24.99 / pro_yearly_discount $14.99 / pro_lifetime $39.99 / pro_lifetime_discount $24.99 (competitor study docs/competitor-gaps.md)",
   "credentials": "All credentials true (Play + Apple configured)",
   "note": "Documented caution: RevenueCat Play identifiers in bare format are confirmed at first sandbox purchase.",
   "legacyProducts": "photo_pdf_scan_lifetime detached — do not submit",
