@@ -10,7 +10,7 @@
   },
   "package": "com.roidnet.awscloudpractitioner",
   "bundle": "com.roidnet.awscloudpractitioner",
-  "version": "1.0.2+4",
+  "version": "1.0.4+6 (iOS build 7)",
   "privacy": "https://roidnet.com/links/app-privacy.html",
   "terms": "https://roidnet.com/links/app-terms.html",
   "android": [
@@ -85,6 +85,11 @@
       "key": "review",
       "value": "Filled",
       "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
+    },
+    {
+      "key": "appPrivacyBlocker",
+      "value": "Owner must publish in ASC",
+      "note": "App Privacy: data collected = Identifiers (Device ID) + Usage Data (Product Interaction, Advertising Data) for Third-Party Advertising + Analytics, linked to user? No account; tracking Yes (AdMob/ATT). No contact/financial/health/location. Then complete compliance forms SECURITY + AI-generated content declarations. No API for these; after publishing, Muse resubmits via asc_submit."
     }
   ],
   "source": null,
@@ -207,52 +212,7 @@
     "headerSearch": "header+search placed 6/6 per locale",
     "pricing": "Free"
   },
-  "status": [
-    {
-      "label": "الحالة 2026-12-15 — 1.0.2+4 لفحص محمد، الرفع موقوف",
-      "value": "النسخة 1.0.2+4 أُرسلت Telegram (run 49561197742) لفحص محمد؛ رفع المتاجر موقوف حتى أمره بعد الفحص.\nإصلاحات هذه النسخة: بانر فوق bottom bar، rewarded ظاهر قبل استنفاد المجاني، هوية برتقالية غيمة بيضاء مميزة.\nApple: copyright ‏2026 ROID GRUP E-TICARET LIMITED SIRKETI، release MANUAL، contentRights DOES_NOT_USE_THIRD_PARTY_CONTENT، es-MX كاملة، keywords 100/100/100، header+search موضوعة 6/6 كل locale، screenshots ‏10×6.7\" + 10×6.1\" + 10×iPad كل لغة COMPLETE، availability 175/175، pricing مجاني.\nGoogle Play: draft ‏1.0.1 vc3، listings/images كاملة، المنتجات 6 ACTIVE.\nحقول بلا API وإجاباتها الجاهزة للنسخ كما هي في هذه الصفحة (App Privacy / Data Safety / Declarations)."
-    },
-    {
-      "label": "الحالة 2026-12-15 — إصلاح كراش وإرسال جارٍ",
-      "value": "بنك الأسئلة 1,247 (concepts 213، security 293، services 471، billing 270). مجاني 370 (75/100/100/95 — 35% لكل مجال بسقف 100)، rewarded يفتح +10، fail-closed عند فشل RevenueCat.\nGoogle Play production: 1.0.0 code 2 أُرسل ثم يُستبدل بـ 1.0.1 code 3 بعد إصلاح كراش R8/WorkDatabase_Impl. APK مصحّح Telegram run 49542338541، release verify run 49540579236.\nApple app 6847135948: المنتجات الستة READY_TO_SUBMIT، availability 175/175، الإرسال جارٍ 2026-12-15.\nPrivacy: https://roidnet.com/links/app-privacy.html\nTerms: https://roidnet.com/links/app-terms.html\nContact phone: +905510185488"
-    },
-    {
-      "label": "المنتجات والأسعار 2026-12-15 (Play/Apple/RevenueCat متطابقة USD)",
-      "value": "pro_weekly $4.99 · pro_monthly $9.99 · pro_yearly $39.99 · pro_yrdisc $24.99 (welcome) · pro_lifetime $49.99 · pro_lifetime_discount $29.99 (welcome).\nRevenueCat proj56fb58a2، تطبيقات app00201d6779 (Android) / app8a309e81cc (iOS)، entitlement pro، offerings default + welcome."
-    },
-    {
-      "label": "AdMob 2026-12-15 + خطوة مالك UMP",
-      "value": "Publisher 1953373847953177. Android app ca-app-pub-1953373847953177~8927798369: banner /6301635023، interstitial /4116269477، rewarded /6255347651، native /2725672892، app-open /3629184316.\niOS app ca-app-pub-1953373847953177~3483899991: banner /5264206322، interstitial /7786427889، rewarded /8544654980، native /5918491641، app-open /1979246630.\n⚠️ خطوة مالك: نموذج UMP consent غير مهيّأ في AdMob (ظهر consent misconfiguration باللوغ) — يلزم إنشاء/نشر نموذج UMP من كونسول AdMob."
-    },
-    {
-      "label": "إجابات جاهزة للنسخ — App Privacy / Data Safety / Declarations (docs/store)",
-      "value": "المصدر: docs/store/store-forms.md + docs/store/data-safety.md في ريبو التطبيق (ads-on).\n\n[Apple App Privacy]\nTracking: Yes (ATT). Device ID — Third-Party Advertising, not linked, tracking yes. User ID (RevenueCat anonymous) — App Functionality, not linked. Purchase History — App Functionality, not linked. Linked to you: none. No location/personal info/crash/analytics SDK.\n\n[Play Data Safety]\nAdvertising ID: collected yes, shared yes (Google/AdMob), purpose Advertising or marketing, optional where consent required (UMP before SDK start; ATT on iOS). Purchase history: collected yes, shared no, App functionality. Device or other IDs: collected yes, shared no, App functionality (RevenueCat anonymous ID). Everything else NOT collected (location, personal info, messages, photos, audio, files, calendar, contacts, health, browsing, app activity, crash logs, search history). Encrypted in transit: yes. Deletion request: yes via info@roidnet.com; on-device data clearable. No account.\n\n[Declarations]\nPlay: Education, contains ads Yes, in-app purchases Yes, IARC all No except digital purchases Yes + ads Yes. Apple: Education, age 4+ (all content None, no UGC/unrestricted web/gambling), encryption No (ITSAppUsesNonExemptEncryption=false), review notes filled, no demo account."
-    },
-    {
-      "label": "Apple store state - 2026-12-14 evening",
-      "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 9 screenshots per locale, the current designed set, all COMPLETE. Products READY_TO_SUBMIT: pro_monthly US$6.99, pro_yearly US$24.99, pro_lifetime US$49.99. App Review notes written. Play blocked on the per-app grant."
-    },
-    {
-      "label": "Play Data Safety - 2026-12-14",
-      "value": "Play Data Safety answers in apps/data-safety/awscloudpractitioner.csv, ready for the console export. Data types: Device or other IDs, App interactions, Crash logs, Diagnostics, Purchase history. No location, no account, no user IDs. Account creation: none. Data deletion: not applicable. Encrypted in transit: yes. Cross-checked against the Apple App Privacy block on this page: Apple declares Device ID, Advertising Data, Product Interaction, Crash Data, Performance Data, Purchase History, and Play declares Device or other IDs (which covers Apple's Device ID and Advertising Data), App interactions, Crash logs, Diagnostics, Purchase history. Same facts, same purposes, so the two forms do not disagree."
-    },
-    {
-      "label": "Screenshots - designed set uploaded 2026-12-14",
-      "value": "Apple now holds 10 screenshots in en-US and 10 in ar-SA, the designed frames in 01..10 order, all COMPLETE. The four old frames were deleted first, so the set is the design order. Header (3840x1646) and search (3840x2560) assets are prepared in the repo but cannot be placed by API; they are a console step. The five four-screen apps stay at four: that is how many screens the app has."
-    },
-    {
-      "label": "App Store assets to place in the console (download from here)",
-      "value": "Product page header, English - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/awscloudpractitioner/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png\nProduct page header, Arabic - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/awscloudpractitioner/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png\nSearch results asset, English - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/awscloudpractitioner/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png\nSearch results asset, Arabic - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/awscloudpractitioner/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png\nThese two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version."
-    },
-    {
-      "label": "What is still waiting on Muhammad - 2026-12-14",
-      "value": "- Play: the per-app service-account grant (every Play call returns 403 until it lands)\n- Play: his word on the upload keys\n- Apple: a glance at the Paid Applications agreement, tax and banking (the API cannot confirm it)\n- Apple: placing the product page header and search results asset in the console (no API resource; links are on this page)"
-    },
-    {
-      "label": "Screenshots re-uploaded - 2026-12-14 late",
-      "value": "Apple holds 9 screenshots per locale after the empty-screen pass: the old set was deleted, the new frames uploaded in filename order, all COMPLETE. What changed: The stats frame was removed and the search frame now shows a real query with 45 results."
-    }
-  ],
+  "status": "2026-12-15: Google Play production 1.0.4 code6 SENT for review (commit changesNotSentForReview=false 200, run 49624355196; read-back draft code6, listings/images complete, 6 products ACTIVE). Apple 1.0.4 build7 VALID attached, MANUAL, availability 175/175, 6 products READY_TO_SUBMIT; submission BLOCKED by owner-only console items: publish App Privacy data usages + compliance forms (security/AI-generated) in App Store Connect, then resubmit one submission version+6 products+group (run 49677471675, 409 APP_DATA_USAGES_REQUIRED). Native ad MediaView fixed both platforms; APK 1.0.4+6 Telegram msg 27656 only copy.",
   "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/awscloudpractitioner.csv",
   "appStoreAssets": {
     "note": "Header+search assets placed 6/6 per locale (en-US/ar-SA/es-MX) 2026-12-15; files below kept as source copies.",
