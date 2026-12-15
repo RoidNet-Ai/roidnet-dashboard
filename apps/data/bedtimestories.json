@@ -212,7 +212,7 @@
       }
     ],
     "reviewNotes": "Applied from repo and read-back matched, run 49555097406",
-    "knownDebt": "Screenshots 4/10 per locale/size (Omar). Build attach pending iOS build. Nothing submitted for review.",
+    "knownDebt": "Screenshots 4/10 per locale/size (Omar). Nothing submitted for review; MANUAL release.",
     "updatedAt": "2026-12-15",
     "revenuecat": {
       "project": "proj887309d9",
@@ -228,7 +228,8 @@
       ],
       "credentials": "Play SA + ASC key + subscription key + vendor configured=true"
     },
-    "name": "Bedtime Stories in Arabic"
+    "name": "Bedtime Stories in Arabic",
+    "build": "1.0 build 2 VALID attached (ios-build 49556335756, ios_publish 49561070001), not submitted"
   },
   "status": [
     {
@@ -246,7 +247,7 @@
   ],
   "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/bedtimestories.csv",
   "appStoreAssets": {
-    "note": "These two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version.",
+    "note": "Header + search placements exist live en-US+ar-SA (verified run 49555637261); files below are the placed sources.",
     "files": [
       {
         "label": "Product page header, English - 3840x1646",
