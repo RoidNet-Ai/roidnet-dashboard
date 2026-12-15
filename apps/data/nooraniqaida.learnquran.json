@@ -179,6 +179,10 @@
   "held": false,
   "status": [
     {
+      "label": "Apple EULA/availability fix 2026-12-15",
+      "value": "Version 1.1.1 WAITING_FOR_REVIEW, build 16 VALID, releaseType MANUAL (was AFTER_APPROVAL). Labeled Terms of Use (EULA) + Privacy links now in App Store description all 9 locales (ar-SA bn-BD de-DE en-US es-ES fr-FR id tr ur-PK), PATCH 200 x9 run 49521504538; repo metadata sources updated PR #64. appAvailability was missing (404) -> created all territories 201 run 49521676347, verified 175/175 available incl TUR/USA, availableInNewTerritories=true, independent verify run 49521944195. Nothing manual."
+    },
+    {
       "label": "حالة المراجعة 2026-12-13",
       "value": "النسخة 1.1.1 (Apple 201 / Play 16) — Apple: REJECTED — submission UNRESOLVED_ISSUES (workflow 49080041519 / تأكيد 49080707007). Google Play: production completed (workflow 49080053130 / تأكيد 49080796026)، بعد أن كانت draft بتاريخ 2026-12-12. سبب رفض Apple غير مكشوف بالـAPI؛ النص في Resolution Center/الإيميل هو الدليل."
     },
