@@ -158,6 +158,10 @@
  "phone": "+905510185488",
  "status": [
   {
+   "label": "فحص وقائي Apple 2026-12-15",
+   "value": "النسخة 1.0.1 WAITING_FOR_REVIEW. فحص حي (asc_preventive_check inspect 49522723283) وجد: وصف en-US/ar-SA فيه رابطا Terms/Privacy موسومين لكن بلا (EULA)، appAvailability غير موجود (0 دولة)، releaseType=AFTER_APPROVAL. أُصلح بالAPI دون سحب النسخة: وسم Terms of Use (EULA)/شروط الاستخدام (EULA) + Privacy Policy/سياسة الخصوصية باللغتين (PATCH 200)، releaseType=MANUAL (PATCH 200، apply 49522857175)، إنشاء appAvailability كل الدول (POST /v2/appAvailabilities 201، apply 49526923171). تحقق مستقل inspect 49528887054: الوصفان مكتملان، التوفر 175/175 incl TUR/USA، availableInNewTerritories=true، releaseType MANUAL، RESULT OK. أداة قابلة لإعادة التشغيل: asc_preventive_check.yml (PRs #39-#42 في ريبو التطبيق)."
+  },
+  {
    "label": "حالة المراجعة 2026-12-13",
    "value": "النسخة 1.0.1 (18) — Apple: REJECTED — submission UNRESOLVED_ISSUES (workflow 49079944072 / تأكيد 49080674749). Google Play: production completed (workflow 49079957013 / تأكيد 49080752367)، بعد أن كانت draft بتاريخ 2026-12-12. سبب رفض Apple غير مكشوف بالـAPI؛ النص في Resolution Center/الإيميل هو الدليل."
   },
