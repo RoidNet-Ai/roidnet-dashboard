@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.photo.pdf.scan",
  "bundle": "com.roidnet.photo.pdf.scan",
- "version": "1.0.2+5",
+ "version": "1.0.3+6",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -127,8 +127,8 @@
   "bundleId": "com.roidnet.photo.pdf.scan",
   "appId": "6847138170",
   "name": "Photo to PDF & Compress",
-  "state": "PREPARE_FOR_SUBMISSION (1.0, MANUAL release, copyright 2026 RoidNet, no build uploaded, no submission — upload only after Muhammad APK test + order)",
-  "version": "1.0",
+  "state": "PREPARE_FOR_SUBMISSION (1.0.3, MANUAL, copyright 2026 RoidNet, availability 175/175; iOS build queued on GitHub macOS, not yet submitted)",
+  "version": "1.0.3",
   "releaseType": "MANUAL",
   "buildAttached": false,
   "ageRating": "FOUR_PLUS",
@@ -136,7 +136,7 @@
    "en-US",
    "ar-SA"
   ],
-  "screenshots": "10 screenshots x 2 sizes x 2 locales, all COMPLETE",
+  "screenshots": "10 x iPhone 6.7 + 10 x iPhone 6.1 + 10 x iPad per locale en-US/ar-SA, all COMPLETE (49634690893); app name on top, website row in settings shot",
   "headerSearchAssets": "Header + search placed for both locales (probe run 49557671116)",
   "availability": "175/175 territories available",
   "products": [
@@ -160,21 +160,33 @@
    },
    {
     "store": "Apple",
+    "id": "pro_yearly_discount",
+    "price": "$14.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "Apple",
     "id": "pro_lifetime",
     "price": "$39.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "Apple",
+    "id": "pro_lifetime_discount",
+    "price": "$24.99",
     "state": "READY_TO_SUBMIT"
    }
   ],
   "legacyProducts": "photo_pdf_scan_lifetime still exists detached: Apple READY_TO_SUBMIT — do not submit",
   "reviewNotes": "Complete, filled 2026-12-15 (purpose, free/rewarded/paid access, products, AdMob/RevenueCat, on-device processing, no demo account)",
-  "descriptions": "en-US + ar-SA with labeled Terms of Use (EULA) + Privacy Policy footer; copyright 2026 RoidNet",
-  "knownDebt": "No build uploaded and no review submission yet — by design until Muhammad tests APK and orders upload. App Privacy questionnaire console-only (paste-ready above).",
+  "descriptions": "en-US + ar-SA exact Terms of Use (EULA) + Privacy Policy footer lines, read-back True both (49640822644); links HTTP 200",
+  "knownDebt": "iOS build queued (GitHub macOS queue cancelled twice); submit version+6 products+group once build VALID/attached. App Privacy questionnaire console-only paste-ready. Legacy photo_pdf_scan_lifetime detached, excluded from submission.",
   "updatedAt": "2026-12-15"
  },
  "status": [
   {
-   "label": "Status 2026-12-15 late evening — generalizations proven, APK awaiting Muhammad test",
-   "value": "Version 1.0.2+5. Latin digits, WhatsApp button only (Syrian number, never shown), discount paywall with real yearly_discount $14.99/lifetime_discount $24.99 matched Play ACTIVE/Apple READY_TO_SUBMIT/RevenueCat welcome offering, 5 ad formats preloaded (banner above bottom bar, native labelled, interstitial after export, app-open on resume, rewarded entry on home) proven loaded on release emulator run 49621201504 (rewarded+app-open shown). New distinct icon, competitor gaps docs/competitor-gaps.md. Apple: iPhone 6.7+6.1 and iPad 10/locale, header+search placed en/ar, availability 175/175, MANUAL, copyright, EULA+Privacy footers, review notes updated. APK 1.0.2+5 to Telegram msg 27658, old deleted, one remains. No upload/review before Muhammad tests and orders."
+   "label": "Status 2026-12-15 night — Muhammad ordered upload",
+   "value": "1.0.3+6: scan line repeats down/up, app name on top (not RoidNet), website button in settings, WhatsApp dev-intent message, Latin digits, discount paywall. Release emulator 49629078108 ALIVE (banner/interstitial/rewarded/app-open loaded, rewarded+app-open shown, native not-loaded that run, interstitial loaded not shown - system share dialog). APK Telegram msg 27662, old 27658 deleted, one remains (49637913595). Play production draft 1.0.3(6) sent for review. Apple 1.0.3 MANUAL 175/175 awaiting iOS build. RevenueCat: only one matching project proj327a4ced among 29, CI key hashes match its iOS/Android public keys (49641579278); no duplicate project found in this account."
   },
   {
    "label": "Free tier + rewarded",
@@ -302,16 +314,24 @@
  "email": "info@roidnet.com",
  "repoUrl": "https://github.com/RoidNet-Ai/photo.pdf.scan",
  "playName": "Photo to PDF Converter",
- "versionName": "1.0.2",
- "versionCode": 5,
- "buildLabel": "1.0.2+5",
+ "versionName": "1.0.3",
+ "versionCode": 6,
+ "buildLabel": "1.0.3+6",
  "phone": "+905510185488",
  "storeTitle": "Photo to PDF & Compress",
  "freeTier": "Free: 2 of 6 paperwork guides + 10 pages per document. Rewarded ad: +1 guide (max 2/day) and +10 pages. Fail-closed if RevenueCat fails; Pro unlocks all guides/pages and removes ads.",
  "googlePlay": {
   "package": "com.roidnet.photo.pdf.scan",
-  "production": [],
-  "productionNote": "Production empty. NO upload/submission before Muhammad tests APK 1.0.2+5 and explicitly orders upload. Note: Play auto-sends listing changes for review by its own policy.",
+  "production": [
+   {
+    "status": "draft",
+    "versionCodes": [
+     "6"
+    ],
+    "name": "1.0.3"
+   }
+  ],
+  "productionNote": "Production draft 1.0.3 (6) committed with changesNotSentForReview=false (run 49637449948); read-back track production draft [6] with en-US+ar release notes (49640828470). Exact Terms of Use (EULA)+Privacy footer True en-US/ar. Images 8+feature+icon per language (49634697539).",
   "listings": "en-US + ar live with labeled Terms of Use (EULA) + Privacy footer, contact info@roidnet.com / +905510185488",
   "images": "icon 1 + feature graphic 1 + phone screenshots 8 per language en/ar (verified run 49556057505)",
   "products": [
@@ -331,8 +351,18 @@
     "state": "ACTIVE (174 regions)"
    },
    {
+    "id": "pro_yearly_discount",
+    "price": "$14.99",
+    "state": "ACTIVE (174 regions)"
+   },
+   {
     "id": "pro_lifetime",
     "price": "$39.99",
+    "state": "ACTIVE (174 regions)"
+   },
+   {
+    "id": "pro_lifetime_discount",
+    "price": "$24.99",
     "state": "ACTIVE (174 regions)"
    }
   ],
@@ -345,7 +375,7 @@
   "offering": "default (4 packages: weekly/monthly/yearly/lifetime) + welcome (yearly_discount/lifetime_discount)",
   "products": "pro_weekly $2.99 / pro_monthly $4.99 / pro_yearly $24.99 / pro_yearly_discount $14.99 / pro_lifetime $39.99 / pro_lifetime_discount $24.99 (competitor study docs/competitor-gaps.md)",
   "credentials": "All credentials true (Play + Apple configured)",
-  "note": "Documented caution: RevenueCat Play identifiers in bare format are confirmed at first sandbox purchase.",
+  "note": "Audit 49641579278: 29 projects listed, exactly one matches photo.pdf.scan/bundle (proj327a4ced); CI RC key hashes match its production public keys both platforms; credentials configured; customers present (5 in first page). No duplicate project in this RevenueCat account/key. Legacy product photo_pdf_scan_lifetime detached from entitlement/offerings, excluded from Apple submission.",
   "legacyProducts": "photo_pdf_scan_lifetime detached — do not submit",
   "updatedAt": "2026-12-15"
  }
