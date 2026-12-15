@@ -174,7 +174,7 @@
   "ar": "قائمة التجهيز لكل رحلة",
   "name": "Packing List & Trip Templates",
   "package": "com.roidnet.travel.packinglist",
-  "version": "1.0.0+1",
+  "version": "1.0.0+3",
   "current": true
  },
  {
