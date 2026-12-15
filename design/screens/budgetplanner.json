@@ -21,28 +21,32 @@
       "en": "EVERY BILL IN ONE MONTH VIEW",
       "ar": "كل فاتورة في نظرة شهرية",
       "pill_en": "ADD A BILL IN A TAP",
-      "pill_ar": "أضف فاتورة بلمسة"
+      "pill_ar": "أضف فاتورة بلمسة",
+      "file_ar": "ar-01-home.png"
     },
     {
       "file": "02-course.png",
       "en": "TWELVE SHORT LESSONS",
       "ar": "اثنا عشر درساً قصيراً",
       "pill_en": "THE SPLIT",
-      "pill_ar": "التقسيم"
+      "pill_ar": "التقسيم",
+      "file_ar": "ar-02-course.png"
     },
     {
       "file": "03-lesson.png",
       "en": "READ ONE IDEA AT A TIME",
       "ar": "اقرأ فكرة واحدة في كل مرة",
-      "pill_en": "LESSON 1",
-      "pill_ar": "الدرس ١"
+      "pill_en": "A QUESTION AFTER EACH LESSON",
+      "pill_ar": "سؤال بعد كل درس",
+      "file_ar": "ar-03-lesson.png"
     },
     {
       "file": "04-calculator.png",
       "en": "SPLIT A MONTHLY INCOME",
       "ar": "قسّم دخلاً شهرياً",
       "pill_en": "50 / 30 / 20",
-      "pill_ar": "٥٠ / ٣٠ / ٢٠"
+      "pill_ar": "٥٠ / ٣٠ / ٢٠",
+      "file_ar": "ar-04-calculator.png"
     }
   ],
   "deep": "#3A2415"

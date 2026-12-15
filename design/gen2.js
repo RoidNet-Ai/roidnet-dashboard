@@ -66,7 +66,7 @@ html,body{margin:0;padding:0;width:${W}px;height:${H}px;overflow:hidden;
 <div class="vig"></div>
 <div id="head">${sc[loc]}</div>
 <div id="sub">${sc['pill_'+loc]}</div>
-<div id="panel"><img src="file://${s.shot_dir}/${sc.file}"></div>`;
+<div id="panel"><img src="file://${s.shot_dir}/${(loc==='ar' && sc.file_ar) ? sc.file_ar : sc.file}"></div>`;
 }
 
 (async()=>{
