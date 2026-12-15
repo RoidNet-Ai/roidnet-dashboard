@@ -1,216 +1,233 @@
 {
-  "id": "walkingplan",
-  "verifiedStorePage": true,
-  "name": "Walking Plan for Beginners",
-  "ar": "خطة المشي: ابدأ من الصفر",
-  "storeTitle": "Walking Plan for Beginners",
-  "deviceName": {
-    "android": "خطة المشي",
-    "ios": "خطة المشي"
+ "id": "walkingplan",
+ "verifiedStorePage": true,
+ "name": "Walking Plan: Start From Zero",
+ "ar": "خطة المشي: ابدأ من الصفر",
+ "storeTitle": "Walking Plan: Start From Zero",
+ "deviceName": {
+  "android": "خطة المشي",
+  "ios": "خطة المشي"
+ },
+ "package": "com.roidnet.walkingplan",
+ "bundle": "com.roidnet.walkingplan",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Walking Plan: Start From Zero",
+   "short": "Walking Plan for beginners: follow today's walk with a pace guide and timer.",
+   "full": "Walking Plan helps beginners build a walking routine without having to choose the length of every walk. Open the app to see today's session, check the time and pace, then start the timer. The plan is for people starting from zero as well as people who already walk and want a more regular schedule.\n\n🚶 Choose the schedule that fits your starting point\n✅ Starting from zero is an eight-week plan with three walks a week. Sessions range from 5 to 25 minutes.\n✅ I walk a little runs for six weeks, with four walks a week and sessions from 10 to 35 minutes.\n✅ I walk most days runs for four weeks, with four walks a week and sessions from 20 to 45 minutes.\n✅ Across the three schedules there are 66 walks. Each session gives a time, a suggested pace, an outdoor route note and an indoor alternative.\n\n⏱️ Know what to do today\nRead the session note before you start. It tells you what kind of pace to aim for and gives a reason the session is arranged that way. Use the timer to follow the walking time instead of watching the clock. If rain or another practical problem makes the outdoor option unsuitable, look at the indoor alternative.\n\nThe pace note is guidance, not a measurement of how hard your body is working. Choose a suitable place to walk and take a break if you need one. You do not have to walk a specific route or use a treadmill to follow the plan.\n\n📅 Return after a missed week\nWhen you come back after a gap, you can continue from where you stopped or go back one week for an easier return. You do not need to start the whole plan again. Use the shorter option if the previous session feels too ambitious after time away.\n\nStart with the beginner plan when you are building a habit. The two other plans are part of a one-time unlock if you already walk more often and want a different schedule. The app shows the session lengths so you can compare the plans before choosing one.\n\n📝 Read the next session before you set out\nLook at the time and route note before deciding where to walk. If you expect to turn around partway through, allow enough time for the return. Read the indoor alternative before a wet day rather than discarding the session. These notes give you options; the app does not choose a route for you.\n\n📱 Simple walking guidance, offline\nThe plans and timer work without an account or internet connection and are available in English and Arabic. This is a walking schedule, not a calorie counter or a weight-loss program. It gives you a time and a suggested pace; it does not calculate how many calories you used or make a prediction about your weight.\n\nℹ️ Health note\nThe app does not diagnose or treat a condition. Talk with a doctor before you start if you have a heart condition, high blood pressure, diabetes or joint or back problems; if you are pregnant; or if you have not been active for a long time. Stop and rest if you feel chest pain, dizziness or unusual shortness of breath, and seek medical help.\n\nFor support and inquiries: info@roidnet.com\n\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html"
   },
-  "package": "com.roidnet.walkingplan",
-  "bundle": "com.roidnet.walkingplan",
-  "version": "1.0.0+1",
-  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-privacy.html?utm_source=walkingplan",
-  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-terms.html?utm_source=walkingplan",
-  "android": [
-    {
-      "loc": "en-US",
-      "title": "Walking Plan: Start From Zero",
-      "short": "A simple walking plan for beginners: today's walk, a timer, no numbers.",
-      "full": "A walking plan for people who are starting from zero.\n\nOpen the app and it tells you one thing: today's walk, and how long it takes. Start the timer, walk, and it tells you when to stop. That is the whole app.\n\nWHAT IS INSIDE\n- Three plans, written for this app: Starting from zero (8 weeks, 3 walks a week, 5 to 25 minutes), I walk a little (6 weeks, 4 walks a week, 10 to 35 minutes), and I walk most days (4 weeks, 4 walks a week, 20 to 45 minutes).\n- 66 walks in total. Every walk has a pace, an outdoor route note, an indoor alternative for rainy days, and one line that explains why the plan is shaped that way.\n- A missed week does not restart you. If it has been a while, the app offers to pick up where you stopped, or to step back one week for an easier return.\n- Works offline. No account. No ads.\n\nWHAT THIS APP DOES NOT DO\nNo calorie counting. No weight promises. No numbers about your body. It gives you a walk, and that is all.\n\nHEALTH NOTE\nThis is a plan, not medical advice. It does not diagnose or treat anything. If you have a heart condition, high blood pressure, diabetes, joint or back problems, you are pregnant, or you have not been active for a long time, check with a doctor before you start. Stop and rest if you feel chest pain, dizziness, or unusual shortness of breath, and seek medical help.\n\nArabic and English are both included."
-    },
-    {
-      "loc": "ar",
-      "title": "خطة المشي: ابدأ من الصفر",
-      "short": "خطة مشي بسيطة للمبتدئين: مشية اليوم، مؤقت، وبلا أرقام عن جسمك.",
-      "full": "خطة مشي لمن يبدأ من الصفر.\n\nتفتح التطبيق فيخبرك بشيء واحد: مشية اليوم، وكم تستغرق. تبدأ المؤقت، تمشي، ويخبرك متى تتوقف. هذا هو التطبيق كله.\n\nما في الداخل\n- ثلاث خطط مكتوبة لهذا التطبيق: أبدأ من الصفر (٨ أسابيع، ٣ مشيات أسبوعيًا، من ٥ إلى ٢٥ دقيقة)، أمشي قليلًا (٦ أسابيع، ٤ مشيات أسبوعيًا، من ١٠ إلى ٣٥ دقيقة)، وأمشي معظم الأيام (٤ أسابيع، ٤ مشيات أسبوعيًا، من ٢٠ إلى ٤٥ دقيقة).\n- ٦٦ مشية في المجموع. لكل مشية سرعة، وملاحظة طريق في الخارج، وبديل داخلي لأيام المطر، وسطر واحد يشرح لماذا بُنيت الخطة بهذا الشكل.\n- إذا فوّت أسبوعًا لا تعود من الصفر: يعرض عليك التطبيق أن تكمل من حيث توقفت، أو أن ترجع أسبوعًا واحدًا لعودة أسهل.\n- يعمل دون إنترنت. بلا حساب. بلا إعلانات.\n\nما لا يفعله التطبيق\nلا يحسب السعرات. لا يَعِد بالوزن. لا يعطيك أرقامًا عن جسمك. يعطيك مشية، وهذا كل شيء.\n\nملاحظة صحية\nهذه خطة، وليست نصيحة طبية. لا تشخّص ولا تعالج شيئًا. إن كان لديك مرض في القلب أو ضغط مرتفع أو سكري أو مشاكل في المفاصل أو الظهر، أو كنت حاملًا، أو لم تكن نشيطًا منذ مدة طويلة، فاستشر طبيبًا قبل أن تبدأ. توقف واسترح إن شعرت بألم في الصدر أو دوخة أو ضيق نفس غير معتاد، واطلب المساعدة الطبية.\n\nالتطبيق بالعربية والإنجليزية."
-    }
-  ],
-  "ios": [],
-  "playAnswers": [
-    {
-      "key": "notifications",
-      "value": "No",
-      "note": "لا يصرّح البيان المدمج بإذن إشعارات أو مستقبل لإعادة جدولتها."
-    },
-    {
-      "key": "ads",
-      "value": "No",
-      "note": "لا SDK لعرض الإعلانات في شجرة الإصدار، ولا AD_ID أو نشاط AdMob في البيان المدمج للبناء المدقّق."
-    }
-  ],
-  "appleAnswers": [
-    {
-      "key": "ageRating",
-      "value": "4+",
-      "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
-    },
-    {
-      "key": "encryption",
-      "value": "No",
-      "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
-    },
-    {
-      "key": "review",
-      "value": "Filled",
-      "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
-    }
-  ],
-  "playUploadNote": "يوثّق RELEASE.md بناء ملف AAB موقّع من خلال سير عمل الإصدار. لم يُتحقق هنا من وجود ملف رفع جاهز أو سجل على Google Play.",
-  "source": "https://github.com/RoidNet-Ai/walkingplan",
-  "playTags": [
-    {
-      "label": "Health & fitness",
-      "reason": "خطط مشي متدرجة للمبتدئين."
-    },
-    {
-      "label": "Workout",
-      "reason": "جلسات مشي موجهة."
-    },
-    {
-      "label": "Activity tracker",
-      "reason": "يسجّل الجلسات المكتملة والتقدّم في الخطة."
-    },
-    {
-      "label": "Clock, alarm & timer",
-      "reason": "مؤقت يعدّ الوقت المتبقي لجلسة المشي."
-    }
-  ],
-  "appPrivacy": {
-    "tracking": [
-      "None. Nothing the app collects is used to track across apps or websites."
-    ],
-    "linked": [
-      "None. The app has no account, no login and no identifier that names the user."
-    ],
-    "notLinked": [
-      "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
-      "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
-      "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
-      "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
-      "Purchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No"
-    ],
-    "release": "Checked against the iOS Info.plist and AppConfig in the repo on 2026-12-14; re-verify against the uploaded build before submitting.",
-    "confirm": "Before submitting: confirm the UMP iOS ATT setting on the two apps that declare tracking, and that no analytics SDK was added to the build.",
-    "sourceCommit": "repo HEAD 2026-12-14",
-    "paste": "App Store Connect > Apps > Walking Plan for Beginners > App Privacy\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 7 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No\nNo tracking declared: no NSUserTrackingUsageDescription in the iOS app, so the advertising identifier is not used to track.\nCoarse Location is not declared - no location permission in the iOS app."
+  {
+   "loc": "ar",
+   "title": "خطة المشي للمبتدئين مع مؤقت",
+   "short": "خطة المشي للمبتدئين: تابع مشية اليوم واعرف مدتها وابدأ المؤقت.",
+   "full": "خطة المشي للمبتدئين تساعدك على اختيار مشية اليوم من غير أن تحدد مدتها بنفسك كل مرة. افتح التطبيق لتعرف طول المشية والوتيرة المقترحة، ثم شغّل المؤقت. يمكنك البدء من الصفر أو اختيار جدول آخر إذا كنت تمشي بالفعل وتريد الانتظام.\n\n🚶 اختر الخطة بحسب مستوى نشاطك\n✅ خطة البدء من الصفر تمتد ثمانية أسابيع، وفيها ثلاث مشيات أسبوعيا، تتدرج مدتها من ٥ إلى ٢٥ دقيقة.\n✅ خطة من يمشي قليلا تمتد ستة أسابيع، وفيها أربع مشيات أسبوعيا، وتتراوح مدتها بين ١٠ و٣٥ دقيقة.\n✅ خطة من يمشي معظم الأيام تمتد أربعة أسابيع، وفيها أربع مشيات أسبوعيا، تتراوح مدتها بين ٢٠ و٤٥ دقيقة.\n✅ هناك ٦٦ مشية في الخطط الثلاث. لكل واحدة مدة ووتيرة مقترحة وملاحظة للمشي في الخارج وبديل في مكان مغلق.\n\n⏱️ اعرف ما ستفعله في مشية اليوم\nاقرأ الملاحظة قبل البدء: توضح الوتيرة المقترحة وسبب ترتيب المشية بهذه الصورة. تابع الوقت بالمؤقت بدل مراقبة الساعة. وإذا صعّب المطر أو أي ظرف آخر المشي في الخارج، راجع الخيار الداخلي واختر مكانا يناسبك.\n\nالوتيرة إرشاد للمشي، وليست قياسا لجهد جسمك. تستطيع أن تستريح عند الحاجة. لا يتطلب اتباع الخطة مسارا بعينه أو جهاز مشي خاصا.\n\n📅 عد إلى الخطة بعد انقطاع\nإذا مضى أسبوع دون أن تمشي، يمكنك إكمال الخطة من حيث توقفت أو الرجوع أسبوعا واحدا لعودة أسهل. لا تحتاج إلى إعادة البرنامج من بدايته. اختر العودة التدريجية إذا أحسست أن المشية السابقة أصبحت أصعب بعد الانقطاع.\n\nخطة البدء من الصفر متاحة عند البدء. وتفتح دفعة واحدة الخطتين الأخريين إذا كنت تمشي أكثر وتريد جدولا مختلفا. راجع مدة المشي وعدد الأيام في الأسبوع لتعرف كيف يختلف كل خيار عن الآخر.\n\n📝 راجع المشية قبل الخروج\nاقرأ المدة وملاحظة الطريق قبل اختيار المكان. احسب وقت الرجوع إذا كنت ستعود من الطريق نفسه، واطلع على البديل الداخلي إذا توقعت تعذر المشي في الخارج. تعطيك الملاحظات خيارات للتخطيط، ولا تختار عنك طريقا معينا.\n\n📱 بالعربية والإنجليزية ودون اتصال\nتتوفر الخطط والمؤقت باللغتين وتعمل دون إنترنت ودون حساب. هذا جدول للمشي، لا حاسبة للسعرات ولا برنامج لإنقاص الوزن. يعطيك التطبيق مدة ووتيرة مقترحة، ولا يحسب ما حرقته من سعرات أو يتنبأ بما سيحدث لوزنك.\n\nℹ️ ملاحظة صحية\nالتطبيق لا يشخّص حالة صحية ولا يعالجها. استشر طبيبا قبل البدء إذا كان لديك مرض في القلب، أو ضغط مرتفع، أو سكري، أو مشكلات في المفاصل أو الظهر، أو كنت حاملا، أو لم تمارس النشاط منذ مدة طويلة. توقف واسترح واطلب المساعدة الطبية إذا شعرت بألم في الصدر أو دوخة أو ضيق نفس غير معتاد.\n\nللدعم والاستفسارات: info@roidnet.com\n\nسياسة الخصوصية (Privacy Policy): https://roidnet.com/links/app-privacy.html\nشروط الاستخدام (Terms of Use (EULA)): https://roidnet.com/links/app-terms.html"
+  }
+ ],
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Walking Plan: Start From Zero",
+   "subtitle": "3 plans, 66 walks, a timer",
+   "keywords": "fitness,habit,beginner,outdoors,indoors,pace,routine,no equipment,workout",
+   "description": "A walking plan for beginners and anyone starting from zero.\n\nOpen the app and it tells you one thing: today's walk, and how long it takes. Start the timer, walk, and it tells you when to stop. That is the whole app.\n\nWHAT IS INSIDE\n- Three plans, written for this app: Starting from zero (8 weeks, 3 walks a week, 5 to 25 minutes), I walk a little (6 weeks, 4 walks a week, 10 to 35 minutes), and I walk most days (4 weeks, 4 walks a week, 20 to 45 minutes).\n- 66 walks in total. Every walk has a pace, an outdoor route note, an indoor alternative for rainy days, and one line that explains why the plan is shaped that way.\n- A missed week does not restart you. If it has been a while, the app offers to pick up where you stopped, or to step back one week for an easier return.\n- Works offline. No account.\n\nWHAT THIS APP DOES NOT DO\nNo calorie counting. No weight promises. No numbers about your body. It gives you a walk, and that is all.\n\nHEALTH NOTE\nThis is a plan, not medical advice. It does not diagnose or treat anything. If you have a heart condition, high blood pressure, diabetes, joint or back problems, you are pregnant, or you have not been active for a long time, check with a doctor before you start. Stop and rest if you feel chest pain, dizziness, or unusual shortness of breath, and seek medical help.\n\nArabic and English are both included.\n\nContains ads (Google AdMob).\n\nONE-TIME UNLOCK\nThe Starting from zero plan (24 walks) is free. A single one-time purchase unlocks the other two plans (42 more walks) forever. There is no subscription.\n\nSupport: info@roidnet.com\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html"
   },
-  "playType": "App",
-  "playCategoryRecommendation": "Health & Fitness",
-  "androidAudit": {
-    "title": "com.roidnet.walkingplan · 1.0.0 (1) · 6a4ae45",
-    "run": "https://github.com/RoidNet-Ai/walkingplan/actions/runs/49091420646",
-    "manifest": "بيان الإصدار المدمج: android.permission.INTERNET, android.permission.ACCESS_NETWORK_STATE, com.android.vending.BILLING, com.roidnet.walkingplan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION. لا ميزات عتاد إلزامية، ولا AD_ID أو AdActivity. لا إذن للإشعارات ولا مستقبل لإعادة جدولتها عند الإقلاع.",
-    "graph": "شجرة تبعيات الإصدار: RevenueCat وPlay Billing، بلا SDK لـ AdMob أو تحليلات أو تقارير أعطال. ads-identifier تبعية لا تعرض إعلانات، وFirebase encoders تبعية ترميز ضمن Play Billing، لا Firebase Analytics.",
-    "dex": "قوائم DEX: بقيت مكوّنات RevenueCat وPlay Billing وPlay Core وبعض مراجع Google Sign-In بعد R8. الأسماء الأوسع في بناء التصحيح ليست دليلًا على استخدام الإعلانات أو تسجيل الدخول.",
-    "checkpoint": "تحقق من تطابق النسخة التي ترفعها مع هذا البناء قبل اعتماد الإجابات. لا يُعد هذا فحصًا لتشغيل خدمات الشبكة أو تصريح Data Safety كاملًا."
+  {
+   "loc": "ar-SA",
+   "name": "خطة المشي: ابدأ من الصفر",
+   "subtitle": "ثلاث خطط و٦٦ مشية",
+   "keywords": "مبتدئين,رياضة,مؤقت,صحة,لياقة,يومي,وتيرة,مطر,نشاط,دقائق",
+   "description": "خطة مشي لمن يبدأ من الصفر.\n\nتفتح التطبيق فيخبرك بشيء واحد: مشية اليوم، وكم تستغرق. تبدأ المؤقت، تمشي، ويخبرك متى تتوقف. هذا هو التطبيق كله.\n\nما في الداخل\n- ثلاث خطط مكتوبة لهذا التطبيق: أبدأ من الصفر (٨ أسابيع، ٣ مشيات أسبوعيًا، من ٥ إلى ٢٥ دقيقة)، أمشي قليلًا (٦ أسابيع، ٤ مشيات أسبوعيًا، من ١٠ إلى ٣٥ دقيقة)، وأمشي معظم الأيام (٤ أسابيع، ٤ مشيات أسبوعيًا، من ٢٠ إلى ٤٥ دقيقة).\n- ٦٦ مشية في المجموع. لكل مشية سرعة، وملاحظة طريق في الخارج، وبديل داخلي لأيام المطر، وسطر واحد يشرح لماذا بُنيت الخطة بهذا الشكل.\n- إذا فوّت أسبوعًا لا تعود من الصفر: يعرض عليك التطبيق أن تكمل من حيث توقفت، أو أن ترجع أسبوعًا واحدًا لعودة أسهل.\n- يعمل دون إنترنت. بلا حساب.\n\nما لا يفعله التطبيق\nلا يحسب السعرات. لا يَعِد بالوزن. لا يعطيك أرقامًا عن جسمك. يعطيك مشية، وهذا كل شيء.\n\nملاحظة صحية\nهذه خطة، وليست نصيحة طبية. لا تشخّص ولا تعالج شيئًا. إن كان لديك مرض في القلب أو ضغط مرتفع أو سكري أو مشاكل في المفاصل أو الظهر، أو كنت حاملًا، أو لم تكن نشيطًا منذ مدة طويلة، فاستشر طبيبًا قبل أن تبدأ. توقف واسترح إن شعرت بألم في الصدر أو دوخة أو ضيق نفس غير معتاد، واطلب المساعدة الطبية.\n\nالتطبيق بالعربية والإنجليزية.\n\nيحتوي التطبيق على إعلانات (Google AdMob).\n\nفتح لمرة واحدة\nخطة البدء من الصفر (٢٤ مشية) مجانية. ودفعة واحدة تفتح الخطتين الأخريين (٤٢ مشية إضافية) للأبد. لا يوجد اشتراك.\n\nالدعم: info@roidnet.com\nسياسة الخصوصية (Privacy Policy): https://roidnet.com/links/app-privacy.html\nشروط الاستخدام (Terms of Use (EULA)): https://roidnet.com/links/app-terms.html"
+  }
+ ],
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "Yes",
+   "note": "AdMob banner (UMP consent first). Advertising ID collected/shared with Google for advertising."
   },
-  "appleStore": {
-    "bundleId": "com.roidnet.walkingplan",
-    "appId": "6847137598",
-    "state": "PREPARE_FOR_SUBMISSION",
-    "ageRating": "FOUR_PLUS",
-    "locales": [
-      "en-US",
-      "ar-SA"
-    ],
-    "screenshots": "en-US 6, ar-SA 6, APP_IPHONE_67, all COMPLETE (designed set, replaced not appended)",
-    "products": [
-      {
-        "store": "app_store",
-        "id": "com.roidnet.walkingplan.pro_lifetime",
-        "price": "US$12.99",
-        "state": "READY_TO_SUBMIT"
-      }
-    ],
-    "reviewNotes": "set on appStoreReviewDetails",
-    "knownDebt": "Header and search assets are NOT placed: the App Store Connect API does not expose them (appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource), so they need the console. Remaining screenshot gap is a product fact, not a missing asset: five apps have four screens each.",
-    "updatedAt": "2026-12-14",
-    "revenuecat": {
-      "project": "proj899eda79",
-      "entitlement": "pro",
-      "offering": "default",
-      "packages": [
-        "pro_lifetime"
-      ],
-      "credentials": "app_store ASC key + vendor 91129713 pushed by API (skill CI route skipped: repos frozen)"
-    },
-    "name": "Walking Plan for Beginners",
-    "nameAcceptedOnBothStores": true
+  {
+   "key": "inAppPurchases",
+   "value": "Yes",
+   "note": "One lifetime unlock pro_lifetime, USD 9.99 base. No subscription."
   },
-  "status": [
-    {
-      "label": "Apple store state - 2026-12-14 evening",
-      "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 6 screenshots per locale, the designed set that replaced the earlier raw frames, all COMPLETE. Products READY_TO_SUBMIT: pro_lifetime US$12.99. App Review notes written. Play blocked on the per-app grant."
-    },
-    {
-      "label": "Store name - 2026-12-14 evening",
-      "value": "Apple accepted the Play title, so both stores now read \"Walking Plan for Beginners\". Subtitle and keyword field rewritten because the new name repeated them. Feature graphic claim stays a floor (see generator), so the listing does not state two different totals."
-    },
-    {
-      "label": "Play Data Safety - 2026-12-14",
-      "value": "Play Data Safety answers in apps/data-safety/walkingplan.csv, ready for the console export. Data types: Device or other IDs, App interactions, Crash logs, Diagnostics, Purchase history. No location, no account, no user IDs. Account creation: none. Data deletion: not applicable. Encrypted in transit: yes. Cross-checked against the Apple App Privacy block on this page: Apple declares Device ID, Advertising Data, Product Interaction, Crash Data, Performance Data, Purchase History, and Play declares Device or other IDs (which covers Apple's Device ID and Advertising Data), App interactions, Crash logs, Diagnostics, Purchase history. Same facts, same purposes, so the two forms do not disagree."
-    },
-    {
-      "label": "Screenshots - designed set uploaded 2026-12-14",
-      "value": "Apple now holds 6 screenshots in en-US and 6 in ar-SA, the designed frames in 01..06 order, all COMPLETE. The four old frames were deleted first, so the set is the design order. Header (3840x1646) and search (3840x2560) assets are prepared in the repo but cannot be placed by API; they are a console step. The five four-screen apps stay at four: that is how many screens the app has."
-    },
-    {
-      "label": "App Store assets to place in the console (download from here)",
-      "value": "Product page header, English - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/walkingplan/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png\nProduct page header, Arabic - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/walkingplan/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png\nSearch results asset, English - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/walkingplan/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png\nSearch results asset, Arabic - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/walkingplan/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png\nThese two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version."
-    },
-    {
-      "label": "What is still waiting on Muhammad - 2026-12-14",
-      "value": "- Play: the per-app service-account grant (every Play call returns 403 until it lands)\n- Play: his word on the upload keys\n- Apple: a glance at the Paid Applications agreement, tax and banking (the API cannot confirm it)\n- Apple: placing the product page header and search results asset in the console (no API resource; links are on this page)"
-    }
+  {
+   "key": "targetAudience",
+   "value": "18+",
+   "note": "General walking plan, not directed at children."
+  },
+  {
+   "key": "healthApps",
+   "value": "General wellness only",
+   "note": "Not a medical device; no diagnosis/treatment/monitoring; no health data or health permissions."
+  },
+  {
+   "key": "dataSafety",
+   "value": "Prepared",
+   "note": "Advertising ID shared (Google, advertising); purchase history + device/other IDs collected for app functionality; encrypted in transit; deletion via info@roidnet.com. Full copy-ready answers: walkingplan repo docs/store/store-forms.md."
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "ageRating",
+   "value": "4+",
+   "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
+  },
+  {
+   "key": "encryption",
+   "value": "No",
+   "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
+  },
+  {
+   "key": "review",
+   "value": "Filled",
+   "note": "App Review notes filled proactively (2690 chars, verified 2026-12-15): purpose, no-account access, free vs paid, pro_lifetime USD 9.99, RevenueCat/AdMob, no tracking, health disclaimer. Text: repo docs/store/app-review-notes.txt."
+  }
+ ],
+ "playUploadNote": "Play: production empty, internal 1.0.0 (1) only. Listings/images/product prepared via API 2026-12-15 (Play auto-sends metadata changes for this app; no track/release submitted). Upload waits for Muhammad's APK test and order.",
+ "source": "https://github.com/RoidNet-Ai/walkingplan",
+ "playTags": [
+  {
+   "label": "Health & fitness",
+   "reason": "خطط مشي متدرجة للمبتدئين."
+  },
+  {
+   "label": "Workout",
+   "reason": "جلسات مشي موجهة."
+  },
+  {
+   "label": "Activity tracker",
+   "reason": "يسجّل الجلسات المكتملة والتقدّم في الخطة."
+  },
+  {
+   "label": "Clock, alarm & timer",
+   "reason": "مؤقت يعدّ الوقت المتبقي لجلسة المشي."
+  }
+ ],
+ "appPrivacy": {
+  "tracking": [
+   "None. Nothing the app collects is used to track across apps or websites."
   ],
-  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/walkingplan.csv",
-  "appStoreAssets": {
-    "note": "These two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version.",
-    "files": [
-      {
-        "label": "Product page header, English - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/walkingplan/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Product page header, Arabic - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/walkingplan/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Search results asset, English - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/walkingplan/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
-      },
-      {
-        "label": "Search results asset, Arabic - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/walkingplan/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
-      }
-    ]
-  },
-  "plans": [
-    {
-      "n": "Pro مدى الحياة",
-      "p": "$12.99"
-    }
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
   ],
-  "tags": [
-    "Health & Fitness",
-    "Walking",
-    "Habit",
-    "Steps",
-    "Fitness"
+  "notLinked": [
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
+   "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
+   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Purchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No"
   ],
-  "playCat": "Health & Fitness",
-  "appleCat": "Health & Fitness",
-  "admob": {
-    "android": [],
-    "ios": []
+  "release": "Checked against the iOS Info.plist and AppConfig in the repo on 2026-12-14; re-verify against the uploaded build before submitting.",
+  "confirm": "Before submitting: confirm the UMP iOS ATT setting on the two apps that declare tracking, and that no analytics SDK was added to the build.",
+  "sourceCommit": "repo HEAD 2026-12-14",
+  "paste": "App Store Connect > Apps > Walking Plan for Beginners > App Privacy\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 7 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No\nNo tracking declared: no NSUserTrackingUsageDescription in the iOS app, so the advertising identifier is not used to track.\nCoarse Location is not declared - no location permission in the iOS app."
+ },
+ "playType": "App",
+ "playCategoryRecommendation": "Health & Fitness",
+ "androidAudit": {
+  "title": "com.roidnet.walkingplan · 1.0.0 (1) · 6a4ae45",
+  "run": "https://github.com/RoidNet-Ai/walkingplan/actions/runs/49091420646",
+  "manifest": "بيان الإصدار المدمج: android.permission.INTERNET, android.permission.ACCESS_NETWORK_STATE, com.android.vending.BILLING, com.roidnet.walkingplan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION. لا ميزات عتاد إلزامية، ولا AD_ID أو AdActivity. لا إذن للإشعارات ولا مستقبل لإعادة جدولتها عند الإقلاع.",
+  "graph": "شجرة تبعيات الإصدار: RevenueCat وPlay Billing، بلا SDK لـ AdMob أو تحليلات أو تقارير أعطال. ads-identifier تبعية لا تعرض إعلانات، وFirebase encoders تبعية ترميز ضمن Play Billing، لا Firebase Analytics.",
+  "dex": "قوائم DEX: بقيت مكوّنات RevenueCat وPlay Billing وPlay Core وبعض مراجع Google Sign-In بعد R8. الأسماء الأوسع في بناء التصحيح ليست دليلًا على استخدام الإعلانات أو تسجيل الدخول.",
+  "checkpoint": "تحقق من تطابق النسخة التي ترفعها مع هذا البناء قبل اعتماد الإجابات. لا يُعد هذا فحصًا لتشغيل خدمات الشبكة أو تصريح Data Safety كاملًا."
+ },
+ "appleStore": {
+  "bundleId": "com.roidnet.walkingplan",
+  "appId": "6847137598",
+  "state": "PREPARE_FOR_SUBMISSION (1.0, no build attached, releaseType MANUAL, copyright 2026 RoidNet)",
+  "ageRating": "FOUR_PLUS",
+  "locales": [
+   "en-US",
+   "ar-SA"
+  ],
+  "screenshots": "en-US + ar-SA: APP_IPHONE_67 x10 and APP_IPHONE_61 x10 each, all COMPLETE; header 3840x1646 + search 3840x2560 placements ACTIVE per locale",
+  "products": [
+   {
+    "store": "app_store",
+    "id": "com.roidnet.walkingplan.pro_lifetime",
+    "price": "US$9.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "play_store",
+    "id": "com.roidnet.walkingplan.pro_lifetime",
+    "price": "US$9.99 (TR 610.99)",
+    "state": "ACTIVE, 174 regions"
+   }
+  ],
+  "reviewNotes": "filled, 2690 chars, verified 2026-12-15",
+  "knownDebt": "None on store preparation. Awaiting Muhammad APK test before any upload/submission.",
+  "updatedAt": "2026-12-15",
+  "revenuecat": {
+   "project": "proj899eda79",
+   "entitlement": "pro",
+   "offering": "default + welcome",
+   "packages": [
+    "$rc_lifetime (both platform products)"
+   ],
+   "credentials": "ASC key + subscription key + vendor 91129713 + Play service account pushed from CI secrets, flags verified true 2026-12-15"
   },
-  "short": "A simple walking plan for beginners: today's walk, a timer, no numbers.",
-  "support": "info@roidnet.com",
-  "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/walkingplan",
-  "playName": "Walking Plan for Beginners"
+  "name": "Walking Plan: Start From Zero",
+  "nameAcceptedOnBothStores": true,
+  "availability": "175/175 territories available incl TUR/USA, availableInNewTerritories=true (verified run 49546434209)"
+ },
+ "status": [
+  {
+   "label": "Store preparation - 2026-12-15",
+   "value": "Play + Apple + RevenueCat prepared and live-verified (inspect run 49546434209, apply run 49544934769). Single product pro_lifetime USD 9.99 both stores (was Play $4.99 DRAFT / Apple $12.99). Play images 8+feature+icon per locale; Apple screenshots 10x2 sizes x2 locales COMPLETE, header+search ACTIVE. Apple MANUAL, copyright set, availability 175/175, review notes filled, EULA/Privacy footers both locales. NO upload/submission: waiting Muhammad APK test + order."
+  }
+ ],
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/walkingplan.csv",
+ "appStoreAssets": {
+  "note": "Header/search assets are placed and ACTIVE per locale (verified via placements API 2026-12-15); files below are the repo sources.",
+  "files": [
+   {
+    "label": "Product page header, English - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/walkingplan/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Product page header, Arabic - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/walkingplan/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Search results asset, English - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/walkingplan/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
+   },
+   {
+    "label": "Search results asset, Arabic - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/walkingplan/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
+   }
+  ]
+ },
+ "plans": [
+  {
+   "n": "Pro Lifetime (one-time, no subscription)",
+   "p": "$9.99"
+  }
+ ],
+ "tags": [
+  "Health & Fitness",
+  "Walking",
+  "Habit",
+  "Steps",
+  "Fitness"
+ ],
+ "playCat": "Health & Fitness",
+ "appleCat": "Health & Fitness",
+ "admob": {
+  "android": [],
+  "ios": []
+ },
+ "short": "Walking Plan for beginners: follow today's walk with a pace guide and timer.",
+ "support": "info@roidnet.com",
+ "email": "info@roidnet.com",
+ "repoUrl": "https://github.com/RoidNet-Ai/walkingplan",
+ "playName": "Walking Plan: Start From Zero"
 }
