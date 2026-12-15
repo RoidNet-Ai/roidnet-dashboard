@@ -9,7 +9,7 @@
   },
   "package": "com.roidnet.bedtimestories",
   "bundle": "com.roidnet.bedtimestories",
-  "version": "1.0.0+2",
+  "version": "1.0.0+2 (superseded, awaiting fixed build)",
   "privacy": "https://roidnet.com/links/app-privacy.html",
   "terms": "https://roidnet.com/links/app-terms.html",
   "android": [
@@ -17,15 +17,15 @@
       "loc": "en-US",
       "title": "Arabic Bedtime Stories to Read",
       "short": "Arabic Bedtime Stories: read aloud or listen, then talk about the story.",
-      "shortNote": "Repo listing accepted in Play edit (run 49555074106); commit held: Play forces auto-send for review, awaiting Muhammad order after APK test.",
-      "fullNote": "Full description from repo fastlane/metadata/android/en-US, with Terms/Privacy footer and phone +905510185488."
+      "shortNote": "Live on Play (run 49609136142): title/short/full + icon 1 + feature 1 + phone screenshots 8/8. Updated copy (Latin digits, 5 ad formats, general audience) prepared in repo PR #9; Play commit auto-sends listing changes for review (run 49605254376), so it waits for Muhammad test/order.",
+      "fullNote": "Repo copy updated 2026-12-15 evening: Arabic-only, Latin digits, banner/interstitial/app-open/native/rewarded ads, Pro removes all, Terms/Privacy footer, phone +905510185488. Not yet committed to Play (auto-send)."
     },
     {
       "loc": "ar",
       "title": "حكايات قبل النوم بصوت هادئ",
       "short": "حكايات قبل النوم بالعربية: من ثلاث دقائق إلى ثمان، للقراءة والاستماع.",
-      "shortNote": "Repo listing accepted in Play edit (run 49555074106); commit held: Play forces auto-send for review, awaiting Muhammad order after APK test.",
-      "fullNote": "Full description from repo fastlane/metadata/android/ar, with Terms/Privacy footer and phone +905510185488."
+      "shortNote": "Live on Play (run 49609136142): title/short/full + icon 1 + feature 1 + phone screenshots 8/8. Updated copy (Latin digits, 5 ad formats, general audience) prepared in repo PR #9; Play commit auto-sends listing changes for review (run 49605254376), so it waits for Muhammad test/order.",
+      "fullNote": "Repo copy updated 2026-12-15 evening: Arabic-only, Latin digits, banner/interstitial/app-open/native/rewarded ads, Pro removes all, Terms/Privacy footer, phone +905510185488. Not yet committed to Play (auto-send)."
     }
   ],
   "ios": [
@@ -33,40 +33,40 @@
       "loc": "en-US",
       "name": "Bedtime Stories in Arabic",
       "subtitle": "70 Arabic stories, read aloud",
-      "keywords": "kids,narration,children,audio,toddler,story time,picture book,offline,family,illustrated"
+      "keywords": "arabic,parents,family,narration,audio,story time,picture book,offline,illustrated,read aloud,sleep"
     },
     {
       "loc": "ar-SA",
       "name": "حكايات قبل النوم",
       "subtitle": "حكايات عربية للقراءة بصوت عالٍ",
-      "keywords": "قصص,أطفال,استماع,حكاية,سرد,تسجيل,رسوم,قارئ,عائلة,فصحى"
+      "keywords": "حكايات,قصص,استماع,سرد,رسوم,عائلة,فصحى,قراءة,نوم,صوت"
     }
   ],
   "playAnswers": [
     {
       "key": "ads",
-      "value": "Yes",
-      "note": "Optional rewarded ad only, behind parental gate, unlocks 1 story. No banner/interstitial/app-open shown; child-directed, G cap, non-personalised, UMP under-age tagging, AD_ID permission removed."
+      "value": "Yes - 5 formats",
+      "note": "Banner above bottom bar, interstitial, app-open, native (labeled), rewarded unlocks 1 story. Pro removes all. General audience, UMP consent; not child-directed."
     },
     {
       "key": "inAppPurchases",
       "value": "Yes",
-      "note": "Six products ACTIVE: pro_weekly $2.99, pro_monthly $4.99, pro_yearly $19.99, pro_yrdisc $14.99 (Play id; Apple pro_yearly_discount), pro_lifetime $34.99, pro_lifetime_discount $24.99 USD base, 174 regions."
+      "note": "Six products ACTIVE: pro_weekly $2.99, pro_monthly $4.99, pro_yearly $19.99, pro_yrdisc $14.99 (Play id; Apple pro_yearly_discount), pro_lifetime $34.99, pro_lifetime_discount $24.99 USD base, 174 regions (run 49609136142)."
     },
     {
       "key": "targetAudience",
-      "value": "Children / families (parent operates)",
-      "note": "Parent reads to child 3-9; purchases and external links behind parental gate. Designed for Families answers prepared in repo docs/store/store-forms.md."
+      "value": "18+ parents / general",
+      "note": "Owner decision 2026-12-15 evening: not a kids app, no Families/Kids Category. Arabic stories parents read to their child; adult operates the app."
     },
     {
       "key": "contentRating",
-      "value": "Everyone / 4+ equivalent",
-      "note": "No violence/sexuality/profanity/drugs/gambling/UGC/user interaction/location sharing. Digital purchases Yes, ads Yes. IARC table in docs/store/store-forms.md."
+      "value": "Everyone / PEGI 3 expected",
+      "note": "No violence/sexuality/profanity/drugs/gambling/UGC/user interaction/location sharing. Digital purchases Yes, ads Yes. IARC table in repo docs/store/store-forms.md."
     },
     {
       "key": "dataSafety",
-      "value": "See dataSafetyCsv + status note",
-      "note": "Purchase history collected (app functionality), encrypted in transit, no account. Ads SDK: device/other IDs, IP-derived approximate location, product interactions, diagnostics per Google Mobile Ads disclosure; AAID No (AD_ID removed). CSV on this page predates ads and must be updated from docs/store/store-forms.md before console submission."
+      "value": "Prepared (CSV updated)",
+      "note": "General-audience AdMob: advertising/device IDs collected+shared with Google (advertising/analytics), app interactions, crash logs, diagnostics, approximate location via IP; purchase history app functionality; encrypted in transit; no account. CSV apps/data-safety/bedtimestories.csv updated 2026-12-15 to the general-audience pattern; form has no API, paste in console at submission."
     },
     {
       "key": "notifications",
@@ -78,7 +78,7 @@
     {
       "key": "ageRating",
       "value": "4+",
-      "note": "Live appStoreAgeRating FOUR_PLUS verified run 49555086356."
+      "note": "FOUR_PLUS live, advertising=true, kidsAgeBand=null - not Kids Category (run 49609149411). Category EDUCATION primary."
     },
     {
       "key": "encryption",
@@ -108,12 +108,12 @@
     {
       "key": "review",
       "value": "Filled",
-      "note": "App Review notes from repo docs/store/app-review-notes.txt applied and read-back matched (2320 chars) run 49555097406; contact Muhammad Ramadan info@roidnet.com +905510185488, no demo account."
+      "note": "Review notes rewritten 2026-12-15 evening (not a kids app, Arabic only, 5 ad formats, Pro removes ads) in repo PR #9 and applied via ASC API; contact info@roidnet.com +905510185488, no demo account."
     },
     {
       "key": "appPrivacy",
-      "value": "No tracking; see appPrivacy paste",
-      "note": "Child-directed non-personalised rewarded only, no IDFA/ATT. PrivacyInfo declares Device ID/Advertising Data/Product Interaction (not linked, not tracking, Third-Party Advertising) + Purchase History/User ID (App Functionality)."
+      "value": "Tracking: Device ID (AdMob)",
+      "note": "General audience like other apps: tracking Device ID Third-Party Advertising with ATT; linked Purchase History; not linked Coarse Location/Advertising Data/Product Interaction/Crash Data. Questionnaire has no API - paste-ready below."
     }
   ],
   "playUploadNote": "يوثّق RELEASE.md بناء ملف AAB موقّع من خلال سير عمل الإصدار. لم يُتحقق هنا من وجود ملف رفع جاهز أو سجل على Google Play.",
@@ -138,22 +138,21 @@
   ],
   "appPrivacy": {
     "tracking": [
-      "None. No IDFA, no ATT prompt, child-directed non-personalised rewarded ads only."
+      "Device ID | Purposes: Third-Party Advertising | Tracking: Yes (AdMob, ATT)"
     ],
     "linked": [
-      "None. No account, no login, no identifier that names the user."
+      "Purchase History | Purposes: App Functionality | Linked to you: Yes (RevenueCat)"
     ],
     "notLinked": [
-      "Device ID | Purpose: Third-Party Advertising | Linked: No | Tracking: No",
-      "Advertising Data | Purpose: Third-Party Advertising | Linked: No | Tracking: No",
-      "Product Interaction | Purpose: Third-Party Advertising | Linked: No | Tracking: No",
-      "Purchase History | Purpose: App Functionality | Linked: No | Tracking: No",
-      "User ID (RevenueCat anonymous) | Purpose: App Functionality | Linked: No | Tracking: No"
+      "Coarse Location | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
+      "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
+      "Product Interaction | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+      "Crash Data | Purposes: Analytics | Linked to you: No | Tracking: No"
     ],
-    "release": "From repo docs/store/store-forms.md (updated 2026-12-15) + PrivacyInfo.xcprivacy declarations.",
-    "confirm": "App Privacy questionnaire has no API: paste answers in App Store Connect before submission.",
-    "sourceCommit": "bedtimestories main 2026-12-15",
-    "paste": "App Store Connect > Bedtime Stories in Arabic > App Privacy\nTRACKING: No (no IDFA/ATT)\nDATA LINKED TO YOU: None\nDATA NOT LINKED TO YOU:\n- Device ID | Third-Party Advertising\n- Advertising Data | Third-Party Advertising\n- Product Interaction | Third-Party Advertising\n- Purchase History | App Functionality\n- User ID (RevenueCat anonymous) | App Functionality"
+    "release": "Owner decision 2026-12-15 evening: not a kids app, five AdMob formats. PrivacyInfo.xcprivacy in the release build must declare tracking + googleads.g.doubleclick.net/pagead2.googlesyndication.com (code lane); verify on exact build.",
+    "confirm": "App Privacy questionnaire has no API: paste-ready answers below + repo docs/store/store-forms.md. Not API-verified as filled.",
+    "sourceCommit": "bedtimestories PR #9 (2026-12-15)",
+    "paste": "App Store Connect > Bedtime Stories in Arabic > App Privacy\nTRACKING: Device ID (Third-Party Advertising)\nLINKED TO YOU: Purchase History (App Functionality)\nNOT LINKED: Coarse Location, Advertising Data (Third-Party Advertising); Product Interaction (Analytics + App Functionality); Crash Data (Analytics)"
   },
   "playType": "App",
   "playCategoryRecommendation": "Education",
@@ -171,8 +170,8 @@
       "en-US",
       "ar-SA"
     ],
-    "screenshots": "4 per locale x APP_IPHONE_67 + APP_IPHONE_61, COMPLETE; gap 6 per set toward 10 (Omar)",
-    "headerSearch": "PRODUCT_PAGE_HEADER_ASSET + APP_STORE_SEARCH_RESULTS_ASSET placements exist en-US+ar-SA (verified run 49555637261)",
+    "screenshots": "en-US+ar-SA APP_IPHONE_67 10/10 COMPLETE 1320x2868 + APP_IPHONE_61 10/10 COMPLETE 1179x2556 (run 49609149411); NO iPad set (universal app) - Omar: APP_IPAD_PRO_3GEN_129 10/locale 2048x2732. Current sets show Arabic-Indic digits + 5-or-10-min overlay: regenerate Latin digits, 3-8 min, before submission.",
+    "headerSearch": "Header 3840x1646 + search 3840x2560 placed en-US+ar-SA (runs 49602706386, 49609149411); regenerate with Latin-digit UI before submission.",
     "products": [
       {
         "store": "app_store",
@@ -233,16 +232,12 @@
   },
   "status": [
     {
+      "label": "2026-12-15 evening - not a kids app, store lane",
+      "value": "Owner: parents/general 18+, no Kids Category/Families, 5 AdMob formats. Listing/review-notes/store-forms updated repo PR #9 (Latin digits, Arabic-only, no filler); Apple metadata+review notes applied via API, PREPARE_FOR_SUBMISSION MANUAL, availability 175/175, nothing submitted. Play copy held in repo (commit = auto-send review). Images live counts complete iPhone/Play phone but must be regenerated (Arabic-Indic digits in UI, 5-or-10-min overlay vs 3-8 min clips) + iPad 10/locale missing - Omar. APK 1.0.0+2 superseded; upload only after Muhammad tests fixed build and orders it."
+    },
+    {
       "label": "Store preparation - 2026-12-15 (no submission)",
       "value": "Play: 6 products ACTIVE at decided prices (lifetime 9.99 -> 34.99). Apple: availability 175/175, MANUAL, copyright present, Education category, metadata en/ar with Terms of Use (EULA)+Privacy footer, 6 products READY_TO_SUBMIT at decided prices, review notes matched, header+search placed. RevenueCat: 12 products, entitlement pro, default+welcome, credentials configured. AdMob verified 5+5 units. NOT submitted: Play listing/image commit held because Play forces auto-send for review; Apple review not sent. Awaiting Muhammad APK test + order."
-    },
-    {
-      "label": "Remaining gaps",
-      "value": "Images (Omar): Apple screenshots 4/10 per locale x 67/61; Play phone screenshots 4/8 per locale. Play listing/images commit + Apple review submission + production: after Muhammad test/order only. Data Safety CSV predates ads: update from docs/store/store-forms.md before console submission. App Privacy questionnaire: no API, paste-ready answers on this page."
-    },
-    {
-      "label": "send_apk failure 49551861628",
-      "value": "Gradle/Maven 429 Too Many Requests resolving kotlin-gradle-plugins-bom (repo.maven.apache.org), retry also 429. Transient network, not code."
     }
   ],
   "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/bedtimestories.csv",
@@ -363,12 +358,12 @@
   "repoUrl": "https://github.com/RoidNet-Ai/bedtimestories",
   "playName": "Bedtime Stories in Arabic",
   "phone": "+905510185488",
-  "freeTier": "24 of 70 stories free (35% per section: 17/49 five-minute, 7/21 ten-minute); rewarded ad behind parental gate unlocks 1 story; fail-closed if RevenueCat fails.",
+  "freeTier": "24 of 70 stories free (35% per section); rewarded ad unlocks 1 story; fail-closed if RevenueCat fails. Not a kids app: parents/general audience, 18+.",
   "googlePlay": {
     "package": "com.roidnet.bedtimestories",
-    "state": "Internal vc1 exists; production untouched, nothing sent for review",
+    "state": "Internal vc1; production empty (run 49609136142). Play images commit 2026-12-15 17:41Z was auto-sent for review by Play (run 49605254376, images only) - not production, no release.",
     "products": "6 ACTIVE (weekly 2.99 / monthly 4.99 / yearly 19.99 / pro_yrdisc 14.99 / lifetime 34.99 was 9.99 / lifetime_discount 24.99 USD, 174 regions) runs 49556103039+49556571328",
-    "listings": "en-US+ar repo listings and icon/feature/4 phone screenshots per locale accepted inside Play edits (runs 49555074106, 49556327849) but commit held: Play forces changes sent for review automatically (changesNotSentForReview rejected 400); awaiting Muhammad APK test + order. Screenshots gap: 4/8 per locale (Omar).",
+    "listings": "Live en-US+ar: icon 1 + featureGraphic 1 + phoneScreenshots 8/8 per locale, tablet 0 (run 49609136142). Updated copy/images (Latin digits, 5 formats) prepared in repo; any Play commit auto-sends for review, so re-upload waits for Muhammad test/order.",
     "details": "In held edit: defaultLanguage ar, contact info@roidnet.com, +905510185488, https://roidnet.com/"
   },
   "revenueCat": {
