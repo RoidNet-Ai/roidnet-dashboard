@@ -14,54 +14,77 @@
   "font_ar": "/home/sandbox/repos/photo.pdf.scan/assets/fonts/Almarai-Bold.ttf",
   "icon_file": "/home/sandbox/repos/photo.pdf.scan/fastlane/metadata/android/en-US/images/icon.png",
   "shot_dir": "/home/sandbox/shots/photo.pdf.scan",
-  "hero_file": "02.png",
+  "hero_file": "01-home.png",
   "screens": [
     {
-      "file": "00-home.png",
-      "en": "FOUR PHOTOS IN, ONE PDF OUT",
-      "ar": "أربع صور، وملف PDF واحد",
-      "pill_en": "ON YOUR PHONE, NOT A SERVER",
-      "pill_ar": "على هاتفك، لا على خادم"
+      "file": "01-home.png",
+      "file_ar": "01-home.png",
+      "en": "TURN PHOTOS INTO A PDF",
+      "ar": "حوّل الصور إلى PDF",
+      "pill_en": "ON THIS DEVICE, NO ACCOUNT",
+      "pill_ar": "على جهازك، بلا حساب"
     },
     {
-      "file": "03.png",
-      "en": "PAPERWORK GUIDES BUILT IN",
-      "ar": "أدلة المعاملات مدمجة",
-      "pill_en": "SIX GUIDES, IQAMA FIRST",
-      "pill_ar": "ستة أدلة، الإقامة أولًا"
+      "file": "02-pages.png",
+      "file_ar": "02-pages.png",
+      "en": "PUT THE PAGES IN ORDER",
+      "ar": "رتّب الصفحات قبل التصدير",
+      "pill_en": "DRAG OR USE THE ARROWS",
+      "pill_ar": "بالسحب أو بالأسهم"
     },
     {
-      "file": "04.png",
-      "en": "KNOW WHAT TO BRING BEFORE YOU QUEUE",
-      "ar": "اعرف ما تحتاجه قبل أن تقف في الصف",
-      "pill_en": "DOCUMENTS, COPIES, FEES",
-      "pill_ar": "الأوراق والنسخ والرسوم"
-    },
-    {
-      "file": "02.png",
+      "file": "03-step3.png",
+      "file_ar": "03-step3.png",
       "en": "PICK THE SIZE THE OFFICE ACCEPTS",
       "ar": "اختر الحجم الذي يقبله المكتب",
-      "pill_en": "ONE TO TEN MEGABYTES",
-      "pill_ar": "من واحد إلى عشرة ميغابايت"
+      "pill_en": "1, 2, 5 OR 10 MB",
+      "pill_ar": "١ أو ٢ أو ٥ أو ١٠ ميجابايت"
     },
     {
-      "file": "01.png",
-      "en": "START WITH THE PAGES YOU HAVE",
-      "ar": "ابدأ بالصفحات التي معك",
-      "pill_en": "CAMERA OR GALLERY",
-      "pill_ar": "الكاميرا أو المعرض"
+      "file": "04-step4.png",
+      "file_ar": "04-step4.png",
+      "en": "CHECK EVERY PAGE BEFORE YOU SEND",
+      "ar": "راجع كل صفحة قبل الإرسال",
+      "pill_en": "ZOOM IN ON DATES AND IDS",
+      "pill_ar": "قرّب على التواريخ والأرقام"
     },
     {
-      "file": "05.png",
-      "en": "ENGLISH OR ARABIC, BOTH DIRECTIONS",
-      "ar": "إنجليزي أو عربي، في الاتجاهين",
-      "pill_en": "THE SAME PDF EITHER WAY",
-      "pill_ar": "الملف نفسه في الحالتين"
+      "file": "06-guides.png",
+      "file_ar": "06-guides.png",
+      "en": "KNOW WHAT TO BRING BEFORE YOU QUEUE",
+      "ar": "اعرف ما تحمله قبل أن تصفّ",
+      "pill_en": "PAPERWORK GUIDES",
+      "pill_ar": "أدلة المعاملات"
     },
     {
-      "file": "06.png",
+      "file": "07-guide.png",
+      "file_ar": "07-guide.png",
+      "en": "ONE GUIDE, STEP BY STEP",
+      "ar": "دليل واحد، خطوة بخطوة",
+      "pill_en": "RENEWING AN IQAMA",
+      "pill_ar": "تجديد الإقامة"
+    },
+    {
+      "file": "08-guide-scrolled.png",
+      "file_ar": "08-guide-scrolled.png",
+      "en": "THE PARTS PEOPLE MISS",
+      "ar": "التفاصيل التي يغفلها الناس",
+      "pill_en": "CHECKED, NOT SKIMMED",
+      "pill_ar": "مراجعة لا تصفّح"
+    },
+    {
+      "file": "10-settings.png",
+      "file_ar": "10-settings.png",
+      "en": "ENGLISH OR ARABIC",
+      "ar": "عربي أو إنجليزي",
+      "pill_en": "YOUR CHOICE, REMEMBERED",
+      "pill_ar": "اختيارك محفوظ"
+    },
+    {
+      "file": "11-privacy.png",
+      "file_ar": "11-privacy.png",
       "en": "THE PDF NEVER LEAVES YOUR PHONE",
-      "ar": "الملف لا يغادر هاتفك",
+      "ar": "الملف لا يغادر جهازك",
       "pill_en": "NO UPLOAD, NO ACCOUNT",
       "pill_ar": "بلا رفع وبلا حساب"
     }

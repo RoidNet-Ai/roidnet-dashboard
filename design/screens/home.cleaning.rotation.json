@@ -14,77 +14,87 @@
   "font_ar": "/home/sandbox/repos/home.cleaning.rotation/assets/fonts/Almarai-Bold.ttf",
   "icon_file": "/home/sandbox/repos/home.cleaning.rotation/fastlane/metadata/android/en-US/images/icon.png",
   "shot_dir": "/home/sandbox/shots/home.cleaning.rotation",
-  "hero_file": "01.png",
+  "hero_file": "01-home.png",
   "screens": [
     {
-      "file": "01.png",
-      "en": "PICK 10, 20 OR 40 MINUTES",
-      "ar": "اختر ١٠ أو ٢٠ أو ٤٠ دقيقة",
-      "pill_en": "MINUTES",
-      "pill_ar": "الدقائق"
+      "file": "01-home.png",
+      "file_ar": "ar-01-home.png",
+      "en": "TEN, TWENTY OR FORTY MINUTES",
+      "ar": "عشر دقائق تكفي للبدء",
+      "pill_en": "PICK THE TIME YOU HAVE",
+      "pill_ar": "اختر ما يناسب يومك"
     },
     {
-      "file": "02.png",
-      "en": "ROUTINE, PACKS, OR ONE ROOM",
-      "ar": "روتين أو تجهيز أو غرفة واحدة",
-      "pill_en": "THREE MODES",
-      "pill_ar": "ثلاثة أوضاع"
+      "file": "02-time.png",
+      "file_ar": "ar-02-time.png",
+      "en": "IT PICKS THE ROOM FOR YOU",
+      "ar": "يختار لك الغرفة المناسبة",
+      "pill_en": "ONE TAP TO START",
+      "pill_ar": "بلمسة واحدة"
     },
     {
-      "file": "03.png",
-      "en": "ONLY THE ROOMS YOU ACTUALLY HAVE",
-      "ar": "فقط الغرف التي عندك فعلاً",
-      "pill_en": "YOUR HOME",
-      "pill_ar": "بيتك"
-    },
-    {
-      "file": "04.png",
-      "en": "IT KNOWS WHAT IS DUE NEXT",
-      "ar": "يعرف المستحق تالياً",
-      "pill_en": "DUE NOW",
-      "pill_ar": "المستحق"
-    },
-    {
-      "file": "05.png",
-      "en": "ONE ROOM, TASK BY TASK",
+      "file": "03-plan.png",
+      "file_ar": "ar-03-plan.png",
+      "en": "A ROOM, TASK BY TASK",
       "ar": "غرفة واحدة، مهمة بعد مهمة",
-      "pill_en": "CHECKLIST",
-      "pill_ar": "القائمة"
+      "pill_en": "TICK AS YOU GO",
+      "pill_ar": "أنجز واحدة واحدة"
     },
     {
-      "file": "10-ticked.png",
-      "en": "TICK IT OFF, THE ROTATION KEEPS MOVING",
-      "ar": "علّم ما أنجزته والترتيب يتغيّر",
-      "pill_en": "3 OF 3 DONE",
-      "pill_ar": "٣ من ٣"
+      "file": "04-done.png",
+      "file_ar": "ar-04-done.png",
+      "en": "DONE, AND IT SAYS WHAT IS NEXT",
+      "ar": "تنجز، ويقول لك ما التالي",
+      "pill_en": "NO GUESSING TOMORROW",
+      "pill_ar": "بلا حيرة غدًا"
     },
     {
-      "file": "06.png",
-      "en": "GUEST ARRIVAL, MOVE-OUT, AND MORE",
-      "ar": "استقبال ضيوف أو انتقال بيت",
-      "pill_en": "PACKS",
-      "pill_ar": "التجهيزات"
+      "file": "05-packs.png",
+      "file_ar": "ar-05-packs.png",
+      "en": "GUEST ARRIVAL, MOVE-OUT",
+      "ar": "استقبال ضيوف، أو انتقال",
+      "pill_en": "READY-MADE LISTS",
+      "pill_ar": "قوائم جاهزة"
     },
     {
-      "file": "08.png",
-      "en": "ENGLISH AND ARABIC, LIGHT OR DARK",
-      "ar": "عربي وإنجليزي، فاتح أو داكن",
-      "pill_en": "SETTINGS",
-      "pill_ar": "الإعدادات"
+      "file": "06-rooms.png",
+      "file_ar": "ar-06-rooms.png",
+      "en": "ONLY THE ROOMS YOU HAVE",
+      "ar": "غرف بيتك فقط",
+      "pill_en": "SWITCH ANY ROOM OFF",
+      "pill_ar": "أوقف أي غرفة"
     },
     {
-      "file": "09.png",
+      "file": "07-settings.png",
+      "file_ar": "ar-07-settings.png",
+      "en": "ARABIC OR ENGLISH, LIGHT OR DARK",
+      "ar": "عربي أو إنجليزي، فاتح أو غامق",
+      "pill_en": "YOUR CHOICE, REMEMBERED",
+      "pill_ar": "اختيارك محفوظ"
+    },
+    {
+      "file": "08-privacy.png",
+      "file_ar": "ar-08-privacy.png",
       "en": "NO ACCOUNT, NO TRACKING",
       "ar": "بلا حساب وبلا تتبّع",
-      "pill_en": "PRIVATE",
-      "pill_ar": "خصوصية"
+      "pill_en": "EVERYTHING STAYS ON THE PHONE",
+      "pill_ar": "كل شيء على جهازك"
     },
     {
-      "file": "01.png",
-      "en": "TEN, TWENTY OR FORTY MINUTES, WHICHEVER YOUR DAY HAS",
-      "ar": "١٠ أو ٢٠ أو ٤٠ دقيقة، حسب وقت يومك",
-      "pill_en": "FITS YOUR DAY",
-      "pill_ar": "حسب وقتك"
+      "file": "09-plan-next.png",
+      "file_ar": "ar-09-plan-next.png",
+      "en": "THE NEXT ROOM IS ALREADY QUEUED",
+      "ar": "الغرفة التالية في الدور",
+      "pill_en": "THE ROTATION KEEPS MOVING",
+      "pill_ar": "الدور لا يتوقف"
+    },
+    {
+      "file": "10-time-long.png",
+      "file_ar": "ar-10-time-long.png",
+      "en": "A LONGER BLOCK, A BIGGER ROOM",
+      "ar": "وقت أطول، غرفة أكبر",
+      "pill_en": "MATCH THE JOB TO THE TIME",
+      "pill_ar": "ناسب المهمة بوقتك"
     }
   ],
   "deep": "#2B3B52"
