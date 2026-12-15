@@ -1,156 +1,388 @@
 {
-  "id": "home.cleaning.rotation",
-  "verifiedStorePage": true,
-  "name": "Cleaning Schedule by Room",
-  "ar": "جدول تنظيف البيت",
-  "deviceName": {
-    "android": "جدول تنظيف البيت",
-    "ios": "Room-by-Room Cleaning"
+ "id": "islamicquiz",
+ "verifiedStorePage": true,
+ "name": "Islamic Quiz: Daily Challenge",
+ "ar": "أسئلة دينية يومية",
+ "storeTitle": "Islamic Quiz: Daily Challenge",
+ "deviceName": {
+  "android": "Islamic Quiz",
+  "ios": "Islamic Quiz"
+ },
+ "package": "com.roidnet.islamicquiz",
+ "bundle": "com.roidnet.islamicquiz",
+ "version": "1.0.0+3",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Cleaning Schedule: Room Tasks"
   },
+  {
+   "loc": "ar",
+   "title": "جدول تنظيف البيت غرفة بغرفة"
+  }
+ ],
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Cleaning Schedule by Room"
+  },
+  {
+   "loc": "ar-SA",
+   "name": "جدول تنظيف البيت"
+  }
+ ],
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "Yes — AdMob banner + rewarded (free version); Pro removes ads",
+   "note": "Copy-ready answers in repo docs/store/store-forms.md"
+  },
+  {
+   "key": "dataSafety",
+   "value": "Device or other IDs, App interactions, Crash logs, Diagnostics; no account; encrypted in transit",
+   "note": "CSV: apps/data-safety/home.cleaning.rotation.csv; prepared answers in repo docs/store/store-forms.md (no API for the form)"
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+ / general household",
+   "note": "docs/store/store-forms.md"
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected",
+   "note": "docs/store/store-forms.md"
+  },
+  {
+   "key": "contact",
+   "value": "info@roidnet.com, +905510185488, https://roidnet.com/",
+   "note": "Live in Play details, run 49548389771"
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "ageRating",
+   "value": "4+",
+   "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
+  },
+  {
+   "key": "encryption",
+   "value": "No",
+   "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
+  },
+  {
+   "key": "review",
+   "value": "Filled 2026-12-15",
+   "note": "appStoreReviewDetails verified live run 49548415834: contact info@roidnet.com, +905510185488, demoAccountRequired=false, notes 2678 chars matching repo docs/store/review_notes.txt (purpose, free/locked/rewarded access, all 6 products, RevenueCat/AdMob/UMP, regional consistency)."
+  }
+ ],
+ "source": "https://github.com/RoidNet-Ai/islamicquiz",
+ "playTags": [
+  {
+   "label": "Education",
+   "reason": "يتعلّم المستخدم من أسئلة الإسلام وشرح الإجابات والمصادر."
+  },
+  {
+   "label": "Study guide",
+   "reason": "مراجعة موضوعية للقرآن والسيرة والفقه وغيرها، مع تفسير الإجابات."
+  }
+ ],
+ "appPrivacy": {
+  "tracking": [
+   "Device ID | Purposes: Third-Party Advertising | Tracking: Yes (AdMob)"
+  ],
+  "linked": [
+   "Purchase History | Purposes: App Functionality | Linked to you: Yes (RevenueCat entitlement)"
+  ],
+  "notLinked": [
+   "Coarse Location | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
+   "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
+   "Product Interaction | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Crash Data | Purposes: Analytics | Linked to you: No | Tracking: No"
+  ],
+  "release": "PrivacyInfo.xcprivacy in repo: tracking=true, domains googleads.g.doubleclick.net + pagead2.googlesyndication.com, Device ID / Coarse Location / Purchase History declared (PR #2).",
+  "confirm": "App Privacy questionnaire has no API: paste-ready answers below + repo docs/store/store-forms.md. Not API-verified as filled.",
+  "sourceCommit": "main 2026-12-15 (PRs #1-#13)",
+  "paste": "App Store Connect > Apps > Cleaning Schedule by Room > App Privacy\nTRACKING: Device ID (Third-Party Advertising)\nLINKED TO YOU: Purchase History (App Functionality)\nNOT LINKED: Coarse Location, Advertising Data (Third-Party Advertising); Product Interaction (Analytics + App Functionality); Crash Data (Analytics)\nNo account/login. Ads via Google AdMob + UMP consent; purchases via RevenueCat."
+ },
+ "playType": "App",
+ "playCategoryRecommendation": "Education",
+ "appleStore": {
+  "bundleId": "com.roidnet.islamicquiz",
+  "appId": "6847136881",
+  "state": "PREPARE_FOR_SUBMISSION (1.0, MANUAL release, no build attached yet — upload only after Muhammad tests APK and orders it)",
+  "ageRating": "FOUR_PLUS",
+  "locales": [
+   "en-US",
+   "ar-SA"
+  ],
+  "screenshots": "en-US + ar-SA: APP_IPHONE_67 10 COMPLETE, APP_IPHONE_61 10 COMPLETE, APP_IPAD_PRO_3GEN_129 10 COMPLETE per locale (run 49548394793)",
+  "products": [
+   {
+    "store": "Apple",
+    "id": "com.roidnet.home.cleaning.rotation.pro_weekly",
+    "price": "$1.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "Apple",
+    "id": "com.roidnet.home.cleaning.rotation.pro_monthly",
+    "price": "$3.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "Apple",
+    "id": "com.roidnet.home.cleaning.rotation.pro_yearly",
+    "price": "$19.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "Apple",
+    "id": "com.roidnet.home.cleaning.rotation.pro_yearly_discount",
+    "price": "$12.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "Apple",
+    "id": "com.roidnet.home.cleaning.rotation.pro_lifetime",
+    "price": "$49.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "Apple",
+    "id": "com.roidnet.home.cleaning.rotation.pro_lifetime_discount",
+    "price": "$29.99",
+    "state": "READY_TO_SUBMIT"
+   }
+  ],
+  "reviewNotes": "Filled + read-back verified 2026-12-15 run 49548415834 (2678 chars, +905510185488, no demo account)",
+  "knownDebt": "None for assets: header 3840x1646 + search 3840x2560 placed en-US + ar-SA via Asset Library API run 49549741767. App Privacy questionnaire is console-only (paste-ready above). Legacy cleaning_plus_lifetime remains READY_TO_SUBMIT on Apple / DRAFT on Play, detached in RevenueCat; do not submit it.",
+  "updatedAt": "2026-12-15",
+  "name": "Islamic Quiz: Daily Challenge",
+  "version": "1.0",
+  "releaseType": "MANUAL",
+  "buildAttached": false,
+  "buildNote": "Build 3 (1.0.0+3) to upload only after Muhammad APK test + explicit upload order.",
+  "availability": "175/175 territories available incl TUR/USA, availableInNewTerritories=true (run 49548402702); free price schedule set; content rights declared",
+  "headerSearchAssets": "Placed en-US + ar-SA (run 49549741767)",
+  "descriptions": "en-US + ar-SA with labeled Terms of Use (EULA) + Privacy Policy footer verified (run 49548394793); copyright 2026 RoidNet",
+  "revenuecat": {
+   "project": "proj70b3365c",
+   "products": "12 platform products (6 Apple + 6 Play) active; legacy cleaning_plus_lifetime detached",
+   "entitlement": "pro",
+   "offering": "default",
+   "packages": [
+    "$rc_weekly",
+    "$rc_monthly",
+    "$rc_yearly",
+    "$rc_yearly_discount",
+    "$rc_lifetime",
+    "$rc_lifetime_discount"
+   ],
+   "credentials": "ASC API key + subscription key + vendor 91129713 + Play service account all configured (run 49548669927)",
+   "updatedAt": "2026-12-15"
+  }
+ },
+ "status": [
+  {
+   "label": "Status 2026-12-15 — ready for Muhammad APK test",
+   "value": "Version 1.0.0+3 (Apple 1.0 build 3). Release-emulator proof run 49559303726. APK to Telegram run 49563190607. NO store upload/submission/production before Muhammad tests the APK and explicitly orders upload."
+  },
+  {
+   "label": "Content + free tier",
+   "value": "142 tasks: 10 routine rooms/103 tasks + 6 guest/move-out checklists/39 tasks. Free 58/142 (4 rooms/46 + 2 checklists/12), locked 84. Rewarded ad unlocks one room/checklist for 24h. Paywall once after first value, fail-closed if RevenueCat fails, deep-link gates, restore purchases."
+  },
+  {
+   "label": "Products/prices (competitor study 2026-12-15)",
+   "value": "Sweepy $3.99/mo $19.99/yr; Tody $9.99/yr; Spotless $1.99/$9.99/$49.99 lifetime; Home Routines $1.99/$19.99; FlyLady $1.99/wk $3.99/$37.99; Nipto $1.99/$12.99/$17.99. None offers Arabic. Ours: weekly $1.99, monthly $3.99, yearly $19.99, yearly_discount $12.99 (hero), lifetime $49.99, lifetime_discount $29.99. Before: no six-product set; legacy cleaning_plus_lifetime only. Play ACTIVE 174 regions (run 49548158201), Apple READY_TO_SUBMIT 175 territories (run 49546160358), RevenueCat proj70b3365c matched (run 49548669927)."
+  },
+  {
+   "label": "Images",
+   "value": "Play: icon + feature graphic + 8 screenshots/language en-US/ar (49548661002). Apple: 10 screenshots/locale x iPhone 6.7 + 6.1 + iPad 12.9 COMPLETE (49548394793) + header/search placed both locales (49549741767)."
+  },
+  {
+   "label": "Waiting on Muhammad",
+   "value": "Test APK 1.0.0+3 from Telegram, then explicit upload order. After that: Play AAB upload + production draft/send-for-review, iOS build 3 upload/attach, combined Apple review submission (version + 6 products + group), MANUAL release."
+  }
+ ],
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/islamicquiz.csv",
+ "appStoreAssets": {
+  "note": "Header + search assets are PLACED for en-US and ar-SA via the Asset Library API (run 49549741767, 2026-12-15). Files below are the repo sources.",
+  "files": [
+   {
+    "label": "Product page header, English - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/islamicquiz/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Product page header, Arabic - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/islamicquiz/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Search results asset, English - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/islamicquiz/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
+   },
+   {
+    "label": "Search results asset, Arabic - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/islamicquiz/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
+   }
+  ]
+ },
+ "plans": [
+  {
+   "n": "pro_weekly",
+   "p": "$1.99"
+  },
+  {
+   "n": "pro_monthly",
+   "p": "$3.99"
+  },
+  {
+   "n": "pro_yearly",
+   "p": "$19.99"
+  },
+  {
+   "n": "pro_yearly_discount",
+   "p": "$12.99"
+  },
+  {
+   "n": "pro_lifetime",
+   "p": "$49.99"
+  },
+  {
+   "n": "pro_lifetime_discount",
+   "p": "$29.99"
+  }
+ ],
+ "tags": [
+  "Lifestyle",
+  "Islamic",
+  "Quiz",
+  "Religion",
+  "Trivia"
+ ],
+ "playCat": "Lifestyle",
+ "appleCat": "Lifestyle",
+ "admob": {
+  "android": [
+   {
+    "format": "App ID",
+    "unit_id": "ca-app-pub-1953373847953177~4763136739"
+   },
+   {
+    "format": "Banner",
+    "unit_id": "ca-app-pub-1953373847953177/2442601864"
+   },
+   {
+    "format": "Interstitial",
+    "unit_id": "ca-app-pub-1953373847953177/3011071366"
+   },
+   {
+    "format": "Rewarded",
+    "unit_id": "ca-app-pub-1953373847953177/9576479715"
+   },
+   {
+    "format": "Native advanced",
+    "unit_id": "ca-app-pub-1953373847953177/9770427547"
+   },
+   {
+    "format": "App open",
+    "unit_id": "ca-app-pub-1953373847953177/7611168064"
+   }
+  ],
+  "ios": [
+   {
+    "format": "App ID",
+    "unit_id": "ca-app-pub-1953373847953177~3941009655"
+   },
+   {
+    "format": "Banner",
+    "unit_id": "ca-app-pub-1953373847953177/2627927986"
+   },
+   {
+    "format": "Interstitial",
+    "unit_id": "ca-app-pub-1953373847953177/8319238367"
+   },
+   {
+    "format": "Rewarded",
+    "unit_id": "ca-app-pub-1953373847953177/6379470734"
+   },
+   {
+    "format": "Native advanced",
+    "unit_id": "ca-app-pub-1953373847953177/5693075026"
+   },
+   {
+    "format": "App open",
+    "unit_id": "ca-app-pub-1953373847953177/7688682970"
+   }
+  ],
+  "verified": "Live-verified 2026-12-15, run 49543406652 (5 units/platform). Banner + rewarded wired; Pro removes ads."
+ },
+ "short": "Arabic Islamic quiz: prophets, Quran, sira, fiqh, with daily duels.",
+ "support": "info@roidnet.com",
+ "email": "info@roidnet.com",
+ "repoUrl": "https://github.com/RoidNet-Ai/islamicquiz",
+ "playName": "Cleaning Schedule: Room Tasks",
+ "phone": "+905510185488",
+ "versionName": "1.0.0",
+ "versionCode": 3,
+ "buildLabel": "1.0.0+3",
+ "freeTier": "Free: 4/10 routine rooms (46/103 tasks) + 2/6 checklists (12/39 tasks) = 58/142 tasks. Rewarded ad unlocks one locked room/checklist for 24 hours. Pro unlocks all 16 zones/142 tasks and removes ads.",
+ "googlePlay": {
   "package": "com.roidnet.home.cleaning.rotation",
-  "bundle": "com.roidnet.home.cleaning.rotation",
-  "version": "0.1.0+1",
-  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-privacy.html?utm_source=home.cleaning.rotation",
-  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-terms.html?utm_source=home.cleaning.rotation",
-  "android": [],
-  "ios": [],
-  "playAnswers": [],
-  "appleAnswers": [
-    {
-      "key": "ageRating",
-      "value": "4+",
-      "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
-    },
-    {
-      "key": "encryption",
-      "value": "No",
-      "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
-    },
-    {
-      "key": "review",
-      "value": "Filled",
-      "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
-    }
+  "production": [],
+  "productionNote": "No production release/upload yet — only after Muhammad tests APK and orders upload.",
+  "listings": "en-US + ar title/short/full live (run 49548389771); contact info@roidnet.com / +905510185488 / https://roidnet.com/",
+  "images": "icon + feature graphic + 8 phone screenshots per language en-US/ar (run 49548661002); 09/10 kept in repo",
+  "products": [
+   {
+    "id": "pro_weekly",
+    "price": "$1.99",
+    "state": "ACTIVE (174 regions)"
+   },
+   {
+    "id": "pro_monthly",
+    "price": "$3.99",
+    "state": "ACTIVE (174 regions)"
+   },
+   {
+    "id": "pro_yearly",
+    "price": "$19.99",
+    "state": "ACTIVE (174 regions)"
+   },
+   {
+    "id": "pro_yearly_discount",
+    "price": "$12.99",
+    "state": "ACTIVE (174 regions)"
+   },
+   {
+    "id": "pro_lifetime",
+    "price": "$49.99",
+    "state": "ACTIVE (174 regions)"
+   },
+   {
+    "id": "pro_lifetime_discount",
+    "price": "$29.99",
+    "state": "ACTIVE (174 regions)"
+   }
   ],
-  "source": "https://github.com/RoidNet-Ai/home.cleaning.rotation",
-  "playTags": [
-    {
-      "label": "House & home",
-      "reason": "تنظيف البيت غرفةً بغرفة."
-    },
-    {
-      "label": "Productivity",
-      "reason": "جدولة مهام التنظيف ومتابعتها بقوائم."
-    }
+  "legacyProducts": "cleaning_plus_lifetime DRAFT $6.99 — superseded, do not activate",
+  "updatedAt": "2026-12-15"
+ },
+ "revenueCat": {
+  "project": "proj70b3365c",
+  "products": "12 platform products (6 Apple + 6 Play) active; legacy cleaning_plus_lifetime detached",
+  "entitlement": "pro",
+  "offering": "default",
+  "packages": [
+   "$rc_weekly",
+   "$rc_monthly",
+   "$rc_yearly",
+   "$rc_yearly_discount",
+   "$rc_lifetime",
+   "$rc_lifetime_discount"
   ],
-  "appPrivacy": {
-    "tracking": [
-      "None. Nothing the app collects is used to track across apps or websites."
-    ],
-    "linked": [
-      "None. The app has no account, no login and no identifier that names the user."
-    ],
-    "notLinked": [
-      "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
-      "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
-      "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
-      "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No"
-    ],
-    "release": "Checked against the iOS Info.plist and AppConfig in the repo on 2026-12-14; re-verify against the uploaded build before submitting.",
-    "confirm": "Before submitting: confirm the UMP iOS ATT setting on the two apps that declare tracking, and that no analytics SDK was added to the build.",
-    "sourceCommit": "repo HEAD 2026-12-14",
-    "paste": "App Store Connect > Apps > Cleaning Schedule by Room > App Privacy\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 6 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nNo tracking declared: no NSUserTrackingUsageDescription in the iOS app, so the advertising identifier is not used to track.\nCoarse Location is not declared - no location permission in the iOS app."
-  },
-  "playType": "App",
-  "playCategoryRecommendation": "House & Home",
-  "appleStore": {
-    "bundleId": "com.roidnet.home.cleaning.rotation",
-    "appId": "6847137951",
-    "state": "PREPARE_FOR_SUBMISSION",
-    "ageRating": "FOUR_PLUS",
-    "locales": [
-      "en-US",
-      "ar-SA"
-    ],
-    "screenshots": "en-US 8, ar-SA 8, APP_IPHONE_67, all COMPLETE (designed set, replaced not appended)",
-    "products": [],
-    "reviewNotes": "set on appStoreReviewDetails",
-    "knownDebt": "Header and search assets are NOT placed: the App Store Connect API does not expose them (appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource), so they need the console. Remaining screenshot gap is a product fact, not a missing asset: five apps have four screens each.",
-    "updatedAt": "2026-12-14",
-    "name": "Cleaning Schedule by Room",
-    "nameAcceptedOnBothStores": true
-  },
-  "status": [
-    {
-      "label": "Apple store state - 2026-12-14 evening",
-      "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 8 screenshots per locale, the current designed set, all COMPLETE. No in-app purchases; app is free with no paywall. App Review notes written. Play blocked on the per-app grant."
-    },
-    {
-      "label": "Store name - 2026-12-14 evening",
-      "value": "Apple accepted the Play title, so both stores now read \"Cleaning Schedule by Room\". Subtitle and keyword field rewritten because the new name repeated them. Feature graphic claim stays a floor (see generator), so the listing does not state two different totals."
-    },
-    {
-      "label": "Play Data Safety - 2026-12-14",
-      "value": "Play Data Safety answers in apps/data-safety/home.cleaning.rotation.csv, ready for the console export. Data types: Device or other IDs, App interactions, Crash logs, Diagnostics. No location, no account, no user IDs. Account creation: none. Data deletion: not applicable. Encrypted in transit: yes. Cross-checked against the Apple App Privacy block on this page: Apple declares Device ID, Advertising Data, Product Interaction, Crash Data, Performance Data, no purchase history, and Play declares Device or other IDs (which covers Apple's Device ID and Advertising Data), App interactions, Crash logs, Diagnostics, no purchase history. Same facts, same purposes, so the two forms do not disagree."
-    },
-    {
-      "label": "Screenshots - designed set uploaded 2026-12-14",
-      "value": "Apple now holds 9 screenshots in en-US and 9 in ar-SA, the designed frames in 01..09 order, all COMPLETE. The four old frames were deleted first, so the set is the design order. Header (3840x1646) and search (3840x2560) assets are prepared in the repo but cannot be placed by API; they are a console step. The five four-screen apps stay at four: that is how many screens the app has."
-    },
-    {
-      "label": "App Store assets to place in the console (download from here)",
-      "value": "Product page header, English - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png\nProduct page header, Arabic - 3840x1646: https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png\nSearch results asset, English - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png\nSearch results asset, Arabic - 3840x2560: https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png\nThese two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version."
-    },
-    {
-      "label": "What is still waiting on Muhammad - 2026-12-14",
-      "value": "- Play: the per-app service-account grant (every Play call returns 403 until it lands)\n- Play: his word on the upload keys\n- Apple: a glance at the Paid Applications agreement, tax and banking (the API cannot confirm it)\n- Apple: placing the product page header and search results asset in the console (no API resource; links are on this page)"
-    },
-    {
-      "label": "Screenshots re-uploaded - final pass",
-      "value": "Apple holds 8 screenshots per locale after the final pass: old set deleted, new frames uploaded in filename order, all COMPLETE. What changed: the done-today frame was removed."
-    }
-  ],
-  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/home.cleaning.rotation.csv",
-  "appStoreAssets": {
-    "note": "These two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version.",
-    "files": [
-      {
-        "label": "Product page header, English - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Product page header, Arabic - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Search results asset, English - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
-      },
-      {
-        "label": "Search results asset, Arabic - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/home.cleaning.rotation/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
-      }
-    ]
-  },
-  "plans": [],
-  "tags": [
-    "Lifestyle",
-    "Cleaning",
-    "Chores",
-    "Home",
-    "Schedule"
-  ],
-  "playCat": "Lifestyle",
-  "appleCat": "Lifestyle",
-  "admob": {
-    "android": [],
-    "ios": []
-  },
-  "short": "Cleaning schedule by room: pick 10, 20 or 40 minutes and clean what's due.",
-  "support": "info@roidnet.com",
-  "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/home.cleaning.rotation",
-  "playName": "Cleaning Schedule by Room"
+  "credentials": "ASC API key + subscription key + vendor 91129713 + Play service account all configured (run 49548669927)",
+  "updatedAt": "2026-12-15"
+ }
 }
