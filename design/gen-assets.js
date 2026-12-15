@@ -13,6 +13,7 @@ const sheet = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const outdir = process.argv[3];
 fs.mkdirSync(outdir, { recursive: true });
 
+const SAFE = { header: { x:1097, y:493, w:1646, h:661 }, search: { x:836, y:765, w:2168, h:1030 } };
 const SPECS = [
   { kind: 'header', W: 3840, H: 1646 },
   { kind: 'search', W: 3840, H: 2560 },
@@ -43,15 +44,17 @@ function html(W, H, s, kind, loc) {
   const subInk = L > 0.55 ? (s.accent || '#075864') : lighten(s.accent || '#075864', 0.42);
   const blob = L > 0.55 ? (s.accent || '#075864') : lighten(s.accent || '#075864', 0.25);
 
-  // Device: rotated, bleeding off the bottom and the outer edge.
-  const devH = Math.round(H * (header ? 1.16 : 1.20));
-  const devW = Math.round(devH * (s.screen_aspect || 0.46) + H * 0.02);
-  const rot = rtl ? 7 : -7;
-  const devRight = rtl ? Math.round(-W * 0.045) : Math.round(-W * 0.055);
-  const devTop = Math.round(H * (header ? 0.20 : 0.16));
-  const copyLeft = header ? Math.round(W * 0.07) : Math.round(W * 0.06);
-  const copyW = Math.round(W * (header ? 0.42 : 0.42));
-  const copyTop = header ? Math.round(H * 0.27) : Math.round(H * 0.24);
+  // Apple creative-asset safe rectangles at the export sizes above.
+  const safe = SAFE[kind];
+  // The screen may bleed downward, but the top of the screen and all copy sit in the safe area.
+  const devH = Math.round(safe.h * 1.18);
+  const devW = Math.round(devH * (s.screen_aspect || 0.46) + safe.h * 0.025);
+  const rot = rtl ? 5 : -5;
+  const devInset = Math.round(safe.x + safe.w * 0.21 - devW * 0.5);
+  const devTop = Math.round(safe.y + safe.h * 0.06);
+  const copyInset = Math.round(safe.x + safe.w * 0.03);
+  const copyW = Math.round(safe.w * 0.53);
+  const copyTop = Math.round(safe.y + safe.h * 0.5);
 
   return `<!doctype html><meta charset="utf-8">
 <style>
@@ -67,11 +70,11 @@ html,body { margin:0; padding:0; width:${W}px; height:${H}px; overflow:hidden;
 .vig { position:absolute; inset:0;
   background: radial-gradient(120% 100% at ${rtl ? '26% 40%' : '72% 40%'},
   rgba(255,255,255,0.06) 0%, rgba(0,0,0,${L > 0.6 ? 0.10 : 0.30}) 100%); }
-#copy { position:absolute; left:${copyLeft}px; top:${copyTop}px; width:${copyW}px;
+#copy { position:absolute; ${rtl ? 'right' : 'left'}:${copyInset}px; top:${copyTop}px; width:${copyW}px; transform:translateY(-50%);
   text-align:${rtl ? 'right' : 'left'}; font-family:Head; color:${ink}; direction:${rtl ? 'rtl' : 'ltr'}; }
-#copy h1 { margin:0 0 ${Math.round(H*0.030)}px 0; font-size:${Math.round(H*(header?0.105:0.060))}px; line-height:1.06; letter-spacing:-1px; }
-#copy p { margin:0; font-size:${Math.round(H*(header?0.038:0.026))}px; line-height:1.34; color:${subInk}; }
-#dev { position:absolute; top:${devTop}px; ${rtl ? 'left' : 'right'}:${devRight}px;
+#copy h1 { margin:0 0 ${Math.round(safe.h*0.05)}px 0; font-size:${Math.round(safe.h*(header?0.16:0.135))}px; line-height:1.06; letter-spacing:-1px; }
+#copy p { margin:0; font-size:${Math.round(safe.h*(header?0.075:0.061))}px; line-height:1.34; color:${subInk}; }
+#dev { position:absolute; top:${devTop}px; ${rtl ? 'left' : 'right'}:${devInset}px;
   width:${devW}px; height:${devH}px; transform:rotate(${rot}deg); transform-origin:50% 40%;
   background:${darken(bg, 0.62)}; border-radius:${Math.round(H*0.055)}px ${Math.round(H*0.055)}px 0 0;
   padding:${Math.round(H*0.010)}px ${Math.round(H*0.010)}px 0 ${Math.round(H*0.010)}px;
@@ -101,6 +104,20 @@ html,body { margin:0; padding:0; width:${W}px; height:${H}px; overflow:hidden;
       fs.writeFileSync(hp, html(spec.W, spec.H, sheet, spec.kind, loc));
       await page.goto('file://' + hp, { waitUntil: 'load' });
       await page.evaluate(async () => { await document.fonts.load('800 100px Head'); await document.fonts.ready; });
+      const layout = await page.evaluate((safe) => {
+        const copy = document.querySelector('#copy').getBoundingClientRect();
+        const device = document.querySelector('#dev').getBoundingClientRect();
+        const overlaps = copy.left < device.right && copy.right > device.left &&
+          copy.top < device.bottom && copy.bottom > device.top;
+        const clipped = copy.left < safe.x || copy.right > safe.x + safe.w ||
+          copy.top < safe.y || copy.bottom > safe.y + safe.h ||
+          device.left < safe.x || device.right > safe.x + safe.w;
+        const screenReady = document.querySelector('.scr img').naturalWidth > 0;
+        return { overlaps, clipped, screenReady };
+      }, SAFE[spec.kind]);
+      if (layout.overlaps || layout.clipped || !layout.screenReady) {
+        throw new Error(`${spec.kind}/${loc}: ${JSON.stringify(layout)}`);
+      }
       await new Promise(r => setTimeout(r, 160));
       const out = `${outdir}/${spec.kind}-${loc}-${spec.W}x${spec.H}.png`;
       await page.screenshot({ path: out });
