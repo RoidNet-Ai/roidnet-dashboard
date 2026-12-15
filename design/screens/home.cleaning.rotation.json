@@ -13,7 +13,7 @@
   "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
   "font_ar": "/home/sandbox/repos/home.cleaning.rotation/assets/fonts/Almarai-Bold.ttf",
   "icon_file": "/home/sandbox/repos/home.cleaning.rotation/fastlane/metadata/android/en-US/images/icon.png",
-  "shot_dir": "/tmp/hc-final",
+  "shot_dir": "/home/sandbox/shots/home.cleaning.rotation",
   "hero_file": "01.png",
   "screens": [
     {

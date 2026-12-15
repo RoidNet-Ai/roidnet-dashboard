@@ -7,7 +7,7 @@
   "screen_aspect": 0.460252,
   "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
   "font_ar": "/home/sandbox/repos/securityplusprep/assets/fonts/Almarai-Bold.ttf",
-  "shot_dir": "/tmp/sp11",
+  "shot_dir": "/home/sandbox/shots/securityplusprep",
   "screens": [
     {
       "file": "01-home.png",

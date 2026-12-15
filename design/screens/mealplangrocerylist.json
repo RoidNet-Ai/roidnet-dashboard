@@ -13,7 +13,7 @@
   "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
   "font_ar": "/home/sandbox/repos/mealplangrocerylist/assets/fonts/Almarai-Bold.ttf",
   "icon_file": "/home/sandbox/repos/mealplangrocerylist/fastlane/metadata/android/en-US/images/icon.png",
-  "shot_dir": "/tmp/ml-final",
+  "shot_dir": "/home/sandbox/shots/mealplangrocerylist",
   "hero_file": "01-home.png",
   "screens": [
     {

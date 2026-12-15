@@ -13,7 +13,7 @@
   "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
   "font_ar": "/home/sandbox/repos/budgetplanner/assets/fonts/Almarai-Bold.ttf",
   "icon_file": "/home/sandbox/repos/budgetplanner/fastlane/metadata/android/en-US/images/icon.png",
-  "shot_dir": "/tmp/bd-final",
+  "shot_dir": "/home/sandbox/shots/budgetplanner",
   "hero_file": "02-course.png",
   "screens": [
     {

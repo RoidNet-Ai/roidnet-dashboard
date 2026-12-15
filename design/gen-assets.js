@@ -18,6 +18,15 @@ const SPECS = [
   { kind: 'search', W: 3840, H: 2560 },
 ];
 
+function mix(a,b,t){
+  const pa=a.replace('#','').match(/../g).map(x=>parseInt(x,16));
+  const pb=b.replace('#','').match(/../g).map(x=>parseInt(x,16));
+  return '#'+pa.map((v,i)=>Math.round(v+(pb[i]-v)*t).toString(16).padStart(2,'0')).join('');
+}
+function darken(h,t){ return mix(h,'#000000',t); }
+function lighten(h,t){ return mix(h,'#ffffff',t); }
+function lum(h){ const p=h.replace('#','').match(/../g).map(x=>parseInt(x,16)); return (0.2126*p[0]+0.7152*p[1]+0.0722*p[2])/255; }
+
 function html(W, H, s, kind, loc) {
   const fontData = fontUri(loc === 'ar' ? s.font_ar : s.font_en);
   const rtl = loc === 'ar';
@@ -25,39 +34,54 @@ function html(W, H, s, kind, loc) {
   const tag = loc === 'ar' ? s.tagline_ar : s.tagline_en;
   const shot = s.shot_dir + '/' + s.hero_file;
   const header = kind === 'header';
-  const devH = Math.round(H * (header ? 0.86 : 0.98));
-  const devW = Math.round(devH * s.screen_aspect + H * 0.016);
-  const devLeft = header ? Math.round(W * 0.58) : Math.round(W * (rtl ? 0.10 : 0.56));
-  const devTop = header ? Math.round(H * 0.08) : Math.round(H * 0.06);
-  const copyLeft = header ? Math.round(W * 0.07) : Math.round(W * (rtl ? 0.52 : 0.06));
-  const copyW = header ? Math.round(W * 0.44) : Math.round(W * 0.44);
-  const copyTop = header ? Math.round(H * 0.26) : Math.round(H * 0.30);
-  const _bgHex = String(s.bg || '#000000').replace('#', '');
-  const _lum = (0.2126 * parseInt(_bgHex.slice(0,2),16) + 0.7152 * parseInt(_bgHex.slice(2,4),16) + 0.0722 * parseInt(_bgHex.slice(4,6),16)) / 255;
-  const vigA = _lum > 0.6 ? 0.13 : 0.45;
+
+  // Palette ground: the app's own bg, deepened toward one corner, with soft shapes.
+  const bg = s.bg || '#0B0F14';
+  const deep = darken(mix(bg, s.accent || '#000000', 0.55), 0.30);
+  const L = lum(bg);
+  const ink = L > 0.55 ? (s.text || '#0B3B44') : '#FFFFFF';
+  const subInk = L > 0.55 ? (s.accent || '#075864') : lighten(s.accent || '#075864', 0.42);
+  const blob = L > 0.55 ? (s.accent || '#075864') : lighten(s.accent || '#075864', 0.25);
+
+  // Device: rotated, bleeding off the bottom and the outer edge.
+  const devH = Math.round(H * (header ? 1.16 : 1.20));
+  const devW = Math.round(devH * (s.screen_aspect || 0.46) + H * 0.02);
+  const rot = rtl ? 7 : -7;
+  const devRight = rtl ? Math.round(-W * 0.045) : Math.round(-W * 0.055);
+  const devTop = Math.round(H * (header ? 0.20 : 0.16));
+  const copyLeft = header ? Math.round(W * 0.07) : Math.round(W * 0.06);
+  const copyW = Math.round(W * (header ? 0.42 : 0.42));
+  const copyTop = header ? Math.round(H * 0.27) : Math.round(H * 0.24);
 
   return `<!doctype html><meta charset="utf-8">
 <style>
 @font-face { font-family: Head; src: url('${fontData}'); font-weight: 800; }
 * { box-sizing: border-box; }
-html,body { margin:0; padding:0; width:${W}px; height:${H}px; overflow:hidden; background:${s.bg}; }
+html,body { margin:0; padding:0; width:${W}px; height:${H}px; overflow:hidden;
+  background:linear-gradient(${rtl ? '192deg' : '168deg'}, ${bg} 0%, ${mix(bg, deep, 0.55)} 55%, ${deep} 100%); }
+.blob { position:absolute; border-radius:50%; filter:blur(${Math.round(H*0.03)}px); }
+#b1 { width:${Math.round(W*0.55)}px; height:${Math.round(W*0.55)}px; left:${Math.round(-W*0.12)}px; top:${Math.round(-H*0.25)}px;
+  background:radial-gradient(circle, ${blob}44 0%, ${blob}00 70%); }
+#b2 { width:${Math.round(W*0.5)}px; height:${Math.round(W*0.5)}px; right:${Math.round(-W*0.06)}px; bottom:${Math.round(-H*0.3)}px;
+  background:radial-gradient(circle, ${blob}33 0%, ${blob}00 72%); }
 .vig { position:absolute; inset:0;
-  background: radial-gradient(110% 95% at ${header ? '62% 45%' : (rtl ? '30% 45%' : '70% 45%')},
-  rgba(255,255,255,0.07) 0%, rgba(0,0,0,${vigA}) 100%); }
+  background: radial-gradient(120% 100% at ${rtl ? '26% 40%' : '72% 40%'},
+  rgba(255,255,255,0.06) 0%, rgba(0,0,0,${L > 0.6 ? 0.10 : 0.30}) 100%); }
 #copy { position:absolute; left:${copyLeft}px; top:${copyTop}px; width:${copyW}px;
-  text-align:${rtl ? 'right' : 'left'}; font-family:Head; color:${s.text}; direction:${rtl ? 'rtl' : 'ltr'}; }
-#copy h1 { margin:0 0 ${Math.round(H * 0.025)}px 0;
-  font-size:${Math.round(H * (header ? 0.115 : 0.062))}px; line-height:1.08; }
-#copy p { margin:0; font-size:${Math.round(H * (header ? 0.042 : 0.028))}px; line-height:1.35; color:${s.text_soft}; }
-#dev { position:absolute; left:${devLeft}px; top:${devTop}px; width:${devW}px; height:${devH}px;
-  background:#0b0f14; border-radius:${Math.round(H * 0.050)}px ${Math.round(H * 0.050)}px 0 0;
-  padding:${Math.round(H * 0.008)}px ${Math.round(H * 0.008)}px 0 ${Math.round(H * 0.008)}px;
-  box-shadow:0 ${Math.round(H * 0.012)}px ${Math.round(H * 0.045)}px rgba(0,0,0,0.55),
-             0 0 0 1px rgba(255,255,255,0.08) inset; }
-.scr { width:100%; height:100%; border-radius:${Math.round(H * 0.044)}px ${Math.round(H * 0.044)}px 0 0;
+  text-align:${rtl ? 'right' : 'left'}; font-family:Head; color:${ink}; direction:${rtl ? 'rtl' : 'ltr'}; }
+#copy h1 { margin:0 0 ${Math.round(H*0.030)}px 0; font-size:${Math.round(H*(header?0.105:0.060))}px; line-height:1.06; letter-spacing:-1px; }
+#copy p { margin:0; font-size:${Math.round(H*(header?0.038:0.026))}px; line-height:1.34; color:${subInk}; }
+#dev { position:absolute; top:${devTop}px; ${rtl ? 'left' : 'right'}:${devRight}px;
+  width:${devW}px; height:${devH}px; transform:rotate(${rot}deg); transform-origin:50% 40%;
+  background:${darken(bg, 0.62)}; border-radius:${Math.round(H*0.055)}px ${Math.round(H*0.055)}px 0 0;
+  padding:${Math.round(H*0.010)}px ${Math.round(H*0.010)}px 0 ${Math.round(H*0.010)}px;
+  box-shadow:0 ${Math.round(H*0.02)}px ${Math.round(H*0.07)}px rgba(0,0,0,0.55),
+             0 0 0 1px rgba(255,255,255,0.10) inset; }
+.scr { width:100%; height:100%; border-radius:${Math.round(H*0.048)}px ${Math.round(H*0.048)}px 0 0;
   overflow:hidden; background:#000; }
 .scr img { width:100%; height:100%; object-fit:cover; object-position:top center; display:block; }
 </style>
+<div class="blob" id="b1"></div><div class="blob" id="b2"></div>
 <div class="vig"></div>
 <div id="copy"><h1>${name}</h1><p>${tag}</p></div>
 <div id="dev"><div class="scr"><img src="file://${shot}"></div></div>`;

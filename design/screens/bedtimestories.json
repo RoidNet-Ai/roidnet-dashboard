@@ -13,7 +13,7 @@
   "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
   "font_ar": "/home/sandbox/repos/bedtimestories/assets/fonts/almarai/Almarai-Bold.ttf",
   "icon_file": "/home/sandbox/repos/bedtimestories/fastlane/metadata/android/en-US/images/icon.png",
-  "shot_dir": "/tmp/am-bed",
+  "shot_dir": "/home/sandbox/shots/bedtimestories",
   "hero_file": "01-home.png",
   "screens": [
     {

@@ -13,7 +13,7 @@
   "font_en": "/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf",
   "font_ar": "/home/sandbox/repos/islamicquiz/assets/fonts/almarai/Almarai-Bold.ttf",
   "icon_file": "/home/sandbox/repos/islamicquiz/fastlane/metadata/android/en-US/images/icon.png",
-  "shot_dir": "/tmp/am-iq",
+  "shot_dir": "/home/sandbox/shots/islamicquiz",
   "hero_file": "01-home.png",
   "screens": [
     {
