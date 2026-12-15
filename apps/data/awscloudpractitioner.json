@@ -10,9 +10,9 @@
   },
   "package": "com.roidnet.awscloudpractitioner",
   "bundle": "com.roidnet.awscloudpractitioner",
-  "version": "1.0.0+1",
-  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-privacy.html?utm_source=awscloudpractitioner",
-  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/app-terms.html?utm_source=awscloudpractitioner",
+  "version": "1.0.1+3",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html",
   "android": [
     {
       "loc": "en-US",
@@ -49,7 +49,7 @@
     {
       "key": "ads",
       "value": "Yes",
-      "note": "الإعلانات مفعّلة في المصدر، وAD_ID ومكوّنات AdMob موجودة في بيان الإصدار المدمج."
+      "note": "AdMob real IDs: Android ~8927798369, iOS ~3483899991, 5 units each; rewarded +10 questions. UMP form not yet configured in AdMob (consent misconfiguration in log) — owner step."
     },
     {
       "key": "notifications",
@@ -96,23 +96,17 @@
   ],
   "appPrivacy": {
     "tracking": [
-      "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
-      "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes"
+      "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes (ATT prompt before first ad request; personalised only when authorised)"
     ],
-    "linked": [
-      "None. The app has no account, no login and no identifier that names the user."
-    ],
+    "linked": [],
     "notLinked": [
-      "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
-      "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
-      "Purchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No"
+      "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No (anonymous RevenueCat app user ID, purchase restore)",
+      "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
     ],
-    "release": "Checked against the iOS Info.plist and AppConfig in the repo on 2026-12-14; re-verify against the uploaded build before submitting.",
-    "confirm": "Before submitting: confirm the UMP iOS ATT setting on the two apps that declare tracking, and that no analytics SDK was added to the build.",
-    "sourceCommit": "repo HEAD 2026-12-14",
-    "paste": "App Store Connect > Apps > AWS CLF-C02 Practice Tests > App Privacy\nDATA USED TO TRACK YOU (tick 2 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 5 boxes):\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No\nNone. The app has no account, no login and no identifier that names the user.\nTracking is declared on Device ID and Advertising Data because the iOS app carries NSUserTrackingUsageDescription and runs AdMob; confirm the UMP iOS ATT setting is ON before submitting.\nCoarse Location is not declared - no location permission in the iOS app."
+    "release": "Per app repo docs/store/store-forms.md + docs/store/data-safety.md (ads-on set), updated 2026-12-15. PrivacyInfo.xcprivacy declares NSPrivacyTracking true with Google advertising domains; SKAdNetworkItems in Info.plist.",
+    "confirm": "UMP consent form is NOT configured in AdMob yet (consent misconfiguration in log) — owner must create/publish the UMP form in AdMob console; confirm iOS ATT/UMP setting ON before submitting.",
+    "sourceCommit": "docs/store in RoidNet-Ai/awscloudpractitioner, 2026-12-15",
+    "paste": "App Store Connect > Apps > AWS CLF-C02 Practice Tests > App Privacy\nDATA USED TO TRACK YOU (tick 1 box):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. No account, no login.\nDATA NOT LINKED TO YOU (tick 2 boxes):\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nTracking: Yes, with ATT. No location, no personal info, no crash/analytics SDK."
   },
   "playType": "App",
   "playCategoryRecommendation": "Education",
@@ -126,7 +120,7 @@
   "appleStore": {
     "bundleId": "com.roidnet.awscloudpractitioner",
     "appId": "6847135948",
-    "state": "PREPARE_FOR_SUBMISSION",
+    "state": "PREPARE_FOR_SUBMISSION — submission in progress 2026-12-15 (products READY_TO_SUBMIT)",
     "ageRating": "FOUR_PLUS",
     "locales": [
       "en-US",
@@ -136,13 +130,25 @@
     "products": [
       {
         "store": "app_store",
+        "id": "com.roidnet.awscloudpractitioner.pro_weekly",
+        "price": "US$4.99",
+        "state": "READY_TO_SUBMIT"
+      },
+      {
+        "store": "app_store",
         "id": "com.roidnet.awscloudpractitioner.pro_monthly",
-        "price": "US$6.99",
+        "price": "US$9.99",
         "state": "READY_TO_SUBMIT"
       },
       {
         "store": "app_store",
         "id": "com.roidnet.awscloudpractitioner.pro_yearly",
+        "price": "US$39.99",
+        "state": "READY_TO_SUBMIT"
+      },
+      {
+        "store": "app_store",
+        "id": "com.roidnet.awscloudpractitioner.pro_yrdisc",
         "price": "US$24.99",
         "state": "READY_TO_SUBMIT"
       },
@@ -151,25 +157,58 @@
         "id": "com.roidnet.awscloudpractitioner.pro_lifetime",
         "price": "US$49.99",
         "state": "READY_TO_SUBMIT"
+      },
+      {
+        "store": "app_store",
+        "id": "com.roidnet.awscloudpractitioner.pro_lifetime_discount",
+        "price": "US$29.99",
+        "state": "READY_TO_SUBMIT"
       }
     ],
     "reviewNotes": "set on appStoreReviewDetails",
     "knownDebt": "Header and search assets are NOT placed: the App Store Connect API does not expose them (appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource), so they need the console. Remaining screenshot gap is a product fact, not a missing asset: five apps have four screens each.",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "revenuecat": {
       "project": "proj56fb58a2",
+      "apps": {
+        "android": "app00201d6779",
+        "ios": "app8a309e81cc"
+      },
       "entitlement": "pro",
-      "offering": "default",
+      "offerings": [
+        "default",
+        "welcome"
+      ],
       "packages": [
+        "pro_weekly",
         "pro_monthly",
         "pro_yearly",
-        "pro_lifetime"
-      ],
-      "credentials": "app_store ASC key + vendor 91129713 pushed by API (skill CI route skipped: repos frozen)"
+        "pro_yrdisc",
+        "pro_lifetime",
+        "pro_lifetime_discount"
+      ]
     },
-    "name": "AWS CLF-C02 Practice Tests"
+    "name": "AWS CLF-C02 Practice Tests",
+    "availability": "175/175 territories",
+    "descriptions": "Terms of Use (EULA) + Privacy footer: https://roidnet.com/links/app-terms.html + https://roidnet.com/links/app-privacy.html"
   },
   "status": [
+    {
+      "label": "الحالة 2026-12-15 — إصلاح كراش وإرسال جارٍ",
+      "value": "بنك الأسئلة 1,247 (concepts 213، security 293، services 471، billing 270). مجاني 370 (75/100/100/95 — 35% لكل مجال بسقف 100)، rewarded يفتح +10، fail-closed عند فشل RevenueCat.\nGoogle Play production: 1.0.0 code 2 أُرسل ثم يُستبدل بـ 1.0.1 code 3 بعد إصلاح كراش R8/WorkDatabase_Impl. APK مصحّح Telegram run 49542338541، release verify run 49540579236.\nApple app 6847135948: المنتجات الستة READY_TO_SUBMIT، availability 175/175، الإرسال جارٍ 2026-12-15.\nPrivacy: https://roidnet.com/links/app-privacy.html\nTerms: https://roidnet.com/links/app-terms.html\nContact phone: +905510185488"
+    },
+    {
+      "label": "المنتجات والأسعار 2026-12-15 (Play/Apple/RevenueCat متطابقة USD)",
+      "value": "pro_weekly $4.99 · pro_monthly $9.99 · pro_yearly $39.99 · pro_yrdisc $24.99 (welcome) · pro_lifetime $49.99 · pro_lifetime_discount $29.99 (welcome).\nRevenueCat proj56fb58a2، تطبيقات app00201d6779 (Android) / app8a309e81cc (iOS)، entitlement pro، offerings default + welcome."
+    },
+    {
+      "label": "AdMob 2026-12-15 + خطوة مالك UMP",
+      "value": "Publisher 1953373847953177. Android app ca-app-pub-1953373847953177~8927798369: banner /6301635023، interstitial /4116269477، rewarded /6255347651، native /2725672892، app-open /3629184316.\niOS app ca-app-pub-1953373847953177~3483899991: banner /5264206322، interstitial /7786427889، rewarded /8544654980، native /5918491641، app-open /1979246630.\n⚠️ خطوة مالك: نموذج UMP consent غير مهيّأ في AdMob (ظهر consent misconfiguration باللوغ) — يلزم إنشاء/نشر نموذج UMP من كونسول AdMob."
+    },
+    {
+      "label": "إجابات جاهزة للنسخ — App Privacy / Data Safety / Declarations (docs/store)",
+      "value": "المصدر: docs/store/store-forms.md + docs/store/data-safety.md في ريبو التطبيق (ads-on).\n\n[Apple App Privacy]\nTracking: Yes (ATT). Device ID — Third-Party Advertising, not linked, tracking yes. User ID (RevenueCat anonymous) — App Functionality, not linked. Purchase History — App Functionality, not linked. Linked to you: none. No location/personal info/crash/analytics SDK.\n\n[Play Data Safety]\nAdvertising ID: collected yes, shared yes (Google/AdMob), purpose Advertising or marketing, optional where consent required (UMP before SDK start; ATT on iOS). Purchase history: collected yes, shared no, App functionality. Device or other IDs: collected yes, shared no, App functionality (RevenueCat anonymous ID). Everything else NOT collected (location, personal info, messages, photos, audio, files, calendar, contacts, health, browsing, app activity, crash logs, search history). Encrypted in transit: yes. Deletion request: yes via info@roidnet.com; on-device data clearable. No account.\n\n[Declarations]\nPlay: Education, contains ads Yes, in-app purchases Yes, IARC all No except digital purchases Yes + ads Yes. Apple: Education, age 4+ (all content None, no UGC/unrestricted web/gambling), encryption No (ITSAppUsesNonExemptEncryption=false), review notes filled, no demo account."
+    },
     {
       "label": "Apple store state - 2026-12-14 evening",
       "value": "Listing text, keywords, subtitle and description set in en-US and ar-SA; description now ends with support email and the new terms link. Age rating FOUR_PLUS. 9 screenshots per locale, the current designed set, all COMPLETE. Products READY_TO_SUBMIT: pro_monthly US$6.99, pro_yearly US$24.99, pro_lifetime US$49.99. App Review notes written. Play blocked on the per-app grant."
@@ -219,16 +258,28 @@
   },
   "plans": [
     {
-      "n": "اشتراك شهري",
-      "p": "$6.99 / شهر"
+      "n": "pro_weekly — أسبوعي",
+      "p": "$4.99 · Play/Apple/RevenueCat matched"
     },
     {
-      "n": "اشتراك سنوي",
-      "p": "$24.99 / سنة"
+      "n": "pro_monthly — شهري",
+      "p": "$9.99 · Play/Apple/RevenueCat matched"
     },
     {
-      "n": "Pro مدى الحياة",
-      "p": "$49.99"
+      "n": "pro_yearly — سنوي",
+      "p": "$39.99 · Play/Apple/RevenueCat matched"
+    },
+    {
+      "n": "pro_yrdisc — سنوي مخفّض (welcome)",
+      "p": "$24.99 · Play/Apple/RevenueCat matched"
+    },
+    {
+      "n": "pro_lifetime — مدى الحياة",
+      "p": "$49.99 · Play/Apple/RevenueCat matched"
+    },
+    {
+      "n": "pro_lifetime_discount — مدى الحياة مخفّض (welcome)",
+      "p": "$29.99 · Play/Apple/RevenueCat matched"
     }
   ],
   "tags": [
@@ -241,12 +292,139 @@
   "playCat": "Education",
   "appleCat": "Education",
   "admob": {
-    "android": [],
-    "ios": []
+    "android": [
+      {
+        "format": "APP_ID",
+        "unit_id": "ca-app-pub-1953373847953177~8927798369"
+      },
+      {
+        "format": "BANNER",
+        "unit_id": "ca-app-pub-1953373847953177/6301635023"
+      },
+      {
+        "format": "INTERSTITIAL",
+        "unit_id": "ca-app-pub-1953373847953177/4116269477"
+      },
+      {
+        "format": "REWARDED",
+        "unit_id": "ca-app-pub-1953373847953177/6255347651"
+      },
+      {
+        "format": "NATIVE",
+        "unit_id": "ca-app-pub-1953373847953177/2725672892"
+      },
+      {
+        "format": "APP_OPEN",
+        "unit_id": "ca-app-pub-1953373847953177/3629184316"
+      }
+    ],
+    "ios": [
+      {
+        "format": "APP_ID",
+        "unit_id": "ca-app-pub-1953373847953177~3483899991"
+      },
+      {
+        "format": "BANNER",
+        "unit_id": "ca-app-pub-1953373847953177/5264206322"
+      },
+      {
+        "format": "INTERSTITIAL",
+        "unit_id": "ca-app-pub-1953373847953177/7786427889"
+      },
+      {
+        "format": "REWARDED",
+        "unit_id": "ca-app-pub-1953373847953177/8544654980"
+      },
+      {
+        "format": "NATIVE",
+        "unit_id": "ca-app-pub-1953373847953177/5918491641"
+      },
+      {
+        "format": "APP_OPEN",
+        "unit_id": "ca-app-pub-1953373847953177/1979246630"
+      }
+    ],
+    "verified": "Android app ~8927798369, iOS app ~3483899991, 5 units each (banner/interstitial/rewarded/native/app-open), publisher 1953373847953177. NOTE: UMP consent form not configured in AdMob (consent misconfiguration in log) — owner step in AdMob console."
   },
   "short": "AWS Cloud Practitioner CLF-C02 practice tests with explanations.",
   "support": "info@roidnet.com",
   "email": "info@roidnet.com",
   "repoUrl": "https://github.com/RoidNet-Ai/awscloudpractitioner",
-  "playName": "AWS Cloud Practitioner CLF-C02"
+  "playName": "AWS Cloud Practitioner CLF-C02",
+  "versionName": "1.0.1",
+  "versionCode": 3,
+  "buildLabel": "1.0.1+3 — إصلاح كراش R8/WorkDatabase_Impl؛ APK مصحّح أُرسل Telegram (run 49542338541)، release verify run 49540579236. يستبدل 1.0.0 code 2 في Play production",
+  "phone": "+905510185488",
+  "questionBank": {
+    "total": 1247,
+    "perSection": {
+      "concepts": 213,
+      "security": 293,
+      "services": 471,
+      "billing": 270
+    },
+    "verifiedFrom": "confirmed counts 2026-12-15",
+    "freeTier": "370 free (concepts 75 + security 100 + services 100 + billing 95) of 1,247; rewarded +10"
+  },
+  "freeTier": "370 free questions (concepts 75, security 100, services 100, billing 95 — 35% per domain capped at 100) of 1,247 total; rewarded ad unlocks +10 more questions; fail-closed if RevenueCat fails",
+  "googlePlay": {
+    "package": "com.roidnet.awscloudpractitioner",
+    "production": "1.0.0 code 2 sent for review, being replaced by 1.0.1 code 3 (R8/WorkDatabase crash fix)",
+    "productionNote": "APK 1.0.1+3 sent to Telegram run 49542338541; release-emulator verify run 49540579236.",
+    "products": [
+      {
+        "id": "pro_weekly",
+        "price": "US$4.99",
+        "state": "ACTIVE/matched"
+      },
+      {
+        "id": "pro_monthly",
+        "price": "US$9.99",
+        "state": "ACTIVE/matched"
+      },
+      {
+        "id": "pro_yearly",
+        "price": "US$39.99",
+        "state": "ACTIVE/matched"
+      },
+      {
+        "id": "pro_yrdisc",
+        "price": "US$24.99",
+        "state": "ACTIVE/matched"
+      },
+      {
+        "id": "pro_lifetime",
+        "price": "US$49.99",
+        "state": "ACTIVE/matched"
+      },
+      {
+        "id": "pro_lifetime_discount",
+        "price": "US$29.99",
+        "state": "ACTIVE/matched"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  "revenueCat": {
+    "project": "proj56fb58a2",
+    "apps": {
+      "android": "app00201d6779",
+      "ios": "app8a309e81cc"
+    },
+    "entitlement": "pro",
+    "offerings": [
+      "default",
+      "welcome"
+    ],
+    "packages": [
+      "pro_weekly",
+      "pro_monthly",
+      "pro_yearly",
+      "pro_lifetime",
+      "pro_yrdisc (welcome)",
+      "pro_lifetime_discount (welcome)"
+    ],
+    "platforms": "all six products on Play + App Store, USD prices matched",
+    "updatedAt": "2026-12-15"
+  }
 }
