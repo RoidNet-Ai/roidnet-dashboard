@@ -151,7 +151,7 @@
  "tagsRepoDeclared": [],
  "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
  "repoUrl": "https://github.com/RoidNet-Ai/series7series63",
- "dataSafetyCsv": true,
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/series7series63.csv",
  "priceTable": true,
  "buildLabel": "1.0.1+18",
  "terms": "https://roidnet.com/links/app-terms.html",
