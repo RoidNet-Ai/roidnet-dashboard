@@ -42,7 +42,7 @@ a.dl{display:block;margin-top:12px;padding:15px;text-align:center;font-weight:80
 .sum .st{background:#fde8e8}.sum .sl{background:#e3edfd}.sum .su{background:#e6f4ea}
 .gh{font-size:19px;font-weight:800;color:#fff;border-radius:12px;padding:9px 13px;margin:16px 0 8px}
 .gh.t{background:var(--red)}.gh.l{background:var(--blue)}.gh.u{background:#5f6368}
-.it{direction:ltr;display:flex;gap:11px;align-items:flex-start;border:2px solid;border-radius:14px;padding:11px;margin:8px 0;background:#fff}
+.it{cursor:pointer;direction:ltr;display:flex;gap:11px;align-items:flex-start;border:2px solid;border-radius:14px;padding:11px;margin:8px 0;background:#fff}
 .it.t{border-color:#f3b8b3;background:#fdf2f2}.it.l{border-color:#b9c6f5;background:#f1f6ff}.it.u{border-color:#d3d7dd;background:#fafafa}
 .it .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font:800 17px/34px system-ui,sans-serif;text-align:center}
 .it .bd{flex:1;min-width:0}
@@ -56,7 +56,7 @@ a.dl{display:block;margin-top:12px;padding:15px;text-align:center;font-weight:80
 .ans{border:1.5px solid var(--line);border-radius:14px;padding:11px;margin:8px 0}
 .ans .l{color:var(--ink);font-size:17px}
 .ans .row{align-items:center}
-.ans .v{cursor:default;background:#fafafa}
+.ans .v{cursor:pointer;background:#fafafa}
 .yn{display:inline-block;border-radius:999px;padding:3px 15px;font-weight:800;font-size:17px;direction:ltr}
 .yn.y{background:var(--green);color:#fff}.yn.no{background:var(--red);color:#fff}
 .compact{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:4px 0 10px;font-size:17px}
@@ -78,19 +78,19 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="92";
-const cpBtn=(t,label)=>`<button class="cp" data-i="${vals.push(String(t))-1}">${label||"نسخ"}</button>`;
+const DATA_V="93";
 function field(label,val,ltr){
   if(val==null||val==="")return "";
   const i=vals.push(String(val))-1;
-  return `<div class="f"><div class="l">${esc(label)}</div><div class="row"><div class="v ${ltr?"ltr":""}" data-i="${i}" title="اضغط للنسخ">${esc(val)}</div><button class="cp" data-i="${i}">نسخ</button></div></div>`;
+  return `<div class="f"><div class="l">${esc(label)}</div><div class="v ${ltr?"ltr":""}" data-i="${i}" title="اضغط للنسخ">${esc(val)}</div></div>`;
 }
 function ynField(label,val,note){
   if(val==null||val==="")return "";
   const m=String(val).trim().match(/^(Yes|No)\b/i);
   const chip=m?`<span class="yn ${m[1].toLowerCase()==="yes"?"y":"no"}">${m[1]}</span>`:"";
   const rest=m?String(val).trim().slice(m[1].length).replace(/^\s*[—\-:]\s*/,""):"";
-  return `<div class="ans"><div class="l">${esc(label)}</div><div class="row"><div class="v">${chip} ${esc(rest||(!m?val:""))}</div>${cpBtn(val)}</div>${note?`<div class="note">${esc(note)}</div>`:""}</div>`;
+  const i=vals.push(String(val))-1;
+  return `<div class="ans"><div class="l">${esc(label)}</div><div class="v" data-i="${i}" title="اضغط للنسخ">${chip} ${esc(rest||(!m?val:""))}</div>${note?`<div class="note">${esc(note)}</div>`:""}</div>`;
 }
 /* Parse App Privacy items from structured arrays (preferred) or paste text. */
 function privacyItems(p){
@@ -137,7 +137,7 @@ function applePrivacy(a){
       const ch=it.purposes.map(x=>`<span class="p">${esc(x)}</span>`).join("")
         +`<span class="${it.linked==="Yes"?"lk":"nl"}">Linked: ${it.linked}</span>`
         +`<span class="${it.tracking==="Yes"?"y":"no"}">Tracking: ${it.tracking}</span>`;
-      return `<div class="it ${k}"><div class="n">${i+1}</div><div class="bd"><div class="nm"><span>${esc(it.name)}</span>${cpBtn(it.name)}</div><div class="ch">${ch}</div></div></div>`;
+      return `<div class="it ${k}" data-i="${vals.push(it.name)-1}" title="اضغط للنسخ"><div class="n">${i+1}</div><div class="bd"><div class="nm"><span>${esc(it.name)}</span></div><div class="ch">${ch}</div></div></div>`;
     }).join("");
   }
   h+=`<div style="font-size:18px;font-weight:800;margin-top:12px">في النهاية: Save ثم Publish</div>`;
@@ -149,10 +149,10 @@ function playSec(a){
   let h="";
   const type=a.playType||"App",cat=a.playCat||a.playCategoryRecommendation||"";
   const ti=vals.push(String(type))-1,ci=vals.push(String(cat))-1;
-  h+=`<div class="compact"><b>النوع (Type):</b><span class="val" data-i="${ti}">${esc(type)}</span><button class="cp" data-i="${ti}">نسخ</button><b>التصنيف (Category):</b><span class="val" data-i="${ci}">${esc(cat)}</span><button class="cp" data-i="${ci}">نسخ</button></div>`;
+  h+=`<div class="compact"><b>النوع (Type):</b><span class="val" data-i="${ti}" title="اضغط للنسخ">${esc(type)}</span><b>التصنيف (Category):</b><span class="val" data-i="${ci}" title="اضغط للنسخ">${esc(cat)}</span></div>`;
   const tags=Array.isArray(a.tags)&&a.tags.length?a.tags:(Array.isArray(a.playTags)?a.playTags.map(t=>t.label||t):[]);
   if(tags.length){
-    h+=`<div class="l">الوسوم (Tags) — اضغط أي وسم لنسخه، بالإنجليزية كما في Play Console</div><div class="tags">${tags.map(t=>`<button class="tag cp" data-i="${vals.push(t)-1}">${esc(t)}</button>`).join("")}</div><button class="cp alltags" data-i="${vals.push(tags.join("\n"))-1}">نسخ كل الوسوم</button>`;
+    h+=`<div class="l" data-i="${vals.push(tags.join("\n"))-1}" title="اضغط لنسخ كل الوسوم" style="cursor:pointer">الوسوم (Tags) — اضغط أي وسم لنسخه، واضغط هنا لنسخ الكل</div><div class="tags">${tags.map(t=>`<button class="tag cp" data-i="${vals.push(t)-1}">${esc(t)}</button>`).join("")}</div>`;
   }
   if(/health/i.test(cat))h+=ynField("إقرار التطبيقات الصحية (Health apps declaration)",a.healthDeclaration||"No — ليس تطبيقًا صحيًا/طبيًا");
   if(/finance/i.test(cat))h+=ynField("إقرار الميزات المالية (Financial features declaration)",a.financeDeclaration||"No — لا بنك ولا قروض ولا دفع ولا استثمار");
