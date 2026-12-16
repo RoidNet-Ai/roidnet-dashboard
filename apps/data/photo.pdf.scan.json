@@ -1,378 +1,374 @@
 {
-  "id": "photo.pdf.scan",
-  "verifiedStorePage": true,
-  "name": "Photo to PDF & Compress",
-  "ar": "تحويل الصور إلى بي دي إف",
-  "deviceName": {
-    "android": "تحويل الصور إلى بي دي إف",
-    "ios": "Photo to PDF & Compress"
+ "id": "photo.pdf.scan",
+ "verifiedStorePage": true,
+ "name": "Photo to PDF & Compress",
+ "ar": "تحويل الصور إلى بي دي إف",
+ "deviceName": {
+  "android": "تحويل الصور إلى بي دي إف",
+  "ios": "Photo to PDF & Compress"
+ },
+ "package": "com.roidnet.photo.pdf.scan",
+ "bundle": "com.roidnet.photo.pdf.scan",
+ "version": "1.0.3+6",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Photo to PDF: Scan & Compress",
+   "short": "Photo to PDF: arrange pages, edit images and set a file size before export.",
+   "full": "Photo to PDF turns pictures of paperwork into a document you can save or share. Take a photo or choose images, put the pages in the right order, set a file-size limit and inspect the finished PDF before sending it. The app builds the file on your device, even when you are offline.\n\n📷 Create your document\n✅ Add up to 30 pages using pictures from your camera or gallery.\n✅ Change the order before export. Move the first page to the front without taking all the photos again.\n✅ Use your own pictures for the document; the app does not turn an image of a page into editable text.\n✅ Check the preview before saving. You can zoom in to see whether small letters, numbers or stamps are still legible.\n\n✂️ Clean up individual pages\nYou can brighten a dim image, rotate it a quarter turn, crop it to the page, straighten a tilt, make a black-and-white copy or undo an edit. Work on one page at a time when the lighting or orientation changes between photos. This can help you get a clearer result without retaking the entire document.\n\nIf part of a page should not be visible, tap the line to cover it or drag to paint a white area. Check the result at full zoom before you send it, especially if it contains sensitive details. The app changes its own page image; it does not remove or change the original picture in your gallery.\n\n📏 Set the file size before you send it\nChoose a limit from 0.1 to 25 MB. The app tries to compress the PDF to fit and measures the finished file before exporting. If the app cannot produce a file under the cap, try a higher limit or fewer pages instead of sending a file that is too large. If the recipient gives you a size limit, use that limit to plan what goes into each document.\n\nA smaller file can be easier to send, but heavier compression may make small print harder to read. Zoom in and check important details, such as reference numbers and signatures, before sharing the finished PDF.\n\n📁 Find past exports in My documents\n✅ Open a saved copy and view it page by page.\n✅ See the date, page count and size before you choose which file to open.\n✅ Rename a document to tell it apart from similar files, or share it again using your device's sharing options.\n✅ Delete the app's copy when you no longer need it. Copies you saved or sent elsewhere stay with those destinations.\n\n🔓 Create PDFs before deciding on the guides\nThe core photo-to-PDF workflow is available to start. Pro opens six paperwork guides. Choose weekly ($2.99), monthly ($4.99), yearly ($24.99) auto-renewing subscriptions, or a one-time lifetime purchase ($39.99); prices may vary by region and are shown in the app before purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the period ends, and can be managed or cancelled in your store account settings. Pro includes, with checklists and fictional samples for tasks such as preparing copies for a school registration or visa application. These examples show how to organize your own documents. They are not instructions from an authority or a list of required attachments.\n\n🔍 Check the output, not just the photo\nMake sure the page order and readability are right in the preview of the finished document. A photo can look fine by itself and still be hard to read after resizing. For a form with several pages, check the first and last pages as well as any page with an edit before you save the result.\n\n🌐 Available in English and Arabic\nChoose the interface you are comfortable with. Selected photos are processed on your device. The app does not offer text recognition or automatic perspective correction, so use a straight, well-lit photo and inspect your output before sending it.\n\nSupport: info@roidnet.com\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html"
   },
-  "package": "com.roidnet.photo.pdf.scan",
-  "bundle": "com.roidnet.photo.pdf.scan",
-  "version": "1.0.3+6",
-  "privacy": "https://roidnet.com/links/app-privacy.html",
-  "terms": "https://roidnet.com/links/app-terms.html",
+  {
+   "loc": "ar",
+   "title": "تحويل الصور إلى بي دي إف مضغوط",
+   "short": "تحويل الصور إلى بي دي إف: رتّب الصفحات وحررها واضبط الحجم قبل الحفظ.",
+   "full": "تحويل الصور إلى بي دي إف يجمع صور أوراقك في مستند واحد يمكنك حفظه أو مشاركته. التقط صورة أو اختر صورا من جهازك، ثم رتّب الصفحات وحدد الحجم المطلوب وافحص الملف قبل إرساله. ينشئ التطبيق الملف على جهازك.\n\n📷 جهّز صفحات المستند\n✅ اختر حتى 30 صفحة من صور الكاميرا أو المعرض.\n✅ أعد ترتيب الصور قبل التصدير. انقل الصفحة الأولى إلى مكانها الصحيح دون إعادة تصوير الأوراق كلها.\n✅ استخدم صورك لإنشاء المستند. لا يحول التطبيق النص المصوّر إلى نص قابل للتحرير.\n✅ كبر المعاينة قبل الحفظ لتتأكد من وضوح الحروف الصغيرة والأرقام والأختام.\n\n✂️ عدّل كل صفحة على حدة\nيمكنك تفتيح صورة معتمة، وتدويرها ربع دورة، وقصها حتى حدود الورقة، وتصحيح ميلها، وتحويلها إلى الأبيض والأسود، أو التراجع عن تعديل. إذا اختلفت الإضاءة أو وضع الورقة بين صورتين، اضبط كل واحدة بما يناسبها دون إعادة تصوير المستند كله.\n\nإذا أردت إخفاء سطر، اضغط عليه لتغطيته أو اسحب إصبعك فوق المساحة المطلوبة لتلوينها بالأبيض. كبر الناتج وافحصه قبل المشاركة، خاصة إذا كانت فيه معلومات حساسة. يجري التعديل على الصفحة داخل التطبيق ولا يغير الصورة الأصلية في معرض جهازك.\n\n📏 اضبط الحد قبل الإرسال\nاختر حدا للحجم بين 0٫1 و25 ميغابايت. يقيس التطبيق الملف النهائي قبل التصدير. إذا تعذر الوصول إلى الحد، يمكنك رفعه أو إخراج بعض الصفحات بدلا من تصدير ملف يتجاوز الحجم المطلوب. وإذا كانت الجهة المستلمة تحدد حدا معروفا، فاستعمله عند تحديد ما ستضعه في كل ملف.\n\nقد يكون إرسال الملف الصغير أسهل، لكن زيادة الضغط قد تؤثر في وضوح الخط الدقيق. راجع الأرقام والتوقيعات وغيرها من التفاصيل عند تكبير المعاينة قبل المشاركة.\n\n📁 ارجع إلى ملفاتك من مستنداتي\n✅ افتح نسخة محفوظة وراجعها صفحة بعد صفحة.\n✅ اطلع على عدد الصفحات والحجم والتاريخ قبل اختيار الملف الذي تريد فتحه.\n✅ أعد تسمية مستند لتمييزه بسهولة، أو شاركه مرة أخرى بوسائل المشاركة على جهازك.\n✅ احذف نسخة التطبيق عندما تنتهي منها. لا يؤدي ذلك إلى حذف النسخ التي حفظتها في مكان آخر أو شاركتها مع جهة أخرى.\n\n🔓 أنشئ ملفاتك قبل أن تقرر شراء الأدلة\nتتوفر أداة تحويل الصور وحفظ المستندات عند البدء. يفتح Pro ستة أدلة للأوراق. اختر اشتراكًا أسبوعيًا (2.99$) أو شهريًا (4.99$) أو سنويًا (24.99$) يتجدد تلقائيًا، أو شراءً لمرة واحدة مدى الحياة (39.99$)؛ قد تختلف الأسعار حسب المنطقة وتظهر في التطبيق قبل الشراء. يتجدد الاشتراك تلقائيًا ما لم يُلغَ قبل نهاية الفترة بـ24 ساعة على الأقل، ويمكن إدارته أو إلغاؤه من إعدادات حساب المتجر. يشمل Pro، تتضمن خطوات تجهيز ونماذج غير حقيقية لحالات مثل التسجيل في مدرسة أو تجهيز نسخ لطلب تأشيرة. الأمثلة لتنظيم الأوراق؛ لا تمثل إرشادات جهة رسمية ولا قائمة بالمستندات التي تشترطها.\n\n🔍 افحص الملف النهائي وليس الصور وحدها\nتأكد من الترتيب والوضوح في معاينة الملف قبل التصدير. قد تكون الصورة واضحة بمفردها ثم يصعب قراءة بعض تفاصيلها بعد تصغيرها. عند تجهيز نموذج متعدد الصفحات، راجع الأولى والأخيرة وكل صفحة عدلتها قبل أن تحفظ الملف.\n\n🌐 بالعربية والإنجليزية\nاختر لغة الواجهة التي تناسبك. يعالج التطبيق الصور المحددة على جهازك. لا يتعرف على النصوص ولا يصحح منظور الورقة تلقائيا؛ صوّر الورقة مباشرة في ضوء جيد وافحص الملف قبل إرساله.\n\nالدعم: info@roidnet.com\nسياسة الخصوصية (Privacy Policy): https://roidnet.com/links/app-privacy.html\nشروط الاستخدام (Terms of Use (EULA)): https://roidnet.com/links/app-terms.html"
+  }
+ ],
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Photo to PDF & Compress",
+   "subtitle": "Image to PDF, compress",
+   "keywords": "scan,size,documents,merge,convert,jpg,png,reduce,crop,pages,preview,share",
+   "description": "Turn photos of paperwork into one tidy PDF.\n\nTake a photo or pick images you already have, put the pages in the order you want, set a size limit, then save the file or share it. Create and export PDFs offline, on your device, with no account and no uploads.\n\nWHAT YOU CAN DO\n- Choose up to 30 pages from the camera or your gallery, then reorder them.\n- Six editing tools before export: brighten a dim photo, rotate a quarter turn, crop to the sheet, straighten a tilted page, make a black-and-white copy, and undo.\n- Cover a line you do not want to share: tap it and the whole row under your finger is covered. Dragging paints white over any shape.\n- Set a file size from 0.1 to 25 MB. The app tries to compress the PDF to fit, measures the finished file before export and tells you if it cannot meet the limit.\n- My documents keeps every export with its page count, size and date. Open one to read it page by page, rename it, share it again, or delete the app's own copy.\n\nGUIDES FOR SAUDI PAPERWORK\nSix guides show how to prepare your own copies for an Iqama renewal, school registration, a visa application, an employer file, an expense claim and a rental contract: 21 preparation steps and 15 sample pages. The guides are examples for organising your copies, not a list of attachments anyone requires. Confirm the requirements with the authority that asks for them: Absher, the Ministry of Education or the Visa Platform.\n\nIMAGE-TO-PDF CONVERSION\nThe app turns photos into PDF pages. It does not recognize text (OCR) or automatically correct perspective. Zoom in and check the preview before you send the file: a low size limit can make fine print hard to read.\n\nArabic and English are both included.\n\nPRO GUIDES\nPro unlocks all six paperwork guides with their checklists and sample pages. Choose a weekly ($2.99), monthly ($4.99) or yearly ($24.99) auto-renewing subscription, or a one-time lifetime purchase ($39.99). Prices may vary by region and are shown in the app before purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the period ends; manage or cancel in your App Store account settings. The core photo-to-PDF workflow stays free.\n\nContains ads (Google AdMob).\n\nSupport: info@roidnet.com\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html",
+   "promotionalText": "Photos to one tidy PDF: reorder pages, clean them up, set a size limit and preview before you share. Works offline, in English and Arabic."
+  },
+  {
+   "loc": "ar-SA",
+   "name": "تحويل الصور إلى بي دي إف",
+   "subtitle": "صور إلى ملف بي دي إف واحد",
+   "keywords": "مسح,ضغط,مستندات,تصوير,حجم,دمج,صفحات,اقتصاص,معاينة,حفظ",
+   "description": "حوّل صور الأوراق إلى ملف بي دي إف واحد مرتّب.\n\nالتقط صورة أو اختر صورًا من معرضك، رتّب الصفحات كما تريد، حدّد حدًّا لحجم الملف، ثم احفظه أو شاركه. كل شيء يحدث على هاتفك: بلا حساب، وبلا رفع، وبلا خادم.\n\nما يمكنك فعله\n- اختر حتى 30 صفحة من الكاميرا أو المعرض، ثم أعد ترتيبها.\n- ست أدوات تحرير قبل التصدير: تفتيح صورة معتمة، تدوير ربع دورة، قصّ إلى الورقة، تعديل ميل الصفحة، نسخة أبيض وأسود، وتراجع.\n- تغطية سطر لا تريد مشاركته: اضغط عليه فيُغطّى الصندوق كاملًا تحت إصبعك، ويمكنك السحب لتغطية أي شكل باللون الأبيض.\n- حدّد حجم الملف من 0٫1 إلى 25 ميغابايت. يقيس التطبيق الملف النهائي قبل التصدير ويخبرك إذا تعذّر الوصول إلى هذا الحدّ.\n- مستنداتي يحفظ كل تصدير مع عدد صفحاته وحجمه وتاريخه. افتح المستند لتقرأه صفحة بصفحة، أو أعد تسميته، أو شاركه مرة أخرى، أو احذف نسخة التطبيق.\n\nأدلة للأوراق الرسمية\nستة أدلة تشرح تجهيز نسخك لتجديد الإقامة، وتسجيل المدرسة، وطلب التأشيرة، وملف جهة العمل، ومطالبة مصاريف، وعقد إيجار: 21 خطوة تجهيز و15 صفحة نموذجية. الأدلة أمثلة لتنظيم نسخك، وليست قائمة مرفقات تطلبها جهة. تحقّق من المتطلبات لدى الجهة التي تطلبها: أبشر أو وزارة التعليم أو منصة التأشيرات.\n\nتحويل الصور إلى بي دي إف\nيحوّل التطبيق الصور إلى صفحات في ملف بي دي إف، لكنه لا يتعرّف على النصوص ولا يصحّح منظور الصورة تلقائيًا. كبّر المعاينة وتحقق منها قبل إرسال الملف: الحدّ المنخفض للحجم قد يجعل الخط الصغير غير مقروء.\n\nالعربية والإنجليزية مضمّنتان.\n\nأدلة Pro\nيفتح Pro الأدلة الستة كلها مع خطواتها ونماذجها. اختر اشتراكًا أسبوعيًا (2.99$) أو شهريًا (4.99$) أو سنويًا (24.99$) يتجدد تلقائيًا، أو شراءً لمرة واحدة مدى الحياة (39.99$). قد تختلف الأسعار حسب المنطقة وتظهر في التطبيق قبل الشراء. يتجدد الاشتراك تلقائيًا ما لم يُلغَ قبل نهاية الفترة بـ24 ساعة على الأقل؛ ويمكن إدارته أو إلغاؤه من إعدادات حساب App Store. تبقى أداة تحويل الصور إلى بي دي إف الأساسية مجانية.\n\nيحتوي التطبيق على إعلانات (Google AdMob).\n\nالدعم: info@roidnet.com\nسياسة الخصوصية (Privacy Policy): https://roidnet.com/links/app-privacy.html\nشروط الاستخدام (Terms of Use (EULA)): https://roidnet.com/links/app-terms.html",
+   "promotionalText": "صورك في ملف بي دي إف واحد مرتّب: رتّب الصفحات وعدّلها وحدّد الحجم وعاين قبل المشاركة. يعمل دون اتصال، بالعربية والإنجليزية."
+  }
+ ],
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "Yes"
+  },
+  {
+   "key": "purchases",
+   "value": "Yes"
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+"
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected"
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "ageRating",
+   "value": "4+",
+   "note": "All content questions None; no UGC, no unrestricted web, no gambling/medical. Advertising declared (AdMob)."
+  },
+  {
+   "key": "encryption",
+   "value": "No",
+   "note": "ITSAppUsesNonExemptEncryption = false."
+  },
+  {
+   "key": "review",
+   "value": "Filled 2026-12-15",
+   "note": "Complete App Review notes: purpose/audience, free 2/6 guides + 10 pages, rewarded access, paywall products/prices, AdMob/RevenueCat, on-device processing, no demo account, contact info@roidnet.com +905510185488. Source repo docs/store/review_notes.txt."
+  },
+  {
+   "key": "appPrivacy",
+   "value": "Tracking: No. Device ID (Third-Party Advertising, AdMob), User ID + Purchase History (App Functionality, RevenueCat), not linked. Photos/PDFs on-device, not collected.",
+   "note": "Paste-ready in appPrivacy block below; source repo docs/store/data-safety.md. Questionnaire console-only, not API-verifiable."
+  }
+ ],
+ "source": "https://github.com/RoidNet-Ai/photo.pdf.scan",
+ "appPrivacy": {
+  "tracking": [
+   "None. Nothing the app collects is used to track across apps or websites."
+  ],
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [
+   "Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
+   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
+  ],
+  "confirm": "Verified 2026-12-16 against code: iOS non-personalised ads on every request, no ATT; RevenueCat anonymous (no logIn/attributes); PrivacyInfo NSPrivacyTracking=false.",
+  "sourceCommit": "verified 2026-12-16 (dashboard audit)",
+  "paste": "App Store Connect > Apps > Photo to PDF & Compress > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+ },
+ "playType": "App",
+ "playCategoryRecommendation": "Tools",
+ "appleStore": {
+  "bundleId": "com.roidnet.photo.pdf.scan",
+  "appId": "6847138170",
+  "name": "Photo to PDF & Compress",
+  "state": "PREPARE_FOR_SUBMISSION (1.0.3 build 7 VALID attached, MANUAL, copyright 2026 RoidNet, availability 175/175; submission 06d1c9b0 READY_FOR_REVIEW with 6 products + group, version item blocked only by unpublished App Privacy + 2 compliance forms - no API)",
+  "version": "1.0.3",
+  "releaseType": "MANUAL",
+  "buildAttached": true,
+  "ageRating": "FOUR_PLUS",
+  "locales": [
+   "en-US",
+   "ar-SA"
+  ],
+  "screenshots": "10 x iPhone 6.7 + 10 x iPhone 6.1 + 10 x iPad per locale en-US/ar-SA, all COMPLETE (49634690893); app name on top, website row in settings shot",
+  "headerSearchAssets": "Header + search placed for both locales (probe run 49557671116)",
+  "availability": "175/175 territories available",
+  "products": [
+   {
+    "store": "Apple",
+    "id": "pro_weekly",
+    "price": "$2.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "Apple",
+    "id": "pro_monthly",
+    "price": "$4.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "Apple",
+    "id": "pro_yearly",
+    "price": "$24.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "Apple",
+    "id": "pro_yearly_discount",
+    "price": "$14.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "Apple",
+    "id": "pro_lifetime",
+    "price": "$39.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "Apple",
+    "id": "pro_lifetime_discount",
+    "price": "$24.99",
+    "state": "READY_TO_SUBMIT"
+   }
+  ],
+  "legacyProducts": "photo_pdf_scan_lifetime still exists detached: Apple READY_TO_SUBMIT — do not submit",
+  "reviewNotes": "Complete, filled 2026-12-15 (purpose, free/rewarded/paid access, products, AdMob/RevenueCat, on-device processing, no demo account)",
+  "descriptions": "en-US + ar-SA exact Terms of Use (EULA) + Privacy Policy footer lines, read-back True both (49640822644); links HTTP 200",
+  "knownDebt": "Build 6 uploads FAILED 90725 (iOS 18.5 SDK on macos-15); fixed macos-26/Xcode 26, build 7 VALID attached (ios-build 49678860086, publish 49680251722). Export compliance declared (PR #52). Remaining owner-only ASC console steps: publish App Privacy answers (paste-ready below) + compliance forms SECURITYASF395E and AIGENERATEFD1DE. Scheduled asc_autosubmit.yml every 30 min then adds version and submits automatically, disables itself. Legacy photo_pdf_scan_lifetime detached, excluded.",
+  "updatedAt": "2026-12-16"
+ },
+ "status": [
+  {
+   "label": "Status 2026-12-16 — Apple build 7 VALID, blocked on App Privacy/compliance publish",
+   "value": "Root cause of stuck build 6: ASC buildUploads FAILED 90725 SDK version issue (iOS 18.5 SDK, macos-15). Fixed runner macos-26/Xcode 26 (PR #51), build 7 VALID attached (49678860086/49680251722), export compliance false (PR #52, PATCH 200). Submit attempt 49680841550: 6 products + group added to reviewSubmission 06d1c9b0; version item 409 only for APP_DATA_USAGES_REQUIRED + compliance forms SECURITYASF395E/AIGENERATEFD1DE (no API). Muhammad: publish App Privacy + 2 compliance forms in ASC; scheduled asc_autosubmit (30 min) then submits version+products+group automatically. Play already sent for review. Terms/Privacy labeled verified en-US/ar-SA."
+  },
+  {
+   "label": "Status 2026-12-15 night — Muhammad ordered upload",
+   "value": "1.0.3+6: scan line repeats down/up, app name on top (not RoidNet), website button in settings, WhatsApp dev-intent message, Latin digits, discount paywall. Release emulator 49629078108 ALIVE (banner/interstitial/rewarded/app-open loaded, rewarded+app-open shown, native not-loaded that run, interstitial loaded not shown - system share dialog). APK Telegram msg 27662, old 27658 deleted, one remains (49637913595). Play production draft 1.0.3(6) sent for review. Apple 1.0.3 MANUAL 175/175 awaiting iOS build. RevenueCat: only one matching project proj327a4ced among 29, CI key hashes match its iOS/Android public keys (49641579278); no duplicate project found in this account."
+  },
+  {
+   "label": "Free tier + rewarded",
+   "value": "Free: 2 of 6 guides + 10 pages/document. Rewarded: +1 guide (max 2/day), +10 pages. Fail-closed if RevenueCat fails."
+  },
+  {
+   "label": "Products/prices (competitor study)",
+   "value": "pro_weekly $2.99, pro_monthly $4.99, pro_yearly $24.99, pro_yearly_discount $14.99, pro_lifetime $39.99, pro_lifetime_discount $24.99, entitlement pro. Play ACTIVE 174 regions (play_products run 49599488894); Apple READY_TO_SUBMIT 175 territories (asc_iap_align runs 49599597225/49600950463); RevenueCat proj327a4ced default 4 + welcome 2 discount packages (run 49601525644), credentials true. Legacy photo_pdf_scan_lifetime detached — do not submit."
+  }
+ ],
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/photo.pdf.scan.csv",
+ "appStoreAssets": {
+  "note": "Header + search assets PLACED for en-US and ar-SA (probe run 49557671116, 2026-12-15). Files below are repo sources.",
+  "files": [
+   {
+    "label": "Product page header, English - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/photo.pdf.scan/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Product page header, Arabic - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/photo.pdf.scan/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Search results asset, English - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/photo.pdf.scan/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
+   },
+   {
+    "label": "Search results asset, Arabic - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/photo.pdf.scan/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
+   }
+  ]
+ },
+ "plans": [
+  {
+   "n": "pro_weekly",
+   "p": "$2.99"
+  },
+  {
+   "n": "pro_monthly",
+   "p": "$4.99"
+  },
+  {
+   "n": "pro_yearly",
+   "p": "$24.99"
+  },
+  {
+   "n": "pro_yearly_discount",
+   "p": "$14.99"
+  },
+  {
+   "n": "pro_lifetime",
+   "p": "$39.99"
+  },
+  {
+   "n": "pro_lifetime_discount",
+   "p": "$24.99"
+  }
+ ],
+ "tags": [
+  "Tools",
+  "Photo editor",
+  "Photography",
+  "Productivity",
+  "Business",
+  "Notebook"
+ ],
+ "playCat": "Tools",
+ "appleCat": "Utilities",
+ "admob": {
   "android": [
-    {
-      "loc": "en-US",
-      "title": "Photo to PDF: Scan & Compress",
-      "short": "Photo to PDF: arrange pages, edit images and set a file size before export.",
-      "full": "Photo to PDF turns pictures of paperwork into a document you can save or share. Take a photo or choose images, put the pages in the right order, set a file-size limit and inspect the finished PDF before sending it. The app builds the file on your device, even when you are offline.\n\n📷 Create your document\n✅ Add up to 30 pages using pictures from your camera or gallery.\n✅ Change the order before export. Move the first page to the front without taking all the photos again.\n✅ Use your own pictures for the document; the app does not turn an image of a page into editable text.\n✅ Check the preview before saving. You can zoom in to see whether small letters, numbers or stamps are still legible.\n\n✂️ Clean up individual pages\nYou can brighten a dim image, rotate it a quarter turn, crop it to the page, straighten a tilt, make a black-and-white copy or undo an edit. Work on one page at a time when the lighting or orientation changes between photos. This can help you get a clearer result without retaking the entire document.\n\nIf part of a page should not be visible, tap the line to cover it or drag to paint a white area. Check the result at full zoom before you send it, especially if it contains sensitive details. The app changes its own page image; it does not remove or change the original picture in your gallery.\n\n📏 Set the file size before you send it\nChoose a limit from 0.1 to 25 MB. The app tries to compress the PDF to fit and measures the finished file before exporting. If the app cannot produce a file under the cap, try a higher limit or fewer pages instead of sending a file that is too large. If the recipient gives you a size limit, use that limit to plan what goes into each document.\n\nA smaller file can be easier to send, but heavier compression may make small print harder to read. Zoom in and check important details, such as reference numbers and signatures, before sharing the finished PDF.\n\n📁 Find past exports in My documents\n✅ Open a saved copy and view it page by page.\n✅ See the date, page count and size before you choose which file to open.\n✅ Rename a document to tell it apart from similar files, or share it again using your device's sharing options.\n✅ Delete the app's copy when you no longer need it. Copies you saved or sent elsewhere stay with those destinations.\n\n🔓 Create PDFs before deciding on the guides\nThe core photo-to-PDF workflow is available to start. Pro opens six paperwork guides. Choose weekly ($2.99), monthly ($4.99), yearly ($24.99) auto-renewing subscriptions, or a one-time lifetime purchase ($39.99); prices may vary by region and are shown in the app before purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the period ends, and can be managed or cancelled in your store account settings. Pro includes, with checklists and fictional samples for tasks such as preparing copies for a school registration or visa application. These examples show how to organize your own documents. They are not instructions from an authority or a list of required attachments.\n\n🔍 Check the output, not just the photo\nMake sure the page order and readability are right in the preview of the finished document. A photo can look fine by itself and still be hard to read after resizing. For a form with several pages, check the first and last pages as well as any page with an edit before you save the result.\n\n🌐 Available in English and Arabic\nChoose the interface you are comfortable with. Selected photos are processed on your device. The app does not offer text recognition or automatic perspective correction, so use a straight, well-lit photo and inspect your output before sending it.\n\nSupport: info@roidnet.com\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html"
-    },
-    {
-      "loc": "ar",
-      "title": "تحويل الصور إلى بي دي إف مضغوط",
-      "short": "تحويل الصور إلى بي دي إف: رتّب الصفحات وحررها واضبط الحجم قبل الحفظ.",
-      "full": "تحويل الصور إلى بي دي إف يجمع صور أوراقك في مستند واحد يمكنك حفظه أو مشاركته. التقط صورة أو اختر صورا من جهازك، ثم رتّب الصفحات وحدد الحجم المطلوب وافحص الملف قبل إرساله. ينشئ التطبيق الملف على جهازك.\n\n📷 جهّز صفحات المستند\n✅ اختر حتى 30 صفحة من صور الكاميرا أو المعرض.\n✅ أعد ترتيب الصور قبل التصدير. انقل الصفحة الأولى إلى مكانها الصحيح دون إعادة تصوير الأوراق كلها.\n✅ استخدم صورك لإنشاء المستند. لا يحول التطبيق النص المصوّر إلى نص قابل للتحرير.\n✅ كبر المعاينة قبل الحفظ لتتأكد من وضوح الحروف الصغيرة والأرقام والأختام.\n\n✂️ عدّل كل صفحة على حدة\nيمكنك تفتيح صورة معتمة، وتدويرها ربع دورة، وقصها حتى حدود الورقة، وتصحيح ميلها، وتحويلها إلى الأبيض والأسود، أو التراجع عن تعديل. إذا اختلفت الإضاءة أو وضع الورقة بين صورتين، اضبط كل واحدة بما يناسبها دون إعادة تصوير المستند كله.\n\nإذا أردت إخفاء سطر، اضغط عليه لتغطيته أو اسحب إصبعك فوق المساحة المطلوبة لتلوينها بالأبيض. كبر الناتج وافحصه قبل المشاركة، خاصة إذا كانت فيه معلومات حساسة. يجري التعديل على الصفحة داخل التطبيق ولا يغير الصورة الأصلية في معرض جهازك.\n\n📏 اضبط الحد قبل الإرسال\nاختر حدا للحجم بين 0٫1 و25 ميغابايت. يقيس التطبيق الملف النهائي قبل التصدير. إذا تعذر الوصول إلى الحد، يمكنك رفعه أو إخراج بعض الصفحات بدلا من تصدير ملف يتجاوز الحجم المطلوب. وإذا كانت الجهة المستلمة تحدد حدا معروفا، فاستعمله عند تحديد ما ستضعه في كل ملف.\n\nقد يكون إرسال الملف الصغير أسهل، لكن زيادة الضغط قد تؤثر في وضوح الخط الدقيق. راجع الأرقام والتوقيعات وغيرها من التفاصيل عند تكبير المعاينة قبل المشاركة.\n\n📁 ارجع إلى ملفاتك من مستنداتي\n✅ افتح نسخة محفوظة وراجعها صفحة بعد صفحة.\n✅ اطلع على عدد الصفحات والحجم والتاريخ قبل اختيار الملف الذي تريد فتحه.\n✅ أعد تسمية مستند لتمييزه بسهولة، أو شاركه مرة أخرى بوسائل المشاركة على جهازك.\n✅ احذف نسخة التطبيق عندما تنتهي منها. لا يؤدي ذلك إلى حذف النسخ التي حفظتها في مكان آخر أو شاركتها مع جهة أخرى.\n\n🔓 أنشئ ملفاتك قبل أن تقرر شراء الأدلة\nتتوفر أداة تحويل الصور وحفظ المستندات عند البدء. يفتح Pro ستة أدلة للأوراق. اختر اشتراكًا أسبوعيًا (2.99$) أو شهريًا (4.99$) أو سنويًا (24.99$) يتجدد تلقائيًا، أو شراءً لمرة واحدة مدى الحياة (39.99$)؛ قد تختلف الأسعار حسب المنطقة وتظهر في التطبيق قبل الشراء. يتجدد الاشتراك تلقائيًا ما لم يُلغَ قبل نهاية الفترة بـ24 ساعة على الأقل، ويمكن إدارته أو إلغاؤه من إعدادات حساب المتجر. يشمل Pro، تتضمن خطوات تجهيز ونماذج غير حقيقية لحالات مثل التسجيل في مدرسة أو تجهيز نسخ لطلب تأشيرة. الأمثلة لتنظيم الأوراق؛ لا تمثل إرشادات جهة رسمية ولا قائمة بالمستندات التي تشترطها.\n\n🔍 افحص الملف النهائي وليس الصور وحدها\nتأكد من الترتيب والوضوح في معاينة الملف قبل التصدير. قد تكون الصورة واضحة بمفردها ثم يصعب قراءة بعض تفاصيلها بعد تصغيرها. عند تجهيز نموذج متعدد الصفحات، راجع الأولى والأخيرة وكل صفحة عدلتها قبل أن تحفظ الملف.\n\n🌐 بالعربية والإنجليزية\nاختر لغة الواجهة التي تناسبك. يعالج التطبيق الصور المحددة على جهازك. لا يتعرف على النصوص ولا يصحح منظور الورقة تلقائيا؛ صوّر الورقة مباشرة في ضوء جيد وافحص الملف قبل إرساله.\n\nالدعم: info@roidnet.com\nسياسة الخصوصية (Privacy Policy): https://roidnet.com/links/app-privacy.html\nشروط الاستخدام (Terms of Use (EULA)): https://roidnet.com/links/app-terms.html"
-    }
+   {
+    "format": "App ID",
+    "unit_id": "ca-app-pub-1953373847953177~9029684808"
+   },
+   {
+    "format": "Banner",
+    "unit_id": "ca-app-pub-1953373847953177/1512663570"
+   },
+   {
+    "format": "Interstitial",
+    "unit_id": "ca-app-pub-1953373847953177/6403521460"
+   },
+   {
+    "format": "Rewarded",
+    "unit_id": "ca-app-pub-1953373847953177/1207035100"
+   },
+   {
+    "format": "Native advanced",
+    "unit_id": "ca-app-pub-1953373847953177/7994311441"
+   },
+   {
+    "format": "App open",
+    "unit_id": "ca-app-pub-1953373847953177/8893953437"
+   }
   ],
   "ios": [
-    {
-      "loc": "en-US",
-      "name": "Photo to PDF & Compress",
-      "subtitle": "Image to PDF, compress",
-      "keywords": "scan,size,documents,merge,convert,jpg,png,reduce,crop,pages,preview,share",
-      "description": "Turn photos of paperwork into one tidy PDF.\n\nTake a photo or pick images you already have, put the pages in the order you want, set a size limit, then save the file or share it. Create and export PDFs offline, on your device, with no account and no uploads.\n\nWHAT YOU CAN DO\n- Choose up to 30 pages from the camera or your gallery, then reorder them.\n- Six editing tools before export: brighten a dim photo, rotate a quarter turn, crop to the sheet, straighten a tilted page, make a black-and-white copy, and undo.\n- Cover a line you do not want to share: tap it and the whole row under your finger is covered. Dragging paints white over any shape.\n- Set a file size from 0.1 to 25 MB. The app tries to compress the PDF to fit, measures the finished file before export and tells you if it cannot meet the limit.\n- My documents keeps every export with its page count, size and date. Open one to read it page by page, rename it, share it again, or delete the app's own copy.\n\nGUIDES FOR SAUDI PAPERWORK\nSix guides show how to prepare your own copies for an Iqama renewal, school registration, a visa application, an employer file, an expense claim and a rental contract: 21 preparation steps and 15 sample pages. The guides are examples for organising your copies, not a list of attachments anyone requires. Confirm the requirements with the authority that asks for them: Absher, the Ministry of Education or the Visa Platform.\n\nIMAGE-TO-PDF CONVERSION\nThe app turns photos into PDF pages. It does not recognize text (OCR) or automatically correct perspective. Zoom in and check the preview before you send the file: a low size limit can make fine print hard to read.\n\nArabic and English are both included.\n\nPRO GUIDES\nPro unlocks all six paperwork guides with their checklists and sample pages. Choose a weekly ($2.99), monthly ($4.99) or yearly ($24.99) auto-renewing subscription, or a one-time lifetime purchase ($39.99). Prices may vary by region and are shown in the app before purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the period ends; manage or cancel in your App Store account settings. The core photo-to-PDF workflow stays free.\n\nContains ads (Google AdMob).\n\nSupport: info@roidnet.com\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html",
-      "promotionalText": "Photos to one tidy PDF: reorder pages, clean them up, set a size limit and preview before you share. Works offline, in English and Arabic."
-    },
-    {
-      "loc": "ar-SA",
-      "name": "تحويل الصور إلى بي دي إف",
-      "subtitle": "صور إلى ملف بي دي إف واحد",
-      "keywords": "مسح,ضغط,مستندات,تصوير,حجم,دمج,صفحات,اقتصاص,معاينة,حفظ",
-      "description": "حوّل صور الأوراق إلى ملف بي دي إف واحد مرتّب.\n\nالتقط صورة أو اختر صورًا من معرضك، رتّب الصفحات كما تريد، حدّد حدًّا لحجم الملف، ثم احفظه أو شاركه. كل شيء يحدث على هاتفك: بلا حساب، وبلا رفع، وبلا خادم.\n\nما يمكنك فعله\n- اختر حتى 30 صفحة من الكاميرا أو المعرض، ثم أعد ترتيبها.\n- ست أدوات تحرير قبل التصدير: تفتيح صورة معتمة، تدوير ربع دورة، قصّ إلى الورقة، تعديل ميل الصفحة، نسخة أبيض وأسود، وتراجع.\n- تغطية سطر لا تريد مشاركته: اضغط عليه فيُغطّى الصندوق كاملًا تحت إصبعك، ويمكنك السحب لتغطية أي شكل باللون الأبيض.\n- حدّد حجم الملف من 0٫1 إلى 25 ميغابايت. يقيس التطبيق الملف النهائي قبل التصدير ويخبرك إذا تعذّر الوصول إلى هذا الحدّ.\n- مستنداتي يحفظ كل تصدير مع عدد صفحاته وحجمه وتاريخه. افتح المستند لتقرأه صفحة بصفحة، أو أعد تسميته، أو شاركه مرة أخرى، أو احذف نسخة التطبيق.\n\nأدلة للأوراق الرسمية\nستة أدلة تشرح تجهيز نسخك لتجديد الإقامة، وتسجيل المدرسة، وطلب التأشيرة، وملف جهة العمل، ومطالبة مصاريف، وعقد إيجار: 21 خطوة تجهيز و15 صفحة نموذجية. الأدلة أمثلة لتنظيم نسخك، وليست قائمة مرفقات تطلبها جهة. تحقّق من المتطلبات لدى الجهة التي تطلبها: أبشر أو وزارة التعليم أو منصة التأشيرات.\n\nتحويل الصور إلى بي دي إف\nيحوّل التطبيق الصور إلى صفحات في ملف بي دي إف، لكنه لا يتعرّف على النصوص ولا يصحّح منظور الصورة تلقائيًا. كبّر المعاينة وتحقق منها قبل إرسال الملف: الحدّ المنخفض للحجم قد يجعل الخط الصغير غير مقروء.\n\nالعربية والإنجليزية مضمّنتان.\n\nأدلة Pro\nيفتح Pro الأدلة الستة كلها مع خطواتها ونماذجها. اختر اشتراكًا أسبوعيًا (2.99$) أو شهريًا (4.99$) أو سنويًا (24.99$) يتجدد تلقائيًا، أو شراءً لمرة واحدة مدى الحياة (39.99$). قد تختلف الأسعار حسب المنطقة وتظهر في التطبيق قبل الشراء. يتجدد الاشتراك تلقائيًا ما لم يُلغَ قبل نهاية الفترة بـ24 ساعة على الأقل؛ ويمكن إدارته أو إلغاؤه من إعدادات حساب App Store. تبقى أداة تحويل الصور إلى بي دي إف الأساسية مجانية.\n\nيحتوي التطبيق على إعلانات (Google AdMob).\n\nالدعم: info@roidnet.com\nسياسة الخصوصية (Privacy Policy): https://roidnet.com/links/app-privacy.html\nشروط الاستخدام (Terms of Use (EULA)): https://roidnet.com/links/app-terms.html",
-      "promotionalText": "صورك في ملف بي دي إف واحد مرتّب: رتّب الصفحات وعدّلها وحدّد الحجم وعاين قبل المشاركة. يعمل دون اتصال، بالعربية والإنجليزية."
-    }
+   {
+    "format": "App ID",
+    "unit_id": "ca-app-pub-1953373847953177~4954708423"
+   },
+   {
+    "format": "Banner",
+    "unit_id": "ca-app-pub-1953373847953177/6954185802"
+   },
+   {
+    "format": "Interstitial",
+    "unit_id": "ca-app-pub-1953373847953177/8838113112"
+   },
+   {
+    "format": "Rewarded",
+    "unit_id": "ca-app-pub-1953373847953177/5368148108"
+   },
+   {
+    "format": "Native advanced",
+    "unit_id": "ca-app-pub-1953373847953177/3585786432"
+   },
+   {
+    "format": "App open",
+    "unit_id": "ca-app-pub-1953373847953177/9959623091"
+   }
   ],
-  "playAnswers": [
-    {
-      "key": "ads",
-      "value": "Yes — Google AdMob (banner/interstitial/rewarded/native/app-open); Pro removes ads",
-      "note": "Copy-ready: repo docs/store/data-safety.md + docs/store/store-forms.md"
-    },
-    {
-      "key": "dataSafety",
-      "value": "Advertising ID collected+shared with Google (AdMob, advertising/marketing, optional where consent required via UMP); Purchase history collected, not shared (app functionality, RevenueCat); Device or other IDs collected, not shared (anonymous RevenueCat app user ID). Everything else NOT collected: location, personal info, photos/videos (processed on-device only), files/docs, contacts, health, app activity, crash logs/diagnostics. Encrypted in transit: Yes. Deletion: via info@roidnet.com / clear app data. No account.",
-      "note": "Source: repo docs/store/data-safety.md (2026-12-15). Form has no API; paste-ready here."
-    },
-    {
-      "key": "targetAudience",
-      "value": "General / 18+ tools audience",
-      "note": "docs/store/store-forms.md"
-    },
-    {
-      "key": "contentRating",
-      "value": "Everyone expected — all IARC content questions No; digital purchases Yes; contains ads Yes",
-      "note": "docs/store/store-forms.md"
-    },
-    {
-      "key": "contact",
-      "value": "info@roidnet.com, +905510185488, https://roidnet.com/ ; Privacy https://roidnet.com/links/app-privacy.html ; Terms https://roidnet.com/links/app-terms.html",
-      "note": "Live in Play listings en/ar with labeled EULA/Privacy footer (verified 2026-12-15)"
-    }
+  "verified": "Live-verified 2026-12-15: Android app ~9029684808, iOS app ~4954708423, 5 units/platform. Pro removes ads."
+ },
+ "short": "Photos to one PDF: reorder, edit, cap the size, then save or share.",
+ "support": "info@roidnet.com",
+ "email": "info@roidnet.com",
+ "repoUrl": "https://github.com/RoidNet-Ai/photo.pdf.scan",
+ "playName": "Photo to PDF Converter",
+ "versionName": "1.0.3",
+ "versionCode": 6,
+ "buildLabel": "1.0.3+6",
+ "phone": "+905510185488",
+ "storeTitle": "Photo to PDF & Compress",
+ "freeTier": "Free: 2 of 6 paperwork guides + 10 pages per document. Rewarded ad: +1 guide (max 2/day) and +10 pages. Fail-closed if RevenueCat fails; Pro unlocks all guides/pages and removes ads.",
+ "googlePlay": {
+  "package": "com.roidnet.photo.pdf.scan",
+  "production": [
+   {
+    "status": "draft",
+    "versionCodes": [
+     "6"
+    ],
+    "name": "1.0.3"
+   }
   ],
-  "appleAnswers": [
-    {
-      "key": "ageRating",
-      "value": "4+",
-      "note": "All content questions None; no UGC, no unrestricted web, no gambling/medical. Advertising declared (AdMob)."
-    },
-    {
-      "key": "encryption",
-      "value": "No",
-      "note": "ITSAppUsesNonExemptEncryption = false."
-    },
-    {
-      "key": "review",
-      "value": "Filled 2026-12-15",
-      "note": "Complete App Review notes: purpose/audience, free 2/6 guides + 10 pages, rewarded access, paywall products/prices, AdMob/RevenueCat, on-device processing, no demo account, contact info@roidnet.com +905510185488. Source repo docs/store/review_notes.txt."
-    },
-    {
-      "key": "appPrivacy",
-      "value": "Tracking: No. Device ID (Third-Party Advertising, AdMob), User ID + Purchase History (App Functionality, RevenueCat), not linked. Photos/PDFs on-device, not collected.",
-      "note": "Paste-ready in appPrivacy block below; source repo docs/store/data-safety.md. Questionnaire console-only, not API-verifiable."
-    }
+  "productionNote": "Production draft 1.0.3 (6) committed with changesNotSentForReview=false (run 49637449948); read-back track production draft [6] with en-US+ar release notes (49640828470). Exact Terms of Use (EULA)+Privacy footer True en-US/ar. Images 8+feature+icon per language (49634697539).",
+  "listings": "en-US + ar live with labeled Terms of Use (EULA) + Privacy footer, contact info@roidnet.com / +905510185488",
+  "images": "icon 1 + feature graphic 1 + phone screenshots 8 per language en/ar (verified run 49556057505)",
+  "products": [
+   {
+    "id": "pro_weekly",
+    "price": "$2.99",
+    "state": "ACTIVE (174 regions)"
+   },
+   {
+    "id": "pro_monthly",
+    "price": "$4.99",
+    "state": "ACTIVE (174 regions)"
+   },
+   {
+    "id": "pro_yearly",
+    "price": "$24.99",
+    "state": "ACTIVE (174 regions)"
+   },
+   {
+    "id": "pro_yearly_discount",
+    "price": "$14.99",
+    "state": "ACTIVE (174 regions)"
+   },
+   {
+    "id": "pro_lifetime",
+    "price": "$39.99",
+    "state": "ACTIVE (174 regions)"
+   },
+   {
+    "id": "pro_lifetime_discount",
+    "price": "$24.99",
+    "state": "ACTIVE (174 regions)"
+   }
   ],
-  "source": "https://github.com/RoidNet-Ai/photo.pdf.scan",
-  "appPrivacy": {
-    "tracking": [
-      "None. Tracking: No — no ATT prompt; iOS ads non-personalized; advertising identifier not used to track across apps/websites."
-    ],
-    "linked": [
-      "None linked to identity: no account/login. User ID (anonymous RevenueCat app user ID) + Purchase History collected for App Functionality, not linked."
-    ],
-    "notLinked": [
-      "Device ID | Purposes: Third-Party Advertising (AdMob) | Linked to you: No | Tracking: No",
-      "User ID | Purposes: App Functionality (RevenueCat) | Linked to you: No | Tracking: No",
-      "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
-    ],
-    "release": "Updated 2026-12-15 from repo docs/store/data-safety.md: photo/PDF processing fully on-device, never uploaded; AdMob + RevenueCat only.",
-    "confirm": "App Privacy questionnaire has no API: paste-ready below. Privacy https://roidnet.com/links/app-privacy.html Terms https://roidnet.com/links/app-terms.html Phone +905510185488",
-    "sourceCommit": "repo main 2026-12-15",
-    "paste": "App Store Connect > Apps > Photo to PDF & Compress (6847138170) > App Privacy\nTRACKING: No (no ATT, non-personalized iOS ads)\nDATA NOT LINKED TO YOU:\nDevice ID | Third-Party Advertising (AdMob) | Linked: No | Tracking: No\nUser ID | App Functionality (RevenueCat anonymous ID) | Linked: No | Tracking: No\nPurchase History | App Functionality | Linked: No | Tracking: No\nEverything else: not collected. Photos/PDFs stay on-device.\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nContact: info@roidnet.com, +905510185488"
-  },
-  "playType": "App",
-  "playCategoryRecommendation": "Tools",
-  "appleStore": {
-    "bundleId": "com.roidnet.photo.pdf.scan",
-    "appId": "6847138170",
-    "name": "Photo to PDF & Compress",
-    "state": "PREPARE_FOR_SUBMISSION (1.0.3 build 7 VALID attached, MANUAL, copyright 2026 RoidNet, availability 175/175; submission 06d1c9b0 READY_FOR_REVIEW with 6 products + group, version item blocked only by unpublished App Privacy + 2 compliance forms - no API)",
-    "version": "1.0.3",
-    "releaseType": "MANUAL",
-    "buildAttached": true,
-    "ageRating": "FOUR_PLUS",
-    "locales": [
-      "en-US",
-      "ar-SA"
-    ],
-    "screenshots": "10 x iPhone 6.7 + 10 x iPhone 6.1 + 10 x iPad per locale en-US/ar-SA, all COMPLETE (49634690893); app name on top, website row in settings shot",
-    "headerSearchAssets": "Header + search placed for both locales (probe run 49557671116)",
-    "availability": "175/175 territories available",
-    "products": [
-      {
-        "store": "Apple",
-        "id": "pro_weekly",
-        "price": "$2.99",
-        "state": "READY_TO_SUBMIT"
-      },
-      {
-        "store": "Apple",
-        "id": "pro_monthly",
-        "price": "$4.99",
-        "state": "READY_TO_SUBMIT"
-      },
-      {
-        "store": "Apple",
-        "id": "pro_yearly",
-        "price": "$24.99",
-        "state": "READY_TO_SUBMIT"
-      },
-      {
-        "store": "Apple",
-        "id": "pro_yearly_discount",
-        "price": "$14.99",
-        "state": "READY_TO_SUBMIT"
-      },
-      {
-        "store": "Apple",
-        "id": "pro_lifetime",
-        "price": "$39.99",
-        "state": "READY_TO_SUBMIT"
-      },
-      {
-        "store": "Apple",
-        "id": "pro_lifetime_discount",
-        "price": "$24.99",
-        "state": "READY_TO_SUBMIT"
-      }
-    ],
-    "legacyProducts": "photo_pdf_scan_lifetime still exists detached: Apple READY_TO_SUBMIT — do not submit",
-    "reviewNotes": "Complete, filled 2026-12-15 (purpose, free/rewarded/paid access, products, AdMob/RevenueCat, on-device processing, no demo account)",
-    "descriptions": "en-US + ar-SA exact Terms of Use (EULA) + Privacy Policy footer lines, read-back True both (49640822644); links HTTP 200",
-    "knownDebt": "Build 6 uploads FAILED 90725 (iOS 18.5 SDK on macos-15); fixed macos-26/Xcode 26, build 7 VALID attached (ios-build 49678860086, publish 49680251722). Export compliance declared (PR #52). Remaining owner-only ASC console steps: publish App Privacy answers (paste-ready below) + compliance forms SECURITYASF395E and AIGENERATEFD1DE. Scheduled asc_autosubmit.yml every 30 min then adds version and submits automatically, disables itself. Legacy photo_pdf_scan_lifetime detached, excluded.",
-    "updatedAt": "2026-12-16"
-  },
-  "status": [
-    {
-      "label": "Status 2026-12-16 — Apple build 7 VALID, blocked on App Privacy/compliance publish",
-      "value": "Root cause of stuck build 6: ASC buildUploads FAILED 90725 SDK version issue (iOS 18.5 SDK, macos-15). Fixed runner macos-26/Xcode 26 (PR #51), build 7 VALID attached (49678860086/49680251722), export compliance false (PR #52, PATCH 200). Submit attempt 49680841550: 6 products + group added to reviewSubmission 06d1c9b0; version item 409 only for APP_DATA_USAGES_REQUIRED + compliance forms SECURITYASF395E/AIGENERATEFD1DE (no API). Muhammad: publish App Privacy + 2 compliance forms in ASC; scheduled asc_autosubmit (30 min) then submits version+products+group automatically. Play already sent for review. Terms/Privacy labeled verified en-US/ar-SA."
-    },
-    {
-      "label": "Status 2026-12-15 night — Muhammad ordered upload",
-      "value": "1.0.3+6: scan line repeats down/up, app name on top (not RoidNet), website button in settings, WhatsApp dev-intent message, Latin digits, discount paywall. Release emulator 49629078108 ALIVE (banner/interstitial/rewarded/app-open loaded, rewarded+app-open shown, native not-loaded that run, interstitial loaded not shown - system share dialog). APK Telegram msg 27662, old 27658 deleted, one remains (49637913595). Play production draft 1.0.3(6) sent for review. Apple 1.0.3 MANUAL 175/175 awaiting iOS build. RevenueCat: only one matching project proj327a4ced among 29, CI key hashes match its iOS/Android public keys (49641579278); no duplicate project found in this account."
-    },
-    {
-      "label": "Free tier + rewarded",
-      "value": "Free: 2 of 6 guides + 10 pages/document. Rewarded: +1 guide (max 2/day), +10 pages. Fail-closed if RevenueCat fails."
-    },
-    {
-      "label": "Products/prices (competitor study)",
-      "value": "pro_weekly $2.99, pro_monthly $4.99, pro_yearly $24.99, pro_yearly_discount $14.99, pro_lifetime $39.99, pro_lifetime_discount $24.99, entitlement pro. Play ACTIVE 174 regions (play_products run 49599488894); Apple READY_TO_SUBMIT 175 territories (asc_iap_align runs 49599597225/49600950463); RevenueCat proj327a4ced default 4 + welcome 2 discount packages (run 49601525644), credentials true. Legacy photo_pdf_scan_lifetime detached — do not submit."
-    }
-  ],
-  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/photo.pdf.scan.csv",
-  "appStoreAssets": {
-    "note": "Header + search assets PLACED for en-US and ar-SA (probe run 49557671116, 2026-12-15). Files below are repo sources.",
-    "files": [
-      {
-        "label": "Product page header, English - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/photo.pdf.scan/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Product page header, Arabic - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/photo.pdf.scan/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Search results asset, English - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/photo.pdf.scan/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
-      },
-      {
-        "label": "Search results asset, Arabic - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/photo.pdf.scan/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
-      }
-    ]
-  },
-  "plans": [
-    {
-      "n": "pro_weekly",
-      "p": "$2.99"
-    },
-    {
-      "n": "pro_monthly",
-      "p": "$4.99"
-    },
-    {
-      "n": "pro_yearly",
-      "p": "$24.99"
-    },
-    {
-      "n": "pro_yearly_discount",
-      "p": "$14.99"
-    },
-    {
-      "n": "pro_lifetime",
-      "p": "$39.99"
-    },
-    {
-      "n": "pro_lifetime_discount",
-      "p": "$24.99"
-    }
-  ],
-  "tags": [
-    "Tools",
-    "Photo editor",
-    "Photography",
-    "Productivity",
-    "Business",
-    "Notebook"
-  ],
-  "playCat": "Utilities",
-  "appleCat": "Utilities",
-  "admob": {
-    "android": [
-      {
-        "format": "App ID",
-        "unit_id": "ca-app-pub-1953373847953177~9029684808"
-      },
-      {
-        "format": "Banner",
-        "unit_id": "ca-app-pub-1953373847953177/1512663570"
-      },
-      {
-        "format": "Interstitial",
-        "unit_id": "ca-app-pub-1953373847953177/6403521460"
-      },
-      {
-        "format": "Rewarded",
-        "unit_id": "ca-app-pub-1953373847953177/1207035100"
-      },
-      {
-        "format": "Native advanced",
-        "unit_id": "ca-app-pub-1953373847953177/7994311441"
-      },
-      {
-        "format": "App open",
-        "unit_id": "ca-app-pub-1953373847953177/8893953437"
-      }
-    ],
-    "ios": [
-      {
-        "format": "App ID",
-        "unit_id": "ca-app-pub-1953373847953177~4954708423"
-      },
-      {
-        "format": "Banner",
-        "unit_id": "ca-app-pub-1953373847953177/6954185802"
-      },
-      {
-        "format": "Interstitial",
-        "unit_id": "ca-app-pub-1953373847953177/8838113112"
-      },
-      {
-        "format": "Rewarded",
-        "unit_id": "ca-app-pub-1953373847953177/5368148108"
-      },
-      {
-        "format": "Native advanced",
-        "unit_id": "ca-app-pub-1953373847953177/3585786432"
-      },
-      {
-        "format": "App open",
-        "unit_id": "ca-app-pub-1953373847953177/9959623091"
-      }
-    ],
-    "verified": "Live-verified 2026-12-15: Android app ~9029684808, iOS app ~4954708423, 5 units/platform. Pro removes ads."
-  },
-  "short": "Photos to one PDF: reorder, edit, cap the size, then save or share.",
-  "support": "info@roidnet.com",
-  "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/photo.pdf.scan",
-  "playName": "Photo to PDF Converter",
-  "versionName": "1.0.3",
-  "versionCode": 6,
-  "buildLabel": "1.0.3+6",
-  "phone": "+905510185488",
-  "storeTitle": "Photo to PDF & Compress",
-  "freeTier": "Free: 2 of 6 paperwork guides + 10 pages per document. Rewarded ad: +1 guide (max 2/day) and +10 pages. Fail-closed if RevenueCat fails; Pro unlocks all guides/pages and removes ads.",
-  "googlePlay": {
-    "package": "com.roidnet.photo.pdf.scan",
-    "production": [
-      {
-        "status": "draft",
-        "versionCodes": [
-          "6"
-        ],
-        "name": "1.0.3"
-      }
-    ],
-    "productionNote": "Production draft 1.0.3 (6) committed with changesNotSentForReview=false (run 49637449948); read-back track production draft [6] with en-US+ar release notes (49640828470). Exact Terms of Use (EULA)+Privacy footer True en-US/ar. Images 8+feature+icon per language (49634697539).",
-    "listings": "en-US + ar live with labeled Terms of Use (EULA) + Privacy footer, contact info@roidnet.com / +905510185488",
-    "images": "icon 1 + feature graphic 1 + phone screenshots 8 per language en/ar (verified run 49556057505)",
-    "products": [
-      {
-        "id": "pro_weekly",
-        "price": "$2.99",
-        "state": "ACTIVE (174 regions)"
-      },
-      {
-        "id": "pro_monthly",
-        "price": "$4.99",
-        "state": "ACTIVE (174 regions)"
-      },
-      {
-        "id": "pro_yearly",
-        "price": "$24.99",
-        "state": "ACTIVE (174 regions)"
-      },
-      {
-        "id": "pro_yearly_discount",
-        "price": "$14.99",
-        "state": "ACTIVE (174 regions)"
-      },
-      {
-        "id": "pro_lifetime",
-        "price": "$39.99",
-        "state": "ACTIVE (174 regions)"
-      },
-      {
-        "id": "pro_lifetime_discount",
-        "price": "$24.99",
-        "state": "ACTIVE (174 regions)"
-      }
-    ],
-    "legacyProducts": "photo_pdf_scan_lifetime still exists detached: Play DRAFT — do not activate/submit",
-    "updatedAt": "2026-12-15"
-  },
-  "revenueCat": {
-    "project": "proj327a4ced",
-    "entitlement": "pro",
-    "offering": "default (4 packages: weekly/monthly/yearly/lifetime) + welcome (yearly_discount/lifetime_discount)",
-    "products": "pro_weekly $2.99 / pro_monthly $4.99 / pro_yearly $24.99 / pro_yearly_discount $14.99 / pro_lifetime $39.99 / pro_lifetime_discount $24.99 (competitor study docs/competitor-gaps.md)",
-    "credentials": "All credentials true (Play + Apple configured)",
-    "note": "Audit 49641579278: 29 projects listed, exactly one matches photo.pdf.scan/bundle (proj327a4ced); CI RC key hashes match its production public keys both platforms; credentials configured; customers present (5 in first page). No duplicate project in this RevenueCat account/key. Legacy product photo_pdf_scan_lifetime detached from entitlement/offerings, excluded from Apple submission.",
-    "legacyProducts": "photo_pdf_scan_lifetime detached — do not submit",
-    "updatedAt": "2026-12-15"
-  },
-  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
+  "legacyProducts": "photo_pdf_scan_lifetime still exists detached: Play DRAFT — do not activate/submit",
+  "updatedAt": "2026-12-15"
+ },
+ "revenueCat": {
+  "project": "proj327a4ced",
+  "entitlement": "pro",
+  "offering": "default (4 packages: weekly/monthly/yearly/lifetime) + welcome (yearly_discount/lifetime_discount)",
+  "products": "pro_weekly $2.99 / pro_monthly $4.99 / pro_yearly $24.99 / pro_yearly_discount $14.99 / pro_lifetime $39.99 / pro_lifetime_discount $24.99 (competitor study docs/competitor-gaps.md)",
+  "credentials": "All credentials true (Play + Apple configured)",
+  "note": "Audit 49641579278: 29 projects listed, exactly one matches photo.pdf.scan/bundle (proj327a4ced); CI RC key hashes match its production public keys both platforms; credentials configured; customers present (5 in first page). No duplicate project in this RevenueCat account/key. Legacy product photo_pdf_scan_lifetime detached from entitlement/offerings, excluded from Apple submission.",
+  "legacyProducts": "photo_pdf_scan_lifetime detached — do not submit",
+  "updatedAt": "2026-12-15"
+ },
+ "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
 }

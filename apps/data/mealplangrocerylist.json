@@ -1,177 +1,196 @@
 {
-  "id": "mealplangrocerylist",
-  "verifiedStorePage": true,
-  "name": "Meal Plan & Grocery List",
-  "ar": "خطة الوجبات وقائمة التسوق",
-  "storeTitle": "Meal Plan & Grocery List",
-  "deviceName": {
-    "android": "Meal Plan & Grocery List",
-    "ios": "Meal Plan & Grocery List"
+ "id": "mealplangrocerylist",
+ "verifiedStorePage": true,
+ "name": "Meal Plan & Grocery List",
+ "ar": "خطة الوجبات وقائمة التسوق",
+ "storeTitle": "Meal Plan & Grocery List",
+ "deviceName": {
+  "android": "Meal Plan & Grocery List",
+  "ios": "Meal Plan & Grocery List"
+ },
+ "package": "com.roidnet.mealplan.grocerylist",
+ "bundle": "com.roidnet.mealplan.grocerylist",
+ "version": "1.0.0+5",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Meal Plan & Grocery List",
+   "short": "Meal Planner for family dinners: scale portions and shop from one grocery list.",
+   "full": "Meal Planner brings your week's dinners and grocery list together. Pick how many nights you want to plan, how many people you are feeding and whether you want to cook once for two meals. The app puts the ingredients for the plan into one list, with quantities scaled to the people at your table.\n\n🍽️ Start with the dinners you actually cook\n✅ Choose a Levantine pantry, a Gulf pantry or a mix when you plan the week.\n✅ Set the number of people eating. Portion scaling follows the number you enter, so you can see what changes when relatives come over or fewer people eat at home.\n✅ Plan leftovers on purpose. When a dish is meant to feed the table on two nights, you can plan to cook the larger amount once instead of treating it as two different meals.\n✅ Use the plan to make the dinner decision ahead of time. You can keep it simple for a busy week or take time to look through the recipe library for something different.\n\n🛒 Take one list to the shop\nThe shopping list groups ingredients by store section. Check what you have at home before shopping, then tick items as you find them. The quantities come from the plan, so you can review the complete shopping list instead of switching between recipes to add the same ingredient by hand.\n\nIf the number of people changes, go back to your plan and use the amounts for the new serving count. Keep a second night of leftovers on the plan only when you expect to serve them; that makes the amount to cook easier to understand when you are in the kitchen.\n\n📖 Find recipes for your table\nThe full library has over 100 original recipes in English and Arabic. It includes dishes from the Levant, the Gulf, Egypt, Turkey, North Africa, Iraq and Yemen. Browse dishes such as kabsa, maqluba, shish tawook, koshari, harira and mujadara, or pick a familiar dinner for your first plan.\n\n✅ Read the ingredients and method before you shop, so you know what the recipe needs and how long you should set aside.\n✅ Use the cooking steps, timing and notes to work through a dish at your own pace.\n✅ Consult the pantry notes and 18 substitution cards when an ingredient like sumac, tahini or dried lime is missing. Check that a substitute suits your recipe and the people eating it.\n\n🔓 What you can open\nStart free with 40 recipes (35% of every cuisine) and one pantry pack, or open a locked recipe by watching an ad. Plus plans (weekly, monthly, yearly and lifetime) open the full recipe collection, all pantry content and every substitution card. The app shows prices before you make a purchase.\n\n🥣 Keep the plan and the pantry in view\nCheck which ingredients you already have before picking dinners that need a new shop. A pantry pack gives you a starting point for familiar ingredients, and the recipe steps tell you how they are used. When a recipe makes sense for two nights, check the portion count before you begin rather than trying to stretch a small pot after dinner.\n\n📱 Plan in English or Arabic\nThe planner, recipes and grocery list are available in both languages. The plan and your checked items stay on your device, and the planning tools work offline without an account. You can decide what to make at home and consult the list while you shop.\n\nℹ️ Cooking help, not dietary advice\nThe app helps you organize dinners and groceries. It does not check food allergies or give medical or dietary advice. If anyone has an allergy, read the actual ingredient labels and check substitutions yourself. Follow safe cooking and food storage practices, especially when preparing meat, poultry, eggs, fish or food you will eat the next day.\n\nFor support and inquiries: info@roidnet.com\n\nSupport: info@roidnet.com\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html"
   },
-  "package": "com.roidnet.mealplan.grocerylist",
-  "bundle": "com.roidnet.mealplan.grocerylist",
-  "version": "1.0.0+5",
-  "privacy": "https://roidnet.com/links/app-privacy.html",
-  "terms": "https://roidnet.com/links/app-terms.html",
+  {
+   "loc": "ar",
+   "title": "خطة الوجبات وقائمة التسوق",
+   "short": "خطة الوجبات وقائمة التسوق: رتّب عشاء الأسبوع واضبط المقادير لعدد الأشخاص.",
+   "full": "خطة الوجبات وقائمة التسوق تجمع عشاء الأسبوع ومشترياته في مكان واحد. اختر عدد الليالي وعدد الأشخاص الذين تطبخ لهم، وحدد إن كنت تريد طبخ وجبة تكفي لليلتين. تحصل على خطة وقائمة واحدة بكميات محسوبة على عدد من سيأكلون.\n\n🍽️ خطط للطبخ الذي يناسب بيتك\n✅ اختر مؤونة شامية أو خليجية أو مزيجا منهما عند تجهيز الخطة.\n✅ أدخل عدد الأشخاص واضبط المقادير على هذا الأساس. إذا جاء ضيوف أو قل العدد، راجع الكميات بعد تغيير عدد الحصص.\n✅ خطط للبواقي من البداية: عندما يكفي طبق لليلتين، احسب الكمية لليلتين واطبخه مرة واحدة بدل التعامل معه كوجبتين منفصلتين.\n✅ اختر عشاء مألوفا للأيام المزدحمة، وتصفح الوصفات عندما تتسع لك فرصة تجربة طبق آخر.\n\n🛒 خذ قائمة واحدة إلى السوق\nتجمع القائمة مكونات الوجبات وترتبها حسب أقسام التسوق. راجع ما لديك في البيت قبل أن تبدأ، ثم علّم ما وجدته وأنت تشتري. تأتي المقادير من الخطة، فلا تحتاج إلى فتح كل وصفة وجمع الكميات المشتركة يدويا.\n\nإذا تغير عدد من سيأكلون، عد إلى الخطة وحدّث الحصص قبل أن تشتري. واحتفظ بليلة للبواقي عندما تنوي تقديمها فعلا، حتى يكون واضحا لك عند الطبخ سبب اختيار الكمية الأكبر.\n\n📖 اختر من أطباق تعرفها أو جرّب طبقا آخر\nتضم المكتبة الكاملة أكثر من 100 وصفة أصلية بالعربية والإنجليزية، من مطابخ الشام والخليج ومصر وتركيا وشمال أفريقيا والعراق واليمن. تجد الكبسة والمقلوبة والمجدرة والشيش طاووق والكشري والحريرة وأطباقا أخرى تستطيع الاختيار منها بحسب ما يناسب مائدتك.\n\n✅ اقرأ المكونات وطريقة التحضير قبل الذهاب إلى السوق، حتى تعرف ما تحتاجه والوقت الذي ستخصصه للوجبة.\n✅ اتبع الخطوات وملاحظات وقت الطبخ بالسرعة المناسبة لك.\n✅ راجع ملاحظات المؤونة وبطاقات البدائل إذا لم تجد الطحينة أو السماق أو اللومي، وتأكد من ملاءمة البديل للوصفة ولمن سيأكل منها.\n✅ تجد في المكتبة الكاملة 18 بطاقة بديل، تساعدك على مراجعة الخيارات قبل أن تحذف مكونا أو تستبدله بآخر.\n\n🔓 ما يمكنك فتحه عند البدء\nابدأ مجانًا بأربعين وصفة (35٪ من كل مطبخ) ومجموعة مؤونة واحدة، أو افتح وصفة مقفولة بمشاهدة إعلان. خطط بلس (أسبوعي وشهري وسنوي ومدى الحياة) تفتح مجموعة الوصفات الكاملة وكل محتوى المؤونة وبطاقات البدائل. يعرض التطبيق الأسعار قبل الشراء.\n\n🥣 راجع المؤونة عند اختيار العشاء\nانظر إلى الموجود لديك قبل اختيار أطباق تحتاج إلى رحلة تسوق إضافية. تساعدك مجموعة المؤونة على تذكر المكونات التي تستخدمها كثيرا، وتبين خطوات الوصفة كيف تستعملها. إذا كنت تطبخ لليلتين، راجع الحصص قبل البدء حتى لا تجد أن الكمية المتبقية لا تكفي للعشاء التالي.\n\n📱 خطط بالعربية أو الإنجليزية\nتتوفر الخطة والوصفات وقائمة التسوق باللغتين. تبقى الخطة وعلامات القائمة على جهازك، وتعمل أدوات التخطيط دون إنترنت ولا تحتاج إلى حساب. اختر وجباتك في البيت ثم راجع القائمة أثناء التسوق دون العودة إلى كل وصفة.\n\nℹ️ تنظيم للطبخ لا نصيحة غذائية\nالتطبيق يساعدك على ترتيب العشاء والمشتريات لكنه لا يفحص الحساسية ولا يقدم نصيحة طبية أو غذائية. إذا كان أحد يعاني من حساسية، اقرأ ملصقات المكونات وتحقق من البديل بنفسك. اتبع قواعد الطهي والتخزين الآمن خصوصا عند تجهيز اللحوم والدجاج والبيض والسمك وما ستحتفظ به لليوم التالي.\n\nللدعم والاستفسارات: info@roidnet.com\n\nالدعم: info@roidnet.com\nسياسة الخصوصية (Privacy Policy): https://roidnet.com/links/app-privacy.html\nشروط الاستخدام (Terms of Use (EULA)): https://roidnet.com/links/app-terms.html"
+  }
+ ],
+ "ios": [],
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "Yes"
+  },
+  {
+   "key": "purchases",
+   "value": "Yes"
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+"
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected"
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "ageRating",
+   "value": "4+",
+   "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
+  },
+  {
+   "key": "encryption",
+   "value": "No",
+   "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
+  },
+  {
+   "key": "review",
+   "value": "Filled",
+   "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
+  }
+ ],
+ "source": "https://github.com/RoidNet-Ai/mealplangrocerylist",
+ "appPrivacy": {
+  "tracking": [
+   "None. Nothing the app collects is used to track across apps or websites."
+  ],
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [
+   "Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
+   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
+  ],
+  "confirm": "Verified 2026-12-16 against code: iOS non-personalised ads on every request, no ATT; RevenueCat anonymous (no logIn/attributes); PrivacyInfo NSPrivacyTracking=false.",
+  "sourceCommit": "verified 2026-12-16 (dashboard audit)",
+  "paste": "App Store Connect > Apps > Meal Plan & Grocery List > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+ },
+ "playType": "App",
+ "playCategoryRecommendation": "Food & Drink",
+ "appleStore": {
+  "bundleId": "com.roidnet.mealplan.grocerylist",
+  "appId": "6847136706",
+  "state": "PREPARE_FOR_SUBMISSION",
+  "releaseType": "MANUAL",
+  "copyright": "2026 RoidNet",
+  "availability": "175/175",
+  "ageRating": "FOUR_PLUS",
+  "locales": [
+   "en-US",
+   "ar-SA"
+  ],
+  "screenshots": "Final vivid art 2026-12-16: 10 per locale x APP_IPHONE_67/61/iPad COMPLETE + header/search placed en/ar (runs 49649251686, 49650217757, 49650566810); no phone number, Latin digits, visually reviewed",
+  "products": [
+   "pro_weekly $1.99",
+   "pro_monthly $3.99",
+   "pro_yearly $19.99",
+   "pro_yrdisc $14.99",
+   "pro_lifetime $34.99",
+   "pro_lifetime_discount $24.99"
+  ],
+  "reviewNotes": "Filled and read back (apply run 49637757829, notes_len 1953, five ad formats + discount paywall); Apple review contact phone kept private",
+  "category": "FOOD_AND_DRINK (read-back run 49639363380)",
+  "build": "5 VALID attached (ios-build 49679074215 macos-26/Xcode 26, ios_publish 49682218463)"
+ },
+ "status": [
+  {
+   "label": "2026-12-16 upload 1.0.0+5 both stores",
+   "value": "Google Play: production 1.0.0 (5) draft SENT for review (play_production 49649830584 commit changesNotSentForReview=false; read-back 49650252352: release notes en/ar, contactPhone absent, listings Terms of Use (EULA)+Privacy links, no phone, images icon/feature/8 per locale, 6 products ACTIVE 174 regions $1.99/$3.99/$19.99/$14.99/$34.99/$24.99). Apple: build 5 VALID attached, version 1.0 PREPARE_FOR_SUBMISSION MANUAL, availability 175/175, screenshots/header/search final, 6 products READY_TO_SUBMIT 175 territories + group added to review submission 727e6601 (asc_submit inspect 49682886347). Submit blocked ONLY by owner-only ASC forms (run 49683172120): App Privacy publish + SECURITYASF395E + AIGENERATEFD1DE; no public API. Copy-ready answers: mealplangrocerylist docs/store/app-privacy-owner-steps.md. After forms: asc_submit mode=submit."
+  }
+ ],
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/mealplangrocerylist.csv",
+ "appStoreAssets": {
+  "note": "These two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version.",
+  "files": [
+   {
+    "label": "Product page header, English - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/mealplangrocerylist/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Product page header, Arabic - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/mealplangrocerylist/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Search results asset, English - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/mealplangrocerylist/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
+   },
+   {
+    "label": "Search results asset, Arabic - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/mealplangrocerylist/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
+   }
+  ]
+ },
+ "plans": [
+  {
+   "id": "pro_weekly",
+   "price": "$1.99"
+  },
+  {
+   "id": "pro_monthly",
+   "price": "$3.99"
+  },
+  {
+   "id": "pro_yearly",
+   "price": "$19.99"
+  },
+  {
+   "id": "pro_yrdisc",
+   "price": "$14.99"
+  },
+  {
+   "id": "pro_lifetime",
+   "price": "$34.99"
+  },
+  {
+   "id": "pro_lifetime_discount",
+   "price": "$24.99"
+  }
+ ],
+ "tags": [
+  "Recipe",
+  "Food & drink",
+  "Shopping",
+  "Productivity",
+  "Notebook",
+  "Lifestyle"
+ ],
+ "playCat": "Food & Drink",
+ "appleCat": "Food & Drink",
+ "admob": {
   "android": [
-    {
-      "loc": "en-US",
-      "title": "Meal Plan & Grocery List",
-      "short": "Meal Planner for family dinners: scale portions and shop from one grocery list.",
-      "full": "Meal Planner brings your week's dinners and grocery list together. Pick how many nights you want to plan, how many people you are feeding and whether you want to cook once for two meals. The app puts the ingredients for the plan into one list, with quantities scaled to the people at your table.\n\n🍽️ Start with the dinners you actually cook\n✅ Choose a Levantine pantry, a Gulf pantry or a mix when you plan the week.\n✅ Set the number of people eating. Portion scaling follows the number you enter, so you can see what changes when relatives come over or fewer people eat at home.\n✅ Plan leftovers on purpose. When a dish is meant to feed the table on two nights, you can plan to cook the larger amount once instead of treating it as two different meals.\n✅ Use the plan to make the dinner decision ahead of time. You can keep it simple for a busy week or take time to look through the recipe library for something different.\n\n🛒 Take one list to the shop\nThe shopping list groups ingredients by store section. Check what you have at home before shopping, then tick items as you find them. The quantities come from the plan, so you can review the complete shopping list instead of switching between recipes to add the same ingredient by hand.\n\nIf the number of people changes, go back to your plan and use the amounts for the new serving count. Keep a second night of leftovers on the plan only when you expect to serve them; that makes the amount to cook easier to understand when you are in the kitchen.\n\n📖 Find recipes for your table\nThe full library has over 100 original recipes in English and Arabic. It includes dishes from the Levant, the Gulf, Egypt, Turkey, North Africa, Iraq and Yemen. Browse dishes such as kabsa, maqluba, shish tawook, koshari, harira and mujadara, or pick a familiar dinner for your first plan.\n\n✅ Read the ingredients and method before you shop, so you know what the recipe needs and how long you should set aside.\n✅ Use the cooking steps, timing and notes to work through a dish at your own pace.\n✅ Consult the pantry notes and 18 substitution cards when an ingredient like sumac, tahini or dried lime is missing. Check that a substitute suits your recipe and the people eating it.\n\n🔓 What you can open\nStart free with 40 recipes (35% of every cuisine) and one pantry pack, or open a locked recipe by watching an ad. Plus plans (weekly, monthly, yearly and lifetime) open the full recipe collection, all pantry content and every substitution card. The app shows prices before you make a purchase.\n\n🥣 Keep the plan and the pantry in view\nCheck which ingredients you already have before picking dinners that need a new shop. A pantry pack gives you a starting point for familiar ingredients, and the recipe steps tell you how they are used. When a recipe makes sense for two nights, check the portion count before you begin rather than trying to stretch a small pot after dinner.\n\n📱 Plan in English or Arabic\nThe planner, recipes and grocery list are available in both languages. The plan and your checked items stay on your device, and the planning tools work offline without an account. You can decide what to make at home and consult the list while you shop.\n\nℹ️ Cooking help, not dietary advice\nThe app helps you organize dinners and groceries. It does not check food allergies or give medical or dietary advice. If anyone has an allergy, read the actual ingredient labels and check substitutions yourself. Follow safe cooking and food storage practices, especially when preparing meat, poultry, eggs, fish or food you will eat the next day.\n\nFor support and inquiries: info@roidnet.com\n\nSupport: info@roidnet.com\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html"
-    },
-    {
-      "loc": "ar",
-      "title": "خطة الوجبات وقائمة التسوق",
-      "short": "خطة الوجبات وقائمة التسوق: رتّب عشاء الأسبوع واضبط المقادير لعدد الأشخاص.",
-      "full": "خطة الوجبات وقائمة التسوق تجمع عشاء الأسبوع ومشترياته في مكان واحد. اختر عدد الليالي وعدد الأشخاص الذين تطبخ لهم، وحدد إن كنت تريد طبخ وجبة تكفي لليلتين. تحصل على خطة وقائمة واحدة بكميات محسوبة على عدد من سيأكلون.\n\n🍽️ خطط للطبخ الذي يناسب بيتك\n✅ اختر مؤونة شامية أو خليجية أو مزيجا منهما عند تجهيز الخطة.\n✅ أدخل عدد الأشخاص واضبط المقادير على هذا الأساس. إذا جاء ضيوف أو قل العدد، راجع الكميات بعد تغيير عدد الحصص.\n✅ خطط للبواقي من البداية: عندما يكفي طبق لليلتين، احسب الكمية لليلتين واطبخه مرة واحدة بدل التعامل معه كوجبتين منفصلتين.\n✅ اختر عشاء مألوفا للأيام المزدحمة، وتصفح الوصفات عندما تتسع لك فرصة تجربة طبق آخر.\n\n🛒 خذ قائمة واحدة إلى السوق\nتجمع القائمة مكونات الوجبات وترتبها حسب أقسام التسوق. راجع ما لديك في البيت قبل أن تبدأ، ثم علّم ما وجدته وأنت تشتري. تأتي المقادير من الخطة، فلا تحتاج إلى فتح كل وصفة وجمع الكميات المشتركة يدويا.\n\nإذا تغير عدد من سيأكلون، عد إلى الخطة وحدّث الحصص قبل أن تشتري. واحتفظ بليلة للبواقي عندما تنوي تقديمها فعلا، حتى يكون واضحا لك عند الطبخ سبب اختيار الكمية الأكبر.\n\n📖 اختر من أطباق تعرفها أو جرّب طبقا آخر\nتضم المكتبة الكاملة أكثر من 100 وصفة أصلية بالعربية والإنجليزية، من مطابخ الشام والخليج ومصر وتركيا وشمال أفريقيا والعراق واليمن. تجد الكبسة والمقلوبة والمجدرة والشيش طاووق والكشري والحريرة وأطباقا أخرى تستطيع الاختيار منها بحسب ما يناسب مائدتك.\n\n✅ اقرأ المكونات وطريقة التحضير قبل الذهاب إلى السوق، حتى تعرف ما تحتاجه والوقت الذي ستخصصه للوجبة.\n✅ اتبع الخطوات وملاحظات وقت الطبخ بالسرعة المناسبة لك.\n✅ راجع ملاحظات المؤونة وبطاقات البدائل إذا لم تجد الطحينة أو السماق أو اللومي، وتأكد من ملاءمة البديل للوصفة ولمن سيأكل منها.\n✅ تجد في المكتبة الكاملة 18 بطاقة بديل، تساعدك على مراجعة الخيارات قبل أن تحذف مكونا أو تستبدله بآخر.\n\n🔓 ما يمكنك فتحه عند البدء\nابدأ مجانًا بأربعين وصفة (35٪ من كل مطبخ) ومجموعة مؤونة واحدة، أو افتح وصفة مقفولة بمشاهدة إعلان. خطط بلس (أسبوعي وشهري وسنوي ومدى الحياة) تفتح مجموعة الوصفات الكاملة وكل محتوى المؤونة وبطاقات البدائل. يعرض التطبيق الأسعار قبل الشراء.\n\n🥣 راجع المؤونة عند اختيار العشاء\nانظر إلى الموجود لديك قبل اختيار أطباق تحتاج إلى رحلة تسوق إضافية. تساعدك مجموعة المؤونة على تذكر المكونات التي تستخدمها كثيرا، وتبين خطوات الوصفة كيف تستعملها. إذا كنت تطبخ لليلتين، راجع الحصص قبل البدء حتى لا تجد أن الكمية المتبقية لا تكفي للعشاء التالي.\n\n📱 خطط بالعربية أو الإنجليزية\nتتوفر الخطة والوصفات وقائمة التسوق باللغتين. تبقى الخطة وعلامات القائمة على جهازك، وتعمل أدوات التخطيط دون إنترنت ولا تحتاج إلى حساب. اختر وجباتك في البيت ثم راجع القائمة أثناء التسوق دون العودة إلى كل وصفة.\n\nℹ️ تنظيم للطبخ لا نصيحة غذائية\nالتطبيق يساعدك على ترتيب العشاء والمشتريات لكنه لا يفحص الحساسية ولا يقدم نصيحة طبية أو غذائية. إذا كان أحد يعاني من حساسية، اقرأ ملصقات المكونات وتحقق من البديل بنفسك. اتبع قواعد الطهي والتخزين الآمن خصوصا عند تجهيز اللحوم والدجاج والبيض والسمك وما ستحتفظ به لليوم التالي.\n\nللدعم والاستفسارات: info@roidnet.com\n\nالدعم: info@roidnet.com\nسياسة الخصوصية (Privacy Policy): https://roidnet.com/links/app-privacy.html\nشروط الاستخدام (Terms of Use (EULA)): https://roidnet.com/links/app-terms.html"
-    }
+   "ca-app-pub-1953373847953177~5236286168"
   ],
-  "ios": [],
-  "playAnswers": [],
-  "appleAnswers": [
-    {
-      "key": "ageRating",
-      "value": "4+",
-      "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
-    },
-    {
-      "key": "encryption",
-      "value": "No",
-      "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
-    },
-    {
-      "key": "review",
-      "value": "Filled",
-      "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
-    }
+  "ios": [
+   "ca-app-pub-1953373847953177~9690536496"
   ],
-  "source": "https://github.com/RoidNet-Ai/mealplangrocerylist",
-  "appPrivacy": {
-    "tracking": [
-      "None. Nothing the app collects is used to track across apps or websites."
-    ],
-    "linked": [
-      "None. The app has no account, no login and no identifier that names the user."
-    ],
-    "notLinked": [
-      "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
-      "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
-      "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
-      "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No"
-    ],
-    "release": "Checked against the iOS Info.plist and AppConfig in the repo on 2026-12-14; re-verify against the uploaded build before submitting.",
-    "confirm": "Before submitting: confirm the UMP iOS ATT setting on the two apps that declare tracking, and that no analytics SDK was added to the build.",
-    "sourceCommit": "repo HEAD 2026-12-14",
-    "paste": "App Store Connect > Apps > Meal Plan & Grocery List > App Privacy\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 6 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nNo tracking declared: no NSUserTrackingUsageDescription in the iOS app, so the advertising identifier is not used to track.\nCoarse Location is not declared - no location permission in the iOS app."
-  },
-  "playType": "App",
-  "playCategoryRecommendation": "Food & Drink",
-  "appleStore": {
-    "bundleId": "com.roidnet.mealplan.grocerylist",
-    "appId": "6847136706",
-    "state": "PREPARE_FOR_SUBMISSION",
-    "releaseType": "MANUAL",
-    "copyright": "2026 RoidNet",
-    "availability": "175/175",
-    "ageRating": "FOUR_PLUS",
-    "locales": [
-      "en-US",
-      "ar-SA"
-    ],
-    "screenshots": "Final vivid art 2026-12-16: 10 per locale x APP_IPHONE_67/61/iPad COMPLETE + header/search placed en/ar (runs 49649251686, 49650217757, 49650566810); no phone number, Latin digits, visually reviewed",
-    "products": [
-      "pro_weekly $1.99",
-      "pro_monthly $3.99",
-      "pro_yearly $19.99",
-      "pro_yrdisc $14.99",
-      "pro_lifetime $34.99",
-      "pro_lifetime_discount $24.99"
-    ],
-    "reviewNotes": "Filled and read back (apply run 49637757829, notes_len 1953, five ad formats + discount paywall); Apple review contact phone kept private",
-    "category": "FOOD_AND_DRINK (read-back run 49639363380)",
-    "build": "5 VALID attached (ios-build 49679074215 macos-26/Xcode 26, ios_publish 49682218463)"
-  },
-  "status": [
-    {
-      "label": "2026-12-16 upload 1.0.0+5 both stores",
-      "value": "Google Play: production 1.0.0 (5) draft SENT for review (play_production 49649830584 commit changesNotSentForReview=false; read-back 49650252352: release notes en/ar, contactPhone absent, listings Terms of Use (EULA)+Privacy links, no phone, images icon/feature/8 per locale, 6 products ACTIVE 174 regions $1.99/$3.99/$19.99/$14.99/$34.99/$24.99). Apple: build 5 VALID attached, version 1.0 PREPARE_FOR_SUBMISSION MANUAL, availability 175/175, screenshots/header/search final, 6 products READY_TO_SUBMIT 175 territories + group added to review submission 727e6601 (asc_submit inspect 49682886347). Submit blocked ONLY by owner-only ASC forms (run 49683172120): App Privacy publish + SECURITYASF395E + AIGENERATEFD1DE; no public API. Copy-ready answers: mealplangrocerylist docs/store/app-privacy-owner-steps.md. After forms: asc_submit mode=submit."
-    }
-  ],
-  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/mealplangrocerylist.csv",
-  "appStoreAssets": {
-    "note": "These two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version.",
-    "files": [
-      {
-        "label": "Product page header, English - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/mealplangrocerylist/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Product page header, Arabic - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/mealplangrocerylist/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Search results asset, English - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/mealplangrocerylist/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
-      },
-      {
-        "label": "Search results asset, Arabic - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/mealplangrocerylist/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
-      }
-    ]
-  },
-  "plans": [
-    {
-      "id": "pro_weekly",
-      "price": "$1.99"
-    },
-    {
-      "id": "pro_monthly",
-      "price": "$3.99"
-    },
-    {
-      "id": "pro_yearly",
-      "price": "$19.99"
-    },
-    {
-      "id": "pro_yrdisc",
-      "price": "$14.99"
-    },
-    {
-      "id": "pro_lifetime",
-      "price": "$34.99"
-    },
-    {
-      "id": "pro_lifetime_discount",
-      "price": "$24.99"
-    }
-  ],
-  "tags": [
-    "Recipe",
-    "Food & drink",
-    "Shopping",
-    "Productivity",
-    "Notebook",
-    "Lifestyle"
-  ],
-  "playCat": "Food & Drink",
-  "appleCat": "Food & Drink",
-  "admob": {
-    "android": [
-      "ca-app-pub-1953373847953177~5236286168"
-    ],
-    "ios": [
-      "ca-app-pub-1953373847953177~9690536496"
-    ],
-    "unitsPerPlatform": 5
-  },
-  "short": "Weekly family dinners and one grocery list, scaled to your table, offline.",
-  "support": "info@roidnet.com",
-  "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/mealplangrocerylist",
-  "playName": "Meal Plan & Grocery List",
-  "phone": "+905510185488",
-  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
+  "unitsPerPlatform": 5
+ },
+ "short": "Weekly family dinners and one grocery list, scaled to your table, offline.",
+ "support": "info@roidnet.com",
+ "email": "info@roidnet.com",
+ "repoUrl": "https://github.com/RoidNet-Ai/mealplangrocerylist",
+ "playName": "Meal Plan & Grocery List",
+ "phone": "+905510185488",
+ "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
 }

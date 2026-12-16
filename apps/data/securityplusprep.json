@@ -1,389 +1,401 @@
 {
-  "id": "securityplusprep",
-  "verifiedStorePage": true,
-  "name": "Security+ SY0-801 Exam Prep",
-  "ar": "تحضير Security+‎",
-  "storeTitle": "Security+ SY0-801 Exam Prep",
-  "deviceName": {
-    "android": "Security+ Prep",
-    "ios": "Security+ Prep"
+ "id": "securityplusprep",
+ "verifiedStorePage": true,
+ "name": "Security+ SY0-801 Exam Prep",
+ "ar": "تحضير Security+‎",
+ "storeTitle": "Security+ SY0-801 Exam Prep",
+ "deviceName": {
+  "android": "Security+ Prep",
+  "ios": "Security+ Prep"
+ },
+ "package": "com.roidnet.securityplusprep",
+ "bundle": "com.roidnet.securityplusprep",
+ "version": "1.0.0+4",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Security+ Prep",
+   "shortNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
+   "fullNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة."
   },
-  "package": "com.roidnet.securityplusprep",
-  "bundle": "com.roidnet.securityplusprep",
-  "version": "1.0.0+3",
-  "privacy": "https://roidnet.com/links/app-privacy.html",
-  "terms": "https://roidnet.com/links/app-terms.html",
+  {
+   "loc": "ar",
+   "titleNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
+   "shortNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
+   "fullNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر."
+  },
+  {
+   "loc": "es-ES",
+   "titleNote": "Play listing live-verified 2026-12-15 (en-US/ar/es-ES, icon+feature+8 phone screenshots each)."
+  }
+ ],
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Security+ Prep",
+   "subtitleNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
+   "promotional_textNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
+   "descriptionNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
+   "keywordsNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة."
+  },
+  {
+   "loc": "ar-SA",
+   "nameNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
+   "subtitleNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
+   "promotional_textNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
+   "descriptionNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
+   "keywordsNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر."
+  },
+  {
+   "loc": "es-ES",
+   "nameNote": "Apple screenshots en/ar/es complete, live-verified 2026-12-15."
+  }
+ ],
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "Yes"
+  },
+  {
+   "key": "purchases",
+   "value": "Yes"
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+"
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected"
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "ageRating",
+   "value": "4+",
+   "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
+  },
+  {
+   "key": "encryption",
+   "value": "No",
+   "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
+  },
+  {
+   "key": "review",
+   "value": "Filled",
+   "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
+  }
+ ],
+ "source": "https://github.com/RoidNet-Ai/securityplusprep",
+ "appPrivacy": {
+  "tracking": [
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+   "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: Yes"
+  ],
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [
+   "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
+   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
+  ],
+  "confirm": "Verified 2026-12-16 against code: ATT requested before ads, personalised only when authorised; RevenueCat anonymous (no logIn/attributes); PrivacyInfo NSPrivacyTracking=true.",
+  "sourceCommit": "verified 2026-12-16 (dashboard audit)",
+  "paste": "App Store Connect > Apps > Security+ SY0-801 Exam Prep > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 6 boxes):\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+ },
+ "playType": "App",
+ "playCategoryRecommendation": "Education",
+ "playDataSafetySource": "https://github.com/RoidNet-Ai/securityplusprep/blob/main/docs/store/data-safety.md",
+ "appleStore": {
+  "bundleId": "com.roidnet.securityplusprep",
+  "appId": "6847134881",
+  "state": "PREPARE_FOR_SUBMISSION",
+  "ageRating": "FOUR_PLUS",
+  "locales": [
+   "en-US",
+   "ar-SA",
+   "es-ES"
+  ],
+  "screenshots": "en/ar/es complete (live-verified 2026-12-15)",
+  "products": [
+   {
+    "store": "app_store",
+    "id": "com.roidnet.securityplusprep.pro_weekly",
+    "price": "US$7.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "app_store",
+    "id": "com.roidnet.securityplusprep.pro_monthly",
+    "price": "US$14.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "app_store",
+    "id": "com.roidnet.securityplusprep.pro_yearly",
+    "price": "US$59.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "app_store",
+    "id": "com.roidnet.securityplusprep.pro_lifetime",
+    "price": "US$89.99",
+    "state": "READY_TO_SUBMIT"
+   }
+  ],
+  "reviewNotes": "Filled (appStoreReviewDetails)",
+  "knownDebt": "None on assets: header/search placed, screenshots en/ar/es complete. Remaining gate is Muhammad test of 1.0.0+3 before any build attach/submission.",
+  "updatedAt": "2026-12-15",
+  "revenuecat": {
+   "project": "proj1c333b1a",
+   "projectNote": "Correct project is proj1c333b1a (old proj1c33b2b1 was wrong).",
+   "products": 8,
+   "entitlement": "pro",
+   "offering": "default",
+   "packages": [
+    "weekly",
+    "monthly",
+    "yearly",
+    "lifetime"
+   ],
+   "platforms": "weekly/monthly/yearly/lifetime on both Play and App Store",
+   "credentials": "All configured, incl. Apple vendor number 91129713",
+   "updatedAt": "2026-12-15"
+  },
+  "name": "Security+ SY0-801 Exam Prep",
+  "nameAcceptedOnBothStores": true,
+  "version": "1.0",
+  "releaseType": "MANUAL",
+  "buildAttached": null,
+  "buildNote": "NO build attached, no submission. NOT submitted — upload stopped awaiting Muhammad test of 1.0.0+3.",
+  "availability": "175/175 territories",
+  "headerSearchAssets": "Header and search assets placed (live-verified 2026-12-15)",
+  "descriptions": "Terms of Use (EULA) + Privacy footer in descriptions: https://roidnet.com/links/app-terms.html + https://roidnet.com/links/app-privacy.html"
+ },
+ "status": [
+  {
+   "label": "الحالة 2026-12-15 — بانتظار تجربة محمد، الرفع متوقف (NOT submitted)",
+   "value": "Version 1.0.0+3. APK sent to Telegram (run 49537183768). Upload STOPPED awaiting Muhammad test of +3 — do not claim submitted on either store.\n+2 crashed on open — DO NOT TEST. Root cause: R8 stripped WorkDatabase_Impl; fixed in PR #17 (securityplusprep repo), shipped as +3.\nFree tier: 500 questions (100/domain x 5 domains) of 2,328; rewarded ad unlocks +10.\nPrivacy: https://roidnet.com/links/app-privacy.html\nTerms: https://roidnet.com/links/app-terms.html\nContact phone: +905510185488"
+  },
+  {
+   "label": "Google Play 2026-12-15",
+   "value": "Production: [] EMPTY — crashing v2 draft withdrawn (play_state run 49538686177). Internal: completed v1. Bundles: [1, 2].\nListings: en-US / ar / es-ES. Images: icon + feature graphic + 8 phone screenshots x 3 locales.\nProducts ACTIVE: pro_weekly $7.99, pro_monthly $14.99, pro_yearly $59.99, pro_lifetime $89.99.\nLegacy sec_pro_monthly / sec_pro_yearly: DRAFT, detached.\nNOT submitted to production; awaiting Muhammad test of 1.0.0+3."
+  },
+  {
+   "label": "Apple 2026-12-15",
+   "value": "App 6847134881, version 1.0 PREPARE_FOR_SUBMISSION, releaseType MANUAL. NO build attached, no submission — NOT submitted.\nAvailability: 175/175 territories.\nProducts READY_TO_SUBMIT: pro_weekly $7.99, pro_monthly $14.99, pro_yearly $59.99, pro_lifetime $89.99.\nScreenshots en/ar/es complete; header + search assets placed; App Review notes filled; descriptions carry Terms of Use (EULA) + Privacy footer (https://roidnet.com/links/app-terms.html , https://roidnet.com/links/app-privacy.html)."
+  },
+  {
+   "label": "RevenueCat + AdMob 2026-12-15",
+   "value": "RevenueCat project proj1c333b1a (corrects old proj1c33b2b1): 8 products, entitlement pro, offering default with weekly/monthly/yearly/lifetime on both platforms, credentials all configured incl. Apple vendor 91129713.\nAdMob Android app ca-app-pub-1953373847953177~2526041548, iOS app ca-app-pub-1953373847953177~5811001237; 5 units each verified (run 49520565606), IDs in AdMob section below / repo ad_config. Rewarded: Android /6993714254, iOS /2717934030 (+10 questions)."
+  },
+  {
+   "label": "What is waiting on Muhammad - 2026-12-15",
+   "value": "- Test APK 1.0.0+3 from Telegram (run 49537183768) and approve/reject. +2 DO NOT TEST (crash on open, fixed PR #17).\n- Nothing else: Play/Apple/RevenueCat/AdMob prepared as above; no submission until his test approval."
+  },
+  {
+   "label": "Store name - 2026-12-14 evening",
+   "value": "Apple accepted the Play title, so both stores now read \"Security+ SY0-801 Exam Prep\". Subtitle and keyword field rewritten because the new name repeated them. Feature graphic claim stays a floor (see generator), so the listing does not state two different totals."
+  },
+  {
+   "label": "Question counts - 2026-12-14",
+   "value": "Bank counted from assets/questions: 422 + 548 + 459 + 562 + 337 = 2,328. Every store field and both Apple descriptions state 2,328 and none of them carries a per-section breakdown, so nothing published is wrong. The stale figure is inside the repo doc only."
+  },
+  {
+   "label": "Play Data Safety - 2026-12-14",
+   "value": "Play Data Safety answers in apps/data-safety/securityplusprep.csv, ready for the console export. Data types: Device or other IDs, App interactions, Crash logs, Diagnostics, Purchase history. No location, no account, no user IDs. Account creation: none. Data deletion: not applicable. Encrypted in transit: yes. Cross-checked against the Apple App Privacy block on this page: Apple declares Device ID, Advertising Data, Product Interaction, Crash Data, Performance Data, Purchase History, and Play declares Device or other IDs (which covers Apple's Device ID and Advertising Data), App interactions, Crash logs, Diagnostics, Purchase history. Same facts, same purposes, so the two forms do not disagree."
+  }
+ ],
+ "questionBank": {
+  "total": 2328,
+  "perSection": {
+   "d1": 422,
+   "d2": 548,
+   "d3": 459,
+   "d4": 562,
+   "d5": 337
+  },
+  "verifiedFrom": "assets/questions/d*.json counted file by file, 2026-12-14",
+  "note": "The repo store/listing.md breakdown still shows d2 as 533; its total 2,328 is right. 422+533+459+562+337 = 2,313, so the breakdown is the stale part. test/copy_consistency_test.dart recomputes the total but not the per-section figures, which is how it drifted.",
+  "freeTier": "500 (100/domain x 5) of 2,328; rewarded +10"
+ },
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/securityplusprep.csv",
+ "appStoreAssets": {
+  "note": "Header and search assets are PLACED on App Store Connect (live-verified 2026-12-15). Files below kept as source downloads only.",
+  "files": [
+   {
+    "label": "Product page header, English - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Product page header, Arabic - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Search results asset, English - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
+   },
+   {
+    "label": "Search results asset, Arabic - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
+   }
+  ]
+ },
+ "plans": [
+  {
+   "n": "pro_weekly — أسبوعي",
+   "p": "$7.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+  },
+  {
+   "n": "pro_monthly — شهري",
+   "p": "$14.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+  },
+  {
+   "n": "pro_yearly — سنوي",
+   "p": "$59.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+  },
+  {
+   "n": "pro_lifetime — مدى الحياة",
+   "p": "$89.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+  }
+ ],
+ "tags": [
+  "Test preparation",
+  "Study guide",
+  "Education",
+  "Privacy & security",
+  "Science education",
+  "Job seeking"
+ ],
+ "playCat": "Education",
+ "appleCat": "Education",
+ "admob": {
   "android": [
-    {
-      "loc": "en-US",
-      "title": "Security+ Prep",
-      "shortNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
-      "fullNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة."
-    },
-    {
-      "loc": "ar",
-      "titleNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
-      "shortNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
-      "fullNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر."
-    },
-    {
-      "loc": "es-ES",
-      "titleNote": "Play listing live-verified 2026-12-15 (en-US/ar/es-ES, icon+feature+8 phone screenshots each)."
-    }
+   {
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~2526041548"
+   },
+   {
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/2142898166"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/7203653153"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/6993714254"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/1029447842"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/7012081463"
+   }
   ],
   "ios": [
-    {
-      "loc": "en-US",
-      "name": "Security+ Prep",
-      "subtitleNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
-      "promotional_textNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
-      "descriptionNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
-      "keywordsNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة."
-    },
-    {
-      "loc": "ar-SA",
-      "nameNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
-      "subtitleNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
-      "promotional_textNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
-      "descriptionNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
-      "keywordsNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر."
-    },
-    {
-      "loc": "es-ES",
-      "nameNote": "Apple screenshots en/ar/es complete, live-verified 2026-12-15."
-    }
+   {
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~5811001237"
+   },
+   {
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/9558674554"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/8245592880"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/2717934030"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/5489060898"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/7778689025"
+   }
   ],
-  "playAnswers": [
-    {
-      "key": "ads",
-      "value": "Yes",
-      "note": "AdMob wired with real IDs (Android app ~2526041548, iOS app ~5811001237, 5 units each, verified run 49520565606); banner + user-chosen rewarded (+10 questions) run."
-    }
+  "verified": "5 units each platform verified run 49520565606; IDs from repo lib/core/ads/ad_config.dart. Only banner + rewarded are shown."
+ },
+ "short": "CompTIA Security+ SY0-801 practice tests with explanations.",
+ "support": "info@roidnet.com",
+ "email": "info@roidnet.com",
+ "repoUrl": "https://github.com/RoidNet-Ai/securityplusprep",
+ "playName": "Security+ SY0-801 Exam Prep",
+ "versionName": "1.0.0",
+ "versionCode": 3,
+ "buildLabel": "1.0.0+3 — APK sent to Telegram (run 49537183768); upload STOPPED awaiting Muhammad test of +3. +2 crashed on open — DO NOT TEST",
+ "phone": "+905510185488",
+ "freeTier": "500 free questions (100 per domain x 5 domains) of 2,328 total; rewarded ad unlocks +10 more questions",
+ "googlePlay": {
+  "package": "com.roidnet.securityplusprep",
+  "production": [],
+  "productionNote": "Production is EMPTY: crashing v2 draft withdrawn (play_state run 49538686177). NOT submitted. Upload stopped awaiting Muhammad test of 1.0.0+3.",
+  "internal": "completed v1",
+  "bundles": [
+   1,
+   2
   ],
-  "appleAnswers": [
-    {
-      "key": "ageRating",
-      "value": "4+",
-      "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
-    },
-    {
-      "key": "encryption",
-      "value": "No",
-      "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
-    },
-    {
-      "key": "review",
-      "value": "Filled",
-      "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
-    }
+  "listings": [
+   "en-US",
+   "ar",
+   "es-ES"
   ],
-  "source": "https://github.com/RoidNet-Ai/securityplusprep",
-  "appPrivacy": {
-    "tracking": [
-      "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
-      "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes"
-    ],
-    "linked": [
-      "None. The app has no account, no login and no identifier that names the user."
-    ],
-    "notLinked": [
-      "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
-      "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
-      "Purchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No"
-    ],
-    "release": "Checked against the iOS Info.plist and AppConfig in the repo on 2026-12-14; re-verify against the uploaded build before submitting.",
-    "confirm": "Before submitting: confirm the UMP iOS ATT setting on the two apps that declare tracking, and that no analytics SDK was added to the build.",
-    "sourceCommit": "repo HEAD 2026-12-14",
-    "paste": "App Store Connect > Apps > Security+ SY0-801 Exam Prep > App Privacy\nDATA USED TO TRACK YOU (tick 2 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 5 boxes):\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No\nNone. The app has no account, no login and no identifier that names the user.\nTracking is declared on Device ID and Advertising Data because the iOS app carries NSUserTrackingUsageDescription and runs AdMob; confirm the UMP iOS ATT setting is ON before submitting.\nCoarse Location is not declared - no location permission in the iOS app."
-  },
-  "playType": "App",
-  "playCategoryRecommendation": "Education",
-  "playDataSafetySource": "https://github.com/RoidNet-Ai/securityplusprep/blob/main/docs/store/data-safety.md",
-  "appleStore": {
-    "bundleId": "com.roidnet.securityplusprep",
-    "appId": "6847134881",
-    "state": "PREPARE_FOR_SUBMISSION",
-    "ageRating": "FOUR_PLUS",
-    "locales": [
-      "en-US",
-      "ar-SA",
-      "es-ES"
-    ],
-    "screenshots": "en/ar/es complete (live-verified 2026-12-15)",
-    "products": [
-      {
-        "store": "app_store",
-        "id": "com.roidnet.securityplusprep.pro_weekly",
-        "price": "US$7.99",
-        "state": "READY_TO_SUBMIT"
-      },
-      {
-        "store": "app_store",
-        "id": "com.roidnet.securityplusprep.pro_monthly",
-        "price": "US$14.99",
-        "state": "READY_TO_SUBMIT"
-      },
-      {
-        "store": "app_store",
-        "id": "com.roidnet.securityplusprep.pro_yearly",
-        "price": "US$59.99",
-        "state": "READY_TO_SUBMIT"
-      },
-      {
-        "store": "app_store",
-        "id": "com.roidnet.securityplusprep.pro_lifetime",
-        "price": "US$89.99",
-        "state": "READY_TO_SUBMIT"
-      }
-    ],
-    "reviewNotes": "Filled (appStoreReviewDetails)",
-    "knownDebt": "None on assets: header/search placed, screenshots en/ar/es complete. Remaining gate is Muhammad test of 1.0.0+3 before any build attach/submission.",
-    "updatedAt": "2026-12-15",
-    "revenuecat": {
-      "project": "proj1c333b1a",
-      "projectNote": "Correct project is proj1c333b1a (old proj1c33b2b1 was wrong).",
-      "products": 8,
-      "entitlement": "pro",
-      "offering": "default",
-      "packages": [
-        "weekly",
-        "monthly",
-        "yearly",
-        "lifetime"
-      ],
-      "platforms": "weekly/monthly/yearly/lifetime on both Play and App Store",
-      "credentials": "All configured, incl. Apple vendor number 91129713",
-      "updatedAt": "2026-12-15"
-    },
-    "name": "Security+ SY0-801 Exam Prep",
-    "nameAcceptedOnBothStores": true,
-    "version": "1.0",
-    "releaseType": "MANUAL",
-    "buildAttached": null,
-    "buildNote": "NO build attached, no submission. NOT submitted — upload stopped awaiting Muhammad test of 1.0.0+3.",
-    "availability": "175/175 territories",
-    "headerSearchAssets": "Header and search assets placed (live-verified 2026-12-15)",
-    "descriptions": "Terms of Use (EULA) + Privacy footer in descriptions: https://roidnet.com/links/app-terms.html + https://roidnet.com/links/app-privacy.html"
-  },
-  "status": [
-    {
-      "label": "الحالة 2026-12-15 — بانتظار تجربة محمد، الرفع متوقف (NOT submitted)",
-      "value": "Version 1.0.0+3. APK sent to Telegram (run 49537183768). Upload STOPPED awaiting Muhammad test of +3 — do not claim submitted on either store.\n+2 crashed on open — DO NOT TEST. Root cause: R8 stripped WorkDatabase_Impl; fixed in PR #17 (securityplusprep repo), shipped as +3.\nFree tier: 500 questions (100/domain x 5 domains) of 2,328; rewarded ad unlocks +10.\nPrivacy: https://roidnet.com/links/app-privacy.html\nTerms: https://roidnet.com/links/app-terms.html\nContact phone: +905510185488"
-    },
-    {
-      "label": "Google Play 2026-12-15",
-      "value": "Production: [] EMPTY — crashing v2 draft withdrawn (play_state run 49538686177). Internal: completed v1. Bundles: [1, 2].\nListings: en-US / ar / es-ES. Images: icon + feature graphic + 8 phone screenshots x 3 locales.\nProducts ACTIVE: pro_weekly $7.99, pro_monthly $14.99, pro_yearly $59.99, pro_lifetime $89.99.\nLegacy sec_pro_monthly / sec_pro_yearly: DRAFT, detached.\nNOT submitted to production; awaiting Muhammad test of 1.0.0+3."
-    },
-    {
-      "label": "Apple 2026-12-15",
-      "value": "App 6847134881, version 1.0 PREPARE_FOR_SUBMISSION, releaseType MANUAL. NO build attached, no submission — NOT submitted.\nAvailability: 175/175 territories.\nProducts READY_TO_SUBMIT: pro_weekly $7.99, pro_monthly $14.99, pro_yearly $59.99, pro_lifetime $89.99.\nScreenshots en/ar/es complete; header + search assets placed; App Review notes filled; descriptions carry Terms of Use (EULA) + Privacy footer (https://roidnet.com/links/app-terms.html , https://roidnet.com/links/app-privacy.html)."
-    },
-    {
-      "label": "RevenueCat + AdMob 2026-12-15",
-      "value": "RevenueCat project proj1c333b1a (corrects old proj1c33b2b1): 8 products, entitlement pro, offering default with weekly/monthly/yearly/lifetime on both platforms, credentials all configured incl. Apple vendor 91129713.\nAdMob Android app ca-app-pub-1953373847953177~2526041548, iOS app ca-app-pub-1953373847953177~5811001237; 5 units each verified (run 49520565606), IDs in AdMob section below / repo ad_config. Rewarded: Android /6993714254, iOS /2717934030 (+10 questions)."
-    },
-    {
-      "label": "What is waiting on Muhammad - 2026-12-15",
-      "value": "- Test APK 1.0.0+3 from Telegram (run 49537183768) and approve/reject. +2 DO NOT TEST (crash on open, fixed PR #17).\n- Nothing else: Play/Apple/RevenueCat/AdMob prepared as above; no submission until his test approval."
-    },
-    {
-      "label": "Store name - 2026-12-14 evening",
-      "value": "Apple accepted the Play title, so both stores now read \"Security+ SY0-801 Exam Prep\". Subtitle and keyword field rewritten because the new name repeated them. Feature graphic claim stays a floor (see generator), so the listing does not state two different totals."
-    },
-    {
-      "label": "Question counts - 2026-12-14",
-      "value": "Bank counted from assets/questions: 422 + 548 + 459 + 562 + 337 = 2,328. Every store field and both Apple descriptions state 2,328 and none of them carries a per-section breakdown, so nothing published is wrong. The stale figure is inside the repo doc only."
-    },
-    {
-      "label": "Play Data Safety - 2026-12-14",
-      "value": "Play Data Safety answers in apps/data-safety/securityplusprep.csv, ready for the console export. Data types: Device or other IDs, App interactions, Crash logs, Diagnostics, Purchase history. No location, no account, no user IDs. Account creation: none. Data deletion: not applicable. Encrypted in transit: yes. Cross-checked against the Apple App Privacy block on this page: Apple declares Device ID, Advertising Data, Product Interaction, Crash Data, Performance Data, Purchase History, and Play declares Device or other IDs (which covers Apple's Device ID and Advertising Data), App interactions, Crash logs, Diagnostics, Purchase history. Same facts, same purposes, so the two forms do not disagree."
-    }
+  "images": "icon + feature graphic + 8 phone screenshots x 3 locales (en-US/ar/es-ES)",
+  "products": [
+   {
+    "id": "pro_weekly",
+    "price": "US$7.99",
+    "state": "ACTIVE"
+   },
+   {
+    "id": "pro_monthly",
+    "price": "US$14.99",
+    "state": "ACTIVE"
+   },
+   {
+    "id": "pro_yearly",
+    "price": "US$59.99",
+    "state": "ACTIVE"
+   },
+   {
+    "id": "pro_lifetime",
+    "price": "US$89.99",
+    "state": "ACTIVE"
+   }
   ],
-  "questionBank": {
-    "total": 2328,
-    "perSection": {
-      "d1": 422,
-      "d2": 548,
-      "d3": 459,
-      "d4": 562,
-      "d5": 337
-    },
-    "verifiedFrom": "assets/questions/d*.json counted file by file, 2026-12-14",
-    "note": "The repo store/listing.md breakdown still shows d2 as 533; its total 2,328 is right. 422+533+459+562+337 = 2,313, so the breakdown is the stale part. test/copy_consistency_test.dart recomputes the total but not the per-section figures, which is how it drifted.",
-    "freeTier": "500 (100/domain x 5) of 2,328; rewarded +10"
-  },
-  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/securityplusprep.csv",
-  "appStoreAssets": {
-    "note": "Header and search assets are PLACED on App Store Connect (live-verified 2026-12-15). Files below kept as source downloads only.",
-    "files": [
-      {
-        "label": "Product page header, English - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Product page header, Arabic - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Search results asset, English - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
-      },
-      {
-        "label": "Search results asset, Arabic - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/securityplusprep/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
-      }
-    ]
-  },
-  "plans": [
-    {
-      "n": "pro_weekly — أسبوعي",
-      "p": "$7.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
-    },
-    {
-      "n": "pro_monthly — شهري",
-      "p": "$14.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
-    },
-    {
-      "n": "pro_yearly — سنوي",
-      "p": "$59.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
-    },
-    {
-      "n": "pro_lifetime — مدى الحياة",
-      "p": "$89.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
-    }
+  "legacyProducts": "sec_pro_monthly / sec_pro_yearly DRAFT, detached (not in offering)",
+  "updatedAt": "2026-12-15"
+ },
+ "revenueCat": {
+  "project": "proj1c333b1a",
+  "projectNote": "Correct project is proj1c333b1a (old proj1c33b2b1 was wrong).",
+  "products": 8,
+  "entitlement": "pro",
+  "offering": "default",
+  "packages": [
+   "weekly",
+   "monthly",
+   "yearly",
+   "lifetime"
   ],
-  "tags": [
-    "Test preparation",
-    "Study guide",
-    "Education",
-    "Privacy & security",
-    "Science education",
-    "Job seeking"
-  ],
-  "playCat": "Education",
-  "appleCat": "Education",
-  "admob": {
-    "android": [
-      {
-        "format": "APP_ID",
-        "unit_id": "ca-app-pub-1953373847953177~2526041548"
-      },
-      {
-        "format": "BANNER",
-        "unit_id": "ca-app-pub-1953373847953177/2142898166"
-      },
-      {
-        "format": "INTERSTITIAL",
-        "unit_id": "ca-app-pub-1953373847953177/7203653153"
-      },
-      {
-        "format": "REWARDED",
-        "unit_id": "ca-app-pub-1953373847953177/6993714254"
-      },
-      {
-        "format": "NATIVE",
-        "unit_id": "ca-app-pub-1953373847953177/1029447842"
-      },
-      {
-        "format": "APP_OPEN",
-        "unit_id": "ca-app-pub-1953373847953177/7012081463"
-      }
-    ],
-    "ios": [
-      {
-        "format": "APP_ID",
-        "unit_id": "ca-app-pub-1953373847953177~5811001237"
-      },
-      {
-        "format": "BANNER",
-        "unit_id": "ca-app-pub-1953373847953177/9558674554"
-      },
-      {
-        "format": "INTERSTITIAL",
-        "unit_id": "ca-app-pub-1953373847953177/8245592880"
-      },
-      {
-        "format": "REWARDED",
-        "unit_id": "ca-app-pub-1953373847953177/2717934030"
-      },
-      {
-        "format": "NATIVE",
-        "unit_id": "ca-app-pub-1953373847953177/5489060898"
-      },
-      {
-        "format": "APP_OPEN",
-        "unit_id": "ca-app-pub-1953373847953177/7778689025"
-      }
-    ],
-    "verified": "5 units each platform verified run 49520565606; IDs from repo lib/core/ads/ad_config.dart. Only banner + rewarded are shown."
-  },
-  "short": "CompTIA Security+ SY0-801 practice tests with explanations.",
-  "support": "info@roidnet.com",
-  "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/securityplusprep",
-  "playName": "Security+ SY0-801 Exam Prep",
-  "versionName": "1.0.0",
-  "versionCode": 3,
-  "buildLabel": "1.0.0+3 — APK sent to Telegram (run 49537183768); upload STOPPED awaiting Muhammad test of +3. +2 crashed on open — DO NOT TEST",
-  "phone": "+905510185488",
-  "freeTier": "500 free questions (100 per domain x 5 domains) of 2,328 total; rewarded ad unlocks +10 more questions",
-  "googlePlay": {
-    "package": "com.roidnet.securityplusprep",
-    "production": [],
-    "productionNote": "Production is EMPTY: crashing v2 draft withdrawn (play_state run 49538686177). NOT submitted. Upload stopped awaiting Muhammad test of 1.0.0+3.",
-    "internal": "completed v1",
-    "bundles": [
-      1,
-      2
-    ],
-    "listings": [
-      "en-US",
-      "ar",
-      "es-ES"
-    ],
-    "images": "icon + feature graphic + 8 phone screenshots x 3 locales (en-US/ar/es-ES)",
-    "products": [
-      {
-        "id": "pro_weekly",
-        "price": "US$7.99",
-        "state": "ACTIVE"
-      },
-      {
-        "id": "pro_monthly",
-        "price": "US$14.99",
-        "state": "ACTIVE"
-      },
-      {
-        "id": "pro_yearly",
-        "price": "US$59.99",
-        "state": "ACTIVE"
-      },
-      {
-        "id": "pro_lifetime",
-        "price": "US$89.99",
-        "state": "ACTIVE"
-      }
-    ],
-    "legacyProducts": "sec_pro_monthly / sec_pro_yearly DRAFT, detached (not in offering)",
-    "updatedAt": "2026-12-15"
-  },
-  "revenueCat": {
-    "project": "proj1c333b1a",
-    "projectNote": "Correct project is proj1c333b1a (old proj1c33b2b1 was wrong).",
-    "products": 8,
-    "entitlement": "pro",
-    "offering": "default",
-    "packages": [
-      "weekly",
-      "monthly",
-      "yearly",
-      "lifetime"
-    ],
-    "platforms": "weekly/monthly/yearly/lifetime on both Play and App Store",
-    "credentials": "All configured, incl. Apple vendor number 91129713",
-    "updatedAt": "2026-12-15"
-  },
-  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
+  "platforms": "weekly/monthly/yearly/lifetime on both Play and App Store",
+  "credentials": "All configured, incl. Apple vendor number 91129713",
+  "updatedAt": "2026-12-15"
+ },
+ "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
 }

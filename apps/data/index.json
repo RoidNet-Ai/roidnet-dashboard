@@ -158,7 +158,7 @@
   "ar": "خطة الوجبات وقائمة التسوق",
   "name": "Meal Plan & Grocery List",
   "package": "com.roidnet.mealplan.grocerylist",
-  "version": "1.0.0+1",
+  "version": "1.0.0+5",
   "current": true
  },
  {
@@ -166,7 +166,7 @@
   "ar": "مخطط الميزانية 50/30/20",
   "name": "50/30/20 Budget Planner",
   "package": "com.roidnet.budgetplanner",
-  "version": "1.0.0+1",
+  "version": "1.0.3+7",
   "current": true
  },
  {
@@ -174,7 +174,7 @@
   "ar": "قائمة التجهيز لكل رحلة",
   "name": "Packing List & Trip Templates",
   "package": "com.roidnet.travel.packinglist",
-  "version": "1.0.0+3",
+  "version": "1.0.3+6",
   "current": true
  },
  {
@@ -198,7 +198,7 @@
   "ar": "خطة المشي: ابدأ من الصفر",
   "name": "Walking Plan: Start From Zero",
   "package": "com.roidnet.walkingplan",
-  "version": "1.0.0+1",
+  "version": "1.0.3+12",
   "current": true
  },
  {
@@ -206,7 +206,7 @@
   "ar": "حكايات قبل النوم",
   "name": "Bedtime Stories in Arabic",
   "package": "com.roidnet.bedtimestories",
-  "version": "1.0.0+2",
+  "version": "1.0.0+3",
   "current": true
  },
  {
@@ -214,7 +214,7 @@
   "ar": "أسئلة دينية يومية",
   "name": "Islamic Quiz: Daily Challenge",
   "package": "com.roidnet.islamicquiz",
-  "version": "1.0.0+1",
+  "version": "1.0.0+4",
   "current": true
  },
  {
@@ -222,7 +222,7 @@
   "ar": "تحضير Security+‎",
   "name": "Security+ SY0-801 Exam Prep",
   "package": "com.roidnet.securityplusprep",
-  "version": "1.0.0+3",
+  "version": "1.0.0+4",
   "current": true
  },
  {
@@ -230,7 +230,7 @@
   "ar": "تحضير AWS Cloud Practitioner",
   "name": "AWS CLF-C02 Practice Tests",
   "package": "com.roidnet.awscloudpractitioner",
-  "version": "1.0.2+4",
+  "version": "1.0.4+6",
   "current": true
  }
 ]

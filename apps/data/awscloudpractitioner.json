@@ -1,397 +1,410 @@
 {
-  "id": "awscloudpractitioner",
-  "verifiedStorePage": true,
-  "name": "AWS CLF-C02 Practice Tests",
-  "ar": "تحضير AWS Cloud Practitioner",
-  "storeTitle": "AWS CLF-C02 Practice Tests",
-  "deviceName": {
-    "android": "AWS Cloud Practitioner",
-    "ios": "AWS Cloud Practitioner"
+ "id": "awscloudpractitioner",
+ "verifiedStorePage": true,
+ "name": "AWS CLF-C02 Practice Tests",
+ "ar": "تحضير AWS Cloud Practitioner",
+ "storeTitle": "AWS CLF-C02 Practice Tests",
+ "deviceName": {
+  "android": "AWS Cloud Practitioner",
+  "ios": "AWS Cloud Practitioner"
+ },
+ "package": "com.roidnet.awscloudpractitioner",
+ "bundle": "com.roidnet.awscloudpractitioner",
+ "version": "1.0.4+6",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "titleNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
+   "shortNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
+   "fullNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة."
   },
-  "package": "com.roidnet.awscloudpractitioner",
-  "bundle": "com.roidnet.awscloudpractitioner",
-  "version": "1.0.4+6 (iOS build 7)",
-  "privacy": "https://roidnet.com/links/app-privacy.html",
-  "terms": "https://roidnet.com/links/app-terms.html",
+  {
+   "loc": "ar",
+   "titleNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
+   "shortNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
+   "fullNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر."
+  }
+ ],
+ "ios": [
+  {
+   "loc": "en-US",
+   "nameNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
+   "subtitleNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
+   "promotional_textNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
+   "descriptionNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
+   "keywordsNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة."
+  },
+  {
+   "loc": "ar-SA",
+   "nameNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
+   "subtitleNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
+   "promotional_textNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
+   "descriptionNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
+   "keywordsNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر."
+  },
+  {
+   "loc": "es-MX",
+   "nameNote": "كاملة 2026-12-15",
+   "subtitleNote": "كاملة",
+   "promotional_textNote": "كاملة",
+   "descriptionNote": "كاملة مع فوتر Terms of Use (EULA) + Privacy",
+   "keywordsNote": "100/100"
+  }
+ ],
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "Yes"
+  },
+  {
+   "key": "purchases",
+   "value": "Yes"
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+"
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected"
+  },
+  {
+   "key": "notifications",
+   "value": "Yes",
+   "note": "تذكيرات محلية؛ بيان الإصدار يتضمن مستقبل إعادة الجدولة بعد الإقلاع."
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "ageRating",
+   "value": "4+",
+   "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
+  },
+  {
+   "key": "encryption",
+   "value": "No",
+   "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
+  },
+  {
+   "key": "review",
+   "value": "Filled",
+   "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
+  },
+  {
+   "key": "appPrivacyBlocker",
+   "value": "Owner must publish in ASC",
+   "note": "App Privacy: data collected = Identifiers (Device ID) + Usage Data (Product Interaction, Advertising Data) for Third-Party Advertising + Analytics, linked to user? No account; tracking Yes (AdMob/ATT). No contact/financial/health/location. Then complete compliance forms SECURITY + AI-generated content declarations. No API for these; after publishing, Muse resubmits via asc_submit."
+  }
+ ],
+ "source": null,
+ "appPrivacy": {
+  "tracking": [
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+   "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: Yes"
+  ],
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [
+   "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
+   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
+  ],
+  "confirm": "Verified 2026-12-16 against code: ATT requested before ads, personalised only when authorised; RevenueCat anonymous (no logIn/attributes); PrivacyInfo NSPrivacyTracking=true.",
+  "sourceCommit": "verified 2026-12-16 (dashboard audit)",
+  "paste": "App Store Connect > Apps > AWS CLF-C02 Practice Tests > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 6 boxes):\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+ },
+ "playType": "App",
+ "playCategoryRecommendation": "Education",
+ "androidAudit": {
+  "title": "com.roidnet.awscloudpractitioner · بيان إصدار Android المدمج",
+  "manifest": "أخرج Gradle بيان الإصدار المدمج. الأذونات: INTERNET, POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED, VIBRATE, ACCESS_NETWORK_STATE, BILLING, AD_ID, ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS, WAKE_LOCK, FOREGROUND_SERVICE, DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION. لا إذن موقع أو كاميرا أو ميكروفون أو جهات اتصال أو تخزين أو حالة الهاتف. توجد مكوّنات AdMob مثل AdActivity وMobileAdsInitProvider، ومكوّنات الدفع وتذكيرات محلية تُعاد جدولتها عند الإقلاع.",
+  "graph": "شجرة تبعيات الإصدار: Play Services Ads 25.5.0 وAds Identifier 18.0.0؛ Play Billing 9.1.0؛ RevenueCat 11.4.3 مع تكامل دفع Amazon وAmazon Appstore SDK 3.0.5. تأتي مكتبة القياس ومكتبة الموقع تبعيًا، من دون إذن موقع. لم تظهر مكتبة منفصلة للإبلاغ عن الأعطال؛ قد يجمع SDK الإعلانات بيانات تشخيصية.",
+  "dex": "لم يكتمل بناء APK بسبب حد ذاكرة بيئة البناء، فلا توجد قائمة DEX مدقَّقة ولا نتيجة عما أبقاه R8.",
+  "checkpoint": "عند الرفع، تحقّق من ملف الإصدار النهائي وإعدادات AdMob الإنتاجية. البيان المدقّق استخدم معرّف اختبار Google. هذا ليس تصريح Data Safety كاملًا."
+ },
+ "appleStore": {
+  "bundleId": "com.roidnet.awscloudpractitioner",
+  "appId": "6847135948",
+  "state": "PREPARE_FOR_SUBMISSION — upload paused until Muhammad tests 1.0.2+4 (Telegram run 49561197742) and orders it",
+  "ageRating": "FOUR_PLUS",
+  "locales": [
+   "en-US",
+   "ar-SA",
+   "es-MX"
+  ],
+  "screenshots": "per locale: 10x APP_IPHONE_67 + 10x APP_IPHONE_61 + 10x iPad, all COMPLETE",
+  "products": [
+   {
+    "store": "app_store",
+    "id": "com.roidnet.awscloudpractitioner.pro_weekly",
+    "price": "US$4.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "app_store",
+    "id": "com.roidnet.awscloudpractitioner.pro_monthly",
+    "price": "US$9.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "app_store",
+    "id": "com.roidnet.awscloudpractitioner.pro_yearly",
+    "price": "US$39.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "app_store",
+    "id": "com.roidnet.awscloudpractitioner.pro_yrdisc",
+    "price": "US$24.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "app_store",
+    "id": "com.roidnet.awscloudpractitioner.pro_lifetime",
+    "price": "US$49.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "app_store",
+    "id": "com.roidnet.awscloudpractitioner.pro_lifetime_discount",
+    "price": "US$29.99",
+    "state": "READY_TO_SUBMIT"
+   }
+  ],
+  "reviewNotes": "set on appStoreReviewDetails",
+  "knownDebt": "None for placed assets: header+search placed 6/6 per locale; screenshots complete per locale/size. No-API fields keep their ready-to-copy answers on this page as-is.",
+  "updatedAt": "2026-12-15",
+  "revenuecat": {
+   "project": "proj56fb58a2",
+   "apps": {
+    "android": "app00201d6779",
+    "ios": "app8a309e81cc"
+   },
+   "entitlement": "pro",
+   "offerings": [
+    "default",
+    "welcome"
+   ],
+   "packages": [
+    "pro_weekly",
+    "pro_monthly",
+    "pro_yearly",
+    "pro_yrdisc",
+    "pro_lifetime",
+    "pro_lifetime_discount"
+   ]
+  },
+  "name": "AWS CLF-C02 Practice Tests",
+  "availability": "175/175 territories",
+  "descriptions": "Terms of Use (EULA) + Privacy footer: https://roidnet.com/links/app-terms.html + https://roidnet.com/links/app-privacy.html",
+  "copyright": "2026 ROID GRUP E-TICARET LIMITED SIRKETI",
+  "releaseType": "MANUAL",
+  "contentRights": "DOES_NOT_USE_THIRD_PARTY_CONTENT",
+  "keywords": "100/100/100 chars (en-US/ar-SA/es-MX)",
+  "headerSearch": "header+search placed 6/6 per locale",
+  "pricing": "Free"
+ },
+ "status": "2026-12-15: Google Play production 1.0.4 code6 SENT for review (commit changesNotSentForReview=false 200, run 49624355196; read-back draft code6, listings/images complete, 6 products ACTIVE). Apple 1.0.4 build7 VALID attached, MANUAL, availability 175/175, 6 products READY_TO_SUBMIT; submission BLOCKED by owner-only console items: publish App Privacy data usages + compliance forms (security/AI-generated) in App Store Connect, then resubmit one submission version+6 products+group (run 49677471675, 409 APP_DATA_USAGES_REQUIRED). Native ad MediaView fixed both platforms; APK 1.0.4+6 Telegram msg 27656 only copy.",
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/awscloudpractitioner.csv",
+ "appStoreAssets": {
+  "note": "Header+search assets placed 6/6 per locale (en-US/ar-SA/es-MX) 2026-12-15; files below kept as source copies.",
+  "files": [
+   {
+    "label": "Product page header, English - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/awscloudpractitioner/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Product page header, Arabic - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/awscloudpractitioner/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Search results asset, English - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/awscloudpractitioner/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
+   },
+   {
+    "label": "Search results asset, Arabic - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/awscloudpractitioner/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
+   }
+  ]
+ },
+ "plans": [
+  {
+   "n": "pro_weekly — أسبوعي",
+   "p": "$4.99 · Play/Apple/RevenueCat matched"
+  },
+  {
+   "n": "pro_monthly — شهري",
+   "p": "$9.99 · Play/Apple/RevenueCat matched"
+  },
+  {
+   "n": "pro_yearly — سنوي",
+   "p": "$39.99 · Play/Apple/RevenueCat matched"
+  },
+  {
+   "n": "pro_yrdisc — سنوي مخفّض (welcome)",
+   "p": "$24.99 · Play/Apple/RevenueCat matched"
+  },
+  {
+   "n": "pro_lifetime — مدى الحياة",
+   "p": "$49.99 · Play/Apple/RevenueCat matched"
+  },
+  {
+   "n": "pro_lifetime_discount — مدى الحياة مخفّض (welcome)",
+   "p": "$29.99 · Play/Apple/RevenueCat matched"
+  }
+ ],
+ "tags": [
+  "Test preparation",
+  "Study guide",
+  "Education",
+  "Job seeking",
+  "Job interview",
+  "Books & reference"
+ ],
+ "playCat": "Education",
+ "appleCat": "Education",
+ "admob": {
   "android": [
-    {
-      "loc": "en-US",
-      "titleNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
-      "shortNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
-      "fullNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة."
-    },
-    {
-      "loc": "ar",
-      "titleNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
-      "shortNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
-      "fullNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر."
-    }
+   {
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~8927798369"
+   },
+   {
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/6301635023"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/4116269477"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/6255347651"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/2725672892"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/3629184316"
+   }
   ],
   "ios": [
-    {
-      "loc": "en-US",
-      "nameNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
-      "subtitleNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
-      "promotional_textNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
-      "descriptionNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة.",
-      "keywordsNote": "في المستودع نسختان مختلفتان لهذا الحقل. يلزم تحديد النسخة المعتمدة."
-    },
-    {
-      "loc": "ar-SA",
-      "nameNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
-      "subtitleNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
-      "promotional_textNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
-      "descriptionNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر.",
-      "keywordsNote": "نص المتجر نسخة مسوّدة؛ يحتاج مراجعة قبل استخدامه للنشر."
-    },
-    {
-      "loc": "es-MX",
-      "nameNote": "كاملة 2026-12-15",
-      "subtitleNote": "كاملة",
-      "promotional_textNote": "كاملة",
-      "descriptionNote": "كاملة مع فوتر Terms of Use (EULA) + Privacy",
-      "keywordsNote": "100/100"
-    }
+   {
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~3483899991"
+   },
+   {
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/5264206322"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/7786427889"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/8544654980"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/5918491641"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/1979246630"
+   }
   ],
-  "playAnswers": [
-    {
-      "key": "ads",
-      "value": "Yes",
-      "note": "AdMob real IDs: Android ~8927798369, iOS ~3483899991, 5 units each; rewarded +10 questions. UMP form not yet configured in AdMob (consent misconfiguration in log) — owner step."
-    },
-    {
-      "key": "notifications",
-      "value": "Yes",
-      "note": "تذكيرات محلية؛ بيان الإصدار يتضمن مستقبل إعادة الجدولة بعد الإقلاع."
-    },
-    {
-      "key": "purchases",
-      "value": "Yes",
-      "note": "Play Billing وRevenueCat موجودان في بيان الإصدار وشجرة التبعيات."
-    }
+  "verified": "Android app ~8927798369, iOS app ~3483899991, 5 units each (banner/interstitial/rewarded/native/app-open), publisher 1953373847953177. NOTE: UMP consent form not configured in AdMob (consent misconfiguration in log) — owner step in AdMob console."
+ },
+ "short": "AWS Cloud Practitioner CLF-C02 practice tests with explanations.",
+ "support": "info@roidnet.com",
+ "email": "info@roidnet.com",
+ "repoUrl": "https://github.com/RoidNet-Ai/awscloudpractitioner",
+ "playName": "AWS Cloud Practitioner CLF-C02",
+ "versionName": "1.0.2",
+ "versionCode": 4,
+ "buildLabel": "1.0.2+4 — أُرسلت Telegram (run 49561197742) لفحص محمد؛ الرفع للمتاجر موقوف حتى أمره بعد الفحص. إصلاحات: بانر فوق bottom bar، rewarded ظاهر قبل استنفاد المجاني، هوية برتقالية غيمة بيضاء",
+ "phone": "+905510185488",
+ "questionBank": {
+  "total": 1247,
+  "perSection": {
+   "concepts": 213,
+   "security": 293,
+   "services": 471,
+   "billing": 270
+  },
+  "verifiedFrom": "confirmed counts 2026-12-15",
+  "freeTier": "370 free (concepts 75 + security 100 + services 100 + billing 95) of 1,247; rewarded +10"
+ },
+ "freeTier": "370 free questions (concepts 75, security 100, services 100, billing 95 — 35% per domain capped at 100) of 1,247 total; rewarded ad unlocks +10 more questions; fail-closed if RevenueCat fails",
+ "googlePlay": {
+  "package": "com.roidnet.awscloudpractitioner",
+  "production": "draft 1.0.1 vc3 — listings/images complete; 1.0.2+4 upload paused until Muhammad tests (Telegram run 49561197742) and orders it",
+  "productionNote": "Listings/images complete; products 6 ACTIVE. Store upload paused pending Muhammad's test/order.",
+  "products": [
+   {
+    "id": "pro_weekly",
+    "price": "US$4.99",
+    "state": "ACTIVE"
+   },
+   {
+    "id": "pro_monthly",
+    "price": "US$9.99",
+    "state": "ACTIVE"
+   },
+   {
+    "id": "pro_yearly",
+    "price": "US$39.99",
+    "state": "ACTIVE"
+   },
+   {
+    "id": "pro_yrdisc",
+    "price": "US$24.99",
+    "state": "ACTIVE"
+   },
+   {
+    "id": "pro_lifetime",
+    "price": "US$49.99",
+    "state": "ACTIVE"
+   },
+   {
+    "id": "pro_lifetime_discount",
+    "price": "US$29.99",
+    "state": "ACTIVE"
+   }
   ],
-  "appleAnswers": [
-    {
-      "key": "ageRating",
-      "value": "4+",
-      "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
-    },
-    {
-      "key": "encryption",
-      "value": "No",
-      "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
-    },
-    {
-      "key": "review",
-      "value": "Filled",
-      "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
-    },
-    {
-      "key": "appPrivacyBlocker",
-      "value": "Owner must publish in ASC",
-      "note": "App Privacy: data collected = Identifiers (Device ID) + Usage Data (Product Interaction, Advertising Data) for Third-Party Advertising + Analytics, linked to user? No account; tracking Yes (AdMob/ATT). No contact/financial/health/location. Then complete compliance forms SECURITY + AI-generated content declarations. No API for these; after publishing, Muse resubmits via asc_submit."
-    }
+  "updatedAt": "2026-12-15"
+ },
+ "revenueCat": {
+  "project": "proj56fb58a2",
+  "apps": {
+   "android": "app00201d6779",
+   "ios": "app8a309e81cc"
+  },
+  "entitlement": "pro",
+  "offerings": [
+   "default",
+   "welcome"
   ],
-  "source": null,
-  "appPrivacy": {
-    "tracking": [
-      "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes (ATT prompt before first ad request; personalised only when authorised)"
-    ],
-    "linked": [],
-    "notLinked": [
-      "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No (anonymous RevenueCat app user ID, purchase restore)",
-      "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
-    ],
-    "release": "Per app repo docs/store/store-forms.md + docs/store/data-safety.md (ads-on set), updated 2026-12-15. PrivacyInfo.xcprivacy declares NSPrivacyTracking true with Google advertising domains; SKAdNetworkItems in Info.plist.",
-    "confirm": "UMP consent form is NOT configured in AdMob yet (consent misconfiguration in log) — owner must create/publish the UMP form in AdMob console; confirm iOS ATT/UMP setting ON before submitting.",
-    "sourceCommit": "docs/store in RoidNet-Ai/awscloudpractitioner, 2026-12-15",
-    "paste": "App Store Connect > Apps > AWS CLF-C02 Practice Tests > App Privacy\nDATA USED TO TRACK YOU (tick 1 box):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. No account, no login.\nDATA NOT LINKED TO YOU (tick 2 boxes):\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nTracking: Yes, with ATT. No location, no personal info, no crash/analytics SDK."
-  },
-  "playType": "App",
-  "playCategoryRecommendation": "Education",
-  "androidAudit": {
-    "title": "com.roidnet.awscloudpractitioner · بيان إصدار Android المدمج",
-    "manifest": "أخرج Gradle بيان الإصدار المدمج. الأذونات: INTERNET, POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED, VIBRATE, ACCESS_NETWORK_STATE, BILLING, AD_ID, ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS, WAKE_LOCK, FOREGROUND_SERVICE, DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION. لا إذن موقع أو كاميرا أو ميكروفون أو جهات اتصال أو تخزين أو حالة الهاتف. توجد مكوّنات AdMob مثل AdActivity وMobileAdsInitProvider، ومكوّنات الدفع وتذكيرات محلية تُعاد جدولتها عند الإقلاع.",
-    "graph": "شجرة تبعيات الإصدار: Play Services Ads 25.5.0 وAds Identifier 18.0.0؛ Play Billing 9.1.0؛ RevenueCat 11.4.3 مع تكامل دفع Amazon وAmazon Appstore SDK 3.0.5. تأتي مكتبة القياس ومكتبة الموقع تبعيًا، من دون إذن موقع. لم تظهر مكتبة منفصلة للإبلاغ عن الأعطال؛ قد يجمع SDK الإعلانات بيانات تشخيصية.",
-    "dex": "لم يكتمل بناء APK بسبب حد ذاكرة بيئة البناء، فلا توجد قائمة DEX مدقَّقة ولا نتيجة عما أبقاه R8.",
-    "checkpoint": "عند الرفع، تحقّق من ملف الإصدار النهائي وإعدادات AdMob الإنتاجية. البيان المدقّق استخدم معرّف اختبار Google. هذا ليس تصريح Data Safety كاملًا."
-  },
-  "appleStore": {
-    "bundleId": "com.roidnet.awscloudpractitioner",
-    "appId": "6847135948",
-    "state": "PREPARE_FOR_SUBMISSION — upload paused until Muhammad tests 1.0.2+4 (Telegram run 49561197742) and orders it",
-    "ageRating": "FOUR_PLUS",
-    "locales": [
-      "en-US",
-      "ar-SA",
-      "es-MX"
-    ],
-    "screenshots": "per locale: 10x APP_IPHONE_67 + 10x APP_IPHONE_61 + 10x iPad, all COMPLETE",
-    "products": [
-      {
-        "store": "app_store",
-        "id": "com.roidnet.awscloudpractitioner.pro_weekly",
-        "price": "US$4.99",
-        "state": "READY_TO_SUBMIT"
-      },
-      {
-        "store": "app_store",
-        "id": "com.roidnet.awscloudpractitioner.pro_monthly",
-        "price": "US$9.99",
-        "state": "READY_TO_SUBMIT"
-      },
-      {
-        "store": "app_store",
-        "id": "com.roidnet.awscloudpractitioner.pro_yearly",
-        "price": "US$39.99",
-        "state": "READY_TO_SUBMIT"
-      },
-      {
-        "store": "app_store",
-        "id": "com.roidnet.awscloudpractitioner.pro_yrdisc",
-        "price": "US$24.99",
-        "state": "READY_TO_SUBMIT"
-      },
-      {
-        "store": "app_store",
-        "id": "com.roidnet.awscloudpractitioner.pro_lifetime",
-        "price": "US$49.99",
-        "state": "READY_TO_SUBMIT"
-      },
-      {
-        "store": "app_store",
-        "id": "com.roidnet.awscloudpractitioner.pro_lifetime_discount",
-        "price": "US$29.99",
-        "state": "READY_TO_SUBMIT"
-      }
-    ],
-    "reviewNotes": "set on appStoreReviewDetails",
-    "knownDebt": "None for placed assets: header+search placed 6/6 per locale; screenshots complete per locale/size. No-API fields keep their ready-to-copy answers on this page as-is.",
-    "updatedAt": "2026-12-15",
-    "revenuecat": {
-      "project": "proj56fb58a2",
-      "apps": {
-        "android": "app00201d6779",
-        "ios": "app8a309e81cc"
-      },
-      "entitlement": "pro",
-      "offerings": [
-        "default",
-        "welcome"
-      ],
-      "packages": [
-        "pro_weekly",
-        "pro_monthly",
-        "pro_yearly",
-        "pro_yrdisc",
-        "pro_lifetime",
-        "pro_lifetime_discount"
-      ]
-    },
-    "name": "AWS CLF-C02 Practice Tests",
-    "availability": "175/175 territories",
-    "descriptions": "Terms of Use (EULA) + Privacy footer: https://roidnet.com/links/app-terms.html + https://roidnet.com/links/app-privacy.html",
-    "copyright": "2026 ROID GRUP E-TICARET LIMITED SIRKETI",
-    "releaseType": "MANUAL",
-    "contentRights": "DOES_NOT_USE_THIRD_PARTY_CONTENT",
-    "keywords": "100/100/100 chars (en-US/ar-SA/es-MX)",
-    "headerSearch": "header+search placed 6/6 per locale",
-    "pricing": "Free"
-  },
-  "status": "2026-12-15: Google Play production 1.0.4 code6 SENT for review (commit changesNotSentForReview=false 200, run 49624355196; read-back draft code6, listings/images complete, 6 products ACTIVE). Apple 1.0.4 build7 VALID attached, MANUAL, availability 175/175, 6 products READY_TO_SUBMIT; submission BLOCKED by owner-only console items: publish App Privacy data usages + compliance forms (security/AI-generated) in App Store Connect, then resubmit one submission version+6 products+group (run 49677471675, 409 APP_DATA_USAGES_REQUIRED). Native ad MediaView fixed both platforms; APK 1.0.4+6 Telegram msg 27656 only copy.",
-  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/awscloudpractitioner.csv",
-  "appStoreAssets": {
-    "note": "Header+search assets placed 6/6 per locale (en-US/ar-SA/es-MX) 2026-12-15; files below kept as source copies.",
-    "files": [
-      {
-        "label": "Product page header, English - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/awscloudpractitioner/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Product page header, Arabic - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/awscloudpractitioner/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Search results asset, English - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/awscloudpractitioner/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
-      },
-      {
-        "label": "Search results asset, Arabic - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/awscloudpractitioner/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
-      }
-    ]
-  },
-  "plans": [
-    {
-      "n": "pro_weekly — أسبوعي",
-      "p": "$4.99 · Play/Apple/RevenueCat matched"
-    },
-    {
-      "n": "pro_monthly — شهري",
-      "p": "$9.99 · Play/Apple/RevenueCat matched"
-    },
-    {
-      "n": "pro_yearly — سنوي",
-      "p": "$39.99 · Play/Apple/RevenueCat matched"
-    },
-    {
-      "n": "pro_yrdisc — سنوي مخفّض (welcome)",
-      "p": "$24.99 · Play/Apple/RevenueCat matched"
-    },
-    {
-      "n": "pro_lifetime — مدى الحياة",
-      "p": "$49.99 · Play/Apple/RevenueCat matched"
-    },
-    {
-      "n": "pro_lifetime_discount — مدى الحياة مخفّض (welcome)",
-      "p": "$29.99 · Play/Apple/RevenueCat matched"
-    }
+  "packages": [
+   "pro_weekly",
+   "pro_monthly",
+   "pro_yearly",
+   "pro_lifetime",
+   "pro_yrdisc (welcome)",
+   "pro_lifetime_discount (welcome)"
   ],
-  "tags": [
-    "Test preparation",
-    "Study guide",
-    "Education",
-    "Job seeking",
-    "Job interview",
-    "Books & reference"
-  ],
-  "playCat": "Education",
-  "appleCat": "Education",
-  "admob": {
-    "android": [
-      {
-        "format": "APP_ID",
-        "unit_id": "ca-app-pub-1953373847953177~8927798369"
-      },
-      {
-        "format": "BANNER",
-        "unit_id": "ca-app-pub-1953373847953177/6301635023"
-      },
-      {
-        "format": "INTERSTITIAL",
-        "unit_id": "ca-app-pub-1953373847953177/4116269477"
-      },
-      {
-        "format": "REWARDED",
-        "unit_id": "ca-app-pub-1953373847953177/6255347651"
-      },
-      {
-        "format": "NATIVE",
-        "unit_id": "ca-app-pub-1953373847953177/2725672892"
-      },
-      {
-        "format": "APP_OPEN",
-        "unit_id": "ca-app-pub-1953373847953177/3629184316"
-      }
-    ],
-    "ios": [
-      {
-        "format": "APP_ID",
-        "unit_id": "ca-app-pub-1953373847953177~3483899991"
-      },
-      {
-        "format": "BANNER",
-        "unit_id": "ca-app-pub-1953373847953177/5264206322"
-      },
-      {
-        "format": "INTERSTITIAL",
-        "unit_id": "ca-app-pub-1953373847953177/7786427889"
-      },
-      {
-        "format": "REWARDED",
-        "unit_id": "ca-app-pub-1953373847953177/8544654980"
-      },
-      {
-        "format": "NATIVE",
-        "unit_id": "ca-app-pub-1953373847953177/5918491641"
-      },
-      {
-        "format": "APP_OPEN",
-        "unit_id": "ca-app-pub-1953373847953177/1979246630"
-      }
-    ],
-    "verified": "Android app ~8927798369, iOS app ~3483899991, 5 units each (banner/interstitial/rewarded/native/app-open), publisher 1953373847953177. NOTE: UMP consent form not configured in AdMob (consent misconfiguration in log) — owner step in AdMob console."
-  },
-  "short": "AWS Cloud Practitioner CLF-C02 practice tests with explanations.",
-  "support": "info@roidnet.com",
-  "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/awscloudpractitioner",
-  "playName": "AWS Cloud Practitioner CLF-C02",
-  "versionName": "1.0.2",
-  "versionCode": 4,
-  "buildLabel": "1.0.2+4 — أُرسلت Telegram (run 49561197742) لفحص محمد؛ الرفع للمتاجر موقوف حتى أمره بعد الفحص. إصلاحات: بانر فوق bottom bar، rewarded ظاهر قبل استنفاد المجاني، هوية برتقالية غيمة بيضاء",
-  "phone": "+905510185488",
-  "questionBank": {
-    "total": 1247,
-    "perSection": {
-      "concepts": 213,
-      "security": 293,
-      "services": 471,
-      "billing": 270
-    },
-    "verifiedFrom": "confirmed counts 2026-12-15",
-    "freeTier": "370 free (concepts 75 + security 100 + services 100 + billing 95) of 1,247; rewarded +10"
-  },
-  "freeTier": "370 free questions (concepts 75, security 100, services 100, billing 95 — 35% per domain capped at 100) of 1,247 total; rewarded ad unlocks +10 more questions; fail-closed if RevenueCat fails",
-  "googlePlay": {
-    "package": "com.roidnet.awscloudpractitioner",
-    "production": "draft 1.0.1 vc3 — listings/images complete; 1.0.2+4 upload paused until Muhammad tests (Telegram run 49561197742) and orders it",
-    "productionNote": "Listings/images complete; products 6 ACTIVE. Store upload paused pending Muhammad's test/order.",
-    "products": [
-      {
-        "id": "pro_weekly",
-        "price": "US$4.99",
-        "state": "ACTIVE"
-      },
-      {
-        "id": "pro_monthly",
-        "price": "US$9.99",
-        "state": "ACTIVE"
-      },
-      {
-        "id": "pro_yearly",
-        "price": "US$39.99",
-        "state": "ACTIVE"
-      },
-      {
-        "id": "pro_yrdisc",
-        "price": "US$24.99",
-        "state": "ACTIVE"
-      },
-      {
-        "id": "pro_lifetime",
-        "price": "US$49.99",
-        "state": "ACTIVE"
-      },
-      {
-        "id": "pro_lifetime_discount",
-        "price": "US$29.99",
-        "state": "ACTIVE"
-      }
-    ],
-    "updatedAt": "2026-12-15"
-  },
-  "revenueCat": {
-    "project": "proj56fb58a2",
-    "apps": {
-      "android": "app00201d6779",
-      "ios": "app8a309e81cc"
-    },
-    "entitlement": "pro",
-    "offerings": [
-      "default",
-      "welcome"
-    ],
-    "packages": [
-      "pro_weekly",
-      "pro_monthly",
-      "pro_yearly",
-      "pro_lifetime",
-      "pro_yrdisc (welcome)",
-      "pro_lifetime_discount (welcome)"
-    ],
-    "platforms": "all six products on Play + App Store, USD prices matched",
-    "updatedAt": "2026-12-15"
-  },
-  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
+  "platforms": "all six products on Play + App Store, USD prices matched",
+  "updatedAt": "2026-12-15"
+ },
+ "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
 }

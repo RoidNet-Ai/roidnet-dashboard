@@ -1,180 +1,197 @@
 {
-  "id": "budgetplanner",
-  "verifiedStorePage": true,
+ "id": "budgetplanner",
+ "verifiedStorePage": true,
+ "name": "50/30/20 Budget Planner",
+ "ar": "مخطط الميزانية 50/30/20",
+ "storeTitle": "50/30/20 Budget Planner",
+ "deviceName": {
+  "android": "Budget Planner",
+  "ios": "Budget Planner"
+ },
+ "package": "com.roidnet.budgetplanner",
+ "bundle": "com.roidnet.budgetplanner",
+ "version": "1.0.3+7",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Budget Planner",
+   "short": "Split a monthly income into needs, wants and savings.",
+   "fullNote": "الوصف الموجود يحتاج تحديثًا ومراجعة قبل استخدامه للنشر."
+  },
+  {
+   "loc": "ar-SA",
+   "title": "مخطط الميزانية",
+   "short": "قسم الدخل الشهري إلى حاجات ورغبات وادخار.",
+   "fullNote": "الوصف الموجود يحتاج تحديثًا ومراجعة قبل استخدامه للنشر."
+  }
+ ],
+ "ios": [],
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "Yes"
+  },
+  {
+   "key": "purchases",
+   "value": "Yes"
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+"
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected"
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "ageRating",
+   "value": "4+",
+   "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
+  },
+  {
+   "key": "encryption",
+   "value": "No",
+   "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
+  },
+  {
+   "key": "review",
+   "value": "Filled",
+   "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
+  }
+ ],
+ "source": null,
+ "appPrivacy": {
+  "tracking": [
+   "None. Nothing the app collects is used to track across apps or websites."
+  ],
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [
+   "Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
+   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
+  ],
+  "confirm": "Verified 2026-12-16 against code: iOS non-personalised ads on every request, no ATT; RevenueCat anonymous (no logIn/attributes); PrivacyInfo NSPrivacyTracking=false.",
+  "sourceCommit": "verified 2026-12-16 (dashboard audit)",
+  "paste": "App Store Connect > Apps > 50/30/20 Budget Planner > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+ },
+ "playType": "App",
+ "playCategoryRecommendation": "Finance",
+ "appleStore": {
+  "bundleId": "com.roidnet.budgetplanner",
+  "appId": "6847135510",
+  "state": "PREPARE_FOR_SUBMISSION (1.0.3, MANUAL)",
+  "ageRating": "FOUR_PLUS",
+  "locales": [
+   "en-US",
+   "ar-SA"
+  ],
+  "screenshots": "10/10 COMPLETE en-US+ar-SA (iPhone 6.7/6.1 + iPad; header+search placed both locales)",
+  "products": [
+   "budgetplanner_weekly $2.99 READY_TO_SUBMIT",
+   "budgetplanner_monthly $4.99 READY_TO_SUBMIT",
+   "budgetplanner_yearly $24.99 READY_TO_SUBMIT",
+   "budgetplanner_yearly_discount $14.99 READY_TO_SUBMIT",
+   "budgetplanner_lifetime $49.99 READY_TO_SUBMIT",
+   "budgetplanner_lifetime_discount $29.99 READY_TO_SUBMIT"
+  ],
+  "reviewNotes": "Filled (purpose, free tier, rewarded, Pro products, external services)",
+  "knownDebt": "No build uploaded/submitted yet; upload only after Muhammad tests APK 1.0.1+5 and orders it. Play lifetime + lifetime_discount blocked by billing permission until first uploaded build declaring BILLING; create then via store_tool (idempotent).",
+  "updatedAt": "2026-12-15",
   "name": "50/30/20 Budget Planner",
-  "ar": "مخطط الميزانية 50/30/20",
-  "storeTitle": "50/30/20 Budget Planner",
-  "deviceName": {
-    "android": "Budget Planner",
-    "ios": "Budget Planner"
+  "releaseType": "MANUAL",
+  "copyright": "2026 RoidNet",
+  "availability": "175/175"
+ },
+ "status": [
+  {
+   "label": "2026-12-15 upload 1.0.3+7: Play sent for review; Apple blocked on owner forms",
+   "value": "Play: production 1.0.3 code 7 sent for review (commit changesNotSentForReview=false 200 run 49647656184, read-back draft [7] en/ar notes), 6 products ACTIVE 174 regions, listings/images 8/8+feature+icon en/ar. Apple: build 7 VALID attached to 1.0.3 MANUAL, availability 175/175 TUR/USA, screenshots 10/10 COMPLETE en/ar x 6.7/6.1/iPad, header+search placed, 6 products+group in review submission READY_FOR_REVIEW; version item blocked 409 APP_DATA_USAGES_REQUIRED + compliance forms SECURITYASF395E/AIGENERATEFD1DE (no API, probe 49670378870). Owner completes App Privacy + 2 forms in ASC (copy-ready: budgetplanner docs/store/app-privacy-owner-steps.md), then asc_submit submit 1.0.3. APK 1.0.3+7 Telegram msg 27666 only copy. Emulator PASS 49640938946."
+  }
+ ],
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/budgetplanner.csv",
+ "appStoreAssets": {
+  "note": "These two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version.",
+  "files": [
+   {
+    "label": "Product page header, English - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Product page header, Arabic - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Search results asset, English - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
+   },
+   {
+    "label": "Search results asset, Arabic - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
+   }
+  ]
+ },
+ "plans": [
+  {
+   "id": "budgetplanner_weekly",
+   "price": "$2.99"
   },
-  "package": "com.roidnet.budgetplanner",
-  "bundle": "com.roidnet.budgetplanner",
-  "version": "1.0.3+7",
-  "privacy": "https://roidnet.com/links/app-privacy.html",
-  "terms": "https://roidnet.com/links/app-terms.html",
+  {
+   "id": "budgetplanner_monthly",
+   "price": "$4.99"
+  },
+  {
+   "id": "budgetplanner_yearly",
+   "price": "$24.99"
+  },
+  {
+   "id": "budgetplanner_yearly_discount",
+   "price": "$14.99"
+  },
+  {
+   "id": "budgetplanner_lifetime",
+   "price": "$49.99"
+  },
+  {
+   "id": "budgetplanner_lifetime_discount",
+   "price": "$29.99"
+  }
+ ],
+ "tags": [
+  "Personal finance",
+  "Finance",
+  "Calculator",
+  "Productivity",
+  "Business",
+  "Lifestyle"
+ ],
+ "playCat": "Finance",
+ "appleCat": "Finance",
+ "admob": {
   "android": [
-    {
-      "loc": "en-US",
-      "title": "Budget Planner",
-      "short": "Split a monthly income into needs, wants and savings.",
-      "fullNote": "الوصف الموجود يحتاج تحديثًا ومراجعة قبل استخدامه للنشر."
-    },
-    {
-      "loc": "ar-SA",
-      "title": "مخطط الميزانية",
-      "short": "قسم الدخل الشهري إلى حاجات ورغبات وادخار.",
-      "fullNote": "الوصف الموجود يحتاج تحديثًا ومراجعة قبل استخدامه للنشر."
-    }
+   "ca-app-pub-1953373847953177~5160264547"
   ],
-  "ios": [],
-  "playAnswers": [],
-  "appleAnswers": [
-    {
-      "key": "ageRating",
-      "value": "4+",
-      "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
-    },
-    {
-      "key": "encryption",
-      "value": "No",
-      "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
-    },
-    {
-      "key": "review",
-      "value": "Filled",
-      "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
-    }
+  "ios": [
+   "ca-app-pub-1953373847953177~1787674949"
   ],
-  "source": null,
-  "appPrivacy": {
-    "tracking": [
-      "None. Nothing the app collects is used to track across apps or websites."
-    ],
-    "linked": [
-      "None. The app has no account, no login and no identifier that names the user."
-    ],
-    "notLinked": [
-      "Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
-      "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
-      "Purchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No"
-    ],
-    "release": "Checked against the iOS Info.plist and AppConfig in the repo on 2026-12-14; re-verify against the uploaded build before submitting.",
-    "confirm": "Verified 2026-12-16 against code: iOS non-personalised ads on every request, no ATT, RevenueCat anonymous (no logIn/attributes), PrivacyInfo NSPrivacyTracking=false. Re-verify if ads become personalised or an account is added.",
-    "sourceCommit": "repo main 2026-12-16",
-    "paste": "App Store Connect > Apps > 50/30/20 Budget Planner > App Privacy\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 8 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No\nNo tracking declared: iOS ads are non-personalised, no ATT prompt and no NSUserTrackingUsageDescription, so the advertising identifier is not used to track.\nCoarse Location is IP-derived by the Google Mobile Ads SDK; the app has no location permission.\nPurchase History is collected by RevenueCat with an anonymous app user ID (no account, no logIn, no attributes)."
-  },
-  "playType": "App",
-  "playCategoryRecommendation": "Finance",
-  "appleStore": {
-    "bundleId": "com.roidnet.budgetplanner",
-    "appId": "6847135510",
-    "state": "PREPARE_FOR_SUBMISSION (1.0.3, MANUAL)",
-    "ageRating": "FOUR_PLUS",
-    "locales": [
-      "en-US",
-      "ar-SA"
-    ],
-    "screenshots": "10/10 COMPLETE en-US+ar-SA (iPhone 6.7/6.1 + iPad; header+search placed both locales)",
-    "products": [
-      "budgetplanner_weekly $2.99 READY_TO_SUBMIT",
-      "budgetplanner_monthly $4.99 READY_TO_SUBMIT",
-      "budgetplanner_yearly $24.99 READY_TO_SUBMIT",
-      "budgetplanner_yearly_discount $14.99 READY_TO_SUBMIT",
-      "budgetplanner_lifetime $49.99 READY_TO_SUBMIT",
-      "budgetplanner_lifetime_discount $29.99 READY_TO_SUBMIT"
-    ],
-    "reviewNotes": "Filled (purpose, free tier, rewarded, Pro products, external services)",
-    "knownDebt": "No build uploaded/submitted yet; upload only after Muhammad tests APK 1.0.1+5 and orders it. Play lifetime + lifetime_discount blocked by billing permission until first uploaded build declaring BILLING; create then via store_tool (idempotent).",
-    "updatedAt": "2026-12-15",
-    "name": "50/30/20 Budget Planner",
-    "releaseType": "MANUAL",
-    "copyright": "2026 RoidNet",
-    "availability": "175/175"
-  },
-  "status": [
-    {
-      "label": "2026-12-15 upload 1.0.3+7: Play sent for review; Apple blocked on owner forms",
-      "value": "Play: production 1.0.3 code 7 sent for review (commit changesNotSentForReview=false 200 run 49647656184, read-back draft [7] en/ar notes), 6 products ACTIVE 174 regions, listings/images 8/8+feature+icon en/ar. Apple: build 7 VALID attached to 1.0.3 MANUAL, availability 175/175 TUR/USA, screenshots 10/10 COMPLETE en/ar x 6.7/6.1/iPad, header+search placed, 6 products+group in review submission READY_FOR_REVIEW; version item blocked 409 APP_DATA_USAGES_REQUIRED + compliance forms SECURITYASF395E/AIGENERATEFD1DE (no API, probe 49670378870). Owner completes App Privacy + 2 forms in ASC (copy-ready: budgetplanner docs/store/app-privacy-owner-steps.md), then asc_submit submit 1.0.3. APK 1.0.3+7 Telegram msg 27666 only copy. Emulator PASS 49640938946."
-    }
-  ],
-  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/budgetplanner.csv",
-  "appStoreAssets": {
-    "note": "These two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version.",
-    "files": [
-      {
-        "label": "Product page header, English - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Product page header, Arabic - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Search results asset, English - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
-      },
-      {
-        "label": "Search results asset, Arabic - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/budgetplanner/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
-      }
-    ]
-  },
-  "plans": [
-    {
-      "id": "budgetplanner_weekly",
-      "price": "$2.99"
-    },
-    {
-      "id": "budgetplanner_monthly",
-      "price": "$4.99"
-    },
-    {
-      "id": "budgetplanner_yearly",
-      "price": "$24.99"
-    },
-    {
-      "id": "budgetplanner_yearly_discount",
-      "price": "$14.99"
-    },
-    {
-      "id": "budgetplanner_lifetime",
-      "price": "$49.99"
-    },
-    {
-      "id": "budgetplanner_lifetime_discount",
-      "price": "$29.99"
-    }
-  ],
-  "tags": [
-    "Personal finance",
-    "Finance",
-    "Calculator",
-    "Productivity",
-    "Business",
-    "Lifestyle"
-  ],
-  "playCat": "Finance",
-  "appleCat": "Finance",
-  "admob": {
-    "android": [
-      "ca-app-pub-1953373847953177~5160264547"
-    ],
-    "ios": [
-      "ca-app-pub-1953373847953177~1787674949"
-    ],
-    "unitsPerPlatform": 5
-  },
-  "short": "50/30/20 budget planner: split income into needs, wants and savings.",
-  "support": "info@roidnet.com",
-  "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/budgetplanner",
-  "playName": "Budget Planner 50/30/20",
-  "phone": "+905510185488",
-  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
+  "unitsPerPlatform": 5
+ },
+ "short": "50/30/20 budget planner: split income into needs, wants and savings.",
+ "support": "info@roidnet.com",
+ "email": "info@roidnet.com",
+ "repoUrl": "https://github.com/RoidNet-Ai/budgetplanner",
+ "playName": "Budget Planner 50/30/20",
+ "phone": "+905510185488",
+ "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
 }
