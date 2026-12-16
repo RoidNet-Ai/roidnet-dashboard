@@ -1,6 +1,6 @@
 # RoidNet dashboard
 
-Static UI only. All data lives behind a passcode in a private backend.
+One dashboard only: the root `index.html` is the sole control board (app filters/cards plus the rules dialog, whose data stays behind a passcode in the private backend). App detail pages live under `apps/#<app-suffix>`. There is no separate control dashboard.
 
 ## Final app-page template (Muhammad, 2026-12-16 — fixed, do not redesign)
 

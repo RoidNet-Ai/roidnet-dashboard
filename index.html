@@ -25,13 +25,23 @@ main{max-width:1100px;margin:14px auto;padding:0 14px 30px}
 .open{background:#1457d9;color:#fff;text-decoration:none;font-weight:800;padding:8px 14px;border-radius:9px;font-size:14px}
 .empty{color:#5b6470;text-align:center;padding:40px}
 #toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#14161a;color:#fff;padding:9px 18px;border-radius:999px;font-weight:700;display:none}
+button.nav{cursor:pointer;font:inherit}
+dialog{border:0;border-radius:16px;padding:18px;width:min(760px,calc(100vw - 28px));max-height:88vh}
+dialog::backdrop{background:#0008}.rulesbar{display:flex;align-items:center;gap:8px}.rulesbar h2{margin:0;flex:1}
+#rulesText{white-space:pre-wrap;word-break:break-word;background:#f6f7f9;border:1px solid #e3e6ea;border-radius:12px;padding:14px;max-height:58vh;overflow:auto;font:16px/1.7 system-ui,sans-serif}
+#rulesEdit{width:100%;min-height:50vh;font:16px/1.7 system-ui,sans-serif;padding:12px;border:1px solid #d7dde6;border-radius:12px}
+#rulesPass{width:100%;padding:11px;border:1px solid #d7dde6;border-radius:10px;font-size:16px;margin:10px 0}
 </style></head><body>
 <header><div class="hrow"><h1>RoidNet — التطبيقات</h1><span class="sp"></span>
-<a class="nav" href="control.html#/rules">القواعد</a><a class="nav" href="apps/">صفحة التطبيقات</a></div>
+<button class="nav" id="rulesBtn" type="button">القواعد</button><a class="nav" href="apps/">صفحة التطبيقات</a></div>
 <div class="filters" id="filters"></div>
 <input class="search" id="q" type="search" placeholder="ابحث باسم التطبيق أو الباكج…"></header>
 <main><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>لا تطبيقات بهذا الفلتر.</div><button class="fbtn" id="more" hidden style="display:block;margin:14px auto"></button></main>
 <div id="toast">تم النسخ ✓</div>
+<dialog id="rulesDlg"><div class="rulesbar"><h2>القواعد</h2><button class="fbtn" id="rulesEditBtn" type="button">تعديل</button><button class="fbtn" id="rulesClose" type="button">إغلاق</button></div>
+<input id="rulesPass" type="password" placeholder="كلمة المرور" autocomplete="current-password" hidden>
+<pre id="rulesText">جارٍ التحميل…</pre><textarea id="rulesEdit" hidden></textarea>
+<button class="fbtn" id="rulesSave" type="button" hidden style="margin-top:10px">حفظ القواعد</button></dialog>
 <script>
 const CUR=["securityplusprep","budgetplanner","awscloudpractitioner","travel.packinglist","mealplangrocerylist","islamicquiz","walkingplan","home.cleaning.rotation","photo.pdf.scan","bedtimestories"];
 const G={done:{t:"منتهي نهائيًا",c:"b-done"},cur:{t:"شغالين عليها حاليًا",c:"b-cur"},rest:{t:"باقي التطبيقات",c:"b-rest"}};
@@ -58,5 +68,25 @@ document.addEventListener("click",async e=>{
   const t=document.getElementById("toast");t.style.display="block";setTimeout(()=>t.style.display="none",1400)}
 });
 document.getElementById("q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();shown=240;render()});
+
+const RULES_API="https://roidnet-dash.roidnet.workers.dev";
+let rulesLoaded=false;
+async function rulesFetch(path,opt={}){
+ const pass=localStorage.getItem("roid.pass")||document.getElementById("rulesPass").value;
+ const r=await fetch(RULES_API+path+"?space=instinct",{...opt,headers:{"x-passcode":pass,"content-type":"application/json"}});
+ if(r.status===401){localStorage.removeItem("roid.pass");document.getElementById("rulesPass").hidden=false;throw new Error("auth")}
+ if(!r.ok)throw new Error("http "+r.status);
+ if(pass)localStorage.setItem("roid.pass",pass);
+ return r.json();
+}
+async function loadRules(){
+ const box=document.getElementById("rulesText");box.textContent="جارٍ التحميل…";
+ try{const st=await rulesFetch("/api/state");box.textContent=(st.rules||{}).general||"لا قواعد بعد.";rulesLoaded=true}
+ catch(e){box.textContent=e.message==="auth"?"أدخل كلمة المرور ثم اضغط القواعد مرة أخرى.":"تعذر تحميل القواعد."}
+}
+document.getElementById("rulesBtn").onclick=()=>{document.getElementById("rulesDlg").showModal();loadRules()};
+document.getElementById("rulesClose").onclick=()=>document.getElementById("rulesDlg").close();
+document.getElementById("rulesEditBtn").onclick=()=>{if(!rulesLoaded)return;const e=document.getElementById("rulesEdit");e.value=document.getElementById("rulesText").textContent;e.hidden=false;document.getElementById("rulesText").hidden=true;document.getElementById("rulesSave").hidden=false};
+document.getElementById("rulesSave").onclick=async()=>{try{await rulesFetch("/api/rules",{method:"PUT",body:JSON.stringify({project:"general",text:document.getElementById("rulesEdit").value})});document.getElementById("rulesText").textContent=document.getElementById("rulesEdit").value;document.getElementById("rulesText").hidden=false;document.getElementById("rulesEdit").hidden=true;document.getElementById("rulesSave").hidden=true}catch(e){alert("تعذر حفظ القواعد")}};
 Promise.all(["apps/data/index.json","apps/data/all.json"].map(u=>fetch(u+"?t="+Date.now()).then(r=>r.json()))).then(([a,b])=>{apps=a.concat(b);render()});
 </script></body></html>
