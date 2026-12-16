@@ -93,20 +93,6 @@
     }
   ],
   "source": null,
-  "playTags": [
-    {
-      "label": "Test preparation",
-      "reason": "اختبارات محاكاة لشهادة CLF-C02."
-    },
-    {
-      "label": "Study guide",
-      "reason": "تدريبات على خدمات AWS ومجالات الشهادة."
-    },
-    {
-      "label": "Education",
-      "reason": "أربعة مجالات تعليمية مع شروح للأسئلة."
-    }
-  ],
   "appPrivacy": {
     "tracking": [
       "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes (ATT prompt before first ad request; personalised only when authorised)"
@@ -262,11 +248,12 @@
     }
   ],
   "tags": [
-    "Education",
     "Test preparation",
-    "Cloud computing",
     "Study guide",
-    "AWS"
+    "Education",
+    "Job seeking",
+    "Job interview",
+    "Books & reference"
   ],
   "playCat": "Education",
   "appleCat": "Education",
@@ -405,5 +392,6 @@
     ],
     "platforms": "all six products on Play + App Store, USD prices matched",
     "updatedAt": "2026-12-15"
-  }
+  },
+  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
 }
