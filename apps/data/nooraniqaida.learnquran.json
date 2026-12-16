@@ -1,241 +1,243 @@
 {
-  "id": "nooraniqaida.learnquran",
-  "ar": "القاعدة النورانية: تعلم القرآن",
-  "name": "Learn Quran: Noorani Qaida",
-  "short": "Learn to read the Quran from zero: Noorani Qaida lessons and surah practice.",
-  "package": "com.roidnet.nooraniqaida.learnquran",
-  "bundle": "com.roidnet.nooraniqaida.learnquran",
-  "playCat": "Education",
-  "tags": [
-    "Religious text",
-    "Education",
-    "Language education",
-    "Pronunciation",
-    "Early childhood education"
-  ],
-  "appleCat": "Education",
-  "privacy": "https://roidnet.com/links/app-privacy.html",
-  "support": "https://roidnet.com",
-  "marketing": "https://roidnet.com",
-  "email": "info@roidnet.com",
-  "android": [
-    {
-      "loc": "en-US",
-      "title": "Learn Quran: Noorani Qaida",
-      "short": "Noorani Qaida lessons, Arabic letters and Quran reading.",
-      "full": "Learn to read Arabic and the Quran step by step.\n\n- Noorani Qaida in 34 structured lessons, from letters to joined words\n- Arabic letter forms and the most frequent Quranic words\n- Surah reader with per-ayah audio (streamed from Quran Foundation, with credit)\n- Quran text: King Fahd Complex Hafs edition, unmodified, via quran.ws Quran Text (CC BY 4.0)\n- English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali interface\n- Works offline for lessons and text; audio streams when online.\n\nFree: Qaida lessons 1 to 8, 30 core word meanings and the first 10 frequent-word sets. Optional Pro unlocks lessons 9 to 17 and the remaining word lists, as a yearly subscription or a one-time lifetime purchase. The yearly subscription renews automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions.\n\nA learning aid. The recitation audio belongs to its reciter and Quran Foundation; the app credits both.\n\nApp languages: English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali."
-    },
-    {
-      "loc": "ar",
-      "title": "القاعدة النورانية: تعلم القرآن",
-      "short": "دروس القاعدة النورانية والحروف العربية وقراءة القرآن.",
-      "full": "تعلّم قراءة العربية والقرآن خطوة بخطوة.\n\n- القاعدة النورانية في ١٧ درسًا مرتبًا، من الحروف إلى الكلمات المركبة\n- أشكال الحروف العربية وأكثر الكلمات القرآنية تكرارًا\n- قارئ سور مع صوت لكل آية (يُبث من Quran Foundation مع الإسناد)\n- النص القرآني: مصحف مجمع الملك فهد برواية حفص، دون تعديل، عبر quran.ws Quran Text ‏(CC BY 4.0)\n- واجهة بالإنجليزية والأردية والعربية والتركية والإندونيسية والفرنسية والألمانية والإسبانية والبنغالية\n- الدروس والنصوص تعمل دون إنترنت؛ والصوت يُبث عند الاتصال.\n\nمجاني: دروس القاعدة من 1 إلى 8، و30 كلمة أساسية بمعانيها، وأول 10 مجموعات من الكلمات الشائعة. يفتح Pro الاختياري الدروس من 9 إلى 17 وبقية قوائم الكلمات، باشتراك سنوي أو بشراء لمرة واحدة مدى الحياة. يتجدد الاشتراك السنوي تلقائياً ما لم يُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارته وإلغاؤه من إعدادات اشتراكات Google Play.\n\nأداة تعليمية. التلاوة لقارئها ولـQuran Foundation، والتطبيق يسندهما.\n\nلغات التطبيق: الإنجليزية والأردية والعربية والتركية والإندونيسية والفرنسية والألمانية والإسبانية والبنغالية."
-    },
-    {
-      "loc": "tr-TR",
-      "title": "Kuran Öğren: Nurani Kaide",
-      "short": "Nurani Kaide dersleri, Arapça harfler ve Kuran okuma.",
-      "full": "Arapça ve Kuran okumayı adım adım öğrenin.\n\n- 17 düzenli derste Nurani Kaide: harflerden birleşik kelimelere\n- Arapça harf biçimleri ve en sık geçen Kuran kelimeleri\n- Ayet ayet sesli sure okuyucu (Quran Foundation'dan, kaynak gösterilerek)\n- Kuran metni: Kral Fahd Külliyesi Hafs nüshası, değiştirilmemiş, quran.ws Quran Text (CC BY 4.0) üzerinden\n- İngilizce, Urduca, Arapça, Türkçe, Endonezce, Fransızca, Almanca, İspanyolca ve Bengalce arayüz\n- Dersler ve metinler çevrimdışı; ses çevrimiçi akışla.\n\nÜcretsiz: Kaide'nin 1 ile 8. dersleri, 30 temel kelime anlamı ve ilk 10 sık kullanılan kelime seti. İsteğe bağlı Pro, 9 ile 17. dersleri ve kalan kelime listelerini açar; yıllık abonelik veya tek seferlik ömür boyu satın alma olarak sunulur. Yıllık abonelik, yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir.\n\nBir öğrenme aracıdır. Tilavet okuyucusuna ve Quran Foundation'a aittir; uygulama ikisini de anar.\n\nUygulama dilleri: İngilizce, Urduca, Arapça, Türkçe, Endonezce, Fransızca, Almanca, İspanyolca ve Bengalce."
-    },
-    {
-      "loc": "bn",
-      "title": "কুরআন শিখুন: নূরানী কায়দা",
-      "short": "নূরানী কায়দার পাঠ, আরবি হরফ ও কুরআন পড়া।",
-      "full": "আরবি ও কুরআন পড়া ধাপে ধাপে শিখুন।\n\n- নূরানী কায়দা ১৭টি সাজানো পাঠে, হরফ থেকে যুক্ত শব্দ পর্যন্ত\n- আরবি হরফের আকৃতি ও কুরআনের সবচেয়ে বেশি ব্যবহৃত শব্দ\n- সূরা পাঠক, প্রতিটি আয়াতের অডিওসহ (Quran Foundation থেকে স্ট্রিম হয়, কৃতজ্ঞতাসহ)\n- কুরআনের পাঠ: কিং ফাহাদ কমপ্লেক্সের হাফস সংস্করণ, অপরিবর্তিত, quran.ws Quran Text (CC BY 4.0) থেকে\n- ইংরেজি, উর্দু, আরবি, তুর্কি, ইন্দোনেশীয়, ফরাসি, জার্মান, স্পেনীয় ও বাংলা ইন্টারফেস\n- পাঠ ও লেখা ইন্টারনেট ছাড়া চলে; অডিও অনলাইনে স্ট্রিম হয়।\n\nবিনামূল্যে ও প্রো\nবিনামূল্যে: কায়দার ১ থেকে ৮ পাঠ, ৩০টি মূল শব্দের অর্থ এবং ঘন ঘন ব্যবহৃত শব্দের প্রথম ১০টি সেট। ঐচ্ছিক Pro ৯ থেকে ১৭ পাঠ ও বাকি শব্দতালিকা খোলে, বার্ষিক সাবস্ক্রিপশন বা এককালীন আজীবন কেনার মাধ্যমে। বার্ষিক সাবস্ক্রিপশন স্বয়ংক্রিয়ভাবে নবায়ন হয় যদি নবায়নের অন্তত ২৪ ঘণ্টা আগে বাতিল না করা হয়, এবং Google Play সাবস্ক্রিপশনে এটি পরিচালনা বা বাতিল করা যায়।\n\nএকটি শেখার সহায়ক। তিলাওয়াতের অডিও কারী ও Quran Foundation-এর; অ্যাপ দুজনকেই উল্লেখ করে।\n\nঅ্যাপের ভাষা: ইংরেজি, উর্দু, আরবি, তুর্কি, ইন্দোনেশীয়, ফরাসি, জার্মান, স্পেনীয় ও বাংলা।"
-    },
-    {
-      "loc": "de",
-      "title": "Arabisches Alphabet & Koran",
-      "short": "Arabisches Alphabet lernen und Koran lesen lernen: 17 kurze Lektionen mit Quiz",
-      "full": "🌟 Arabisches Alphabet: Koran lesen lernen von Null an\n\nSie möchten den Koran lesen, kennen die Buchstaben aber noch nicht. Diese App beginnt beim allerersten Buchstaben und führt Sie mit kurzen Lektionen zum Koran selbst. Sie folgt der klassischen Noorani Qaida, sodass Sie zu Hause lernen können, ohne Lehrer neben sich und ohne Arabischkenntnisse. Anfänger, Kinder und Erwachsene, die neu beginnen, starten am selben Punkt.\n\n✅ 17 Lektionen nach der Noorani Qaida, vom ersten Buchstaben bis zu den Leseregeln\n✅ Das arabische Alphabet: alle 28 Buchstaben mit ihren vier Formen\n✅ Die häufigsten Wörter des Korans mit Quiz\n✅ Alle 114 Suren zum Lesen in derselben App\n✅ Ein Quiz nach jeder Lektion, eine Tagesserie und ein Wiederholungsquiz\n\n📖 Die Lektionen, Schritt für Schritt\n\nDie Noorani Qaida hat Generationen das Lesen beigebracht. Hier ist sie in kurze Lektionen geteilt, die in ein paar Minuten Ihres Tages passen. Zuerst lernen Sie die Buchstaben kennen, dann ihre Formen, dann die kurzen und langen Vokale. Danach folgen Tanwin, Sukun und Schadda, und die späteren Lektionen behandeln die Regeln für Nun und Mim sowie die Sonnen- und Mondbuchstaben. Jede Lektion endet mit einem kurzen Quiz, damit Sie wissen, wann Sie weitergehen können.\n\nDie Tagesserie hilft beim Dranbleiben.\n\n🔤 Das arabische Alphabet in jeder Form\n\nEin arabischer Buchstabe sieht am Wortanfang, in der Mitte und am Ende anders aus, und genau hier bleiben viele Anfänger hängen. Die Alphabetseite zeigt alle vier Formen jedes Buchstabens mit einem kurzen Hinweis zu den Lauten, die für Neulinge schwerer sind. Öffnen Sie sie neben einer Lektion, wenn Sie einen Buchstaben noch einmal ansehen möchten.\n\n📚 Wörter aus dem Koran\n\nWenn Sie Buchstaben lesen können, geht es mit Wörtern weiter. Die App lehrt die häufigsten Wortformen im Koran, gezählt aus dem Korantext selbst und in Sets zu 50 gruppiert. Eine kurze Liste sehr häufiger Wörter kommt mit Bedeutungen in einem Wort. Die Quizze prüfen Lesen und Bedeutung, sodass Ihr Wortschatz nach und nach wächst und Sie Wörter beim Lesen wiedererkennen.\n\n🕌 Alle 114 Suren lesen\n\nWenn Sie sich bereit fühlen, öffnen Sie den Koranleser. Alle 114 Suren stehen in osmanischer Schrift bereit, mit einem Rezitator für jeden Vers (Streaming, Internetverbindung nötig). Markieren Sie gelesene Verse, stellen Sie die Textgröße passend für Ihre Augen ein und wechseln Sie zwischen hellem und dunklem Modus. Die Seite bleibt ruhig und klar, damit der Text im Mittelpunkt steht.\n\n🆓 Kostenlos und Pro\n\nKostenlos: der vollständige Koranleser, die Lektionen 1 bis 8, die ersten 30 Kernwörter und die ersten 10 Sets häufiger Wörter. Pro schaltet die übrigen Lektionen frei und unterstützt die Weiterentwicklung. Wählen Sie ein Jahresabo (verlängert sich automatisch, bis Sie in den Einstellungen Ihres Google-Play-Kontos kündigen) oder einen einmaligen Lifetime-Kauf.\n\nℹ️ Gut zu wissen\n\nDiese App ist eine Lernhilfe. Die lateinischen Buchstaben für die Laute sind vereinfacht, und für genaue Aussprache und Tadschwid ist ein Lehrer weiterhin der sichere Weg. Korantext: König-Fahd-Komplex (Hafs), Tanzil, unverändert, über quran.ws Quran Text (CC BY 4.0). Audio: Quran Foundation (gestreamt). Keine Koranübersetzung enthalten. App-Sprachen: Englisch, Urdu, Arabisch, Türkisch, Indonesisch, Französisch, Deutsch, Spanisch und Bengalisch.\n\n💡 Warum Lernende diesen Weg mögen\n\nSie müssen das Alphabet nicht vor dem Start kennen, und jeder Schritt ist klein genug für einen Abend.\n\n✅ Große, klare arabische Schrift mit hellem und dunklem Modus\n✅ Buchstaben, Laute, Wörter und Verse an einem Ort\n✅ Oberfläche auf Englisch, Urdu, Arabisch, Türkisch, Indonesisch, Französisch, Deutsch, Spanisch und Bengalisch\n\n📲 Heute mit dem Lesen beginnen\n\nLaden Sie die App herunter, öffnen Sie die erste Lektion und lernen Sie heute die ersten Buchstaben. Gehen Sie in Ihrem eigenen Tempo.\n\nFor support and inquiries: info@roidnet.com"
-    },
-    {
-      "loc": "es-ES",
-      "title": "Qaida Nurania y Corán",
-      "short": "Aprende las letras árabes y lee el Corán paso a paso, con audio por aleya.",
-      "full": "Empieza por la primera letra y avanza hacia la lectura del Corán.\n\nAPRENDE\n- 17 lecciones cortas según la Qaida Nurania: las 28 letras, sus formas, vocales breves y largas, tanwin, sukun, shadda, reglas de la nun y la mim, letras solares y lunares.\n- Un cuestionario tras cada lección, una racha diaria y un cuestionario de repaso que recupera lo que fallaste.\n- Una página por letra con sus cuatro formas y una nota sobre los sonidos más difíciles.\n\nPALABRAS\n- Las formas de palabra más frecuentes del Corán, contadas en el propio texto coránico, en conjuntos de 50.\n- Una lista corta de palabras muy comunes con significados de una palabra, y cuestionarios de lectura y significado.\n\nLEE\n- Las 114 suras en escritura otomana, gratis, con un recitador para cada aleya (por streaming, requiere internet).\n- Marca las aleyas leídas y cambia el tamaño del texto.\n\nGRATIS Y PRO\nGratis: el lector completo del Corán, las lecciones 1 a 8 de la Qaida, las primeras 30 palabras básicas y los primeros 10 conjuntos de palabras frecuentes. Pro desbloquea el resto y apoya el desarrollo continuo. Elige el plan anual (se renueva automáticamente hasta que canceles en los ajustes de tu cuenta de la tienda) o una compra única de por vida.\n\nCONVIENE SABER\n- Es una ayuda de estudio. Las lecturas en letras latinas están simplificadas. Un maestro es lo mejor para la pronunciación y el tayuid exactos.\n- Texto coránico: Complejo del Rey Fahd (Hafs), Tanzil, sin modificar, vía quran.ws Quran Text (CC BY 4.0). Audio: Quran Foundation (en streaming).\n- No incluye traducción del Corán.\n- Idiomas: inglés, urdu, árabe, turco, indonesio, francés, alemán, español y bengalí."
-    },
-    {
-      "loc": "fr",
-      "title": "Apprendre le Coran: Qaida",
-      "short": "Leçons de Qaida Nourania, lettres arabes et lecture du Coran.",
-      "full": "Apprenez à lire l'arabe et le Coran pas à pas.\n\n- Qaida Nourania en 17 leçons structurées, des lettres aux mots liés\n- Formes des lettres arabes et mots coraniques les plus fréquents\n- Lecteur de sourates avec audio verset par verset (diffusé depuis Quran Foundation, avec mention)\n- Texte du Coran : édition Hafs du Complexe du Roi Fahd, non modifiée, via quran.ws Quran Text (CC BY 4.0)\n- Interface en anglais, ourdou, arabe, turc, indonésien, français, allemand, espagnol et bengali\n- Leçons et texte hors ligne ; l'audio est diffusé en ligne.\n\nGRATUIT ET PRO\nGratuit : les leçons 1 à 8 de la Qaida, 30 sens de mots essentiels et les 10 premières séries de mots fréquents. Pro, facultatif, débloque les leçons 9 à 17 et les listes de mots restantes, sous forme d'abonnement annuel ou d'achat unique à vie. L'abonnement annuel se renouvelle automatiquement sauf résiliation au moins 24 heures avant le renouvellement, et se gère ou s'annule dans les abonnements Google Play.\n\nUn outil d'apprentissage. L'audio de récitation appartient à son récitant et à Quran Foundation ; l'application mentionne les deux.\n\nLangues de l'application : anglais, ourdou, arabe, turc, indonésien, français, allemand, espagnol et bengali."
-    },
-    {
-      "loc": "id",
-      "title": "Belajar Quran: Noorani Qaida",
-      "short": "Pelajaran Noorani Qaida, huruf Arab dan membaca Quran.",
-      "full": "Belajar membaca bahasa Arab dan Al-Quran langkah demi langkah.\n\n- Noorani Qaida dalam 17 pelajaran terstruktur, dari huruf hingga kata tersambung\n- Bentuk huruf Arab dan kata-kata Al-Quran yang paling sering muncul\n- Pembaca surah dengan audio per ayat (streaming dari Quran Foundation, dengan kredit)\n- Teks Al-Quran: edisi Hafs Kompleks Raja Fahd, tanpa perubahan, melalui quran.ws Quran Text (CC BY 4.0)\n- Antarmuka Inggris, Urdu, Arab, Turki, Indonesia, Prancis, Jerman, Spanyol dan Bengali\n- Pelajaran dan teks bekerja offline; audio streaming saat online.\n\nGRATIS DAN PRO\nGratis: pelajaran Qaida 1 sampai 8, 30 arti kata inti, dan 10 set kata yang sering muncul pertama. Pro opsional membuka pelajaran 9 sampai 17 dan daftar kata sisanya, sebagai langganan tahunan atau pembelian seumur hidup sekali bayar. Langganan tahunan diperpanjang otomatis kecuali dibatalkan paling lambat 24 jam sebelum perpanjangan, dan bisa dikelola atau dibatalkan di langganan Google Play.\n\nAlat bantu belajar. Audio bacaan milik qari dan Quran Foundation; aplikasi mencantumkan keduanya.\n\nBahasa aplikasi: Inggris, Urdu, Arab, Turki, Indonesia, Prancis, Jerman, Spanyol, dan Bengali."
-    },
-    {
-      "loc": "ur",
-      "title": "قرآن سیکھیں: نورانی قاعدہ",
-      "short": "نورانی قاعدہ کے اسباق، عربی حروف اور قرآن پڑھنا۔",
-      "full": "عربی اور قرآن پڑھنا قدم بہ قدم سیکھیں۔\n\n- نورانی قاعدہ ۱۷ ترتیب وار اسباق میں، حروف سے ملے ہوئے الفاظ تک\n- عربی حروف کی شکلیں اور قرآن کے سب سے زیادہ آنے والے الفاظ\n- سورتوں کا ریڈر، ہر آیت کی آواز کے ساتھ (Quran Foundation سے اسٹریم ہوتی ہے، حوالے کے ساتھ)\n- قرآنی متن: مجمع الملک فہد کا نسخۂ حفص، بلا تبدیلی، quran.ws Quran Text (CC BY 4.0) کے ذریعے\n- انگریزی، اردو، عربی، ترکی، انڈونیشی، فرانسیسی، جرمن، ہسپانوی اور بنگالی انٹرفیس\n- اسباق اور متن بغیر انٹرنیٹ چلتے ہیں؛ آواز آن لائن اسٹریم ہوتی ہے۔\n\nمفت اور پرو\nمفت: قاعدہ کے اسباق ۱ تا ۸، ۳۰ بنیادی الفاظ کے معانی اور کثرت سے آنے والے الفاظ کے پہلے ۱۰ مجموعے۔ اختیاری Pro اسباق ۹ تا ۱۷ اور باقی فہرستیں کھولتا ہے، سالانہ رکنیت یا ایک بار کی تاحیات خریداری کے طور پر۔ سالانہ رکنیت خود بخود تجدید ہوتی ہے جب تک تجدید سے کم از کم ۲۴ گھنٹے پہلے منسوخ نہ کی جائے، اور اسے Google Play کی رکنیتوں میں سنبھالا یا منسوخ کیا جا سکتا ہے۔\n\nسیکھنے کا معاون۔ تلاوت کی آواز قاری اور Quran Foundation کی ہے؛ ایپ دونوں کا حوالہ دیتی ہے۔\n\nایپ کی زبانیں: انگریزی، اردو، عربی، ترکی، انڈونیشی، فرانسیسی، جرمن، ہسپانوی اور بنگالی۔"
-    }
-  ],
-  "ios": [
-    {
-      "loc": "en-US",
-      "name": "Learn Quran: Noorani Qaida",
-      "subtitle": "Learn to read the Quran",
-      "keywords": "noorani qaida,learn quran,arabic letters,quran reading,tajweed,qaida",
-      "description": "Learn to read Arabic and the Quran step by step.\n\n- Noorani Qaida in 34 structured lessons, from letters to joined words\n- Arabic letter forms and the most frequent Quranic words\n- Surah reader with per-ayah audio (streamed from Quran Foundation, with credit)\n- Quran text: King Fahd Complex Hafs edition, unmodified, via quran.ws Quran Text (CC BY 4.0)\n- English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali interface\n- Works offline for lessons and text; audio streams when online.\n\nA learning aid. The recitation audio belongs to its reciter and Quran Foundation; the app credits both.\n\nApp languages: English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali.",
-      "promotional_text": "Noorani Qaida lessons, Arabic letters and Quran reading."
-    },
-    {
-      "loc": "ar-SA",
-      "name": "القاعدة النورانية: تعلم القرآن",
-      "subtitle": "تعلم قراءة القرآن",
-      "keywords": "القاعدة النورانية,تعلم القرآن,الحروف العربية,قراءة القرآن,تجويد",
-      "description": "تعلّم قراءة العربية والقرآن خطوة بخطوة.\n\n- القاعدة النورانية في ١٧ درسًا مرتبًا، من الحروف إلى الكلمات المركبة\n- أشكال الحروف العربية وأكثر الكلمات القرآنية تكرارًا\n- قارئ سور مع صوت لكل آية (يُبث من Quran Foundation مع الإسناد)\n- النص القرآني: مصحف مجمع الملك فهد برواية حفص، دون تعديل، عبر quran.ws Quran Text ‏(CC BY 4.0)\n- واجهة بالإنجليزية والأردية والعربية والتركية والإندونيسية والفرنسية والألمانية والإسبانية والبنغالية\n- الدروس والنصوص تعمل دون إنترنت؛ والصوت يُبث عند الاتصال.\n\nأداة تعليمية. التلاوة لقارئها ولـQuran Foundation، والتطبيق يسندهما.\n\nلغات التطبيق: الإنجليزية والأردية والعربية والتركية والإندونيسية والفرنسية والألمانية والإسبانية والبنغالية.",
-      "promotional_text": "دروس القاعدة النورانية والحروف العربية وقراءة القرآن."
-    },
-    {
-      "loc": "bn",
-      "name": "কুরআন শিখুন: নূরানী কায়দা",
-      "subtitle": "আরবি হরফ ও কুরআন পড়া",
-      "keywords": "কুরআন,আরবি,হরফ,নূরানী,কায়দা,তাজবীদ,সূরা,আয়াত,শব্দ,শিক্ষা",
-      "description": "আরবি ও কুরআন পড়া ধাপে ধাপে শিখুন।\n\n- নূরানী কায়দা ১৭টি সাজানো পাঠে, হরফ থেকে যুক্ত শব্দ পর্যন্ত\n- আরবি হরফের আকৃতি ও কুরআনের সবচেয়ে বেশি ব্যবহৃত শব্দ\n- সূরা পাঠক, প্রতিটি আয়াতের অডিওসহ (Quran Foundation থেকে স্ট্রিম হয়, কৃতজ্ঞতাসহ)\n- কুরআনের পাঠ: কিং ফাহাদ কমপ্লেক্সের হাফস সংস্করণ, অপরিবর্তিত, quran.ws Quran Text (CC BY 4.0) থেকে\n- ইংরেজি, উর্দু, আরবি, তুর্কি, ইন্দোনেশীয়, ফরাসি, জার্মান, স্পেনীয় ও বাংলা ইন্টারফেস\n- পাঠ ও লেখা ইন্টারনেট ছাড়া চলে; অডিও অনলাইনে স্ট্রিম হয়।\n\nবিনামূল্যে ও প্রো\nবিনামূল্যে: কায়দার ১ থেকে ৮ পাঠ, ৩০টি মূল শব্দের অর্থ এবং ঘন ঘন ব্যবহৃত শব্দের প্রথম ১০টি সেট। ঐচ্ছিক Pro ৯ থেকে ১৭ পাঠ ও বাকি শব্দতালিকা খোলে, বার্ষিক সাবস্ক্রিপশন বা এককালীন আজীবন কেনার মাধ্যমে। বার্ষিক সাবস্ক্রিপশন স্বয়ংক্রিয়ভাবে নবায়ন হয় যদি নবায়নের অন্তত ২৪ ঘণ্টা আগে বাতিল না করা হয়, এবং App Store সেটিংসে এটি পরিচালনা বা বাতিল করা যায়।\n\nএকটি শেখার সহায়ক। তিলাওয়াতের অডিও কারী ও Quran Foundation-এর; অ্যাপ দুজনকেই উল্লেখ করে।\n\nঅ্যাপের ভাষা: ইংরেজি, উর্দু, আরবি, তুর্কি, ইন্দোনেশীয়, ফরাসি, জার্মান, স্পেনীয় ও বাংলা।",
-      "promotional_text": "প্রথম হরফ থেকেই কুরআন পড়া শিখুন। ১৭টি ছোট পাঠ, আরবি বর্ণমালা এবং ১১৪টি সূরার জন্য একটি শান্ত পাঠক।"
-    },
-    {
-      "loc": "de",
-      "name": "Arabisches Alphabet & Koran",
-      "subtitle": "Schritt für Schritt lesen",
-      "keywords": "tadschwid,buchstaben,anfänger,lektionen,sure,vers,wörter,kinder,vokale,tanwin,qaida,noorani,iqra",
-      "description": "Arabisches Alphabet: Koran lesen lernen ab dem ersten Buchstaben.\n\nEin ruhiger Weg, Schritt für Schritt, um das arabische Alphabet zu lernen und dann den Koran zu lesen. Sie brauchen weder Lehrer noch Arabischkenntnisse. Sie lernen die Buchstaben, dann die Laute, dann lesen Sie.\n\nLEKTIONEN\n- 17 kurze Lektionen nach der Noorani Qaida\n- Das arabische Alphabet mit den vier Formen jedes Buchstabens\n- Ein Quiz nach jeder Lektion, eine Tagesserie und ein Wiederholungsquiz\n\nWÖRTER\n- Lernen Sie die häufigsten Koranwörter\n- Quizze zu Lesen und Bedeutung\n\nLESEN\n- Alle 114 Suren in uthmanischer Schrift\n- Ein Rezitator für jeden Vers, per Streaming\n- Markieren Sie Gelesenes und stellen Sie die Textgröße ein\n- Oberfläche auf Englisch, Urdu, Arabisch, Türkisch, Indonesisch, Französisch, Deutsch, Spanisch und Bengalisch\n\nGUT ZU WISSEN\nDiese App ist eine Lernhilfe. Für genaue Aussprache und Tadschwid ist ein Lehrer der sichere Weg. Korantext: König-Fahd-Komplex (Hafs), unverändert, über quran.ws Quran Text (CC BY 4.0). Audio: Quran Foundation (gestreamt). Keine Koranübersetzung enthalten.\n\nSupport: info@roidnet.com\nNutzungsbedingungen: https://roidnet.com/links/app-terms.html\n\nApp-Sprachen: Englisch, Urdu, Arabisch, Türkisch, Indonesisch, Französisch, Deutsch, Spanisch und Bengalisch.",
-      "promotional_text": "Lernen Sie den Koran ab dem ersten Buchstaben zu lesen. 17 kurze Lektionen, das arabische Alphabet und ein ruhiger Leser für alle 114 Suren."
-    },
-    {
-      "loc": "es-ES",
-      "name": "Qaida Nurania y Corán",
-      "subtitle": "Aprende a leer el Corán",
-      "keywords": "nurani,coran,arabe,letras,taywid,lecciones,sura,versiculo,palabras,principiantes",
-      "description": "Empieza por la primera letra y avanza hacia la lectura del Corán.\n\nAPRENDE\n- 17 lecciones cortas según la Qaida Nurania: las 28 letras, sus formas, vocales breves y largas, tanwin, sukun, shadda, reglas de la nun y la mim, letras solares y lunares.\n- Un cuestionario tras cada lección, una racha diaria y un cuestionario de repaso que recupera lo que fallaste.\n- Una página por letra con sus cuatro formas y una nota sobre los sonidos más difíciles.\n\nPALABRAS\n- Las formas de palabra más frecuentes del Corán, contadas en el propio texto coránico, en conjuntos de 50.\n- Una lista corta de palabras muy comunes con significados de una palabra, y cuestionarios de lectura y significado.\n\nLEE\n- Las 114 suras en escritura otomana, gratis, con un recitador para cada aleya (por streaming, requiere internet).\n- Marca las aleyas leídas y cambia el tamaño del texto.\n\nGRATIS Y PRO\nGratis: el lector completo del Corán, las lecciones 1 a 8 de la Qaida, las primeras 30 palabras básicas y los primeros 10 conjuntos de palabras frecuentes. Pro desbloquea el resto y apoya el desarrollo continuo. Elige el plan anual (se renueva automáticamente hasta que canceles en los ajustes de tu cuenta de la tienda) o una compra única de por vida.\n\nCONVIENE SABER\n- Es una ayuda de estudio. Las lecturas en letras latinas están simplificadas. Un maestro es lo mejor para la pronunciación y el tayuid exactos.\n- Texto coránico: Complejo del Rey Fahd (Hafs), Tanzil, sin modificar, vía quran.ws Quran Text (CC BY 4.0). Audio: Quran Foundation (en streaming).\n- No incluye traducción del Corán.\n- Idiomas: inglés, urdu, árabe, turco, indonesio, francés, alemán, español y bengalí",
-      "promotional_text": "Aprende a leer el Corán desde la primera letra. 17 lecciones cortas, el alfabeto árabe y un lector tranquilo para las 114 suras."
-    },
-    {
-      "loc": "fr",
-      "name": "Alphabet arabe et Coran",
-      "subtitle": "Apprenez à lire, pas à pas",
-      "keywords": "tajwid,lettres,débutant,leçons,sourate,verset,mots,enfant,voyelles,tanwin,iqra",
-      "description": "Alphabet arabe : apprenez à lire le Coran dès la première lettre.\n\nUn chemin calme, pas à pas, pour apprendre l'alphabet arabe puis lire le Coran. Pas besoin de professeur ni d'arabe pour commencer. Vous apprenez les lettres, puis les sons, puis vous lisez.\n\nLEÇONS\n- 17 leçons courtes qui suivent le Noorani Qaida\n- L'alphabet arabe avec les quatre formes de chaque lettre\n- Un quiz après chaque leçon, une série quotidienne et un quiz de révision\n\nMOTS\n- Apprenez les mots du Coran les plus fréquents\n- Quiz de lecture et de sens\n\nLECTURE\n- Les 114 sourates en écriture uthmani\n- Un récitateur pour chaque verset, en streaming\n- Marquez ce que vous avez lu et réglez la taille du texte\n- Interface en anglais, ourdou, arabe, turc, indonésien, français, allemand, espagnol et bengali\n\nÀ SAVOIR\nCette application est une aide à l'apprentissage. Pour la prononciation exacte et le tajwid, un enseignant reste la voie sûre. Texte du Coran : édition Hafs du Complexe du Roi Fahd, non modifiée, via quran.ws Quran Text (CC BY 4.0). Audio : Quran Foundation (en streaming). Aucune traduction du Coran n'est incluse.\n\nGRATUIT ET PRO\nGratuit : les leçons 1 à 8 de la Qaida, 30 sens de mots essentiels et les 10 premières séries de mots fréquents. Pro, facultatif, débloque les leçons 9 à 17 et les listes de mots restantes, sous forme d'abonnement annuel ou d'achat unique à vie. L'abonnement annuel se renouvelle automatiquement sauf résiliation au moins 24 heures avant le renouvellement, et se gère ou s'annule dans les réglages de votre compte App Store.\n\nAssistance : info@roidnet.com\nConditions d'utilisation : https://roidnet.com/links/app-terms.html\n\nLangues de l'application : anglais, ourdou, arabe, turc, indonésien, français, allemand, espagnol et bengali.",
-      "promotional_text": "Apprenez à lire le Coran dès la première lettre. 17 leçons courtes, l'alphabet arabe et un lecteur calme pour les 114 sourates."
-    },
-    {
-      "loc": "id-ID",
-      "name": "Belajar Quran: Noorani Qaida",
-      "subtitle": "Belajar baca Al-Quran",
-      "keywords": "noorani qaida,belajar quran,huruf hijaiyah,membaca quran,tajwid",
-      "description": "Belajar membaca bahasa Arab dan Al-Quran langkah demi langkah.\n\n- Noorani Qaida dalam 17 pelajaran terstruktur, dari huruf hingga kata tersambung\n- Bentuk huruf Arab dan kata-kata Al-Quran yang paling sering muncul\n- Pembaca surah dengan audio per ayat (streaming dari Quran Foundation, dengan kredit)\n- Teks Al-Quran: edisi Hafs Kompleks Raja Fahd, tanpa perubahan, melalui quran.ws Quran Text (CC BY 4.0)\n- Antarmuka Inggris, Arab, Turki dan Indonesia\n- Pelajaran dan teks bekerja offline; audio streaming saat online.\n- Antarmuka Inggris, Urdu, Arab, Turki, Indonesia, Prancis, Jerman, Spanyol dan Bengali\n\nGRATIS DAN PRO\nGratis: pelajaran Qaida 1 sampai 8, 30 arti kata inti, dan 10 set kata yang sering muncul pertama. Pro opsional membuka pelajaran 9 sampai 17 dan daftar kata sisanya, sebagai langganan tahunan atau pembelian seumur hidup sekali bayar. Langganan tahunan diperpanjang otomatis kecuali dibatalkan paling lambat 24 jam sebelum perpanjangan, dan bisa dikelola atau dibatalkan di pengaturan akun App Store Anda.\n\nAlat bantu belajar. Audio bacaan milik qari dan Quran Foundation; aplikasi mencantumkan keduanya.\n\nBahasa aplikasi: Inggris, Urdu, Arab, Turki, Indonesia, Prancis, Jerman, Spanyol, dan Bengali.",
-      "promotional_text": "Pelajaran Noorani Qaida, huruf Arab dan membaca Quran."
-    },
-    {
-      "loc": "tr",
-      "name": "Kuran Öğren: Nurani Kaide",
-      "subtitle": "Kuran okumayı öğren",
-      "keywords": "nurani kaide,kuran öğren,arapça harfler,kuran okuma,tecvid",
-      "description": "Arapça ve Kuran okumayı adım adım öğrenin.\n\n- 17 düzenli derste Nurani Kaide: harflerden birleşik kelimelere\n- Arapça harf biçimleri ve en sık geçen Kuran kelimeleri\n- Ayet ayet sesli sure okuyucu (Quran Foundation'dan, kaynak gösterilerek)\n- Kuran metni: Kral Fahd Külliyesi Hafs nüshası, değiştirilmemiş, quran.ws Quran Text (CC BY 4.0) üzerinden\n- İngilizce, Urduca, Arapça, Türkçe, Endonezce, Fransızca, Almanca, İspanyolca ve Bengalce arayüz\n- Dersler ve metinler çevrimdışı; ses çevrimiçi akışla.\n\nBir öğrenme aracıdır. Tilavet okuyucusuna ve Quran Foundation'a aittir; uygulama ikisini de anar.\n\nUygulama dilleri: İngilizce, Urduca, Arapça, Türkçe, Endonezce, Fransızca, Almanca, İspanyolca ve Bengalce.",
-      "promotional_text": "Nurani Kaide dersleri, Arapça harfler ve Kuran okuma."
-    },
-    {
-      "loc": "ur",
-      "name": "نورانی قاعدہ: قرآن سیکھیں",
-      "subtitle": "عربی حروف اور پڑھائی",
-      "keywords": "تجوید,مبتدی,اسباق,سورت,آیت,الفاظ,بچے,حرکات,تنوین,تلاوت,الف ب,ہجا",
-      "description": "نورانی قاعدہ: پہلے حرف سے قرآن پڑھنا سیکھیں۔\n\nقرآن پڑھنا سیکھنے کا ایک پرسکون، قدم بہ قدم راستہ۔ شروع کرنے کے لیے استاد یا عربی ضروری نہیں۔ آپ پہلے حروف، پھر آوازیں سیکھتے ہیں، پھر پڑھتے ہیں۔\n\nاسباق\n- نورانی قاعدہ کے مطابق ١٧ مختصر اسباق\n- ہر حرف کی چار شکلوں کے ساتھ عربی حروف\n- ہر سبق کے بعد کوئز، روزانہ سلسلہ اور دہرائی کا کوئز\n\nالفاظ\n- قرآن کے سب سے زیادہ آنے والے الفاظ سیکھیں\n- پڑھنے اور معنی کے کوئز\n\nپڑھیں\n- تمام ١١٤ سورتیں عثمانی رسم الخط میں\n- ہر آیت کے لیے قاری، انٹرنیٹ پر اسٹریمنگ\n- پڑھا ہوا نشان زد کریں اور متن کا سائز طے کریں\n- انگریزی، اردو، عربی، ترکی، انڈونیشی، فرانسیسی، جرمن، ہسپانوی اور بنگالی انٹرفیس\n\nجاننا ضروری ہے\nیہ ایپ سیکھنے میں مددگار ہے۔ درست تلفظ اور تجوید کے لیے استاد محفوظ راستہ ہے۔ قرآن کا متن: مجمع الملک فہد کا نسخۂ حفص، بلا تبدیلی، quran.ws Quran Text (CC BY 4.0) کے ذریعے۔ آڈیو: Quran Foundation سے اسٹریم ہوتی ہے۔ قرآن کا ترجمہ شامل نہیں۔\n\nمفت اور پرو\nمفت: قاعدہ کے اسباق ۱ تا ۸، ۳۰ بنیادی الفاظ کے معانی اور کثرت سے آنے والے الفاظ کے پہلے ۱۰ مجموعے۔ اختیاری Pro اسباق ۹ تا ۱۷ اور باقی فہرستیں کھولتا ہے، سالانہ رکنیت یا ایک بار کی تاحیات خریداری کے طور پر۔ سالانہ رکنیت خود بخود تجدید ہوتی ہے جب تک تجدید سے کم از کم ۲۴ گھنٹے پہلے منسوخ نہ کی جائے، اور اسے App Store کی ترتیبات میں سنبھالا یا منسوخ کیا جا سکتا ہے۔\n\nFor support: info@roidnet.com\nTerms of Use: https://roidnet.com/links/app-terms.html\n\nایپ کی زبانیں: انگریزی، اردو، عربی، ترکی، انڈونیشی، فرانسیسی، جرمن، ہسپانوی اور بنگالی۔",
-      "promotional_text": "پہلے حرف سے قرآن پڑھنا سیکھیں۔ ١٧ مختصر اسباق، عربی حروف اور ١١٤ سورتوں کے لیے پرسکون ریڈر۔"
-    }
-  ],
-  "admob": {
-    "android": [],
-    "ios": []
+ "id": "nooraniqaida.learnquran",
+ "ar": "القاعدة النورانية: تعلم القرآن",
+ "name": "Learn Quran: Noorani Qaida",
+ "short": "Learn to read the Quran from zero: Noorani Qaida lessons and surah practice.",
+ "package": "com.roidnet.nooraniqaida.learnquran",
+ "bundle": "com.roidnet.nooraniqaida.learnquran",
+ "playCat": "Education",
+ "tags": [
+  "Religious text",
+  "Education",
+  "Language education",
+  "Pronunciation",
+  "Early childhood education"
+ ],
+ "appleCat": "Education",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "support": "https://roidnet.com",
+ "marketing": "https://roidnet.com",
+ "email": "info@roidnet.com",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Learn Quran: Noorani Qaida",
+   "short": "Noorani Qaida lessons, Arabic letters and Quran reading.",
+   "full": "Learn to read Arabic and the Quran step by step.\n\n- Noorani Qaida in 34 structured lessons, from letters to joined words\n- Arabic letter forms and the most frequent Quranic words\n- Surah reader with per-ayah audio (streamed from Quran Foundation, with credit)\n- Quran text: King Fahd Complex Hafs edition, unmodified, via quran.ws Quran Text (CC BY 4.0)\n- English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali interface\n- Works offline for lessons and text; audio streams when online.\n\nFree: Qaida lessons 1 to 8, 30 core word meanings and the first 10 frequent-word sets. Optional Pro unlocks lessons 9 to 17 and the remaining word lists, as a yearly subscription or a one-time lifetime purchase. The yearly subscription renews automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions.\n\nA learning aid. The recitation audio belongs to its reciter and Quran Foundation; the app credits both.\n\nApp languages: English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali."
   },
-  "plans": [
-    {
-      "id": "pro_yearly",
-      "type": "subscription",
-      "period": "yearly",
-      "priceUSD": 19.99
-    },
-    {
-      "id": "pro_yrdisc",
-      "type": "subscription",
-      "period": "yearly-welcome",
-      "priceUSD": 13.99
-    },
-    {
-      "id": "pro_lifetime",
-      "type": "lifetime",
-      "priceUSD": 39.99
-    },
-    {
-      "id": "pro_lifetime_discount",
-      "type": "lifetime-welcome",
-      "priceUSD": 27.99
-    }
-  ],
-  "held": false,
-  "status": [
-    {
-      "label": "Apple EULA/availability fix 2026-12-15",
-      "value": "Version 1.1.1 WAITING_FOR_REVIEW, build 16 VALID, releaseType MANUAL (was AFTER_APPROVAL). Labeled Terms of Use (EULA) + Privacy links now in App Store description all 9 locales (ar-SA bn-BD de-DE en-US es-ES fr-FR id tr ur-PK), PATCH 200 x9 run 49521504538; repo metadata sources updated PR #64. appAvailability was missing (404) -> created all territories 201 run 49521676347, verified 175/175 available incl TUR/USA, availableInNewTerritories=true, independent verify run 49521944195. Nothing manual."
-    },
-    {
-      "label": "حالة المراجعة 2026-12-13",
-      "value": "النسخة 1.1.1 (Apple 201 / Play 16) — Apple: REJECTED — submission UNRESOLVED_ISSUES (workflow 49080041519 / تأكيد 49080707007). Google Play: production completed (workflow 49080053130 / تأكيد 49080796026)، بعد أن كانت draft بتاريخ 2026-12-12. سبب رفض Apple غير مكشوف بالـAPI؛ النص في Resolution Center/الإيميل هو الدليل."
-    },
-    {
-      "label": "الحالة العامة (2026-12-12)",
-      "value": "الإصدار 1.1.1+16 — Google Play أُرسل للمراجعة، وApple جاهز بانتظار نشر إجابات App Privacy من طرفك ثم نرسله فورًا. 34 درسًا، المجاني 11/34، لا إعلانات أبدًا."
-    },
-    {
-      "label": "Google Play — الحالة",
-      "value": "أُرسل للمراجعة: production draft 1.1.1 (16) — صفة draft إلزامية لأول إصدار — والمنتجات الأربعة ACTIVE (تحقق حي play_state 49010461895)."
-    },
-    {
-      "label": "Apple — الحالة والخطوة المتبقية عليك",
-      "value": "النسخة 1.1.1 وبناء 16 VALID مرفق، والمنتجات كلها داخل إرسال موحّد واحد. المانع الوحيد: نشر إجابات App Privacy في App Store Connect (لا يوجد API). انشر الإجابات أدناه ثم أخبرنا فنعيد الإرسال فورًا لتُضاف النسخة لنفس الإرسال مع المنتجات."
-    },
-    {
-      "label": "Apple App Privacy — إجابات جاهزة للنسخ",
-      "value": "App Store Connect > Apps > Learn Quran: Noorani Qaida > App Privacy\nData collected: YES (RevenueCat purchases SDK only; no ads, no analytics, no account)\nTracking: NO\nPurchase History | Linked: No | Tracking: No | Purpose: App Functionality\nDevice ID | Linked: No | Tracking: No | Purpose: App Functionality\nNothing else collected. Privacy policy: https://roidnet.com/links/app-privacy.html"
-    },
-    {
-      "label": "الصور — مكتملة ومتحقق منها",
-      "value": "Apple: 9 لغات × 10 لقطات iPhone 6.7in + 10 iPad 12.9in مكتملة، header 3840x1646 وصور بحث 3840x2560 موضوعة لكل لغة. Google Play: 9 لغات × أيقونة + feature graphic + 8 لقطات هاتف + 8 لكل حجم تابلت (8 حد Play الأقصى)."
-    },
-    {
-      "label": "الأسعار (بعد دراسة منافسين)",
-      "value": "Yearly $19.99 · Yearly welcome $13.99 · Lifetime $39.99 · Lifetime welcome $27.99 — في المتجرين."
-    }
-  ],
-  "holdReason": "2026-12-12: Google Play production draft 1.1.1(16) sent for review (draft app, mandatory first-release draft; play_submit 49008661490, verified play_state 49010461895). Apple 1.1.1 build 16 VALID attached; combined reviewSubmission 6f2d60bb-7311-466a-8ada-c1d0c3267ad6 already contains both lifetime IAP versions, subscription group version and both subscription versions; adding the version is blocked only by unpublished App Privacy answers (STATE_ERROR.APP_DATA_USAGES_REQUIRED, asc_submit 49011451952). Publish App Privacy in ASC, then rerun asc_submit mode=submit. Images complete: Apple 10 iPhone 6.7in + 10 iPad 12.9in COMPLETE x9 locales, header + search placements x9; Play icon+feature+8 phone/7in/10in screenshots x9 locales (Play cap 8). No ads ever in this app.",
-  "appPrivacy": "# App Privacy answers — القاعدة النورانية (com.roidnet.nooraniqaida.learnquran)\n\nApp Store Connect > Apps > Learn Quran: Noorani Qaida > App Privacy.\nNo public API exists for this questionnaire; publish these answers in ASC.\n\n- Data collected: YES (only via RevenueCat purchases SDK; no ads, no\n  analytics, no tracking, no account).\n- Tracking: NO. The app does not track users.\n\nData types (both: NOT linked to identity, NOT used for tracking,\npurpose = App Functionality only):\n\n| Data type | Linked | Tracking | Purpose |\n|---|---|---|---|\n| Purchase History | No | No | App Functionality |\n| Device ID | No | No | App Functionality |\n\nNothing else is collected: no location, contacts, identifiers for\nadvertising, usage data, diagnostics, or user content. Lesson progress\nstays on device (SharedPreferences). This matches\nios/Runner/PrivacyInfo.xcprivacy (NSPrivacyTracking=false; PurchaseHistory\n+ DeviceID, linked=false, tracking=false, AppFunctionality).\n\nPrivacy policy: https://roidnet.com/links/app-privacy.html\n",
-  "quranSource": "Approved Quran text: quran.ws Quran Text (hafs.json, CC BY 4.0) - word-for-word identical to the King Fahd Complex Hafs 3.0 Madinah mushaf. Tanzil (tanzil.net, CC BY 3.0) is the fallback text and the word-list source. Owner approved quran.ws as the source for all RoidNet Quran apps on 6 Dec 2026; the release gate (tool/quran_gate.py) checks these exact file hashes.",
-  "quranSourceAr": "نص القرآن المعتمد: quran.ws Quran Text (hafs.json، رخصة CC BY 4.0) - مطابق كلمة بكلمة لمصحف المدينة برواية حفص عن عاصم من مجمع الملك فهد. نص تنزيل (tanzil.net، رخصة CC BY 3.0) هو النص الاحتياطي ومصدر قوائم الكلمات. اعتمد المالك quran.ws مصدراً لنص القرآن في كل تطبيقات رويد نت بتاريخ 6 ديسمبر 2026، وبوابة الإصدار تتحقق من بصمات هذه الملفات.",
-  "versionName": "1.1.1",
-  "versionCode": "16",
-  "pubspecName": "noorani_qaida",
-  "pubspecDescription": "Learn to read the Quran from zero: Noorani Qaida lessons, the Arabic alphabet, Quranic words and surah reading practice in 8 languages.",
-  "manifestLabel": "Noorani Qaida",
-  "manifestLabelRef": "@string/app_name",
-  "icon": "img/nooraniqaida.learnquran/icon.png",
-  "feature": "img/nooraniqaida.learnquran/feature.png",
-  "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
-  "screenshots": [
-    "img/nooraniqaida.learnquran/shot-1.png",
-    "img/nooraniqaida.learnquran/shot-2.png",
-    "img/nooraniqaida.learnquran/shot-3.png"
-  ],
-  "playCatSource": "board",
-  "appleCatSource": "board",
-  "tagsUnverified": [],
-  "tagsRepoDeclared": [],
-  "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
-  "repoUrl": "https://github.com/RoidNet-Ai/nooraniqaida.learnquran",
-  "dataSafetyCsv": true,
-  "priceTable": true,
-  "buildLabel": "1.1.1+16"
+  {
+   "loc": "ar",
+   "title": "القاعدة النورانية: تعلم القرآن",
+   "short": "دروس القاعدة النورانية والحروف العربية وقراءة القرآن.",
+   "full": "تعلّم قراءة العربية والقرآن خطوة بخطوة.\n\n- القاعدة النورانية في 17 درسًا مرتبًا، من الحروف إلى الكلمات المركبة\n- أشكال الحروف العربية وأكثر الكلمات القرآنية تكرارًا\n- قارئ سور مع صوت لكل آية (يُبث من Quran Foundation مع الإسناد)\n- النص القرآني: مصحف مجمع الملك فهد برواية حفص، دون تعديل، عبر quran.ws Quran Text ‏(CC BY 4.0)\n- واجهة بالإنجليزية والأردية والعربية والتركية والإندونيسية والفرنسية والألمانية والإسبانية والبنغالية\n- الدروس والنصوص تعمل دون إنترنت؛ والصوت يُبث عند الاتصال.\n\nمجاني: دروس القاعدة من 1 إلى 8، و30 كلمة أساسية بمعانيها، وأول 10 مجموعات من الكلمات الشائعة. يفتح Pro الاختياري الدروس من 9 إلى 17 وبقية قوائم الكلمات، باشتراك سنوي أو بشراء لمرة واحدة مدى الحياة. يتجدد الاشتراك السنوي تلقائياً ما لم يُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارته وإلغاؤه من إعدادات اشتراكات Google Play.\n\nأداة تعليمية. التلاوة لقارئها ولـQuran Foundation، والتطبيق يسندهما.\n\nلغات التطبيق: الإنجليزية والأردية والعربية والتركية والإندونيسية والفرنسية والألمانية والإسبانية والبنغالية."
+  },
+  {
+   "loc": "tr-TR",
+   "title": "Kuran Öğren: Nurani Kaide",
+   "short": "Nurani Kaide dersleri, Arapça harfler ve Kuran okuma.",
+   "full": "Arapça ve Kuran okumayı adım adım öğrenin.\n\n- 17 düzenli derste Nurani Kaide: harflerden birleşik kelimelere\n- Arapça harf biçimleri ve en sık geçen Kuran kelimeleri\n- Ayet ayet sesli sure okuyucu (Quran Foundation'dan, kaynak gösterilerek)\n- Kuran metni: Kral Fahd Külliyesi Hafs nüshası, değiştirilmemiş, quran.ws Quran Text (CC BY 4.0) üzerinden\n- İngilizce, Urduca, Arapça, Türkçe, Endonezce, Fransızca, Almanca, İspanyolca ve Bengalce arayüz\n- Dersler ve metinler çevrimdışı; ses çevrimiçi akışla.\n\nÜcretsiz: Kaide'nin 1 ile 8. dersleri, 30 temel kelime anlamı ve ilk 10 sık kullanılan kelime seti. İsteğe bağlı Pro, 9 ile 17. dersleri ve kalan kelime listelerini açar; yıllık abonelik veya tek seferlik ömür boyu satın alma olarak sunulur. Yıllık abonelik, yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir.\n\nBir öğrenme aracıdır. Tilavet okuyucusuna ve Quran Foundation'a aittir; uygulama ikisini de anar.\n\nUygulama dilleri: İngilizce, Urduca, Arapça, Türkçe, Endonezce, Fransızca, Almanca, İspanyolca ve Bengalce."
+  },
+  {
+   "loc": "bn",
+   "title": "কুরআন শিখুন: নূরানী কায়দা",
+   "short": "নূরানী কায়দার পাঠ, আরবি হরফ ও কুরআন পড়া।",
+   "full": "আরবি ও কুরআন পড়া ধাপে ধাপে শিখুন।\n\n- নূরানী কায়দা ১৭টি সাজানো পাঠে, হরফ থেকে যুক্ত শব্দ পর্যন্ত\n- আরবি হরফের আকৃতি ও কুরআনের সবচেয়ে বেশি ব্যবহৃত শব্দ\n- সূরা পাঠক, প্রতিটি আয়াতের অডিওসহ (Quran Foundation থেকে স্ট্রিম হয়, কৃতজ্ঞতাসহ)\n- কুরআনের পাঠ: কিং ফাহাদ কমপ্লেক্সের হাফস সংস্করণ, অপরিবর্তিত, quran.ws Quran Text (CC BY 4.0) থেকে\n- ইংরেজি, উর্দু, আরবি, তুর্কি, ইন্দোনেশীয়, ফরাসি, জার্মান, স্পেনীয় ও বাংলা ইন্টারফেস\n- পাঠ ও লেখা ইন্টারনেট ছাড়া চলে; অডিও অনলাইনে স্ট্রিম হয়।\n\nবিনামূল্যে ও প্রো\nবিনামূল্যে: কায়দার ১ থেকে ৮ পাঠ, ৩০টি মূল শব্দের অর্থ এবং ঘন ঘন ব্যবহৃত শব্দের প্রথম ১০টি সেট। ঐচ্ছিক Pro ৯ থেকে ১৭ পাঠ ও বাকি শব্দতালিকা খোলে, বার্ষিক সাবস্ক্রিপশন বা এককালীন আজীবন কেনার মাধ্যমে। বার্ষিক সাবস্ক্রিপশন স্বয়ংক্রিয়ভাবে নবায়ন হয় যদি নবায়নের অন্তত ২৪ ঘণ্টা আগে বাতিল না করা হয়, এবং Google Play সাবস্ক্রিপশনে এটি পরিচালনা বা বাতিল করা যায়।\n\nএকটি শেখার সহায়ক। তিলাওয়াতের অডিও কারী ও Quran Foundation-এর; অ্যাপ দুজনকেই উল্লেখ করে।\n\nঅ্যাপের ভাষা: ইংরেজি, উর্দু, আরবি, তুর্কি, ইন্দোনেশীয়, ফরাসি, জার্মান, স্পেনীয় ও বাংলা।"
+  },
+  {
+   "loc": "de",
+   "title": "Arabisches Alphabet & Koran",
+   "short": "Arabisches Alphabet lernen und Koran lesen lernen: 17 kurze Lektionen mit Quiz",
+   "full": "🌟 Arabisches Alphabet: Koran lesen lernen von Null an\n\nSie möchten den Koran lesen, kennen die Buchstaben aber noch nicht. Diese App beginnt beim allerersten Buchstaben und führt Sie mit kurzen Lektionen zum Koran selbst. Sie folgt der klassischen Noorani Qaida, sodass Sie zu Hause lernen können, ohne Lehrer neben sich und ohne Arabischkenntnisse. Anfänger, Kinder und Erwachsene, die neu beginnen, starten am selben Punkt.\n\n✅ 17 Lektionen nach der Noorani Qaida, vom ersten Buchstaben bis zu den Leseregeln\n✅ Das arabische Alphabet: alle 28 Buchstaben mit ihren vier Formen\n✅ Die häufigsten Wörter des Korans mit Quiz\n✅ Alle 114 Suren zum Lesen in derselben App\n✅ Ein Quiz nach jeder Lektion, eine Tagesserie und ein Wiederholungsquiz\n\n📖 Die Lektionen, Schritt für Schritt\n\nDie Noorani Qaida hat Generationen das Lesen beigebracht. Hier ist sie in kurze Lektionen geteilt, die in ein paar Minuten Ihres Tages passen. Zuerst lernen Sie die Buchstaben kennen, dann ihre Formen, dann die kurzen und langen Vokale. Danach folgen Tanwin, Sukun und Schadda, und die späteren Lektionen behandeln die Regeln für Nun und Mim sowie die Sonnen- und Mondbuchstaben. Jede Lektion endet mit einem kurzen Quiz, damit Sie wissen, wann Sie weitergehen können.\n\nDie Tagesserie hilft beim Dranbleiben.\n\n🔤 Das arabische Alphabet in jeder Form\n\nEin arabischer Buchstabe sieht am Wortanfang, in der Mitte und am Ende anders aus, und genau hier bleiben viele Anfänger hängen. Die Alphabetseite zeigt alle vier Formen jedes Buchstabens mit einem kurzen Hinweis zu den Lauten, die für Neulinge schwerer sind. Öffnen Sie sie neben einer Lektion, wenn Sie einen Buchstaben noch einmal ansehen möchten.\n\n📚 Wörter aus dem Koran\n\nWenn Sie Buchstaben lesen können, geht es mit Wörtern weiter. Die App lehrt die häufigsten Wortformen im Koran, gezählt aus dem Korantext selbst und in Sets zu 50 gruppiert. Eine kurze Liste sehr häufiger Wörter kommt mit Bedeutungen in einem Wort. Die Quizze prüfen Lesen und Bedeutung, sodass Ihr Wortschatz nach und nach wächst und Sie Wörter beim Lesen wiedererkennen.\n\n🕌 Alle 114 Suren lesen\n\nWenn Sie sich bereit fühlen, öffnen Sie den Koranleser. Alle 114 Suren stehen in osmanischer Schrift bereit, mit einem Rezitator für jeden Vers (Streaming, Internetverbindung nötig). Markieren Sie gelesene Verse, stellen Sie die Textgröße passend für Ihre Augen ein und wechseln Sie zwischen hellem und dunklem Modus. Die Seite bleibt ruhig und klar, damit der Text im Mittelpunkt steht.\n\n🆓 Kostenlos und Pro\n\nKostenlos: der vollständige Koranleser, die Lektionen 1 bis 8, die ersten 30 Kernwörter und die ersten 10 Sets häufiger Wörter. Pro schaltet die übrigen Lektionen frei und unterstützt die Weiterentwicklung. Wählen Sie ein Jahresabo (verlängert sich automatisch, bis Sie in den Einstellungen Ihres Google-Play-Kontos kündigen) oder einen einmaligen Lifetime-Kauf.\n\nℹ️ Gut zu wissen\n\nDiese App ist eine Lernhilfe. Die lateinischen Buchstaben für die Laute sind vereinfacht, und für genaue Aussprache und Tadschwid ist ein Lehrer weiterhin der sichere Weg. Korantext: König-Fahd-Komplex (Hafs), Tanzil, unverändert, über quran.ws Quran Text (CC BY 4.0). Audio: Quran Foundation (gestreamt). Keine Koranübersetzung enthalten. App-Sprachen: Englisch, Urdu, Arabisch, Türkisch, Indonesisch, Französisch, Deutsch, Spanisch und Bengalisch.\n\n💡 Warum Lernende diesen Weg mögen\n\nSie müssen das Alphabet nicht vor dem Start kennen, und jeder Schritt ist klein genug für einen Abend.\n\n✅ Große, klare arabische Schrift mit hellem und dunklem Modus\n✅ Buchstaben, Laute, Wörter und Verse an einem Ort\n✅ Oberfläche auf Englisch, Urdu, Arabisch, Türkisch, Indonesisch, Französisch, Deutsch, Spanisch und Bengalisch\n\n📲 Heute mit dem Lesen beginnen\n\nLaden Sie die App herunter, öffnen Sie die erste Lektion und lernen Sie heute die ersten Buchstaben. Gehen Sie in Ihrem eigenen Tempo.\n\nFor support and inquiries: info@roidnet.com"
+  },
+  {
+   "loc": "es-ES",
+   "title": "Qaida Nurania y Corán",
+   "short": "Aprende las letras árabes y lee el Corán paso a paso, con audio por aleya.",
+   "full": "Empieza por la primera letra y avanza hacia la lectura del Corán.\n\nAPRENDE\n- 17 lecciones cortas según la Qaida Nurania: las 28 letras, sus formas, vocales breves y largas, tanwin, sukun, shadda, reglas de la nun y la mim, letras solares y lunares.\n- Un cuestionario tras cada lección, una racha diaria y un cuestionario de repaso que recupera lo que fallaste.\n- Una página por letra con sus cuatro formas y una nota sobre los sonidos más difíciles.\n\nPALABRAS\n- Las formas de palabra más frecuentes del Corán, contadas en el propio texto coránico, en conjuntos de 50.\n- Una lista corta de palabras muy comunes con significados de una palabra, y cuestionarios de lectura y significado.\n\nLEE\n- Las 114 suras en escritura otomana, gratis, con un recitador para cada aleya (por streaming, requiere internet).\n- Marca las aleyas leídas y cambia el tamaño del texto.\n\nGRATIS Y PRO\nGratis: el lector completo del Corán, las lecciones 1 a 8 de la Qaida, las primeras 30 palabras básicas y los primeros 10 conjuntos de palabras frecuentes. Pro desbloquea el resto y apoya el desarrollo continuo. Elige el plan anual (se renueva automáticamente hasta que canceles en los ajustes de tu cuenta de la tienda) o una compra única de por vida.\n\nCONVIENE SABER\n- Es una ayuda de estudio. Las lecturas en letras latinas están simplificadas. Un maestro es lo mejor para la pronunciación y el tayuid exactos.\n- Texto coránico: Complejo del Rey Fahd (Hafs), Tanzil, sin modificar, vía quran.ws Quran Text (CC BY 4.0). Audio: Quran Foundation (en streaming).\n- No incluye traducción del Corán.\n- Idiomas: inglés, urdu, árabe, turco, indonesio, francés, alemán, español y bengalí."
+  },
+  {
+   "loc": "fr",
+   "title": "Apprendre le Coran: Qaida",
+   "short": "Leçons de Qaida Nourania, lettres arabes et lecture du Coran.",
+   "full": "Apprenez à lire l'arabe et le Coran pas à pas.\n\n- Qaida Nourania en 17 leçons structurées, des lettres aux mots liés\n- Formes des lettres arabes et mots coraniques les plus fréquents\n- Lecteur de sourates avec audio verset par verset (diffusé depuis Quran Foundation, avec mention)\n- Texte du Coran : édition Hafs du Complexe du Roi Fahd, non modifiée, via quran.ws Quran Text (CC BY 4.0)\n- Interface en anglais, ourdou, arabe, turc, indonésien, français, allemand, espagnol et bengali\n- Leçons et texte hors ligne ; l'audio est diffusé en ligne.\n\nGRATUIT ET PRO\nGratuit : les leçons 1 à 8 de la Qaida, 30 sens de mots essentiels et les 10 premières séries de mots fréquents. Pro, facultatif, débloque les leçons 9 à 17 et les listes de mots restantes, sous forme d'abonnement annuel ou d'achat unique à vie. L'abonnement annuel se renouvelle automatiquement sauf résiliation au moins 24 heures avant le renouvellement, et se gère ou s'annule dans les abonnements Google Play.\n\nUn outil d'apprentissage. L'audio de récitation appartient à son récitant et à Quran Foundation ; l'application mentionne les deux.\n\nLangues de l'application : anglais, ourdou, arabe, turc, indonésien, français, allemand, espagnol et bengali."
+  },
+  {
+   "loc": "id",
+   "title": "Belajar Quran: Noorani Qaida",
+   "short": "Pelajaran Noorani Qaida, huruf Arab dan membaca Quran.",
+   "full": "Belajar membaca bahasa Arab dan Al-Quran langkah demi langkah.\n\n- Noorani Qaida dalam 17 pelajaran terstruktur, dari huruf hingga kata tersambung\n- Bentuk huruf Arab dan kata-kata Al-Quran yang paling sering muncul\n- Pembaca surah dengan audio per ayat (streaming dari Quran Foundation, dengan kredit)\n- Teks Al-Quran: edisi Hafs Kompleks Raja Fahd, tanpa perubahan, melalui quran.ws Quran Text (CC BY 4.0)\n- Antarmuka Inggris, Urdu, Arab, Turki, Indonesia, Prancis, Jerman, Spanyol dan Bengali\n- Pelajaran dan teks bekerja offline; audio streaming saat online.\n\nGRATIS DAN PRO\nGratis: pelajaran Qaida 1 sampai 8, 30 arti kata inti, dan 10 set kata yang sering muncul pertama. Pro opsional membuka pelajaran 9 sampai 17 dan daftar kata sisanya, sebagai langganan tahunan atau pembelian seumur hidup sekali bayar. Langganan tahunan diperpanjang otomatis kecuali dibatalkan paling lambat 24 jam sebelum perpanjangan, dan bisa dikelola atau dibatalkan di langganan Google Play.\n\nAlat bantu belajar. Audio bacaan milik qari dan Quran Foundation; aplikasi mencantumkan keduanya.\n\nBahasa aplikasi: Inggris, Urdu, Arab, Turki, Indonesia, Prancis, Jerman, Spanyol, dan Bengali."
+  },
+  {
+   "loc": "ur",
+   "title": "قرآن سیکھیں: نورانی قاعدہ",
+   "short": "نورانی قاعدہ کے اسباق، عربی حروف اور قرآن پڑھنا۔",
+   "full": "عربی اور قرآن پڑھنا قدم بہ قدم سیکھیں۔\n\n- نورانی قاعدہ ۱۷ ترتیب وار اسباق میں، حروف سے ملے ہوئے الفاظ تک\n- عربی حروف کی شکلیں اور قرآن کے سب سے زیادہ آنے والے الفاظ\n- سورتوں کا ریڈر، ہر آیت کی آواز کے ساتھ (Quran Foundation سے اسٹریم ہوتی ہے، حوالے کے ساتھ)\n- قرآنی متن: مجمع الملک فہد کا نسخۂ حفص، بلا تبدیلی، quran.ws Quran Text (CC BY 4.0) کے ذریعے\n- انگریزی، اردو، عربی، ترکی، انڈونیشی، فرانسیسی، جرمن، ہسپانوی اور بنگالی انٹرفیس\n- اسباق اور متن بغیر انٹرنیٹ چلتے ہیں؛ آواز آن لائن اسٹریم ہوتی ہے۔\n\nمفت اور پرو\nمفت: قاعدہ کے اسباق ۱ تا ۸، ۳۰ بنیادی الفاظ کے معانی اور کثرت سے آنے والے الفاظ کے پہلے ۱۰ مجموعے۔ اختیاری Pro اسباق ۹ تا ۱۷ اور باقی فہرستیں کھولتا ہے، سالانہ رکنیت یا ایک بار کی تاحیات خریداری کے طور پر۔ سالانہ رکنیت خود بخود تجدید ہوتی ہے جب تک تجدید سے کم از کم ۲۴ گھنٹے پہلے منسوخ نہ کی جائے، اور اسے Google Play کی رکنیتوں میں سنبھالا یا منسوخ کیا جا سکتا ہے۔\n\nسیکھنے کا معاون۔ تلاوت کی آواز قاری اور Quran Foundation کی ہے؛ ایپ دونوں کا حوالہ دیتی ہے۔\n\nایپ کی زبانیں: انگریزی، اردو، عربی، ترکی، انڈونیشی، فرانسیسی، جرمن، ہسپانوی اور بنگالی۔"
+  }
+ ],
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Learn Quran: Noorani Qaida",
+   "subtitle": "Learn to read the Quran",
+   "keywords": "noorani qaida,learn quran,arabic letters,quran reading,tajweed,qaida",
+   "description": "Learn to read Arabic and the Quran step by step.\n\n- Noorani Qaida in 34 structured lessons, from letters to joined words\n- Arabic letter forms and the most frequent Quranic words\n- Surah reader with per-ayah audio (streamed from Quran Foundation, with credit)\n- Quran text: King Fahd Complex Hafs edition, unmodified, via quran.ws Quran Text (CC BY 4.0)\n- English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali interface\n- Works offline for lessons and text; audio streams when online.\n\nA learning aid. The recitation audio belongs to its reciter and Quran Foundation; the app credits both.\n\nApp languages: English, Urdu, Arabic, Turkish, Indonesian, French, German, Spanish and Bengali.",
+   "promotional_text": "Noorani Qaida lessons, Arabic letters and Quran reading."
+  },
+  {
+   "loc": "ar-SA",
+   "name": "القاعدة النورانية: تعلم القرآن",
+   "subtitle": "تعلم قراءة القرآن",
+   "keywords": "القاعدة النورانية,تعلم القرآن,الحروف العربية,قراءة القرآن,تجويد",
+   "description": "تعلّم قراءة العربية والقرآن خطوة بخطوة.\n\n- القاعدة النورانية في 17 درسًا مرتبًا، من الحروف إلى الكلمات المركبة\n- أشكال الحروف العربية وأكثر الكلمات القرآنية تكرارًا\n- قارئ سور مع صوت لكل آية (يُبث من Quran Foundation مع الإسناد)\n- النص القرآني: مصحف مجمع الملك فهد برواية حفص، دون تعديل، عبر quran.ws Quran Text ‏(CC BY 4.0)\n- واجهة بالإنجليزية والأردية والعربية والتركية والإندونيسية والفرنسية والألمانية والإسبانية والبنغالية\n- الدروس والنصوص تعمل دون إنترنت؛ والصوت يُبث عند الاتصال.\n\nأداة تعليمية. التلاوة لقارئها ولـQuran Foundation، والتطبيق يسندهما.\n\nلغات التطبيق: الإنجليزية والأردية والعربية والتركية والإندونيسية والفرنسية والألمانية والإسبانية والبنغالية.",
+   "promotional_text": "دروس القاعدة النورانية والحروف العربية وقراءة القرآن."
+  },
+  {
+   "loc": "bn",
+   "name": "কুরআন শিখুন: নূরানী কায়দা",
+   "subtitle": "আরবি হরফ ও কুরআন পড়া",
+   "keywords": "কুরআন,আরবি,হরফ,নূরানী,কায়দা,তাজবীদ,সূরা,আয়াত,শব্দ,শিক্ষা",
+   "description": "আরবি ও কুরআন পড়া ধাপে ধাপে শিখুন।\n\n- নূরানী কায়দা ১৭টি সাজানো পাঠে, হরফ থেকে যুক্ত শব্দ পর্যন্ত\n- আরবি হরফের আকৃতি ও কুরআনের সবচেয়ে বেশি ব্যবহৃত শব্দ\n- সূরা পাঠক, প্রতিটি আয়াতের অডিওসহ (Quran Foundation থেকে স্ট্রিম হয়, কৃতজ্ঞতাসহ)\n- কুরআনের পাঠ: কিং ফাহাদ কমপ্লেক্সের হাফস সংস্করণ, অপরিবর্তিত, quran.ws Quran Text (CC BY 4.0) থেকে\n- ইংরেজি, উর্দু, আরবি, তুর্কি, ইন্দোনেশীয়, ফরাসি, জার্মান, স্পেনীয় ও বাংলা ইন্টারফেস\n- পাঠ ও লেখা ইন্টারনেট ছাড়া চলে; অডিও অনলাইনে স্ট্রিম হয়।\n\nবিনামূল্যে ও প্রো\nবিনামূল্যে: কায়দার ১ থেকে ৮ পাঠ, ৩০টি মূল শব্দের অর্থ এবং ঘন ঘন ব্যবহৃত শব্দের প্রথম ১০টি সেট। ঐচ্ছিক Pro ৯ থেকে ১৭ পাঠ ও বাকি শব্দতালিকা খোলে, বার্ষিক সাবস্ক্রিপশন বা এককালীন আজীবন কেনার মাধ্যমে। বার্ষিক সাবস্ক্রিপশন স্বয়ংক্রিয়ভাবে নবায়ন হয় যদি নবায়নের অন্তত ২৪ ঘণ্টা আগে বাতিল না করা হয়, এবং App Store সেটিংসে এটি পরিচালনা বা বাতিল করা যায়।\n\nএকটি শেখার সহায়ক। তিলাওয়াতের অডিও কারী ও Quran Foundation-এর; অ্যাপ দুজনকেই উল্লেখ করে।\n\nঅ্যাপের ভাষা: ইংরেজি, উর্দু, আরবি, তুর্কি, ইন্দোনেশীয়, ফরাসি, জার্মান, স্পেনীয় ও বাংলা।",
+   "promotional_text": "প্রথম হরফ থেকেই কুরআন পড়া শিখুন। ১৭টি ছোট পাঠ, আরবি বর্ণমালা এবং ১১৪টি সূরার জন্য একটি শান্ত পাঠক।"
+  },
+  {
+   "loc": "de",
+   "name": "Arabisches Alphabet & Koran",
+   "subtitle": "Schritt für Schritt lesen",
+   "keywords": "tadschwid,buchstaben,anfänger,lektionen,sure,vers,wörter,kinder,vokale,tanwin,qaida,noorani,iqra",
+   "description": "Arabisches Alphabet: Koran lesen lernen ab dem ersten Buchstaben.\n\nEin ruhiger Weg, Schritt für Schritt, um das arabische Alphabet zu lernen und dann den Koran zu lesen. Sie brauchen weder Lehrer noch Arabischkenntnisse. Sie lernen die Buchstaben, dann die Laute, dann lesen Sie.\n\nLEKTIONEN\n- 17 kurze Lektionen nach der Noorani Qaida\n- Das arabische Alphabet mit den vier Formen jedes Buchstabens\n- Ein Quiz nach jeder Lektion, eine Tagesserie und ein Wiederholungsquiz\n\nWÖRTER\n- Lernen Sie die häufigsten Koranwörter\n- Quizze zu Lesen und Bedeutung\n\nLESEN\n- Alle 114 Suren in uthmanischer Schrift\n- Ein Rezitator für jeden Vers, per Streaming\n- Markieren Sie Gelesenes und stellen Sie die Textgröße ein\n- Oberfläche auf Englisch, Urdu, Arabisch, Türkisch, Indonesisch, Französisch, Deutsch, Spanisch und Bengalisch\n\nGUT ZU WISSEN\nDiese App ist eine Lernhilfe. Für genaue Aussprache und Tadschwid ist ein Lehrer der sichere Weg. Korantext: König-Fahd-Komplex (Hafs), unverändert, über quran.ws Quran Text (CC BY 4.0). Audio: Quran Foundation (gestreamt). Keine Koranübersetzung enthalten.\n\nSupport: info@roidnet.com\nNutzungsbedingungen: https://roidnet.com/links/app-terms.html\n\nApp-Sprachen: Englisch, Urdu, Arabisch, Türkisch, Indonesisch, Französisch, Deutsch, Spanisch und Bengalisch.",
+   "promotional_text": "Lernen Sie den Koran ab dem ersten Buchstaben zu lesen. 17 kurze Lektionen, das arabische Alphabet und ein ruhiger Leser für alle 114 Suren."
+  },
+  {
+   "loc": "es-ES",
+   "name": "Qaida Nurania y Corán",
+   "subtitle": "Aprende a leer el Corán",
+   "keywords": "nurani,coran,arabe,letras,taywid,lecciones,sura,versiculo,palabras,principiantes",
+   "description": "Empieza por la primera letra y avanza hacia la lectura del Corán.\n\nAPRENDE\n- 17 lecciones cortas según la Qaida Nurania: las 28 letras, sus formas, vocales breves y largas, tanwin, sukun, shadda, reglas de la nun y la mim, letras solares y lunares.\n- Un cuestionario tras cada lección, una racha diaria y un cuestionario de repaso que recupera lo que fallaste.\n- Una página por letra con sus cuatro formas y una nota sobre los sonidos más difíciles.\n\nPALABRAS\n- Las formas de palabra más frecuentes del Corán, contadas en el propio texto coránico, en conjuntos de 50.\n- Una lista corta de palabras muy comunes con significados de una palabra, y cuestionarios de lectura y significado.\n\nLEE\n- Las 114 suras en escritura otomana, gratis, con un recitador para cada aleya (por streaming, requiere internet).\n- Marca las aleyas leídas y cambia el tamaño del texto.\n\nGRATIS Y PRO\nGratis: el lector completo del Corán, las lecciones 1 a 8 de la Qaida, las primeras 30 palabras básicas y los primeros 10 conjuntos de palabras frecuentes. Pro desbloquea el resto y apoya el desarrollo continuo. Elige el plan anual (se renueva automáticamente hasta que canceles en los ajustes de tu cuenta de la tienda) o una compra única de por vida.\n\nCONVIENE SABER\n- Es una ayuda de estudio. Las lecturas en letras latinas están simplificadas. Un maestro es lo mejor para la pronunciación y el tayuid exactos.\n- Texto coránico: Complejo del Rey Fahd (Hafs), Tanzil, sin modificar, vía quran.ws Quran Text (CC BY 4.0). Audio: Quran Foundation (en streaming).\n- No incluye traducción del Corán.\n- Idiomas: inglés, urdu, árabe, turco, indonesio, francés, alemán, español y bengalí",
+   "promotional_text": "Aprende a leer el Corán desde la primera letra. 17 lecciones cortas, el alfabeto árabe y un lector tranquilo para las 114 suras."
+  },
+  {
+   "loc": "fr",
+   "name": "Alphabet arabe et Coran",
+   "subtitle": "Apprenez à lire, pas à pas",
+   "keywords": "tajwid,lettres,débutant,leçons,sourate,verset,mots,enfant,voyelles,tanwin,iqra",
+   "description": "Alphabet arabe : apprenez à lire le Coran dès la première lettre.\n\nUn chemin calme, pas à pas, pour apprendre l'alphabet arabe puis lire le Coran. Pas besoin de professeur ni d'arabe pour commencer. Vous apprenez les lettres, puis les sons, puis vous lisez.\n\nLEÇONS\n- 17 leçons courtes qui suivent le Noorani Qaida\n- L'alphabet arabe avec les quatre formes de chaque lettre\n- Un quiz après chaque leçon, une série quotidienne et un quiz de révision\n\nMOTS\n- Apprenez les mots du Coran les plus fréquents\n- Quiz de lecture et de sens\n\nLECTURE\n- Les 114 sourates en écriture uthmani\n- Un récitateur pour chaque verset, en streaming\n- Marquez ce que vous avez lu et réglez la taille du texte\n- Interface en anglais, ourdou, arabe, turc, indonésien, français, allemand, espagnol et bengali\n\nÀ SAVOIR\nCette application est une aide à l'apprentissage. Pour la prononciation exacte et le tajwid, un enseignant reste la voie sûre. Texte du Coran : édition Hafs du Complexe du Roi Fahd, non modifiée, via quran.ws Quran Text (CC BY 4.0). Audio : Quran Foundation (en streaming). Aucune traduction du Coran n'est incluse.\n\nGRATUIT ET PRO\nGratuit : les leçons 1 à 8 de la Qaida, 30 sens de mots essentiels et les 10 premières séries de mots fréquents. Pro, facultatif, débloque les leçons 9 à 17 et les listes de mots restantes, sous forme d'abonnement annuel ou d'achat unique à vie. L'abonnement annuel se renouvelle automatiquement sauf résiliation au moins 24 heures avant le renouvellement, et se gère ou s'annule dans les réglages de votre compte App Store.\n\nAssistance : info@roidnet.com\nConditions d'utilisation : https://roidnet.com/links/app-terms.html\n\nLangues de l'application : anglais, ourdou, arabe, turc, indonésien, français, allemand, espagnol et bengali.",
+   "promotional_text": "Apprenez à lire le Coran dès la première lettre. 17 leçons courtes, l'alphabet arabe et un lecteur calme pour les 114 sourates."
+  },
+  {
+   "loc": "id-ID",
+   "name": "Belajar Quran: Noorani Qaida",
+   "subtitle": "Belajar baca Al-Quran",
+   "keywords": "noorani qaida,belajar quran,huruf hijaiyah,membaca quran,tajwid",
+   "description": "Belajar membaca bahasa Arab dan Al-Quran langkah demi langkah.\n\n- Noorani Qaida dalam 17 pelajaran terstruktur, dari huruf hingga kata tersambung\n- Bentuk huruf Arab dan kata-kata Al-Quran yang paling sering muncul\n- Pembaca surah dengan audio per ayat (streaming dari Quran Foundation, dengan kredit)\n- Teks Al-Quran: edisi Hafs Kompleks Raja Fahd, tanpa perubahan, melalui quran.ws Quran Text (CC BY 4.0)\n- Antarmuka Inggris, Arab, Turki dan Indonesia\n- Pelajaran dan teks bekerja offline; audio streaming saat online.\n- Antarmuka Inggris, Urdu, Arab, Turki, Indonesia, Prancis, Jerman, Spanyol dan Bengali\n\nGRATIS DAN PRO\nGratis: pelajaran Qaida 1 sampai 8, 30 arti kata inti, dan 10 set kata yang sering muncul pertama. Pro opsional membuka pelajaran 9 sampai 17 dan daftar kata sisanya, sebagai langganan tahunan atau pembelian seumur hidup sekali bayar. Langganan tahunan diperpanjang otomatis kecuali dibatalkan paling lambat 24 jam sebelum perpanjangan, dan bisa dikelola atau dibatalkan di pengaturan akun App Store Anda.\n\nAlat bantu belajar. Audio bacaan milik qari dan Quran Foundation; aplikasi mencantumkan keduanya.\n\nBahasa aplikasi: Inggris, Urdu, Arab, Turki, Indonesia, Prancis, Jerman, Spanyol, dan Bengali.",
+   "promotional_text": "Pelajaran Noorani Qaida, huruf Arab dan membaca Quran."
+  },
+  {
+   "loc": "tr",
+   "name": "Kuran Öğren: Nurani Kaide",
+   "subtitle": "Kuran okumayı öğren",
+   "keywords": "nurani kaide,kuran öğren,arapça harfler,kuran okuma,tecvid",
+   "description": "Arapça ve Kuran okumayı adım adım öğrenin.\n\n- 17 düzenli derste Nurani Kaide: harflerden birleşik kelimelere\n- Arapça harf biçimleri ve en sık geçen Kuran kelimeleri\n- Ayet ayet sesli sure okuyucu (Quran Foundation'dan, kaynak gösterilerek)\n- Kuran metni: Kral Fahd Külliyesi Hafs nüshası, değiştirilmemiş, quran.ws Quran Text (CC BY 4.0) üzerinden\n- İngilizce, Urduca, Arapça, Türkçe, Endonezce, Fransızca, Almanca, İspanyolca ve Bengalce arayüz\n- Dersler ve metinler çevrimdışı; ses çevrimiçi akışla.\n\nBir öğrenme aracıdır. Tilavet okuyucusuna ve Quran Foundation'a aittir; uygulama ikisini de anar.\n\nUygulama dilleri: İngilizce, Urduca, Arapça, Türkçe, Endonezce, Fransızca, Almanca, İspanyolca ve Bengalce.",
+   "promotional_text": "Nurani Kaide dersleri, Arapça harfler ve Kuran okuma."
+  },
+  {
+   "loc": "ur",
+   "name": "نورانی قاعدہ: قرآن سیکھیں",
+   "subtitle": "عربی حروف اور پڑھائی",
+   "keywords": "تجوید,مبتدی,اسباق,سورت,آیت,الفاظ,بچے,حرکات,تنوین,تلاوت,الف ب,ہجا",
+   "description": "نورانی قاعدہ: پہلے حرف سے قرآن پڑھنا سیکھیں۔\n\nقرآن پڑھنا سیکھنے کا ایک پرسکون، قدم بہ قدم راستہ۔ شروع کرنے کے لیے استاد یا عربی ضروری نہیں۔ آپ پہلے حروف، پھر آوازیں سیکھتے ہیں، پھر پڑھتے ہیں۔\n\nاسباق\n- نورانی قاعدہ کے مطابق 17 مختصر اسباق\n- ہر حرف کی چار شکلوں کے ساتھ عربی حروف\n- ہر سبق کے بعد کوئز، روزانہ سلسلہ اور دہرائی کا کوئز\n\nالفاظ\n- قرآن کے سب سے زیادہ آنے والے الفاظ سیکھیں\n- پڑھنے اور معنی کے کوئز\n\nپڑھیں\n- تمام 114 سورتیں عثمانی رسم الخط میں\n- ہر آیت کے لیے قاری، انٹرنیٹ پر اسٹریمنگ\n- پڑھا ہوا نشان زد کریں اور متن کا سائز طے کریں\n- انگریزی، اردو، عربی، ترکی، انڈونیشی، فرانسیسی، جرمن، ہسپانوی اور بنگالی انٹرفیس\n\nجاننا ضروری ہے\nیہ ایپ سیکھنے میں مددگار ہے۔ درست تلفظ اور تجوید کے لیے استاد محفوظ راستہ ہے۔ قرآن کا متن: مجمع الملک فہد کا نسخۂ حفص، بلا تبدیلی، quran.ws Quran Text (CC BY 4.0) کے ذریعے۔ آڈیو: Quran Foundation سے اسٹریم ہوتی ہے۔ قرآن کا ترجمہ شامل نہیں۔\n\nمفت اور پرو\nمفت: قاعدہ کے اسباق ۱ تا ۸، ۳۰ بنیادی الفاظ کے معانی اور کثرت سے آنے والے الفاظ کے پہلے ۱۰ مجموعے۔ اختیاری Pro اسباق ۹ تا ۱۷ اور باقی فہرستیں کھولتا ہے، سالانہ رکنیت یا ایک بار کی تاحیات خریداری کے طور پر۔ سالانہ رکنیت خود بخود تجدید ہوتی ہے جب تک تجدید سے کم از کم ۲۴ گھنٹے پہلے منسوخ نہ کی جائے، اور اسے App Store کی ترتیبات میں سنبھالا یا منسوخ کیا جا سکتا ہے۔\n\nFor support: info@roidnet.com\nTerms of Use: https://roidnet.com/links/app-terms.html\n\nایپ کی زبانیں: انگریزی، اردو، عربی، ترکی، انڈونیشی، فرانسیسی، جرمن، ہسپانوی اور بنگالی۔",
+   "promotional_text": "پہلے حرف سے قرآن پڑھنا سیکھیں۔ 17 مختصر اسباق، عربی حروف اور 114 سورتوں کے لیے پرسکون ریڈر۔"
+  }
+ ],
+ "admob": {
+  "android": [],
+  "ios": []
+ },
+ "plans": [
+  {
+   "id": "pro_yearly",
+   "type": "subscription",
+   "period": "yearly",
+   "priceUSD": 19.99
+  },
+  {
+   "id": "pro_yrdisc",
+   "type": "subscription",
+   "period": "yearly-welcome",
+   "priceUSD": 13.99
+  },
+  {
+   "id": "pro_lifetime",
+   "type": "lifetime",
+   "priceUSD": 39.99
+  },
+  {
+   "id": "pro_lifetime_discount",
+   "type": "lifetime-welcome",
+   "priceUSD": 27.99
+  }
+ ],
+ "held": false,
+ "status": [
+  {
+   "label": "Apple EULA/availability fix 2026-12-15",
+   "value": "Version 1.1.1 WAITING_FOR_REVIEW, build 16 VALID, releaseType MANUAL (was AFTER_APPROVAL). Labeled Terms of Use (EULA) + Privacy links now in App Store description all 9 locales (ar-SA bn-BD de-DE en-US es-ES fr-FR id tr ur-PK), PATCH 200 x9 run 49521504538; repo metadata sources updated PR #64. appAvailability was missing (404) -> created all territories 201 run 49521676347, verified 175/175 available incl TUR/USA, availableInNewTerritories=true, independent verify run 49521944195. Nothing manual."
+  },
+  {
+   "label": "حالة المراجعة 2026-12-13",
+   "value": "النسخة 1.1.1 (Apple 201 / Play 16) — Apple: REJECTED — submission UNRESOLVED_ISSUES (workflow 49080041519 / تأكيد 49080707007). Google Play: production completed (workflow 49080053130 / تأكيد 49080796026)، بعد أن كانت draft بتاريخ 2026-12-12. سبب رفض Apple غير مكشوف بالـAPI؛ النص في Resolution Center/الإيميل هو الدليل."
+  },
+  {
+   "label": "الحالة العامة (2026-12-12)",
+   "value": "الإصدار 1.1.1+16 — Google Play أُرسل للمراجعة، وApple جاهز بانتظار نشر إجابات App Privacy من طرفك ثم نرسله فورًا. 34 درسًا، المجاني 11/34، لا إعلانات أبدًا."
+  },
+  {
+   "label": "Google Play — الحالة",
+   "value": "أُرسل للمراجعة: production draft 1.1.1 (16) — صفة draft إلزامية لأول إصدار — والمنتجات الأربعة ACTIVE (تحقق حي play_state 49010461895)."
+  },
+  {
+   "label": "Apple — الحالة والخطوة المتبقية عليك",
+   "value": "النسخة 1.1.1 وبناء 16 VALID مرفق، والمنتجات كلها داخل إرسال موحّد واحد. المانع الوحيد: نشر إجابات App Privacy في App Store Connect (لا يوجد API). انشر الإجابات أدناه ثم أخبرنا فنعيد الإرسال فورًا لتُضاف النسخة لنفس الإرسال مع المنتجات."
+  },
+  {
+   "label": "Apple App Privacy — إجابات جاهزة للنسخ",
+   "value": "App Store Connect > Apps > Learn Quran: Noorani Qaida > App Privacy\nData collected: YES (RevenueCat purchases SDK only; no ads, no analytics, no account)\nTracking: NO\nPurchase History | Linked: No | Tracking: No | Purpose: App Functionality\nDevice ID | Linked: No | Tracking: No | Purpose: App Functionality\nNothing else collected. Privacy policy: https://roidnet.com/links/app-privacy.html"
+  },
+  {
+   "label": "الصور — مكتملة ومتحقق منها",
+   "value": "Apple: 9 لغات × 10 لقطات iPhone 6.7in + 10 iPad 12.9in مكتملة، header 3840x1646 وصور بحث 3840x2560 موضوعة لكل لغة. Google Play: 9 لغات × أيقونة + feature graphic + 8 لقطات هاتف + 8 لكل حجم تابلت (8 حد Play الأقصى)."
+  },
+  {
+   "label": "الأسعار (بعد دراسة منافسين)",
+   "value": "Yearly $19.99 · Yearly welcome $13.99 · Lifetime $39.99 · Lifetime welcome $27.99 — في المتجرين."
+  }
+ ],
+ "holdReason": "2026-12-12: Google Play production draft 1.1.1(16) sent for review (draft app, mandatory first-release draft; play_submit 49008661490, verified play_state 49010461895). Apple 1.1.1 build 16 VALID attached; combined reviewSubmission 6f2d60bb-7311-466a-8ada-c1d0c3267ad6 already contains both lifetime IAP versions, subscription group version and both subscription versions; adding the version is blocked only by unpublished App Privacy answers (STATE_ERROR.APP_DATA_USAGES_REQUIRED, asc_submit 49011451952). Publish App Privacy in ASC, then rerun asc_submit mode=submit. Images complete: Apple 10 iPhone 6.7in + 10 iPad 12.9in COMPLETE x9 locales, header + search placements x9; Play icon+feature+8 phone/7in/10in screenshots x9 locales (Play cap 8). No ads ever in this app.",
+ "appPrivacy": "# App Privacy answers — القاعدة النورانية (com.roidnet.nooraniqaida.learnquran)\n\nApp Store Connect > Apps > Learn Quran: Noorani Qaida > App Privacy.\nNo public API exists for this questionnaire; publish these answers in ASC.\n\n- Data collected: YES (only via RevenueCat purchases SDK; no ads, no\n  analytics, no tracking, no account).\n- Tracking: NO. The app does not track users.\n\nData types (both: NOT linked to identity, NOT used for tracking,\npurpose = App Functionality only):\n\n| Data type | Linked | Tracking | Purpose |\n|---|---|---|---|\n| Purchase History | No | No | App Functionality |\n| Device ID | No | No | App Functionality |\n\nNothing else is collected: no location, contacts, identifiers for\nadvertising, usage data, diagnostics, or user content. Lesson progress\nstays on device (SharedPreferences). This matches\nios/Runner/PrivacyInfo.xcprivacy (NSPrivacyTracking=false; PurchaseHistory\n+ DeviceID, linked=false, tracking=false, AppFunctionality).\n\nPrivacy policy: https://roidnet.com/links/app-privacy.html\n",
+ "quranSource": "Approved Quran text: quran.ws Quran Text (hafs.json, CC BY 4.0) - word-for-word identical to the King Fahd Complex Hafs 3.0 Madinah mushaf. Tanzil (tanzil.net, CC BY 3.0) is the fallback text and the word-list source. Owner approved quran.ws as the source for all RoidNet Quran apps on 6 Dec 2026; the release gate (tool/quran_gate.py) checks these exact file hashes.",
+ "quranSourceAr": "نص القرآن المعتمد: quran.ws Quran Text (hafs.json، رخصة CC BY 4.0) - مطابق كلمة بكلمة لمصحف المدينة برواية حفص عن عاصم من مجمع الملك فهد. نص تنزيل (tanzil.net، رخصة CC BY 3.0) هو النص الاحتياطي ومصدر قوائم الكلمات. اعتمد المالك quran.ws مصدراً لنص القرآن في كل تطبيقات رويد نت بتاريخ 6 ديسمبر 2026، وبوابة الإصدار تتحقق من بصمات هذه الملفات.",
+ "versionName": "1.1.1",
+ "versionCode": "16",
+ "pubspecName": "noorani_qaida",
+ "pubspecDescription": "Learn to read the Quran from zero: Noorani Qaida lessons, the Arabic alphabet, Quranic words and surah reading practice in 8 languages.",
+ "manifestLabel": "Noorani Qaida",
+ "manifestLabelRef": "@string/app_name",
+ "icon": "img/nooraniqaida.learnquran/icon.png",
+ "feature": "img/nooraniqaida.learnquran/feature.png",
+ "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
+ "screenshots": [
+  "img/nooraniqaida.learnquran/shot-1.png",
+  "img/nooraniqaida.learnquran/shot-2.png",
+  "img/nooraniqaida.learnquran/shot-3.png"
+ ],
+ "playCatSource": "board",
+ "appleCatSource": "board",
+ "tagsUnverified": [],
+ "tagsRepoDeclared": [],
+ "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
+ "repoUrl": "https://github.com/RoidNet-Ai/nooraniqaida.learnquran",
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/nooraniqaida.learnquran.csv",
+ "priceTable": true,
+ "buildLabel": "1.1.1+16",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "phone": "+905510185488"
 }
