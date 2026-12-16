@@ -165,7 +165,7 @@
  "tagsRepoDeclared": [],
  "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
  "repoUrl": "https://github.com/RoidNet-Ai/turkishforarabic",
- "dataSafetyCsv": true,
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/turkishforarabic.csv",
  "priceTable": true,
  "buildLabel": "1.3.5+28",
  "terms": "https://roidnet.com/links/app-terms.html",

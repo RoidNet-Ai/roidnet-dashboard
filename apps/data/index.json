@@ -31,7 +31,7 @@
   "ar": "تعلم العربية للناطقين بغيرها",
   "name": "Learn Arabic: Alphabet to Talk",
   "package": "com.roidnet.learnarabic",
-  "version": "1.1.1+20",
+  "version": "1.1.1+21",
   "icon": "img/learnarabic/icon.png",
   "current": true
  },
@@ -40,7 +40,7 @@
   "ar": "القاعدة النورانية: تعلم القرآن",
   "name": "Learn Quran: Noorani Qaida",
   "package": "com.roidnet.nooraniqaida.learnquran",
-  "version": "1.0.0+2",
+  "version": "1.1.1+16",
   "icon": "img/nooraniqaida.learnquran/icon.png",
   "current": true
  },
@@ -49,7 +49,7 @@
   "ar": "امتحان رخصة القيادة في تركيا",
   "name": "Turkey Driving Test 2027",
   "package": "com.roidnet.ehliyetsinav",
-  "version": "1.0.0+2",
+  "version": "1.0.6+22",
   "icon": "img/ehliyetsinav/icon.png",
   "current": true
  },
@@ -85,7 +85,7 @@
   "ar": "تعلم التركية للعرب من الصفر",
   "name": "Turkish for Arabic Speakers",
   "package": "com.roidnet.turkishforarabic",
-  "version": "1.3.4+27",
+  "version": "1.3.5+28",
   "icon": "img/turkishforarabic/icon.png",
   "current": true
  },
@@ -182,7 +182,7 @@
   "ar": "تحويل الصور إلى بي دي إف",
   "name": "Photo to PDF & Compress",
   "package": "com.roidnet.photo.pdf.scan",
-  "version": "1.0.0+3",
+  "version": "1.0.3+6",
   "current": true
  },
  {
@@ -190,7 +190,7 @@
   "ar": "جدول تنظيف البيت",
   "name": "Cleaning Schedule by Room",
   "package": "com.roidnet.home.cleaning.rotation",
-  "version": "1.0.0+3",
+  "version": "1.1.1+5",
   "current": true
  },
  {
