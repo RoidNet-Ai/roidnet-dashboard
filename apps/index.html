@@ -153,8 +153,8 @@ function playSec(a){
   if(tags.length){
     h+=`<div class="l">الوسوم (Tags) — اضغط أي وسم لنسخه، بالإنجليزية كما في Play Console</div><div class="tags">${tags.map(t=>`<button class="tag cp" data-i="${vals.push(t)-1}">${esc(t)}</button>`).join("")}</div><button class="cp alltags" data-i="${vals.push(tags.join("\n"))-1}">نسخ كل الوسوم</button>`;
   }
-  if(/health/i.test(cat))h+=ynField("إقرار التطبيقات الصحية (Health apps declaration)","No — ليس تطبيقًا صحيًا/طبيًا");
-  if(/finance/i.test(cat))h+=ynField("إقرار الميزات المالية (Financial features declaration)","No — لا بنك ولا قروض ولا دفع ولا استثمار");
+  if(/health/i.test(cat))h+=ynField("إقرار التطبيقات الصحية (Health apps declaration)",a.healthDeclaration||"No — ليس تطبيقًا صحيًا/طبيًا");
+  if(/finance/i.test(cat))h+=ynField("إقرار الميزات المالية (Financial features declaration)",a.financeDeclaration||"No — لا بنك ولا قروض ولا دفع ولا استثمار");
   const ans=Array.isArray(a.playAnswers)?a.playAnswers:[];
   h+=ans.map(x=>ynField(PLAY_LABELS[x.key]||x.key,x.value,x.note)).join("");
   if(!ans.length)h+=`<div class="note empty">إجابات أسئلة Play التفصيلية غير موثقة هنا بعد؛ التصنيف والوسوم وملف Data Safety جاهزون.</div>`;
