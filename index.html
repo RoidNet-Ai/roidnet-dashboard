@@ -35,12 +35,12 @@ main{max-width:1100px;margin:14px auto;padding:0 14px 30px}
 <script>
 const CUR=["securityplusprep","budgetplanner","awscloudpractitioner","travel.packinglist","mealplangrocerylist","islamicquiz","walkingplan","home.cleaning.rotation","photo.pdf.scan","bedtimestories"];
 const G={done:{t:"منتهي نهائيًا",c:"b-done"},cur:{t:"شغالين عليها حاليًا",c:"b-cur"},rest:{t:"باقي التطبيقات",c:"b-rest"}};
-let apps=[],filter="all",q="",shown=240;
+let apps=[],filter="cur",q="",shown=240;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function grp(a){return a.rest?"rest":CUR.includes(a.id)?"cur":"done"}
 function render(){
  const counts={all:apps.length,done:0,cur:0,rest:0};apps.forEach(a=>counts[grp(a)]++);
- document.getElementById("filters").innerHTML=[["all","الكل"],["done","منتهي نهائيًا"],["cur","شغالين عليها حاليًا"],["rest","باقي التطبيقات"]]
+ document.getElementById("filters").innerHTML=[["cur","شغالين عليها حاليًا"],["all","الكل"],["done","منتهي نهائيًا"],["rest","باقي التطبيقات"]]
   .map(([k,t])=>`<button class="fbtn ${filter===k?"on":""}" data-f="${k}">${t} <span class="n">${counts[k]}</span></button>`).join("");
  const list=apps.filter(a=>(filter==="all"||grp(a)===filter)&&(!q||(a.ar+" "+a.name+" "+a.package+" "+a.id).toLowerCase().includes(q)));
  document.getElementById("grid").innerHTML=list.slice(0,shown).map(a=>{const g=G[grp(a)],suf=a.package.replace(/^com\.roidnet\./,"");
