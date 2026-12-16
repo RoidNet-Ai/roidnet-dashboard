@@ -7,29 +7,29 @@
 <title>بيانات التطبيقات</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f6f7f9;color:#111;font:19px/1.7 "Almarai",system-ui,sans-serif;padding:16px}
-main{max-width:760px;margin:0 auto}
-h1{font-size:27px;margin:8px 0 4px}
-h2{font-size:23px;margin:0 0 10px}
-.sub{color:#555;margin:0 0 16px}
+body{margin:0;background:#fff;color:#111;font:18px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:26px;margin:0 0 2px}
+h2{font-size:21px;margin:34px 0 4px;padding-bottom:6px;border-bottom:2px solid #111}
+.sub{color:#666;margin:0 0 14px;font-size:16px}
 a{color:#0b57d0}
-.back{display:inline-block;margin-bottom:10px;font-size:20px}
-.apps{display:grid;gap:12px}
-.appbtn{display:block;background:#fff;border:2px solid #d1d5db;border-radius:14px;padding:16px;text-decoration:none;color:#111}
-.appbtn b{display:block;font-size:22px}
-.appbtn span{display:block;color:#555;font-size:16px;direction:ltr;text-align:right}
-.sec{background:#fff;border:3px solid #6b7280;border-radius:14px;padding:16px;margin:18px 0}
-.sec.apple{border-color:#0b57d0;background:#f1f6ff}
-.sec.play{border-color:#0f9d58;background:#f1faf5}
-.f{background:#fff;border:1px solid #c9ced6;border-radius:10px;padding:12px;margin:10px 0}
-.l{font-size:16px;font-weight:700;color:#444;margin-bottom:4px}
-.v{font-size:19px;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;background:#fafafa;border:1px solid #e5e7eb;border-radius:8px;padding:9px}
+.back{display:inline-block;margin-bottom:14px;font-size:17px;text-decoration:none}
+.search{width:100%;font:inherit;padding:12px 14px;border:1.5px solid #bbb;border-radius:10px;margin:6px 0 14px}
+.appbtn{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 4px;border-bottom:1px solid #e5e5e5;text-decoration:none;color:#111}
+.appbtn b{font-size:19px;font-weight:600}
+.appbtn span{color:#777;font-size:14px;direction:ltr;white-space:nowrap}
+.f{padding:12px 0;border-bottom:1px solid #eee}
+.l{font-size:15px;color:#555;margin-bottom:5px}
+.row{display:flex;gap:8px;align-items:stretch}
+.v{flex:1;min-width:0;background:#f7f7f7;border:1px solid #e2e2e2;border-radius:8px;padding:10px 12px;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;font-size:17px}
 .v.ltr{direction:ltr;text-align:left}
-.note{font-size:16px;color:#333;background:#fff;border:1px dashed #999;border-radius:8px;padding:9px;margin:8px 0;white-space:pre-wrap;word-break:break-word}
-button.cp,a.dl{display:block;width:100%;margin-top:9px;min-height:52px;line-height:52px;text-align:center;font:700 20px "Almarai",system-ui,sans-serif;border:0;border-radius:10px;background:#111;color:#fff;cursor:pointer;text-decoration:none}
-a.dl{background:#0b57d0}
-button.cp.ok{background:#0f9d58}
-.tag{display:inline-block;background:#fff;border:1px solid #bbb;border-radius:20px;padding:2px 13px;margin:3px;font-size:17px;direction:ltr}
+button.cp{flex:0 0 auto;min-width:84px;font:700 17px system-ui,sans-serif;border:0;border-radius:8px;background:#111;color:#fff;cursor:pointer;padding:10px 14px}
+button.cp:active{transform:scale(.98)}
+button.cp.ok{background:#12805c}
+a.dl{display:block;margin:18px 0 4px;padding:15px;text-align:center;font-weight:700;font-size:19px;border-radius:10px;background:#0b57d0;color:#fff;text-decoration:none}
+.note{color:#444;font-size:16px;padding:10px 0;border-bottom:1px solid #eee;white-space:pre-wrap;word-break:break-word}
+.empty{color:#888}
+@media(max-width:480px){.row{flex-direction:column}button.cp{width:100%;padding:13px}.appbtn span{display:none}}
 </style>
 </head>
 <body>
@@ -38,11 +38,11 @@ button.cp.ok{background:#0f9d58}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="87";
+const DATA_V="88";
 function field(label,val,ltr){
   if(val==null||val==="")return "";
   const i=vals.push(String(val))-1;
-  return `<div class="f"><div class="l">${esc(label)}</div><div class="v ${ltr?"ltr":""}">${esc(val)}</div><button class="cp" data-i="${i}">نسخ</button></div>`;
+  return `<div class="f"><div class="l">${esc(label)}</div><div class="row"><div class="v ${ltr?"ltr":""}">${esc(val)}</div><button class="cp" data-i="${i}">نسخ</button></div></div>`;
 }
 async function copy(t){
   try{await navigator.clipboard.writeText(t);return true}catch(e){}
@@ -52,22 +52,31 @@ async function copy(t){
 document.addEventListener("click",async e=>{
   const b=e.target.closest("button.cp");if(!b)return;
   const ok=await copy(vals[+b.dataset.i]);
-  b.textContent=ok?"تم النسخ ✓":"تعذّر النسخ، اضغط مطولًا على النص";b.classList.toggle("ok",ok);
+  b.textContent=ok?"تم النسخ ✓":"تعذّر النسخ";b.classList.toggle("ok",ok);
   setTimeout(()=>{b.textContent="نسخ";b.classList.remove("ok")},1800);
+});
+document.addEventListener("input",e=>{
+  if(e.target.id!=="q")return;
+  const q=e.target.value.trim().toLowerCase();
+  document.querySelectorAll(".appbtn").forEach(a=>a.style.display=a.dataset.s.includes(q)?"":"none");
 });
 async function home(){
   const idx=await (await fetch("data/index.json?v="+DATA_V)).json();
-  $("#root").innerHTML=`<h1>بيانات التطبيقات</h1><p class="sub">اختر التطبيق.</p><div class="apps">${idx.map(a=>`<a class="appbtn" href="#${esc(a.id)}"><b>${esc(a.ar||a.name)}</b><span>${esc(String(a.package||"").replace(/^com\.roidnet\./,""))}</span></a>`).join("")}</div>`;
+  $("#root").innerHTML=`<h1>بيانات التطبيقات</h1><p class="sub">اختر التطبيق، وانسخ أي حقل بزر واحد.</p>
+  <input class="search" id="q" type="search" placeholder="ابحث عن تطبيق...">
+  <div>${idx.map(a=>`<a class="appbtn" data-s="${esc(((a.ar||"")+" "+(a.name||"")+" "+(a.id||"")).toLowerCase())}" href="#${esc(a.id)}"><b>${esc(a.ar||a.name)}</b><span>${esc(String(a.package||"").replace(/^com\.roidnet\./,""))}</span></a>`).join("")}</div>`;
 }
 function applePrivacy(a){
   const p=a.appPrivacy;
-  if(!p)return `<div class="note">لا توجد إجابات App Privacy موثقة لهذا التطبيق بعد.</div>`;
+  if(!p)return `<div class="note empty">لا توجد إجابات App Privacy موثقة لهذا التطبيق بعد.</div>`;
   if(typeof p==="string")return field("أسئلة خصوصية Apple (App Privacy)",p,true);
   const groups=[["tracking","البيانات المستخدمة للتتبّع (Tracking)"],["linked","البيانات المرتبطة بالهوية (Linked)"],["notLinked","البيانات غير المرتبطة بالهوية (Not linked)"]];
-  let h=groups.map(([k,label])=>{
+  let h="";
+  for(const [k,label] of groups){
     const lines=Array.isArray(p[k])?p[k]:[];
-    return `<div class="f"><div class="l">${label}</div>${lines.length?lines.map(x=>`<div class="note" dir="ltr" style="text-align:left">${esc(x)}</div>`).join(""):`<div class="note">لا شيء — اترك هذا القسم فارغًا.</div>`}</div>`;
-  }).join("");
+    h+=lines.length?lines.map((x,i)=>field(label+(lines.length>1?" — "+(i+1):""),x,true)).join("")
+                    :`<div class="f"><div class="l">${label}</div><div class="v empty">لا شيء — اترك هذا القسم فارغًا.</div></div>`;
+  }
   const all=groups.flatMap(([k,label])=>[label+":",...((p[k]||[]).length?p[k]:["(none)"])]).join("\n");
   h+=field("كل إجابات App Privacy بنص واحد",all,true);
   if(p.confirm)h+=`<div class="note"><b>${esc(p.confirm)}</b></div>`;
@@ -79,10 +88,13 @@ function playSec(a){
   h+=field("النوع (Type)",a.playType||"App",true);
   h+=field("التصنيف (Category)",a.playCat||a.playCategoryRecommendation,true);
   const tags=Array.isArray(a.tags)&&a.tags.length?a.tags:(Array.isArray(a.playTags)?a.playTags.map(t=>t.label||t):[]);
-  if(tags.length)h+=`<div class="f"><div class="l">الوسوم (Tags)</div><div>${tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div></div>`+tags.map((t,i)=>field("الوسم "+(i+1)+" (Tag)",t,true)).join("");
+  if(tags.length){
+    h+=tags.map((t,i)=>field("الوسم "+(i+1)+" (Tag)",t,true)).join("");
+    h+=field("كل الوسوم بنص واحد (Tags)",tags.join("\n"),true);
+  }
   const ans=Array.isArray(a.playAnswers)?a.playAnswers:[];
-  h+=ans.map(x=>field(PLAY_LABELS[x.key]||x.key,x.value)+ (x.note?`<div class="note">${esc(x.note)}</div>`:"")).join("");
-  if(!ans.length)h+=`<div class="note">إجابات أسئلة Play التفصيلية غير موثقة هنا بعد؛ التصنيف والوسوم وملف Data Safety جاهزون.</div>`;
+  h+=ans.map(x=>field(PLAY_LABELS[x.key]||x.key,x.value)+(x.note?`<div class="note">${esc(x.note)}</div>`:"")).join("");
+  if(!ans.length)h+=`<div class="note empty">إجابات أسئلة Play التفصيلية غير موثقة هنا بعد؛ التصنيف والوسوم وملف Data Safety جاهزون.</div>`;
   const csv=a.dataSafetyCsv||("data-safety/"+a.id+".csv");
   h+=`<a class="dl" href="${esc(csv)}" download="data_safety_${esc(a.id)}.csv">تحميل ملف Data Safety (CSV)</a>`;
   return h;
@@ -103,13 +115,13 @@ async function app(id){
   const pkg=a.package||a.bundle||"";
   const suffix=pkg.replace(/^com\.roidnet\./,"");
   $("#root").innerHTML=`<a class="back" href="#">← كل التطبيقات</a><h1>${esc(a.ar||a.name)}</h1><p class="sub" dir="ltr" style="text-align:right">${esc(a.name||"")}</p>
-  <section class="sec"><h2>البيانات الأساسية</h2>
+  <h2>البيانات الأساسية</h2>
     ${field("رابط سياسة الخصوصية (Privacy policy URL)",a.privacy||"https://roidnet.com/links/app-privacy.html",true)}
+    ${field("رابط الشروط (Terms of Use URL)",a.terms||"https://roidnet.com/links/app-terms.html",true)}
     ${field("الباكج الكامل (Package)",pkg,true)}
     ${field("الباكج بدون com.roidnet",suffix,true)}
-  </section>
-  <section class="sec apple"><h2>🔵 أسئلة خصوصية Apple</h2>${applePrivacy(a)}</section>
-  <section class="sec play"><h2>🟢 أسئلة وتصنيفات Google Play</h2>${playSec(a)}</section>`;
+  <h2>أسئلة خصوصية Apple</h2>${applePrivacy(a)}
+  <h2>أسئلة وتصنيفات Google Play</h2>${playSec(a)}`;
   scrollTo(0,0);
 }
 function route(){const h=location.hash.slice(1);(h?app(h):home()).catch(e=>{$("#root").textContent="تعذّر التحميل: "+e.message})}
