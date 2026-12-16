@@ -38,6 +38,7 @@ a.dl{display:block;margin:18px 0 4px;padding:15px;text-align:center;font-weight:
 .apple .f.notLinked{background:#f0fdf4;border-color:#bbf7d0}
 .apple .l{font-weight:700;color:#111;font-size:16px}
 .apple .v{background:#fff}
+.warn{background:#fff7e6;border:2px solid #e8a100;border-radius:10px;padding:12px 14px;margin:12px 0;font-weight:700}
 </style>
 </head>
 <body>
@@ -98,8 +99,12 @@ function playSec(a){
   const tags=Array.isArray(a.tags)&&a.tags.length?a.tags:(Array.isArray(a.playTags)?a.playTags.map(t=>t.label||t):[]);
   if(tags.length){
     h+=tags.map((t,i)=>field("الوسم "+(i+1)+" (Tag)",t,true)).join("");
-    h+=field("كل الوسوم بنص واحد (Tags)",tags.join("\n"),true);
+    h+=field("كل الوسوم بنص واحد (Tags)",tags.join("\n"),true);h+=`<div class="note">الوسوم من قائمة السكيلز الرسمية حرفيًا بالإنجليزية — ابحث عنها في Play Console بالإنجليزية كما هي مكتوبة.</div>`;
   }
+  const cat=String(a.playCat||a.playCategoryRecommendation||"");
+  if(/finance|health/i.test(cat))h+=`<div class="warn">⚠️ انتبه: تصنيف هذا التطبيق ${esc(cat)}، لكن إجابات الإقرارات تحت ثابتة: مو صحي ومو مالي/اقتصادي. إذا تغيّر هالشي يومًا بينكتب هون بشكل واضح.</div>`;
+  h+=field("إقرار التطبيقات الصحية (Health apps declaration)","No — هذا التطبيق ليس تطبيقًا صحيًا",true);
+  h+=field("إقرار الميزات المالية (Financial features declaration)","No — هذا التطبيق ليس ماليًا/اقتصاديًا (لا بنك، لا قروض، لا دفع، لا استثمار)",true);
   const ans=Array.isArray(a.playAnswers)?a.playAnswers:[];
   h+=ans.map(x=>field(PLAY_LABELS[x.key]||x.key,x.value)+(x.note?`<div class="note">${esc(x.note)}</div>`:"")).join("");
   if(!ans.length)h+=`<div class="note empty">إجابات أسئلة Play التفصيلية غير موثقة هنا بعد؛ التصنيف والوسوم وملف Data Safety جاهزون.</div>`;
