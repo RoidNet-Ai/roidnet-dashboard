@@ -51,6 +51,16 @@ a.dl{display:block;margin:18px 0 4px;padding:15px;text-align:center;font-weight:
 .ans .l{font-weight:700;color:#111;font-size:17px}
 .yn{display:inline-block;border-radius:999px;padding:4px 16px;font-weight:800;font-size:18px;direction:ltr}
 .yn.y{background:#0f9d58;color:#fff}.yn.no{background:#d93025;color:#fff}
+
+main{padding:14px 14px 36px}h2{margin:22px 0 2px;font-size:20px}
+.f{padding:8px 0}.v{padding:8px 10px}.ans{padding:9px 11px;margin:8px 0}
+.pv .gh{font-size:20px;padding:8px 12px;margin:14px 0 8px}
+.pv .it{padding:9px 11px;margin:8px 0;border-width:2px}
+.pv .n{width:34px;height:34px;font-size:18px;line-height:34px}
+.pv .nm{font-size:21px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;direction:ltr;margin:6px 0}
+button.tag{font:700 16px system-ui,sans-serif;background:#eef2ff;border:1.5px solid #b9c6f5;color:#111;border-radius:999px;padding:7px 14px;cursor:pointer}
+button.tag.ok{background:#0f9d58;color:#fff;border-color:#0f9d58}
 </style>
 </head>
 <body>
@@ -99,8 +109,8 @@ async function copy(t){
 document.addEventListener("click",async e=>{
   const b=e.target.closest("button.cp");if(!b)return;
   const ok=await copy(vals[+b.dataset.i]);
-  b.textContent=ok?"تم النسخ ✓":"تعذّر النسخ";b.classList.toggle("ok",ok);
-  setTimeout(()=>{b.textContent="نسخ";b.classList.remove("ok")},1800);
+  const orig=b.textContent;b.textContent=ok?"تم النسخ ✓":"تعذّر النسخ";b.classList.toggle("ok",ok);
+  setTimeout(()=>{b.textContent=orig;b.classList.remove("ok")},1500);
 });
 document.addEventListener("input",e=>{
   if(e.target.id!=="q")return;
@@ -137,8 +147,8 @@ function playSec(a){
   h+=field("التصنيف (Category)",a.playCat||a.playCategoryRecommendation,true);
   const tags=Array.isArray(a.tags)&&a.tags.length?a.tags:(Array.isArray(a.playTags)?a.playTags.map(t=>t.label||t):[]);
   if(tags.length){
-    h+=tags.map((t,i)=>field("الوسم "+(i+1)+" (Tag)",t,true)).join("");
-    h+=field("كل الوسوم بنص واحد (Tags)",tags.join("\n"),true);h+=`<div class="note">الوسوم من قائمة السكيلز الرسمية حرفيًا بالإنجليزية — ابحث عنها في Play Console بالإنجليزية كما هي مكتوبة.</div>`;
+    const all=vals.push(tags.join("\n"))-1;
+    h+=`<div class="f"><div class="l">الوسوم (Tags) — اضغط أي وسم لنسخه، من قائمة السكيلز الرسمية حرفيًا بالإنجليزية</div><div class="tags">${tags.map(t=>`<button class="tag cp" data-i="${vals.push(t)-1}">${esc(t)}</button>`).join("")}</div><button class="cp" data-i="${all}" style="width:100%">نسخ كل الوسوم</button></div>`;
   }
   const cat=String(a.playCat||a.playCategoryRecommendation||"");
   if(/finance|health/i.test(cat))h+=`<div class="warn">⚠️ انتبه: تصنيف هذا التطبيق ${esc(cat)}، لكن إجابات الإقرارات تحت ثابتة: مو صحي ومو مالي/اقتصادي. إذا تغيّر هالشي يومًا بينكتب هون بشكل واضح.</div>`;
