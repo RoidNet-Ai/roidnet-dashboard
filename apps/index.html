@@ -78,7 +78,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="91";
+const DATA_V="92";
 const cpBtn=(t,label)=>`<button class="cp" data-i="${vals.push(String(t))-1}">${label||"نسخ"}</button>`;
 function field(label,val,ltr){
   if(val==null||val==="")return "";
