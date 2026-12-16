@@ -10,7 +10,7 @@
  },
  "package": "com.roidnet.securityplusprep",
  "bundle": "com.roidnet.securityplusprep",
- "version": "1.0.0+4",
+ "version": "1.0.1+5",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -123,7 +123,7 @@
    "ar-SA",
    "es-ES"
   ],
-  "screenshots": "en/ar/es complete (live-verified 2026-12-15)",
+  "screenshots": "en/ar/es complete 10x iPhone 6.7+6.1+iPad, header+search placed (live-verified 2026-12-16)",
   "products": [
    {
     "store": "app_store",
@@ -147,6 +147,18 @@
     "store": "app_store",
     "id": "com.roidnet.securityplusprep.pro_lifetime",
     "price": "US$89.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "app_store",
+    "id": "com.roidnet.securityplusprep.pro_yearly_discount",
+    "price": "US$44.99",
+    "state": "READY_TO_SUBMIT"
+   },
+   {
+    "store": "app_store",
+    "id": "com.roidnet.securityplusprep.pro_lifetime_discount",
+    "price": "US$64.99",
     "state": "READY_TO_SUBMIT"
    }
   ],
@@ -264,6 +276,14 @@
   {
    "n": "pro_lifetime — مدى الحياة",
    "p": "$89.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+  },
+  {
+   "n": "pro_yearly_discount — سنوي عرض",
+   "p": "$44.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
+  },
+  {
+   "n": "pro_lifetime_discount — مدى الحياة عرض",
+   "p": "$64.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
   }
  ],
  "tags": [
@@ -336,9 +356,9 @@
  "email": "info@roidnet.com",
  "repoUrl": "https://github.com/RoidNet-Ai/securityplusprep",
  "playName": "Security+ SY0-801 Exam Prep",
- "versionName": "1.0.0",
- "versionCode": 3,
- "buildLabel": "1.0.0+3 — APK sent to Telegram (run 49537183768); upload STOPPED awaiting Muhammad test of +3. +2 crashed on open — DO NOT TEST",
+ "versionName": "1.0.1",
+ "versionCode": 5,
+ "buildLabel": "1.0.1+5 — store preparation complete 2026-12-16, upload on Muhammad order",
  "phone": "+905510185488",
  "freeTier": "500 free questions (100 per domain x 5 domains) of 2,328 total; rewarded ad unlocks +10 more questions",
  "googlePlay": {
@@ -355,7 +375,7 @@
    "ar",
    "es-ES"
   ],
-  "images": "icon + feature graphic + 8 phone screenshots x 3 locales (en-US/ar/es-ES)",
+  "images": "icon + feature graphic + 8 phone + 8 seven-inch + 8 ten-inch screenshots x 3 locales (en-US/ar/es-ES)",
   "products": [
    {
     "id": "pro_weekly",
@@ -376,26 +396,38 @@
     "id": "pro_lifetime",
     "price": "US$89.99",
     "state": "ACTIVE"
+   },
+   {
+    "id": "pro_yearly_discount",
+    "price": "US$44.99",
+    "state": "ACTIVE"
+   },
+   {
+    "id": "pro_lifetime_discount",
+    "price": "US$64.99",
+    "state": "ACTIVE"
    }
   ],
   "legacyProducts": "sec_pro_monthly / sec_pro_yearly DRAFT, detached (not in offering)",
-  "updatedAt": "2026-12-15"
+  "updatedAt": "2026-12-16"
  },
  "revenueCat": {
   "project": "proj1c333b1a",
   "projectNote": "Correct project is proj1c333b1a (old proj1c33b2b1 was wrong).",
-  "products": 8,
+  "products": 12,
   "entitlement": "pro",
-  "offering": "default",
+  "offering": "default + welcome (discount)",
   "packages": [
    "weekly",
    "monthly",
    "yearly",
-   "lifetime"
+   "lifetime",
+   "welcome yearly_discount",
+   "welcome lifetime_discount"
   ],
   "platforms": "weekly/monthly/yearly/lifetime on both Play and App Store",
   "credentials": "All configured, incl. Apple vendor number 91129713",
-  "updatedAt": "2026-12-15"
+  "updatedAt": "2026-12-16"
  },
  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
 }
