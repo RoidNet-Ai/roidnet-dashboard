@@ -30,30 +30,33 @@ main{max-width:1100px;margin:14px auto;padding:0 14px 30px}
 <a class="nav" href="control.html#/rules">القواعد</a><a class="nav" href="apps/">صفحة التطبيقات</a></div>
 <div class="filters" id="filters"></div>
 <input class="search" id="q" type="search" placeholder="ابحث باسم التطبيق أو الباكج…"></header>
-<main><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>لا تطبيقات بهذا الفلتر.</div></main>
+<main><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>لا تطبيقات بهذا الفلتر.</div><button class="fbtn" id="more" hidden style="display:block;margin:14px auto"></button></main>
 <div id="toast">تم النسخ ✓</div>
 <script>
 const CUR=["securityplusprep","budgetplanner","awscloudpractitioner","travel.packinglist","mealplangrocerylist","islamicquiz","walkingplan","home.cleaning.rotation","photo.pdf.scan","bedtimestories"];
 const G={done:{t:"منتهي نهائيًا",c:"b-done"},cur:{t:"شغالين عليها حاليًا",c:"b-cur"},rest:{t:"باقي التطبيقات",c:"b-rest"}};
-let apps=[],filter="all",q="";
+let apps=[],filter="all",q="",shown=240;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function grp(a){return CUR.includes(a.id)?"cur":"done"}
+function grp(a){return a.rest?"rest":CUR.includes(a.id)?"cur":"done"}
 function render(){
  const counts={all:apps.length,done:0,cur:0,rest:0};apps.forEach(a=>counts[grp(a)]++);
  document.getElementById("filters").innerHTML=[["all","الكل"],["done","منتهي نهائيًا"],["cur","شغالين عليها حاليًا"],["rest","باقي التطبيقات"]]
   .map(([k,t])=>`<button class="fbtn ${filter===k?"on":""}" data-f="${k}">${t} <span class="n">${counts[k]}</span></button>`).join("");
  const list=apps.filter(a=>(filter==="all"||grp(a)===filter)&&(!q||(a.ar+" "+a.name+" "+a.package+" "+a.id).toLowerCase().includes(q)));
- document.getElementById("grid").innerHTML=list.map(a=>{const g=G[grp(a)],suf=a.package.replace(/^com\.roidnet\./,"");
+ document.getElementById("grid").innerHTML=list.slice(0,shown).map(a=>{const g=G[grp(a)],suf=a.package.replace(/^com\.roidnet\./,"");
   return `<article class="card"><span class="badge ${g.c}">${g.t}</span><h2 dir="ltr">${esc(suf)}</h2><div class="ar">${esc(a.ar||a.name)}</div>
   <div class="row"><button class="pkg" data-copy="${esc(suf)}" title="نسخ الباكج بدون com.roidnet">${esc(suf)} ⧉</button>
-  <a class="open" href="apps/#${encodeURIComponent(a.id)}" target="_blank" rel="noopener">صفحته</a></div></article>`}).join("");
+  <a class="open" href="${a.rest?"https://github.com/RoidNet-Ai/"+encodeURIComponent(a.id):"apps/#"+encodeURIComponent(a.id)}" target="_blank" rel="noopener">${a.rest?"الريبو":"صفحته"}</a></div></article>`}).join("");
  document.getElementById("empty").hidden=list.length>0;
+ document.getElementById("more").hidden=list.length<=shown;
+ document.getElementById("more").textContent="أظهر المزيد ("+(list.length-shown)+")";
 }
 document.addEventListener("click",async e=>{
- const f=e.target.closest("[data-f]");if(f){filter=f.dataset.f;render();return}
+ if(e.target.id==="more"){shown+=480;render();return}
+ const f=e.target.closest("[data-f]");if(f){filter=f.dataset.f;shown=240;render();return}
  const c=e.target.closest("[data-copy]");if(c){try{await navigator.clipboard.writeText(c.dataset.copy)}catch(_){}
   const t=document.getElementById("toast");t.style.display="block";setTimeout(()=>t.style.display="none",1400)}
 });
-document.getElementById("q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();render()});
-fetch("apps/data/index.json?t="+Date.now()).then(r=>r.json()).then(d=>{apps=d;render()});
+document.getElementById("q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();shown=240;render()});
+Promise.all(["apps/data/index.json","apps/data/all.json"].map(u=>fetch(u+"?t="+Date.now()).then(r=>r.json()))).then(([a,b])=>{apps=a.concat(b);render()});
 </script></body></html>
