@@ -77,7 +77,7 @@
   {
    "key": "review",
    "value": "Filled",
-   "note": "App Review notes filled proactively (2690 chars, verified 2026-12-15): purpose, no-account access, free vs paid, pro_lifetime USD 9.99, RevenueCat/AdMob, no tracking, health disclaimer. Text: repo docs/store/app-review-notes.txt."
+   "note": "App Review notes filled proactively (2690 chars, verified 2026-12-15): purpose, no-account access, free vs paid, pro_lifetime USD 9.99, RevenueCat/AdMob, ATT tracking only with user authorisation (non-personalised ads otherwise), health disclaimer. Text: repo docs/store/app-review-notes.txt."
   }
  ],
  "playUploadNote": "1.0.3+12 UPLOADED Play production run 49641678152: AAB vc12, release notes en/ar, commit changesNotSentForReview=false 200, independent read-back production 1.0.3 (12) + listings + 8 screenshots/locale new. Apple: IPA uploaded (altool run 49637158072), build 12 VALID attached to 1.0 MANUAL, review notes, availability 175/175, free pricing + contentRights set via API, both IAPs in submission 015738f2 READY_FOR_REVIEW. Apple submit BLOCKED by console-only declarations (run 49667086833): regulated medical device declaration, compliance forms SECURITYASF395E + AIGENERATEFD1DE, App Privacy data usages, binary tracking declaration. Owner fills in App Store Connect, then rerun asc_submit.yml. Prices root cause proven: upload activates Play Billing prices. Store images redone in-house (Omar no delivery). APK Telegram msg 27659 only copy.",
