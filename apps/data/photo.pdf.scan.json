@@ -127,10 +127,10 @@
   "bundleId": "com.roidnet.photo.pdf.scan",
   "appId": "6847138170",
   "name": "Photo to PDF & Compress",
-  "state": "PREPARE_FOR_SUBMISSION (1.0.3, MANUAL, copyright 2026 RoidNet, availability 175/175; iOS build queued on GitHub macOS, not yet submitted)",
+  "state": "PREPARE_FOR_SUBMISSION (1.0.3 build 7 VALID attached, MANUAL, copyright 2026 RoidNet, availability 175/175; submission 06d1c9b0 READY_FOR_REVIEW with 6 products + group, version item blocked only by unpublished App Privacy + 2 compliance forms - no API)",
   "version": "1.0.3",
   "releaseType": "MANUAL",
-  "buildAttached": false,
+  "buildAttached": true,
   "ageRating": "FOUR_PLUS",
   "locales": [
    "en-US",
@@ -180,10 +180,14 @@
   "legacyProducts": "photo_pdf_scan_lifetime still exists detached: Apple READY_TO_SUBMIT — do not submit",
   "reviewNotes": "Complete, filled 2026-12-15 (purpose, free/rewarded/paid access, products, AdMob/RevenueCat, on-device processing, no demo account)",
   "descriptions": "en-US + ar-SA exact Terms of Use (EULA) + Privacy Policy footer lines, read-back True both (49640822644); links HTTP 200",
-  "knownDebt": "iOS build queued (GitHub macOS queue cancelled twice); submit version+6 products+group once build VALID/attached. App Privacy questionnaire console-only paste-ready. Legacy photo_pdf_scan_lifetime detached, excluded from submission.",
-  "updatedAt": "2026-12-15"
+  "knownDebt": "Build 6 uploads FAILED 90725 (iOS 18.5 SDK on macos-15); fixed macos-26/Xcode 26, build 7 VALID attached (ios-build 49678860086, publish 49680251722). Export compliance declared (PR #52). Remaining owner-only ASC console steps: publish App Privacy answers (paste-ready below) + compliance forms SECURITYASF395E and AIGENERATEFD1DE. Scheduled asc_autosubmit.yml every 30 min then adds version and submits automatically, disables itself. Legacy photo_pdf_scan_lifetime detached, excluded.",
+  "updatedAt": "2026-12-16"
  },
  "status": [
+  {
+   "label": "Status 2026-12-16 — Apple build 7 VALID, blocked on App Privacy/compliance publish",
+   "value": "Root cause of stuck build 6: ASC buildUploads FAILED 90725 SDK version issue (iOS 18.5 SDK, macos-15). Fixed runner macos-26/Xcode 26 (PR #51), build 7 VALID attached (49678860086/49680251722), export compliance false (PR #52, PATCH 200). Submit attempt 49680841550: 6 products + group added to reviewSubmission 06d1c9b0; version item 409 only for APP_DATA_USAGES_REQUIRED + compliance forms SECURITYASF395E/AIGENERATEFD1DE (no API). Muhammad: publish App Privacy + 2 compliance forms in ASC; scheduled asc_autosubmit (30 min) then submits version+products+group automatically. Play already sent for review. Terms/Privacy labeled verified en-US/ar-SA."
+  },
   {
    "label": "Status 2026-12-15 night — Muhammad ordered upload",
    "value": "1.0.3+6: scan line repeats down/up, app name on top (not RoidNet), website button in settings, WhatsApp dev-intent message, Latin digits, discount paywall. Release emulator 49629078108 ALIVE (banner/interstitial/rewarded/app-open loaded, rewarded+app-open shown, native not-loaded that run, interstitial loaded not shown - system share dialog). APK Telegram msg 27662, old 27658 deleted, one remains (49637913595). Play production draft 1.0.3(6) sent for review. Apple 1.0.3 MANUAL 175/175 awaiting iOS build. RevenueCat: only one matching project proj327a4ced among 29, CI key hashes match its iOS/Android public keys (49641579278); no duplicate project found in this account."
