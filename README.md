@@ -2,9 +2,30 @@
 
 Static UI only. All data lives behind a passcode in a private backend.
 
-## Store dashboard rule
+## Final app-page template (Muhammad, 2026-12-16 — fixed, do not redesign)
 
-Every app keeps an up-to-date page here (`apps/#<app-suffix>`): store/AdMob/RevenueCat state, prices and products, and ready-to-copy answers (App Privacy, Data Safety, declarations, links, contact). Update `apps/data/<app>.json` (status, plans, appPrivacy, admob, version) and `apps/data/index.json` on every state change, submission, or pricing change. Public identifiers only — never secrets or key values.
+Every current and future app page uses exactly this shape, verified and corrected
+against the app code, both stores, and the RoidNet skills before publishing.
+No redesign or extra sections without Muhammad's explicit order.
+
+- One concise page, only the information needed for store work, everything
+  copyable in one tap, no wasted space. No AdMob units, prices, or status blocks.
+- Compact sticky header: one title row (back link + app name) plus a slim
+  nav (الأساسية / Apple / Google Play). No tall reserved/floating header space.
+- الأساسية (basic): privacy policy URL, Terms URL, full package, package
+  without `com.roidnet.`, and the Data Safety CSV download directly under
+  this section.
+- Apple: App Privacy answers as numbered colored cards grouped
+  Tracking / Linked / Not linked; purposes amber, Linked blue/gray,
+  Tracking Yes green / No red; copy per item. Never an all-in-one text block.
+- Google Play: type + category on one compact line; tags verbatim from the
+  official tags list in `RoidNet-Ai/skills`
+  (`flutter-android-store-listing/SKILL.md`), as copyable chips plus copy-all;
+  declaration answers concise, separate, copyable, Yes green / No red.
+  Health/finance declarations appear only when the category requires them,
+  concise; any real exception is written explicitly and clearly.
+- Latin digits (0-9) everywhere. Bump `DATA_V` in `apps/index.html` with any
+  data change, merge via token API branch/PR, and verify GitHub Pages live.
 
 ## Editing app data (read this first)
 
