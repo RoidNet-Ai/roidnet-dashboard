@@ -1,151 +1,152 @@
 {
-  "id": "travel.packinglist",
-  "verifiedStorePage": true,
-  "name": "Packing List & Trip Templates",
-  "ar": "قائمة التجهيز لكل رحلة",
-  "deviceName": {
-    "android": "Travel Packing List",
-    "ios": "Travel Packing List"
+ "id": "travel.packinglist",
+ "verifiedStorePage": true,
+ "name": "Packing List & Trip Templates",
+ "ar": "قائمة التجهيز لكل رحلة",
+ "deviceName": {
+  "android": "Travel Packing List",
+  "ios": "Travel Packing List"
+ },
+ "package": "com.roidnet.travel.packinglist",
+ "bundle": "com.roidnet.travel.packinglist",
+ "version": "1.0.2+5",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [],
+ "ios": [],
+ "playAnswers": [],
+ "appleAnswers": [
+  {
+   "key": "ageRating",
+   "value": "4+",
+   "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
   },
-  "package": "com.roidnet.travel.packinglist",
-  "bundle": "com.roidnet.travel.packinglist",
-  "version": "1.0.2+5",
-  "privacy": "https://roidnet.com/links/app-privacy.html",
-  "terms": "https://roidnet.com/links/app-terms.html",
+  {
+   "key": "encryption",
+   "value": "No",
+   "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
+  },
+  {
+   "key": "review",
+   "value": "Filled",
+   "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
+  }
+ ],
+ "source": "https://github.com/RoidNet-Ai/travel.packinglist",
+ "playTags": [
+  {
+   "label": "Travel & local",
+   "reason": "قوائم تجهيز للرحلات العائلية."
+  },
+  {
+   "label": "Productivity",
+   "reason": "قوائم حسب المسافر والحقيبة وحالة التجهيز."
+  }
+ ],
+ "appPrivacy": {
+  "tracking": [
+   "None. Nothing the app collects is used to track across apps or websites."
+  ],
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
+   "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
+   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No"
+  ],
+  "release": "Checked against the iOS Info.plist and AppConfig in the repo on 2026-12-14; re-verify against the uploaded build before submitting.",
+  "confirm": "Before submitting: confirm the UMP iOS ATT setting on the two apps that declare tracking, and that no analytics SDK was added to the build.",
+  "sourceCommit": "repo HEAD 2026-12-14",
+  "paste": "App Store Connect > Apps > Packing List & Trip Templates > App Privacy\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 6 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nNo tracking declared: no NSUserTrackingUsageDescription in the iOS app, so the advertising identifier is not used to track.\nCoarse Location is not declared - no location permission in the iOS app."
+ },
+ "playType": "App",
+ "playCategoryRecommendation": "Travel & Local",
+ "appleStore": {
+  "bundleId": "com.roidnet.travel.packinglist",
+  "appId": "6847136313",
+  "state": "PREPARE_FOR_SUBMISSION",
+  "ageRating": "FOUR_PLUS",
+  "locales": [
+   "en-US",
+   "ar-SA"
+  ],
+  "screenshots": "en-US 3, ar-SA 3, APP_IPHONE_67, all COMPLETE (designed set, replaced not appended)",
+  "products": [],
+  "reviewNotes": "set on appStoreReviewDetails",
+  "knownDebt": "Header and search assets are NOT placed: the App Store Connect API does not expose them (appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource), so they need the console. Remaining screenshot gap is a product fact, not a missing asset: five apps have four screens each.",
+  "updatedAt": "2026-12-14",
+  "name": "Packing List & Trip Templates"
+ },
+ "status": "APK 1.0.2+5 sent to Telegram 2026-12-15 (msg 27668), old 1.0.0+3 deleted from group, one remains. Release emulator run 49650052211 success TAP_MISSES 0. Awaiting Muhammad test; no store upload/review before his order. RevenueCat projc35d44ab keys fetched in CI; prices numeric proof needs his Play device.",
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/travel.packinglist.csv",
+ "appStoreAssets": {
+  "note": "These two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version.",
+  "files": [
+   {
+    "label": "Product page header, English - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/travel.packinglist/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Product page header, Arabic - 3840x1646",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/travel.packinglist/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
+   },
+   {
+    "label": "Search results asset, English - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/travel.packinglist/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
+   },
+   {
+    "label": "Search results asset, Arabic - 3840x2560",
+    "url": "https://raw.githubusercontent.com/RoidNet-Ai/travel.packinglist/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
+   }
+  ]
+ },
+ "plans": [
+  {
+   "id": "pro_weekly",
+   "price": "$2.99/week"
+  },
+  {
+   "id": "pro_monthly",
+   "price": "$3.99/month"
+  },
+  {
+   "id": "pro_yearly",
+   "price": "$19.99/year"
+  },
+  {
+   "id": "pro_yrdisc",
+   "price": "$14.99/year discounted"
+  },
+  {
+   "id": "pro_lifetime / pro_lifetime_pack (iOS)",
+   "price": "$39.99 lifetime"
+  },
+  {
+   "id": "pro_lifetime_discount",
+   "price": "$29.99 lifetime discounted"
+  }
+ ],
+ "tags": [
+  "Travel",
+  "Packing",
+  "Checklist",
+  "Trip planner",
+  "Luggage"
+ ],
+ "playCat": "Travel",
+ "appleCat": "Travel",
+ "admob": {
   "android": [],
-  "ios": [],
-  "playAnswers": [],
-  "appleAnswers": [
-    {
-      "key": "ageRating",
-      "value": "4+",
-      "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
-    },
-    {
-      "key": "encryption",
-      "value": "No",
-      "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
-    },
-    {
-      "key": "review",
-      "value": "Filled",
-      "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
-    }
-  ],
-  "source": "https://github.com/RoidNet-Ai/travel.packinglist",
-  "playTags": [
-    {
-      "label": "Travel & local",
-      "reason": "قوائم تجهيز للرحلات العائلية."
-    },
-    {
-      "label": "Productivity",
-      "reason": "قوائم حسب المسافر والحقيبة وحالة التجهيز."
-    }
-  ],
-  "appPrivacy": {
-    "tracking": [
-      "None. Nothing the app collects is used to track across apps or websites."
-    ],
-    "linked": [
-      "None. The app has no account, no login and no identifier that names the user."
-    ],
-    "notLinked": [
-      "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
-      "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
-      "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-      "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
-      "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No"
-    ],
-    "release": "Checked against the iOS Info.plist and AppConfig in the repo on 2026-12-14; re-verify against the uploaded build before submitting.",
-    "confirm": "Before submitting: confirm the UMP iOS ATT setting on the two apps that declare tracking, and that no analytics SDK was added to the build.",
-    "sourceCommit": "repo HEAD 2026-12-14",
-    "paste": "App Store Connect > Apps > Packing List & Trip Templates > App Privacy\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 6 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nNo tracking declared: no NSUserTrackingUsageDescription in the iOS app, so the advertising identifier is not used to track.\nCoarse Location is not declared - no location permission in the iOS app."
-  },
-  "playType": "App",
-  "playCategoryRecommendation": "Travel & Local",
-  "appleStore": {
-    "bundleId": "com.roidnet.travel.packinglist",
-    "appId": "6847136313",
-    "state": "PREPARE_FOR_SUBMISSION",
-    "ageRating": "FOUR_PLUS",
-    "locales": [
-      "en-US",
-      "ar-SA"
-    ],
-    "screenshots": "en-US 3, ar-SA 3, APP_IPHONE_67, all COMPLETE (designed set, replaced not appended)",
-    "products": [],
-    "reviewNotes": "set on appStoreReviewDetails",
-    "knownDebt": "Header and search assets are NOT placed: the App Store Connect API does not expose them (appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource), so they need the console. Remaining screenshot gap is a product fact, not a missing asset: five apps have four screens each.",
-    "updatedAt": "2026-12-14",
-    "name": "Packing List & Trip Templates"
-  },
-  "status": "APK 1.0.2+5 sent to Telegram 2026-12-15 (msg 27668), old 1.0.0+3 deleted from group, one remains. Release emulator run 49650052211 success TAP_MISSES 0. Awaiting Muhammad test; no store upload/review before his order. RevenueCat projc35d44ab keys fetched in CI; prices numeric proof needs his Play device.",
-  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/travel.packinglist.csv",
-  "appStoreAssets": {
-    "note": "These two images can only be placed in the console: the App Store Connect API has no resource for the product page header or the search results asset. appScreenshotSets rejects APP_STORE_SEARCH_RESULTS_ASSET and PRODUCT_PAGE_HEADER_ASSET as display types, and there is no appAssets resource on an app, an appInfo or a version.",
-    "files": [
-      {
-        "label": "Product page header, English - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/travel.packinglist/HEAD/fastlane/screenshots/en-US/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Product page header, Arabic - 3840x1646",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/travel.packinglist/HEAD/fastlane/screenshots/ar-SA/designed/header-3840x1646.png"
-      },
-      {
-        "label": "Search results asset, English - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/travel.packinglist/HEAD/fastlane/screenshots/en-US/designed/search-3840x2560.png"
-      },
-      {
-        "label": "Search results asset, Arabic - 3840x2560",
-        "url": "https://raw.githubusercontent.com/RoidNet-Ai/travel.packinglist/HEAD/fastlane/screenshots/ar-SA/designed/search-3840x2560.png"
-      }
-    ]
-  },
-  "plans": [
-    {
-      "id": "pro_weekly",
-      "price": "$2.99/week"
-    },
-    {
-      "id": "pro_monthly",
-      "price": "$3.99/month"
-    },
-    {
-      "id": "pro_yearly",
-      "price": "$19.99/year"
-    },
-    {
-      "id": "pro_yrdisc",
-      "price": "$14.99/year discounted"
-    },
-    {
-      "id": "pro_lifetime / pro_lifetime_pack (iOS)",
-      "price": "$39.99 lifetime"
-    },
-    {
-      "id": "pro_lifetime_discount",
-      "price": "$29.99 lifetime discounted"
-    }
-  ],
-  "tags": [
-    "Travel",
-    "Packing",
-    "Checklist",
-    "Trip planner",
-    "Luggage"
-  ],
-  "playCat": "Travel",
-  "appleCat": "Travel",
-  "admob": {
-    "android": [],
-    "ios": []
-  },
-  "short": "Offline travel checklist for family trips, by bag and by traveller.",
-  "support": "info@roidnet.com",
-  "email": "info@roidnet.com",
-  "repoUrl": "https://github.com/RoidNet-Ai/travel.packinglist",
-  "playName": "Packing List for Every Trip"
+  "ios": []
+ },
+ "short": "Offline travel checklist for family trips, by bag and by traveller.",
+ "support": "info@roidnet.com",
+ "email": "info@roidnet.com",
+ "repoUrl": "https://github.com/RoidNet-Ai/travel.packinglist",
+ "playName": "Packing List for Every Trip",
+ "phone": "+905510185488"
 }
