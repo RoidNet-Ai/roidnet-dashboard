@@ -10,7 +10,7 @@
  },
  "package": "com.roidnet.mealplan.grocerylist",
  "bundle": "com.roidnet.mealplan.grocerylist",
- "version": "1.0.0+4",
+ "version": "1.0.0+5",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -95,7 +95,7 @@
    "en-US",
    "ar-SA"
   ],
-  "screenshots": "10 per locale x APP_IPHONE_67/61/iPad COMPLETE + header/search placed en/ar (read-back run 49639363380); REDO requested from Omar after final 1.0.0+5 screens: settings shot shows Turkish phone, header/search tiny/pale (musa #7 comment 7748379386)",
+  "screenshots": "Final vivid art 2026-12-16: 10 per locale x APP_IPHONE_67/61/iPad COMPLETE + header/search placed en/ar (runs 49649251686, 49650217757, 49650566810); no phone number, Latin digits, visually reviewed",
   "products": [
    "pro_weekly $1.99",
    "pro_monthly $3.99",
@@ -105,20 +105,13 @@
    "pro_lifetime_discount $24.99"
   ],
   "reviewNotes": "Filled and read back (apply run 49637757829, notes_len 1953, five ad formats + discount paywall); Apple review contact phone kept private",
-  "category": "FOOD_AND_DRINK (read-back run 49639363380)"
+  "category": "FOOD_AND_DRINK (read-back run 49639363380)",
+  "build": "5 VALID attached (ios-build 49679074215 macos-26/Xcode 26, ios_publish 49682218463)"
  },
  "status": [
   {
-   "label": "2026-12-15 store prep before 1.0.0+5 upload",
-   "value": "Live-verified, no build uploaded and no review sent. Apple 1.0 PREPARE_FOR_SUBMISSION MANUAL, copyright 2026 RoidNet, FOOD_AND_DRINK, age FOUR_PLUS, availability 175/175, en/ar name/subtitle/promotional/keywords (96/95 chars)/description EULA+Privacy/support+marketing URLs read back (runs 49639260986, 49639363380); Turkish phone removed from Apple descriptions. Play production empty, internal bundle 2 only; en/ar title/short/full EULA+Privacy, icon/feature/8 screenshots per locale (run 49638012339). Play public contactPhone + listing descriptions still show Turkish phone live because Play auto-sends listing edits (commit rejected run 49637736049); removal integrated into play_production single commit (PRs #32/#33/#34). Products matched code/Play ACTIVE 174 regions/Apple READY_TO_SUBMIT 175/RevenueCat proj62082882 12 products, entitlement pro, default offering 6 packages (runs 49636647701, 49636654586, 49636089102); legacy meal_pack_lifetime excluded from Apple submission. Store images judged visually: redo all after final screens (Omar, musa #7)."
-  },
-  {
-   "label": "2026-12-15 fix 1.0.0+4",
-   "value": "APK 1.0.0+4 sent Telegram run 49633452384 msg 27661 awaiting Muhammad test; +3 deleted, one APK remains (verify list run 49634957885). Shuffle fixed (stale plan state), real launcher icon (adaptive+round, proven in APK + launcher screenshot), all 5 ad formats wired/shown (banner above buttons, native labelled, app-open on background return, interstitial natural breaks 150s cap, rewarded entry visible; Pro removes all), Latin digits everywhere with guard test. Release proof run 49631258630 OK (banner/native/app-open loaded, shuffle screenshot changed, no FATAL). No store upload before his test/order."
-  },
-  {
-   "label": "2026-12-15 full check",
-   "value": "APK 1.0.0+3 sent Telegram run 49585282455 awaiting Muhammad test; release emulator walk complete run 49579000432 (onboarding, paywall once + discount after close, free recipe, locked paywall, settings, no FATAL). Content 105 recipes EN/AR, 40 free (35%/cuisine). Products matched Play ACTIVE/Apple READY_TO_SUBMIT/RevenueCat proj62082882. AdMob Android ~5236286168 iOS ~9690536496, 5 units/platform. Play 8 screenshots+feature+icon per locale; Apple fields incl Promotional Text/Copyright filled and read back. Nothing submitted for review/production; upload after Muhammad test/order."
+   "label": "2026-12-16 upload 1.0.0+5 both stores",
+   "value": "Google Play: production 1.0.0 (5) draft SENT for review (play_production 49649830584 commit changesNotSentForReview=false; read-back 49650252352: release notes en/ar, contactPhone absent, listings Terms of Use (EULA)+Privacy links, no phone, images icon/feature/8 per locale, 6 products ACTIVE 174 regions $1.99/$3.99/$19.99/$14.99/$34.99/$24.99). Apple: build 5 VALID attached, version 1.0 PREPARE_FOR_SUBMISSION MANUAL, availability 175/175, screenshots/header/search final, 6 products READY_TO_SUBMIT 175 territories + group added to review submission 727e6601 (asc_submit inspect 49682886347). Submit blocked ONLY by owner-only ASC forms (run 49683172120): App Privacy publish + SECURITYASF395E + AIGENERATEFD1DE; no public API. Copy-ready answers: mealplangrocerylist docs/store/app-privacy-owner-steps.md. After forms: asc_submit mode=submit."
   }
  ],
  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/mealplangrocerylist.csv",
