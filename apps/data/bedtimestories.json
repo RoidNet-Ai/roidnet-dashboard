@@ -118,24 +118,6 @@
   ],
   "playUploadNote": "يوثّق RELEASE.md بناء ملف AAB موقّع من خلال سير عمل الإصدار. لم يُتحقق هنا من وجود ملف رفع جاهز أو سجل على Google Play.",
   "source": "https://github.com/RoidNet-Ai/bedtimestories",
-  "playTags": [
-    {
-      "label": "Children's literature",
-      "reason": "حكايات عربية أصلية للأطفال."
-    },
-    {
-      "label": "Audiobook",
-      "reason": "تشغيل تسجيلات الحكايات داخل التطبيق."
-    },
-    {
-      "label": "E-reader",
-      "reason": "قراءة نص الحكاية صفحةً صفحة."
-    },
-    {
-      "label": "Parenting",
-      "reason": "قراءة مشتركة وأسئلة للنقاش مع الطفل."
-    }
-  ],
   "appPrivacy": {
     "tracking": [
       "Device ID | Purposes: Third-Party Advertising | Tracking: Yes (AdMob, ATT)"
@@ -289,11 +271,13 @@
     }
   ],
   "tags": [
-    "Books",
-    "Stories",
-    "Arabic",
-    "Bedtime",
-    "Reading"
+    "Children's literature",
+    "Audiobook",
+    "E-reader",
+    "Parenting",
+    "Books & reference",
+    "Education",
+    "Entertainment"
   ],
   "playCat": "Education",
   "appleCat": "Education",
@@ -372,5 +356,6 @@
     "offerings": "default $rc_weekly/$rc_monthly/$rc_yearly/$rc_lifetime + welcome pro_yearly_discount/pro_lifetime_discount, both platforms attached",
     "products": "12 correct products attached to entitlement pro (Play yearly discount id pro_yrdisc:yearly-discount; 1 wrong-id product detached) run 49556566157",
     "credentials": "Play service account configured=true, ASC API key=true, subscription key=true, vendor 91129713 (runs 49555102463, 49556566157)"
-  }
+  },
+  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
 }

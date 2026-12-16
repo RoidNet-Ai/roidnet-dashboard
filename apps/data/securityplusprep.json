@@ -78,20 +78,6 @@
     }
   ],
   "source": "https://github.com/RoidNet-Ai/securityplusprep",
-  "playTags": [
-    {
-      "label": "Test preparation",
-      "reason": "اختبارات محاكاة لشهادة Security+."
-    },
-    {
-      "label": "Study guide",
-      "reason": "تدريبات بحسب مجال الاختبار مع شرح الإجابات."
-    },
-    {
-      "label": "Education",
-      "reason": "محتوى دراسي منظّم بحسب أهداف الشهادة."
-    }
-  ],
   "appPrivacy": {
     "tracking": [
       "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
@@ -269,11 +255,12 @@
     }
   ],
   "tags": [
-    "Education",
     "Test preparation",
-    "Security",
     "Study guide",
-    "Cybersecurity"
+    "Education",
+    "Privacy & security",
+    "Science education",
+    "Job seeking"
   ],
   "playCat": "Education",
   "appleCat": "Education",
@@ -397,5 +384,6 @@
     "platforms": "weekly/monthly/yearly/lifetime on both Play and App Store",
     "credentials": "All configured, incl. Apple vendor number 91129713",
     "updatedAt": "2026-12-15"
-  }
+  },
+  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
 }

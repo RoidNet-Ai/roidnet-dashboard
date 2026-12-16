@@ -1,129 +1,128 @@
 {
- "id": "ykstytdeneme",
- "ar": "YKS TYT: اختبارات وبنك أسئلة",
- "name": "YKS TYT Quiz & Mock Exams",
- "short": "TYT question bank: all subjects, explained solutions, mini mock exams.",
- "package": "com.roidnet.ykstytdeneme",
- "bundle": "com.roidnet.ykstytdeneme",
- "playCat": "Education",
- "tags": [
-  "Test preparation",
-  "Education",
-  "Study guide",
-  "Mathematics",
-  "Science education"
- ],
- "appleCat": "Education",
- "privacy": "https://roidnet.com/links/app-privacy.html",
- "support": "https://roidnet.com",
- "marketing": "https://roidnet.com",
- "email": "info@roidnet.com",
- "android": [
-  {
-   "loc": "en-US",
-   "title": "YKS TYT Quiz & Mock Exams",
-   "short": "YKS TYT question bank: all subjects, explained solutions, mini mock exams.",
-   "full": "Prepare for the TYT, the first session of Turkey's YKS university entrance exam, across all subjects.\n\nQuestion bank for the Turkish, Math, Science and Social sections.\n\n- Explained solution for every question\n- Short mini mock exams\n- Progress and net-score tracking\n- No account, works offline\n\nNote: the app and all questions are in Turkish.\n\nFree: 35% of every topic (up to 100 questions) with explanations, 25 practice answers a day and 1 mini mock exam a day, with ads. Pro: the full question bank, unlimited practice and mini mock exams, mistakes retry, and all ads removed.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (weekly, monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions. A one-time lifetime Pro purchase is also available.\n\nQuestions are original. Not affiliated with ÖSYM."
-  },
-  {
-   "loc": "ar",
-   "title": "YKS TYT: اختبارات وبنك أسئلة",
-   "short": "بنك أسئلة YKS TYT بحلول مشروحة واختبارات مصغرة: تركي، رياضيات، علوم، اجتماعيات.",
-   "full": "حضّر لـ TYT، الجلسة الأولى من امتحان YKS للقبول الجامعي في تركيا، في جميع المواد.\n\nبنك أسئلة لأقسام اللغة التركية والرياضيات والعلوم والاجتماعيات.\n\n- حل مشروح لكل سؤال\n- اختبارات مصغرة قصيرة\n- متابعة التقدم والنتيجة الصافية\n- بدون حساب ويعمل بدون إنترنت\n\nملاحظة: التطبيق والأسئلة كلها باللغة التركية.\n\nمجاني: 35% من كل موضوع (حتى 100 سؤال) مع الشروح، و25 إجابة تدريبية يومياً، واختبار تجريبي مصغر واحد يومياً، مع إعلانات. Pro: بنك الأسئلة كاملاً، وتدريب واختبارات تجريبية مصغرة غير محدودة، وإعادة حل الأخطاء، وإزالة كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (أسبوعي، شهري أو سنوي) تتجدد تلقائياً ما لم تُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارتها وإلغاؤها من إعدادات اشتراكات Google Play. وهناك أيضاً خيار شراء Pro مرة واحدة مدى الحياة.\n\nالأسئلة أصلية. التطبيق غير تابع لـ ÖSYM."
-  },
-  {
-   "loc": "tr-TR",
-   "title": "YKS TYT Deneme: Soru Bankası",
-   "short": "YKS TYT soru bankası: Türkçe, Mat., Fen, Sosyal; açıklamalı çözüm, mini deneme.",
-   "full": "YKS'nin ilk oturumu olan TYT'ye tüm derslerden hazırlan.\n\nTürkçe, Matematik, Fen ve Sosyal bölümleri için soru bankası.\n\n- Her soruda açıklamalı çözüm\n- Kısa mini deneme sınavları\n- İlerleme ve net takibi\n- Hesap yok, internetsiz çalışır\n\nÜcretsiz: her konunun %35'i (en fazla 100 soru) açıklamalarıyla, günde 25 soru cevaplama ve günde 1 mini deneme; reklamlı. Pro: tüm soru bankası, sınırsız soru çözme ve mini deneme, yanlışları tekrar çözme ve tüm reklamların kaldırılması.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (haftalık, aylık veya yıllık) yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir. Tek seferlik ömür boyu Pro satın alma seçeneği de vardır.\n\nSorular özgündür. ÖSYM ile bağlantılı değildir."
-  }
- ],
- "ios": [],
- "admob": {
-  "android": [
-   {
-    "format": "APP_ID",
-    "unit_id": "ca-app-pub-1953373847953177~1410769993"
-   },
-   {
-    "format": "APP_OPEN",
-    "unit_id": "ca-app-pub-1953373847953177/2540405873"
-   },
-   {
-    "format": "BANNER",
-    "unit_id": "ca-app-pub-1953373847953177/9273335181"
-   },
-   {
-    "format": "INTERSTITIAL",
-    "unit_id": "ca-app-pub-1953373847953177/7792732555"
-   },
-   {
-    "format": "NATIVE",
-    "unit_id": "ca-app-pub-1953373847953177/4499967762"
-   },
-   {
-    "format": "REWARDED",
-    "unit_id": "ca-app-pub-1953373847953177/4333154646"
-   }
+  "id": "ykstytdeneme",
+  "ar": "YKS TYT: اختبارات وبنك أسئلة",
+  "name": "YKS TYT Quiz & Mock Exams",
+  "short": "TYT question bank: all subjects, explained solutions, mini mock exams.",
+  "package": "com.roidnet.ykstytdeneme",
+  "bundle": "com.roidnet.ykstytdeneme",
+  "playCat": "Education",
+  "tags": [
+    "Test preparation",
+    "Education",
+    "Study guide",
+    "Mathematics",
+    "Science education",
+    "Language education"
   ],
-  "ios": [
-   {
-    "format": "APP_ID",
-    "unit_id": "ca-app-pub-1953373847953177~8914242536"
-   },
-   {
-    "format": "APP_OPEN",
-    "unit_id": "ca-app-pub-1953373847953177/4444127446"
-   },
-   {
-    "format": "BANNER",
-    "unit_id": "ca-app-pub-1953373847953177/6471524986"
-   },
-   {
-    "format": "INTERSTITIAL",
-    "unit_id": "ca-app-pub-1953373847953177/3845361644"
-   },
-   {
-    "format": "NATIVE",
-    "unit_id": "ca-app-pub-1953373847953177/5334090171"
-   },
-   {
-    "format": "REWARDED",
-    "unit_id": "ca-app-pub-1953373847953177/7601160860"
-   }
+  "appleCat": "Education",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "support": "https://roidnet.com",
+  "marketing": "https://roidnet.com",
+  "email": "info@roidnet.com",
+  "android": [
+    {
+      "loc": "en-US",
+      "title": "YKS TYT Quiz & Mock Exams",
+      "short": "YKS TYT question bank: all subjects, explained solutions, mini mock exams.",
+      "full": "Prepare for the TYT, the first session of Turkey's YKS university entrance exam, across all subjects.\n\nQuestion bank for the Turkish, Math, Science and Social sections.\n\n- Explained solution for every question\n- Short mini mock exams\n- Progress and net-score tracking\n- No account, works offline\n\nNote: the app and all questions are in Turkish.\n\nFree: 35% of every topic (up to 100 questions) with explanations, 25 practice answers a day and 1 mini mock exam a day, with ads. Pro: the full question bank, unlimited practice and mini mock exams, mistakes retry, and all ads removed.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (weekly, monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions. A one-time lifetime Pro purchase is also available.\n\nQuestions are original. Not affiliated with ÖSYM."
+    },
+    {
+      "loc": "ar",
+      "title": "YKS TYT: اختبارات وبنك أسئلة",
+      "short": "بنك أسئلة YKS TYT بحلول مشروحة واختبارات مصغرة: تركي، رياضيات، علوم، اجتماعيات.",
+      "full": "حضّر لـ TYT، الجلسة الأولى من امتحان YKS للقبول الجامعي في تركيا، في جميع المواد.\n\nبنك أسئلة لأقسام اللغة التركية والرياضيات والعلوم والاجتماعيات.\n\n- حل مشروح لكل سؤال\n- اختبارات مصغرة قصيرة\n- متابعة التقدم والنتيجة الصافية\n- بدون حساب ويعمل بدون إنترنت\n\nملاحظة: التطبيق والأسئلة كلها باللغة التركية.\n\nمجاني: 35% من كل موضوع (حتى 100 سؤال) مع الشروح، و25 إجابة تدريبية يومياً، واختبار تجريبي مصغر واحد يومياً، مع إعلانات. Pro: بنك الأسئلة كاملاً، وتدريب واختبارات تجريبية مصغرة غير محدودة، وإعادة حل الأخطاء، وإزالة كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (أسبوعي، شهري أو سنوي) تتجدد تلقائياً ما لم تُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارتها وإلغاؤها من إعدادات اشتراكات Google Play. وهناك أيضاً خيار شراء Pro مرة واحدة مدى الحياة.\n\nالأسئلة أصلية. التطبيق غير تابع لـ ÖSYM."
+    },
+    {
+      "loc": "tr-TR",
+      "title": "YKS TYT Deneme: Soru Bankası",
+      "short": "YKS TYT soru bankası: Türkçe, Mat., Fen, Sosyal; açıklamalı çözüm, mini deneme.",
+      "full": "YKS'nin ilk oturumu olan TYT'ye tüm derslerden hazırlan.\n\nTürkçe, Matematik, Fen ve Sosyal bölümleri için soru bankası.\n\n- Her soruda açıklamalı çözüm\n- Kısa mini deneme sınavları\n- İlerleme ve net takibi\n- Hesap yok, internetsiz çalışır\n\nÜcretsiz: her konunun %35'i (en fazla 100 soru) açıklamalarıyla, günde 25 soru cevaplama ve günde 1 mini deneme; reklamlı. Pro: tüm soru bankası, sınırsız soru çözme ve mini deneme, yanlışları tekrar çözme ve tüm reklamların kaldırılması.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (haftalık, aylık veya yıllık) yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir. Tek seferlik ömür boyu Pro satın alma seçeneği de vardır.\n\nSorular özgündür. ÖSYM ile bağlantılı değildir."
+    }
+  ],
+  "ios": [],
+  "admob": {
+    "android": [
+      {
+        "format": "APP_ID",
+        "unit_id": "ca-app-pub-1953373847953177~1410769993"
+      },
+      {
+        "format": "APP_OPEN",
+        "unit_id": "ca-app-pub-1953373847953177/2540405873"
+      },
+      {
+        "format": "BANNER",
+        "unit_id": "ca-app-pub-1953373847953177/9273335181"
+      },
+      {
+        "format": "INTERSTITIAL",
+        "unit_id": "ca-app-pub-1953373847953177/7792732555"
+      },
+      {
+        "format": "NATIVE",
+        "unit_id": "ca-app-pub-1953373847953177/4499967762"
+      },
+      {
+        "format": "REWARDED",
+        "unit_id": "ca-app-pub-1953373847953177/4333154646"
+      }
+    ],
+    "ios": [
+      {
+        "format": "APP_ID",
+        "unit_id": "ca-app-pub-1953373847953177~8914242536"
+      },
+      {
+        "format": "APP_OPEN",
+        "unit_id": "ca-app-pub-1953373847953177/4444127446"
+      },
+      {
+        "format": "BANNER",
+        "unit_id": "ca-app-pub-1953373847953177/6471524986"
+      },
+      {
+        "format": "INTERSTITIAL",
+        "unit_id": "ca-app-pub-1953373847953177/3845361644"
+      },
+      {
+        "format": "NATIVE",
+        "unit_id": "ca-app-pub-1953373847953177/5334090171"
+      },
+      {
+        "format": "REWARDED",
+        "unit_id": "ca-app-pub-1953373847953177/7601160860"
+      }
+    ]
+  },
+  "plans": [],
+  "appPrivacy": "App Store Connect > Apps > TYT Mock Tests: All Subjects > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
+  "versionName": "1.0.0",
+  "versionCode": "2",
+  "pubspecName": "yks_tyt_deneme",
+  "pubspecDescription": "YKS TYT hazırlık: Türkçe ve Matematik soru bankası, açıklamalı çözümler, mini deneme sınavları ve ilerleme takibi.",
+  "manifestLabel": "YKS TYT",
+  "manifestLabelRef": "@string/app_name",
+  "icon": "img/ykstytdeneme/icon.png",
+  "feature": "img/ykstytdeneme/feature.png",
+  "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
+  "screenshots": [
+    "img/ykstytdeneme/shot-1.png",
+    "img/ykstytdeneme/shot-2.png",
+    "img/ykstytdeneme/shot-3.png"
+  ],
+  "playCatSource": "board",
+  "appleCatSource": "board",
+  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)",
+  "repoUrl": "https://github.com/RoidNet-Ai/ykstytdeneme",
+  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/ykstytdeneme.csv",
+  "priceTable": true,
+  "buildLabel": "1.0.0+2",
+  "terms": "https://roidnet.com/links/app-terms.html",
+  "phone": "+905510185488",
+  "status": [
+    {
+      "label": "الحالة 2026-12-16",
+      "value": "منشور نهائيًا على المتجرين (خارج قائمة العمل النشطة بقرار محمد)."
+    }
   ]
- },
- "plans": [],
- "appPrivacy": "App Store Connect > Apps > TYT Mock Tests: All Subjects > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
- "versionName": "1.0.0",
- "versionCode": "2",
- "pubspecName": "yks_tyt_deneme",
- "pubspecDescription": "YKS TYT hazırlık: Türkçe ve Matematik soru bankası, açıklamalı çözümler, mini deneme sınavları ve ilerleme takibi.",
- "manifestLabel": "YKS TYT",
- "manifestLabelRef": "@string/app_name",
- "icon": "img/ykstytdeneme/icon.png",
- "feature": "img/ykstytdeneme/feature.png",
- "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
- "screenshots": [
-  "img/ykstytdeneme/shot-1.png",
-  "img/ykstytdeneme/shot-2.png",
-  "img/ykstytdeneme/shot-3.png"
- ],
- "playCatSource": "board",
- "appleCatSource": "board",
- "tagsUnverified": [],
- "tagsRepoDeclared": [],
- "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
- "repoUrl": "https://github.com/RoidNet-Ai/ykstytdeneme",
- "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/ykstytdeneme.csv",
- "priceTable": true,
- "buildLabel": "1.0.0+2",
- "terms": "https://roidnet.com/links/app-terms.html",
- "phone": "+905510185488",
- "status": [
-  {
-   "label": "الحالة 2026-12-16",
-   "value": "منشور نهائيًا على المتجرين (خارج قائمة العمل النشطة بقرار محمد)."
-  }
- ]
 }
