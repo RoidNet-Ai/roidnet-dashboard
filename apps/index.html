@@ -30,6 +30,14 @@ a.dl{display:block;margin:18px 0 4px;padding:15px;text-align:center;font-weight:
 .note{color:#444;font-size:16px;padding:10px 0;border-bottom:1px solid #eee;white-space:pre-wrap;word-break:break-word}
 .empty{color:#888}
 @media(max-width:480px){.row{flex-direction:column}button.cp{width:100%;padding:13px}.appbtn span{display:none}}
+
+.apple h2{border:0;background:#0b57d0;color:#fff;border-radius:10px;padding:10px 14px}
+.apple .f{border:1px solid #c7dbfc;border-radius:12px;padding:12px;margin:10px 0;background:#f4f8ff}
+.apple .f.tracking{background:#fff1f2;border-color:#fecdd3}
+.apple .f.linked{background:#eff6ff;border-color:#bfdbfe}
+.apple .f.notLinked{background:#f0fdf4;border-color:#bbf7d0}
+.apple .l{font-weight:700;color:#111;font-size:16px}
+.apple .v{background:#fff}
 </style>
 </head>
 <body>
@@ -39,10 +47,10 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
 const DATA_V="88";
-function field(label,val,ltr){
+function field(label,val,ltr,cls){
   if(val==null||val==="")return "";
   const i=vals.push(String(val))-1;
-  return `<div class="f"><div class="l">${esc(label)}</div><div class="row"><div class="v ${ltr?"ltr":""}">${esc(val)}</div><button class="cp" data-i="${i}">نسخ</button></div></div>`;
+  return `<div class="f ${cls||""}"><div class="l">${esc(label)}</div><div class="row"><div class="v ${ltr?"ltr":""}">${esc(val)}</div><button class="cp" data-i="${i}">نسخ</button></div></div>`;
 }
 async function copy(t){
   try{await navigator.clipboard.writeText(t);return true}catch(e){}
@@ -69,13 +77,13 @@ async function home(){
 function applePrivacy(a){
   const p=a.appPrivacy;
   if(!p)return `<div class="note empty">لا توجد إجابات App Privacy موثقة لهذا التطبيق بعد.</div>`;
-  if(typeof p==="string")return field("أسئلة خصوصية Apple (App Privacy)",p,true);
+  if(typeof p==="string")return field("أسئلة خصوصية Apple (App Privacy)",p,true,"linked");
   const groups=[["tracking","البيانات المستخدمة للتتبّع (Tracking)"],["linked","البيانات المرتبطة بالهوية (Linked)"],["notLinked","البيانات غير المرتبطة بالهوية (Not linked)"]];
   let h="";
   for(const [k,label] of groups){
     const lines=Array.isArray(p[k])?p[k]:[];
-    h+=lines.length?lines.map((x,i)=>field(label+(lines.length>1?" — "+(i+1):""),x,true)).join("")
-                    :`<div class="f"><div class="l">${label}</div><div class="v empty">لا شيء — اترك هذا القسم فارغًا.</div></div>`;
+    h+=lines.length?lines.map((x,i)=>field(label+(lines.length>1?" — "+(i+1):""),x,true,k)).join("")
+                    :`<div class="f ${k}"><div class="l">${label}</div><div class="v empty">لا شيء — اترك هذا القسم فارغًا.</div></div>`;
   }
   const all=groups.flatMap(([k,label])=>[label+":",...((p[k]||[]).length?p[k]:["(none)"])]).join("\n");
   h+=field("كل إجابات App Privacy بنص واحد",all,true);
@@ -120,7 +128,7 @@ async function app(id){
     ${field("رابط الشروط (Terms of Use URL)",a.terms||"https://roidnet.com/links/app-terms.html",true)}
     ${field("الباكج الكامل (Package)",pkg,true)}
     ${field("الباكج بدون com.roidnet",suffix,true)}
-  <h2>أسئلة خصوصية Apple</h2>${applePrivacy(a)}
+  <section class="apple"><h2>أسئلة خصوصية Apple</h2>${applePrivacy(a)}</section>
   <h2>أسئلة وتصنيفات Google Play</h2>${playSec(a)}`;
   scrollTo(0,0);
 }
