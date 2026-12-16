@@ -61,6 +61,9 @@ main{padding:14px 14px 36px}h2{margin:22px 0 2px;font-size:20px}
 .tags{display:flex;flex-wrap:wrap;gap:7px;direction:ltr;margin:6px 0}
 button.tag{font:700 16px system-ui,sans-serif;background:#eef2ff;border:1.5px solid #b9c6f5;color:#111;border-radius:999px;padding:7px 14px;cursor:pointer}
 button.tag.ok{background:#0f9d58;color:#fff;border-color:#0f9d58}
+.compact{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid #eee;font-size:17px}
+.compact b{font-weight:700}.compact .val{direction:ltr;background:#f7f7f7;border:1px solid #e2e2e2;border-radius:8px;padding:4px 10px;font-weight:700}
+.compact button.cp{min-width:0;padding:6px 12px;font-size:15px}
 </style>
 </head>
 <body>
@@ -69,7 +72,7 @@ button.tag.ok{background:#0f9d58;color:#fff;border-color:#0f9d58}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="88";
+const DATA_V="89";
 function field(label,val,ltr,cls){
   if(val==null||val==="")return "";
   const i=vals.push(String(val))-1;
@@ -127,7 +130,7 @@ function applePrivacy(a){
   const p=a.appPrivacy;
   if(!p)return `<div class="note empty">لا توجد إجابات App Privacy موثقة لهذا التطبيق بعد.</div>`;
   if(typeof p==="string")return field("أسئلة خصوصية Apple (App Privacy)",p,true,"linked");
-  const pv=pvHtml(p); if(pv)return pv+field("كل إجابات App Privacy بنص واحد",p.paste,true)+(p.confirm?`<div class="note"><b>${esc(p.confirm)}</b></div>`:"");
+  const pv=pvHtml(p); if(pv)return pv+(p.confirm?`<div class="note"><b>${esc(p.confirm)}</b></div>`:"");
   const groups=[["tracking","البيانات المستخدمة للتتبّع (Tracking)"],["linked","البيانات المرتبطة بالهوية (Linked)"],["notLinked","البيانات غير المرتبطة بالهوية (Not linked)"]];
   let h="";
   for(const [k,label] of groups){
@@ -135,30 +138,25 @@ function applePrivacy(a){
     h+=lines.length?lines.map((x,i)=>field(label+(lines.length>1?" — "+(i+1):""),x,true,k)).join("")
                     :`<div class="f ${k}"><div class="l">${label}</div><div class="v empty">لا شيء — اترك هذا القسم فارغًا.</div></div>`;
   }
-  const all=groups.flatMap(([k,label])=>[label+":",...((p[k]||[]).length?p[k]:["(none)"])]).join("\n");
-  h+=field("كل إجابات App Privacy بنص واحد",all,true);
   if(p.confirm)h+=`<div class="note"><b>${esc(p.confirm)}</b></div>`;
   return h;
 }
 const PLAY_LABELS={dataSafety:"أمان البيانات (Data Safety)",ads:"إقرار الإعلانات (Ads)",access:"الوصول للتطبيق (App access)",contentRating:"تصنيف المحتوى (Content rating)",targetAudience:"الفئة العمرية المستهدفة (Target audience)",notifications:"الإشعارات (Notifications)",purchases:"المشتريات داخل التطبيق (In-app purchases)"};
 function playSec(a){
   let h="";
-  h+=field("النوع (Type)",a.playType||"App",true);
-  h+=field("التصنيف (Category)",a.playCat||a.playCategoryRecommendation,true);
+  const _type=a.playType||"App",_cat=a.playCat||a.playCategoryRecommendation||"";
+  h+=`<div class="compact"><b>النوع (Type):</b><span class="val">${esc(_type)}</span><button class="cp" data-i="${vals.push(String(_type))-1}">نسخ</button><b>التصنيف (Category):</b><span class="val">${esc(_cat)}</span><button class="cp" data-i="${vals.push(String(_cat))-1}">نسخ</button></div>`;
   const tags=Array.isArray(a.tags)&&a.tags.length?a.tags:(Array.isArray(a.playTags)?a.playTags.map(t=>t.label||t):[]);
   if(tags.length){
     const all=vals.push(tags.join("\n"))-1;
     h+=`<div class="f"><div class="l">الوسوم (Tags) — اضغط أي وسم لنسخه، من قائمة السكيلز الرسمية حرفيًا بالإنجليزية</div><div class="tags">${tags.map(t=>`<button class="tag cp" data-i="${vals.push(t)-1}">${esc(t)}</button>`).join("")}</div><button class="cp" data-i="${all}" style="width:100%">نسخ كل الوسوم</button></div>`;
   }
   const cat=String(a.playCat||a.playCategoryRecommendation||"");
-  if(/finance|health/i.test(cat))h+=`<div class="warn">⚠️ انتبه: تصنيف هذا التطبيق ${esc(cat)}، لكن إجابات الإقرارات تحت ثابتة: مو صحي ومو مالي/اقتصادي. إذا تغيّر هالشي يومًا بينكتب هون بشكل واضح.</div>`;
-  h+=ynField("إقرار التطبيقات الصحية (Health apps declaration)","No — هذا التطبيق ليس تطبيقًا صحيًا");
-  h+=ynField("إقرار الميزات المالية (Financial features declaration)","No — هذا التطبيق ليس ماليًا/اقتصاديًا (لا بنك، لا قروض، لا دفع، لا استثمار)");
+  if(/health/i.test(cat))h+=ynField("إقرار التطبيقات الصحية (Health apps declaration)","No — ليس تطبيقًا صحيًا");
+  if(/finance/i.test(cat))h+=ynField("إقرار الميزات المالية (Financial features declaration)","No — ليس تطبيقًا ماليًا/اقتصاديًا");
   const ans=Array.isArray(a.playAnswers)?a.playAnswers:[];
   h+=ans.map(x=>ynField(PLAY_LABELS[x.key]||x.key,x.value,x.note)).join("");
   if(!ans.length)h+=`<div class="note empty">إجابات أسئلة Play التفصيلية غير موثقة هنا بعد؛ التصنيف والوسوم وملف Data Safety جاهزون.</div>`;
-  const csv=a.dataSafetyCsv||("data-safety/"+a.id+".csv");
-  h+=`<a class="dl" href="${esc(csv)}" download="data_safety_${esc(a.id)}.csv">تحميل ملف Data Safety (CSV)</a>`;
   return h;
 }
 let IDX=null;
@@ -182,6 +180,7 @@ async function app(id){
     ${field("رابط الشروط (Terms of Use URL)",a.terms||"https://roidnet.com/links/app-terms.html",true)}
     ${field("الباكج الكامل (Package)",pkg,true)}
     ${field("الباكج بدون com.roidnet",suffix,true)}
+    <a class="dl" href="${esc(a.dataSafetyCsv||("data-safety/"+a.id+".csv"))}" download="data_safety_${esc(a.id)}.csv">تحميل ملف Data Safety (CSV)</a>
   <section class="apple"><h2>أسئلة خصوصية Apple</h2>${applePrivacy(a)}</section>
   <h2>أسئلة وتصنيفات Google Play</h2>${playSec(a)}`;
   scrollTo(0,0);
