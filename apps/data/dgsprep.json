@@ -40,8 +40,58 @@
  ],
  "ios": [],
  "admob": {
-  "android": [],
-  "ios": []
+  "android": [
+   {
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~2903367955"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/9524616624"
+   },
+   {
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/7987786639"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/1238932493"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/2488047949"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/5361623295"
+   }
+  ],
+  "ios": [
+   {
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~3829436819"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/5102155885"
+   },
+   {
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/1207142901"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/2959208276"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/6415237556"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/2824631859"
+   }
+  ]
  },
  "plans": [],
  "appPrivacy": "App Store Connect > Apps > DGS Prep: Dikey Gecis Test > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
@@ -65,7 +115,15 @@
  "tagsRepoDeclared": [],
  "tagsSource": "skills/flutter-android-store-listing/SKILL.md, Official Tags List (Apps), lines 276-418",
  "repoUrl": "https://github.com/RoidNet-Ai/dgsprep",
- "dataSafetyCsv": true,
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/dgsprep.csv",
  "priceTable": true,
- "buildLabel": "1.0.4+8"
+ "buildLabel": "1.0.4+8",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "phone": "+905510185488",
+ "status": [
+  {
+   "label": "الحالة 2026-12-16",
+   "value": "منشور نهائيًا؛ Apple 1.3.0 بانتظار المراجعة حسب آخر لقطة 2026-12-15."
+  }
+ ]
 }
