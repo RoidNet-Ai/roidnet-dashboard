@@ -78,16 +78,6 @@
     }
   ],
   "source": "https://github.com/RoidNet-Ai/home.cleaning.rotation",
-  "playTags": [
-    {
-      "label": "Education",
-      "reason": "يتعلّم المستخدم من أسئلة الإسلام وشرح الإجابات والمصادر."
-    },
-    {
-      "label": "Study guide",
-      "reason": "مراجعة موضوعية للقرآن والسيرة والفقه وغيرها، مع تفسير الإجابات."
-    }
-  ],
   "appPrivacy": {
     "tracking": [
       "Device ID | Purposes: Third-Party Advertising | Tracking: Yes (AdMob)"
@@ -239,11 +229,12 @@
     }
   ],
   "tags": [
+    "House & home",
+    "Productivity",
     "Lifestyle",
-    "Islamic",
-    "Quiz",
-    "Religion",
-    "Trivia"
+    "Personal assistant",
+    "Calendar",
+    "Notebook"
   ],
   "playCat": "Lifestyle",
   "appleCat": "Lifestyle",
@@ -376,5 +367,6 @@
     ],
     "credentials": "ASC API key + subscription key + vendor 91129713 + Play service account all configured (run 49548669927)",
     "updatedAt": "2026-12-15"
-  }
+  },
+  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
 }
