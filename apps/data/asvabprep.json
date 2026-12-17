@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.asvabprep",
  "bundle": "com.roidnet.asvabprep",
- "version": "1.2.0+3",
+ "version": "1.3.0+4",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -45,7 +45,7 @@
   "Job seeking"
  ],
  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, 6-8 tags, most relevant first",
- "short": "ASVAB practice for every section, with simple explanations and timed mocks.",
+ "short": "1104 ASVAB questions across 9 sections (incl. Shop), 383 free, every explanation free, timed mocks.",
  "playAnswers": [
   {
    "key": "ads",
