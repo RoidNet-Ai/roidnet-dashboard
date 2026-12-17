@@ -1,7 +1,6 @@
 {
  "id": "realestateprep",
  "name": "House Tour: Real Estate Exam",
- "ar": "جولة البيت: امتحان العقارات",
  "storeTitle": "House Tour: Real Estate Exam",
  "deviceName": {
   "android": "Real Estate Prep",
@@ -9,17 +8,13 @@
  },
  "package": "com.roidnet.realestateprep",
  "bundle": "com.roidnet.realestateprep",
- "version": "1.2.0+4",
+ "version": "1.3.0+5",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
   {
    "loc": "en-US",
    "title": "House Tour: Real Estate Exam"
-  },
-  {
-   "loc": "ar",
-   "title": "جولة البيت: امتحان العقارات"
   }
  ],
  "playType": "App",
@@ -29,10 +24,6 @@
   {
    "loc": "en-US",
    "name": "House Tour: Real Estate Exam"
-  },
-  {
-   "loc": "ar-SA",
-   "name": "جولة البيت: امتحان العقارات"
   }
  ],
  "playCat": "Education",
@@ -45,7 +36,7 @@
   "House & home"
  ],
  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, 6-8 tags, most relevant first",
- "short": "Real estate license exam practice: ownership, contracts, fair housing, finance and math.",
+ "short": "588 original questions in 7 rooms, 211 free. English only, like the license exam.",
  "playAnswers": [
   {
    "key": "ads",
