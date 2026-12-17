@@ -39,23 +39,22 @@
  "tags": [
   "Parenting",
   "Early childhood education",
-  "Baby care",
   "Education",
   "Calendar",
   "Primary education"
  ],
- "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, 6-8 tags, most relevant first",
- "short": "Picture routines: 23 ready schedules and 363 cards for the whole day.",
+ "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
+ "short": "Picture routines: 85 ready routines and 652 cards for the whole day.",
  "playAnswers": [
   {
    "key": "ads",
    "value": "No",
-   "note": "No AdMob record exists for this app. The app id pair and the ten unit ids that sat in AdConfig were home.cleaning.rotation's, copied verbatim, and were removed on 2026-12-17; with empty ids AdConfig.isConfigured is false and the SDK is never initialised, so no ad is requested and nothing is shared for advertising."
+   "note": "google_mobile_ads is in the build, but AdConfig holds no AdMob app id and no unit id, so isConfigured is false, the SDK never initialises and no ad is requested. Declare Yes only after his AdMob record exists and its ids are pasted into ad_config.dart."
   },
   {
    "key": "purchases",
    "value": "Yes",
-   "note": "purchases_flutter (RevenueCat) is wired, entitlement 'pro', products pro_lifetime and pro_lifetime_discount; the SDK key comes from the RC_ANDROID_KEY / RC_IOS_KEY build defines, set from repo secrets in the release workflow."
+   "note": "purchases_flutter (RevenueCat), entitlement pro. Six products, all ACTIVE on Play: pro_weekly 1.99, pro_monthly 3.99, pro_yearly 19.99, pro_yearly_discount 12.99, pro_lifetime 49.99, pro_lifetime_discount 29.99 USD."
   },
   {
    "key": "targetAudience",
@@ -69,8 +68,28 @@
   },
   {
    "key": "dataSafety",
-   "value": "Purchase history collected for app functionality. Nothing else leaves the device: no ad SDK runs, no analytics SDK, no account.",
-   "note": "Derived from the app's code after the 2026-12-17 strip: AdConfig ids are empty so google_mobile_ads is never initialised; purchases_flutter (RevenueCat) handles the pro unlock; no http, dio, firebase or supabase dependency and no login code."
+   "value": "Purchase history collected for app functionality. Nothing else leaves the device: no analytics SDK, no ad SDK runs, no account.",
+   "note": "Read from the app's own code on 2026-12-17: no account, no analytics or crash SDK, no ad SDK runs because AdConfig has no ids, purchases through RevenueCat with an anonymous app user id. Matches apps/data-safety/visualschedule.csv."
+  },
+  {
+   "key": "access",
+   "value": "All functionality is available without restrictions",
+   "note": "No app has a sign-in, an account or a locked section; everything opens on first launch."
+  },
+  {
+   "key": "notifications",
+   "value": "Yes",
+   "note": "Yes — reminders the parent sets for a routine, delivered by flutter_local_notifications on the device. Nothing is sent from a server."
+  },
+  {
+   "key": "healthApps",
+   "value": "No",
+   "note": "picture routines for a child's day. No health content and no health data."
+  },
+  {
+   "key": "financialFeatures",
+   "value": "No — my app doesn't provide any financial features",
+   "note": "Google asks this of every app. This app does not lend, bank, transfer money, trade or insure."
   }
  ],
  "appleAnswers": [
@@ -98,5 +117,6 @@
   "confirm": "Read from the app's own code on 2026-12-17: no account or login in lib/, no analytics or crash SDK, the AdMob SDK is never initialised because AdConfig carries no ids, and purchases go through RevenueCat with an anonymous app user id.",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
- "dataSafetyCsv": "data-safety/visualschedule.csv"
+ "dataSafetyCsv": "data-safety/visualschedule.csv",
+ "healthDeclaration": "No — picture routines for a child's day. No health content and no health data."
 }

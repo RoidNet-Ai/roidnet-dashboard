@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.smallbusinessdeductions",
  "bundle": "com.roidnet.smallbusinessdeductions",
- "version": "1.0.0+1",
+ "version": "1.0.0+2",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -41,21 +41,20 @@
   "Finance",
   "Personal finance",
   "Calculator",
-  "Education",
   "Productivity"
  ],
- "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, 6-8 tags, most relevant first",
- "short": "150 write-offs with the cap, the math and the proof to keep.",
+ "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
+ "short": "152 write-offs with the cap, the math and the proof to keep.",
  "playAnswers": [
   {
    "key": "ads",
    "value": "No",
-   "note": "AdConfig has no AdMob record: every app id and unit id is empty, so the SDK never initialises and no ad is requested."
+   "note": "google_mobile_ads is in the build, but AdConfig holds no AdMob app id and no unit id, so isConfigured is false, the SDK never initialises and no ad is requested. Declare Yes only after his AdMob record exists and its ids are pasted into ad_config.dart."
   },
   {
    "key": "purchases",
    "value": "Yes",
-   "note": "purchases_flutter (RevenueCat) is wired, entitlement 'pro', products pro_lifetime and pro_lifetime_discount; the SDK key comes from the RC_ANDROID_KEY / RC_IOS_KEY build defines, set from repo secrets in the release workflow."
+   "note": "purchases_flutter (RevenueCat), entitlement pro. Products pro_yearly (subscription, 19.99 USD) and pro_lifetime (one-time, 49.99 USD), both ACTIVE on Play."
   },
   {
    "key": "targetAudience",
@@ -69,8 +68,23 @@
   },
   {
    "key": "dataSafety",
-   "value": "Purchase history collected for app functionality. Nothing else leaves the device: no analytics SDK, no ad SDK, no account.",
-   "note": "Derived from the app's code on 2026-12-17: AdConfig has no AdMob app id, so no ad SDK runs. purchases_flutter (RevenueCat) for the pro unlock. No http, dio, firebase or supabase dependency, and no login code."
+   "value": "Purchase history collected for app functionality. Nothing else leaves the device: no analytics SDK, no ad SDK runs, no account.",
+   "note": "Read from the app's own code on 2026-12-17: no account, no analytics or crash SDK, no ad SDK runs because AdConfig has no ids, purchases through RevenueCat with an anonymous app user id. Matches apps/data-safety/smallbusinessdeductions.csv."
+  },
+  {
+   "key": "access",
+   "value": "All functionality is available without restrictions",
+   "note": "No app has a sign-in, an account or a locked section; everything opens on first launch."
+  },
+  {
+   "key": "healthApps",
+   "value": "No",
+   "note": "a US tax reference for small businesses. No health content and no health data."
+  },
+  {
+   "key": "financialFeatures",
+   "value": "No — my app doesn't provide any financial features",
+   "note": "Google asks this of every app. This app does not lend, bank, transfer money, trade or insure."
   }
  ],
  "appleAnswers": [
@@ -98,5 +112,6 @@
   "confirm": "Read from the app's own code on 2026-12-17: no account or login anywhere in lib/, no analytics or crash SDK, the AdMob SDK is never initialised because AdConfig has no app id, and purchases go through RevenueCat with an anonymous app user id.",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
- "dataSafetyCsv": "data-safety/smallbusinessdeductions.csv"
+ "dataSafetyCsv": "data-safety/smallbusinessdeductions.csv",
+ "healthDeclaration": "No — a US tax reference for small businesses. No health content and no health data."
 }

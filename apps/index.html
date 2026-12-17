@@ -78,7 +78,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="101";
+const DATA_V="102";
 function field(label,val,ltr){
   if(val==null||val==="")return "";
   const i=vals.push(String(val))-1;
@@ -144,7 +144,7 @@ function applePrivacy(a){
   if(p.confirm)h+=`<div class="note"><b>${esc(p.confirm)}</b></div>`;
   return h;
 }
-const PLAY_LABELS={dataSafety:"أمان البيانات (Data Safety)",ads:"إقرار الإعلانات (Ads)",access:"الوصول للتطبيق (App access)",contentRating:"تصنيف المحتوى (Content rating)",targetAudience:"الفئة العمرية المستهدفة (Target audience)",notifications:"الإشعارات (Notifications)",purchases:"المشتريات داخل التطبيق (In-app purchases)"};
+const PLAY_LABELS={dataSafety:"أمان البيانات (Data Safety)",ads:"إقرار الإعلانات (Ads)",access:"الوصول للتطبيق (App access)",contentRating:"تصنيف المحتوى (Content rating)",targetAudience:"الفئة العمرية المستهدفة (Target audience)",notifications:"الإشعارات (Notifications)",purchases:"المشتريات داخل التطبيق (In-app purchases)",healthApps:"إقرار التطبيقات الصحية (Health apps declaration)",financialFeatures:"إقرار الميزات المالية (Financial features declaration)"};
 function playSec(a){
   let h="";
   const type=a.playType||"App",cat=a.playCat||a.playCategoryRecommendation||"";
