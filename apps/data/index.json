@@ -28,10 +28,9 @@
  },
  {
   "id": "realestateprep",
-  "ar": "جولة البيت: امتحان العقارات",
   "name": "House Tour: Real Estate Exam",
   "package": "com.roidnet.realestateprep",
-  "version": "1.2.0+4",
+  "version": "1.3.0+5",
   "icon": "",
   "current": true
  },
