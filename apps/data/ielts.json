@@ -1,0 +1,104 @@
+{
+ "id": "ielts",
+ "name": "IELTS Band Journey: Arabic",
+ "ar": "رحلة IELTS: شرح بالعربية",
+ "storeTitle": "IELTS Band Journey: Arabic",
+ "deviceName": {
+  "android": "IELTS Prep",
+  "ios": "IELTS Prep"
+ },
+ "package": "com.roidnet.ielts",
+ "bundle": "com.roidnet.ielts",
+ "version": "1.2.0+3",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "IELTS Band Journey: Arabic"
+  },
+  {
+   "loc": "ar",
+   "title": "رحلة IELTS: شرح بالعربية"
+  }
+ ],
+ "playType": "App",
+ "source": "https://github.com/RoidNet-Ai/ielts",
+ "repoUrl": "https://github.com/RoidNet-Ai/ielts",
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "IELTS Band Journey: Arabic"
+  },
+  {
+   "loc": "ar-SA",
+   "name": "رحلة IELTS: شرح بالعربية"
+  }
+ ],
+ "playCat": "Education",
+ "tags": [
+  "Test preparation",
+  "Study guide",
+  "Education",
+  "Language education",
+  "Grammar",
+  "Books & reference"
+ ],
+ "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, 6-8 tags, most relevant first",
+ "short": "IELTS practice with Arabic explanations: vocabulary, reading, grammar, listening, writing, speaking.",
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "Yes",
+   "note": "AdMob (google_mobile_ads) + ATT wired; ids are injected with --dart-define (ADMOB_*), not stored in the repo."
+  },
+  {
+   "key": "purchases",
+   "value": "Yes",
+   "note": "purchases_flutter (RevenueCat) wired, entitlement pro; free tier 35% per section capped at 100, rewarded ad unlocks +10, discount paywall on close."
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+",
+   "note": "Exam preparation for adults; no account, no user-generated content, not directed at children."
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected",
+   "note": "No violence, no gambling, no user content, no unrestricted web."
+  },
+  {
+   "key": "dataSafety",
+   "value": "Device or other IDs + App interactions collected and shared for advertising; Purchase history collected for app functionality. Encrypted in transit, no account, no data deletion request (nothing stored server-side under a user identity).",
+   "note": "Matches apps/data-safety/ielts.csv and the Apple App Privacy answers on this page."
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "ageRating",
+   "value": "4+",
+   "note": "No objectionable content; questionnaire answers all None."
+  },
+  {
+   "key": "encryption",
+   "value": "No",
+   "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
+  }
+ ],
+ "appPrivacy": {
+  "tracking": [
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+   "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+   "Product Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes"
+  ],
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [
+   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
+  ],
+  "confirm": "Verified 2026-12-17 against the app code: ATT requested before ads, personalised only when authorised (nonPersonalized when not granted); RevenueCat anonymous (no login); no account. PrivacyInfo.xcprivacy NSPrivacyTracking=true with Device ID / Advertising Data / Product Interaction (Tracking) + Purchase History (Not linked).",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+ },
+ "dataSafetyCsv": "data-safety/ielts.csv"
+}

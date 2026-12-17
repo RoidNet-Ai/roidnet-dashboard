@@ -1,5 +1,59 @@
 [
  {
+  "id": "asvabprep",
+  "ar": "ASVAB Prep 2027 طريق التجنيد",
+  "name": "ASVAB Prep Enlist Path 2027",
+  "package": "com.roidnet.asvabprep",
+  "version": "1.2.0+3",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "nclexrn",
+  "ar": "تحضير NCLEX-RN",
+  "name": "NCLEX RN Prep 2027: Questions",
+  "package": "com.roidnet.nclexrn",
+  "version": "1.2.0+4",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "pmpprep",
+  "ar": "اختبارات PMP تحضير 2027",
+  "name": "PMP Practice Test Prep 2027",
+  "package": "com.roidnet.pmpprep",
+  "version": "1.2.0+3",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "realestateprep",
+  "ar": "جولة البيت: امتحان العقارات",
+  "name": "House Tour: Real Estate Exam",
+  "package": "com.roidnet.realestateprep",
+  "version": "1.2.0+4",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "ielts",
+  "ar": "رحلة IELTS: شرح بالعربية",
+  "name": "IELTS Band Journey: Arabic",
+  "package": "com.roidnet.ielts",
+  "version": "1.2.0+3",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "satprep",
+  "ar": "تحضير SAT: مهمة النتيجة",
+  "name": "SAT Prep: Score Quest",
+  "package": "com.roidnet.satprep",
+  "version": "1.1.0+2",
+  "icon": "",
+  "current": true
+ },
+ {
   "id": "anxietytoolkit",
   "ar": "عدة القلق: الهلع والخوف",
   "name": "Anxiety Toolkit: Panic & Worry",
