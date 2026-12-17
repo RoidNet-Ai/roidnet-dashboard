@@ -1,5 +1,59 @@
 [
  {
+  "id": "anxietytoolkit",
+  "ar": "عدة القلق: الهلع والخوف",
+  "name": "Anxiety Toolkit: Panic & Worry",
+  "package": "com.roidnet.anxietytoolkit",
+  "version": "1.0.0+1",
+  "icon": "img/anxietytoolkit/icon.png",
+  "current": true
+ },
+ {
+  "id": "sleepresetcoach",
+  "ar": "إعادة النوم: علاج الأرق",
+  "name": "Sleep Reset: Insomnia Coach",
+  "package": "com.roidnet.sleepresetcoach",
+  "version": "1.0.0+1",
+  "icon": "img/sleepresetcoach/icon.png",
+  "current": true
+ },
+ {
+  "id": "toddlerspeech",
+  "ar": "كلام طفلي: أول الكلمات",
+  "name": "Toddler Speech: First Words",
+  "package": "com.roidnet.toddlerspeech",
+  "version": "1.0.0+1",
+  "icon": "img/toddlerspeech/icon.png",
+  "current": true
+ },
+ {
+  "id": "visualschedule",
+  "ar": "جدول طفلي المصور",
+  "name": "Visual Schedule for Kids",
+  "package": "com.roidnet.visualschedule",
+  "version": "1.0.0+1",
+  "icon": "img/visualschedule/icon.png",
+  "current": true
+ },
+ {
+  "id": "smallbusinessdeductions",
+  "ar": "خصومات المشاريع الصغيرة",
+  "name": "Small Business Tax Deductions",
+  "package": "com.roidnet.smallbusinessdeductions",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "freelancecontracts",
+  "ar": "عقود العمل الحر",
+  "name": "Freelance Contract Kit",
+  "package": "com.roidnet.freelancecontracts",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
   "id": "ykstytdeneme",
   "ar": "YKS TYT: اختبارات وبنك أسئلة",
   "name": "YKS TYT Quiz & Mock Exams",

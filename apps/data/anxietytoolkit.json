@@ -1,0 +1,38 @@
+{
+ "id": "anxietytoolkit",
+ "name": "Anxiety Toolkit: Panic & Worry",
+ "ar": "عدة القلق: الهلع والخوف",
+ "storeTitle": "Anxiety Toolkit: Panic & Worry",
+ "deviceName": {
+  "android": "Anxiety Toolkit",
+  "ios": "Anxiety Toolkit: Panic & Worry"
+ },
+ "package": "com.roidnet.anxietytoolkit",
+ "bundle": "com.roidnet.anxietytoolkit",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Anxiety Toolkit: Panic & Worry"
+  },
+  {
+   "loc": "ar",
+   "title": "عدة القلق: الهلع والخوف"
+  }
+ ],
+ "playType": "App",
+ "source": "https://github.com/RoidNet-Ai/anxietytoolkit",
+ "repoUrl": "https://github.com/RoidNet-Ai/anxietytoolkit",
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Anxiety Toolkit: Panic & Worry"
+  },
+  {
+   "loc": "ar-SA",
+   "name": "عدة القلق: الهلع والخوف"
+  }
+ ]
+}
