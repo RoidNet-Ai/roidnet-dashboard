@@ -34,5 +34,69 @@
    "loc": "ar-SA",
    "name": ""
   }
- ]
+ ],
+ "playCat": "Business",
+ "tags": [
+  "Business",
+  "Finance",
+  "Personal finance",
+  "Calculator",
+  "Education",
+  "Productivity"
+ ],
+ "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, 6-8 tags, most relevant first",
+ "short": "150 write-offs with the cap, the math and the proof to keep.",
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "No",
+   "note": "AdConfig has no AdMob record: every app id and unit id is empty, so the SDK never initialises and no ad is requested."
+  },
+  {
+   "key": "purchases",
+   "value": "Yes",
+   "note": "purchases_flutter (RevenueCat) is wired, entitlement 'pro', products pro_lifetime and pro_lifetime_discount; the SDK key comes from the RC_ANDROID_KEY / RC_IOS_KEY build defines, set from repo secrets in the release workflow."
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+",
+   "note": "No account, no user-generated content, no social features; the app is a reference and tool for adults."
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected",
+   "note": "No violence, no gambling, no user content, no unrestricted web."
+  },
+  {
+   "key": "dataSafety",
+   "value": "Purchase history collected for app functionality. Nothing else leaves the device: no analytics SDK, no ad SDK, no account.",
+   "note": "Derived from the app's code on 2026-12-17: AdConfig has no AdMob app id, so no ad SDK runs. purchases_flutter (RevenueCat) for the pro unlock. No http, dio, firebase or supabase dependency, and no login code."
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "ageRating",
+   "value": "4+",
+   "note": "No objectionable content; the questionnaire answers are all None."
+  },
+  {
+   "key": "encryption",
+   "value": "No",
+   "note": "No non-exempt encryption: the app makes no network calls of its own; only the store, RevenueCat and use standard HTTPS."
+  }
+ ],
+ "appPrivacy": {
+  "tracking": [
+   "None. Nothing the app collects is used to track across apps or websites."
+  ],
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [
+   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
+  ],
+  "confirm": "Read from the app's own code on 2026-12-17: no account or login anywhere in lib/, no analytics or crash SDK, the AdMob SDK is never initialised because AdConfig has no app id, and purchases go through RevenueCat with an anonymous app user id.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+ },
+ "dataSafetyCsv": "data-safety/smallbusinessdeductions.csv"
 }

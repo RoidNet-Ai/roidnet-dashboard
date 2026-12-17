@@ -10,8 +10,8 @@
  "package": "com.roidnet.visualschedule",
  "bundle": "com.roidnet.visualschedule",
  "version": "1.0.0+1",
- "privacy": "",
- "terms": "",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
   {
    "loc": "en-US",
@@ -34,5 +34,73 @@
    "loc": "ar-SA",
    "name": "جدول طفلي المصور"
   }
- ]
+ ],
+ "playCat": "Parenting",
+ "tags": [
+  "Parenting",
+  "Early childhood education",
+  "Baby care",
+  "Education",
+  "Calendar",
+  "Primary education"
+ ],
+ "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, 6-8 tags, most relevant first",
+ "short": "Picture routines: 23 ready schedules and 363 cards for the whole day.",
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "Yes",
+   "note": "AdConfig carries the app's AdMob ids (ca-app-pub-1953373847953177~4763136739 Android, ~3941009655 iOS) and ten unit ids, and the ads SDK is initialised on start."
+  },
+  {
+   "key": "purchases",
+   "value": "Yes",
+   "note": "purchases_flutter (RevenueCat) is wired, entitlement 'pro', products pro_lifetime and pro_lifetime_discount; the SDK key comes from the RC_ANDROID_KEY / RC_IOS_KEY build defines, set from repo secrets in the release workflow."
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+",
+   "note": "No account, no user-generated content, no social features; the app is a reference and tool for adults."
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected",
+   "note": "No violence, no gambling, no user content, no unrestricted web."
+  },
+  {
+   "key": "dataSafety",
+   "value": "Purchase history collected for app functionality. Advertising identifier and diagnostics collected and shared for advertising.",
+   "note": "Derived from the app's code on 2026-12-17: google_mobile_ads initialised with the app's own ids. purchases_flutter (RevenueCat) for the pro unlock. No http, dio, firebase or supabase dependency, and no login code."
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "ageRating",
+   "value": "4+",
+   "note": "No objectionable content; the questionnaire answers are all None."
+  },
+  {
+   "key": "encryption",
+   "value": "No",
+   "note": "No non-exempt encryption: the app makes no network calls of its own; only the store, RevenueCat and AdMob use standard HTTPS."
+  }
+ ],
+ "appPrivacy": {
+  "tracking": [
+   "None. Nothing the app collects is used to track across apps or websites."
+  ],
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
+   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
+  ],
+  "confirm": "Read from the app's own code on 2026-12-17: no account or login anywhere in lib/, no analytics or crash SDK, the AdMob SDK is initialised with the app's own ids and shares the advertising identifier, and purchases go through RevenueCat with an anonymous app user id.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 5 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+ },
+ "dataSafetyCsv": "data-safety/visualschedule.csv"
 }
