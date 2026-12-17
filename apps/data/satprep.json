@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.satprep",
  "bundle": "com.roidnet.satprep",
- "version": "1.1.0+2",
+ "version": "1.2.0+3",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -45,17 +45,17 @@
   "Books & reference"
  ],
  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, 6-8 tags, most relevant first",
- "short": "SAT math drills, vocabulary cards and a timed module on a campus quest map.",
+ "short": "565 original questions: Reading 100, Writing 100, Math 365, plus 120 vocab cards on a campus quest map.",
  "playAnswers": [
   {
    "key": "ads",
    "value": "Yes",
-   "note": "AdMob (google_mobile_ads) + ATT wired; ad unit ids are still empty in ad_config.dart (isConfigured=false, runs ad-free) until the AdMob app/units are created. Firebase Crashlytics is initialised in main.dart, so Crash Data is declared. PrivacyInfo.xcprivacy is still missing in ios/Runner and must be added before Apple submission."
+   "note": "AdMob (google_mobile_ads) + ATT wired; ad unit ids are still empty in ad_config.dart (isConfigured=false, runs ad-free) until the AdMob app/units are created (live check 2026-12-17: no satprep record). Firebase Crashlytics is initialised in main.dart, so Crash Data is declared. PrivacyInfo.xcprivacy added 2026-12-17 matching these answers."
   },
   {
    "key": "purchases",
    "value": "Yes",
-   "note": "purchases_flutter (RevenueCat) wired, entitlement pro; free tier 35% per section capped at 100, rewarded ad unlocks +10, discount paywall on close."
+   "note": "purchases_flutter (RevenueCat) wired, entitlement pro; free tier 35% per section capped at 100 (196 free questions + 42 word cards), rewarded ad unlocks +10, discount paywall on close."
   },
   {
    "key": "targetAudience",
@@ -98,7 +98,7 @@
    "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No",
    "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Verified 2026-12-17 against the app code: ATT requested before ads, personalised only when authorised (nonPersonalized when not granted); RevenueCat anonymous (no login); no account. PrivacyInfo.xcprivacy is MISSING in ios/Runner - add it matching these answers before Apple submission.",
+  "confirm": "Verified 2026-12-17 against the app code: ATT requested before ads, personalised only when authorised (nonPersonalized when not granted); RevenueCat anonymous (no login); no account. PrivacyInfo.xcprivacy present in ios/Runner and wired into the Xcode project, matching these answers (tracking Device ID + Advertising Data + Product Interaction; not-linked Purchase History + Crash Data).",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 2 boxes):\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/satprep.csv"
