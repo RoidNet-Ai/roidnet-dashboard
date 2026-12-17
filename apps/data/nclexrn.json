@@ -1,21 +1,25 @@
 {
  "id": "nclexrn",
- "name": "NCLEX RN Prep 2027: Questions",
+ "name": "NCLEX RN Rounds: 728 Qs",
  "ar": "تحضير NCLEX-RN",
- "storeTitle": "NCLEX RN Prep 2027: Questions",
+ "storeTitle": "NCLEX RN Rounds: 728 Qs",
  "deviceName": {
   "android": "NCLEX-RN Prep",
   "ios": "NCLEX-RN Prep"
  },
  "package": "com.roidnet.nclexrn",
  "bundle": "com.roidnet.nclexrn",
- "version": "1.2.0+4",
+ "version": "1.4.0+6",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
   {
    "loc": "en-US",
-   "title": "NCLEX RN Prep 2027: Questions"
+   "title": "NCLEX RN Rounds: 728 Qs"
+  },
+  {
+   "loc": "ar-SA",
+   "title": "NCLEX RN: جولات المرضى"
   }
  ],
  "playType": "App",
@@ -24,7 +28,7 @@
  "ios": [
   {
    "loc": "en-US",
-   "name": "NCLEX RN Prep 2027: Questions"
+   "name": "NCLEX RN Rounds: 728 Qs"
   },
   {
    "loc": "ar-SA",
@@ -41,7 +45,7 @@
   "Job seeking"
  ],
  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, 6-8 tags, most relevant first",
- "short": "NCLEX-RN practice questions with a clear reason for every answer, Next-Gen items and mocks.",
+ "short": "728 original NCLEX-RN questions per language (664 single-answer + 64 Next-Gen), 252 free, Arabic help, rationale for every option, patient rounds.",
  "playAnswers": [
   {
    "key": "ads",
