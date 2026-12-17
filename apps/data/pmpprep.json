@@ -1,25 +1,29 @@
 {
  "id": "pmpprep",
- "name": "PMP Practice Test Prep 2027",
- "ar": "اختبارات PMP تحضير 2027",
- "storeTitle": "PMP Practice Test Prep 2027",
+ "name": "PMP Board: Exam Prep 2027",
+ "ar": "لوحة PMP لاختبار 2027",
+ "storeTitle": "PMP Board: Exam Prep 2027",
  "deviceName": {
   "android": "PMP Prep",
   "ios": "PMP Prep"
  },
  "package": "com.roidnet.pmpprep",
  "bundle": "com.roidnet.pmpprep",
- "version": "1.2.0+3",
+ "version": "1.3.0+4",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
   {
    "loc": "en-US",
-   "title": "PMP Practice Test Prep 2027"
+   "title": "PMP Board: Exam Prep 2027"
   },
   {
    "loc": "ar",
-   "title": "اختبارات PMP تحضير 2027"
+   "title": "لوحة PMP لاختبار 2027"
+  },
+  {
+   "loc": "es-ES",
+   "title": "PMP Board: Exam Prep 2027"
   }
  ],
  "playType": "App",
@@ -28,11 +32,15 @@
  "ios": [
   {
    "loc": "en-US",
-   "name": "PMP Practice Test Prep 2027"
+   "name": "PMP Board: Exam Prep 2027"
   },
   {
    "loc": "ar-SA",
-   "name": "اختبارات PMP تحضير 2027"
+   "name": "لوحة PMP لاختبار 2027"
+  },
+  {
+   "loc": "es-MX",
+   "name": "PMP Board: Exam Prep 2027"
   }
  ],
  "playCat": "Education",
@@ -45,7 +53,7 @@
   "Job seeking"
  ],
  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, 6-8 tags, most relevant first",
- "short": "PMP situational questions with rationales across People, Process and Business Environment.",
+ "short": "PMP project board: 2,000 situational questions, 400 free, full 180-question / 240-minute mock.",
  "playAnswers": [
   {
    "key": "ads",
