@@ -4,12 +4,12 @@
  "ar": "رحلة IELTS: شرح بالعربية",
  "storeTitle": "IELTS Band Journey: Arabic",
  "deviceName": {
-  "android": "IELTS Prep",
-  "ios": "IELTS Prep"
+  "android": "IELTS Band Journey",
+  "ios": "IELTS Band Journey"
  },
  "package": "com.roidnet.ielts",
  "bundle": "com.roidnet.ielts",
- "version": "1.2.0+3",
+ "version": "1.3.0+4",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -45,7 +45,7 @@
   "Books & reference"
  ],
  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, 6-8 tags, most relevant first",
- "short": "IELTS practice with Arabic explanations: vocabulary, reading, grammar, listening, writing, speaking.",
+ "short": "720 original IELTS-style questions (120 per section), Arabic explanation for every question, Writing/Speaking criteria model answers.",
  "playAnswers": [
   {
    "key": "ads",
