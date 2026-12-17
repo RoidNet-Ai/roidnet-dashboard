@@ -49,8 +49,8 @@
  "playAnswers": [
   {
    "key": "ads",
-   "value": "Yes",
-   "note": "AdConfig carries the app's AdMob ids (ca-app-pub-1953373847953177~4763136739 Android, ~3941009655 iOS) and ten unit ids, and the ads SDK is initialised on start."
+   "value": "No",
+   "note": "No AdMob record exists for this app. The app id pair and the ten unit ids that sat in AdConfig were home.cleaning.rotation's, copied verbatim, and were removed on 2026-12-17; with empty ids AdConfig.isConfigured is false and the SDK is never initialised, so no ad is requested and nothing is shared for advertising."
   },
   {
    "key": "purchases",
@@ -69,8 +69,8 @@
   },
   {
    "key": "dataSafety",
-   "value": "Purchase history collected for app functionality. Advertising identifier and diagnostics collected and shared for advertising.",
-   "note": "Derived from the app's code on 2026-12-17: google_mobile_ads initialised with the app's own ids. purchases_flutter (RevenueCat) for the pro unlock. No http, dio, firebase or supabase dependency, and no login code."
+   "value": "Purchase history collected for app functionality. Nothing else leaves the device: no ad SDK runs, no analytics SDK, no account.",
+   "note": "Derived from the app's code after the 2026-12-17 strip: AdConfig ids are empty so google_mobile_ads is never initialised; purchases_flutter (RevenueCat) handles the pro unlock; no http, dio, firebase or supabase dependency and no login code."
   }
  ],
  "appleAnswers": [
@@ -93,14 +93,10 @@
    "None. The app has no account, no login and no identifier that names the user."
   ],
   "notLinked": [
-   "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
-   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
-   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
    "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Read from the app's own code on 2026-12-17: no account or login anywhere in lib/, no analytics or crash SDK, the AdMob SDK is initialised with the app's own ids and shares the advertising identifier, and purchases go through RevenueCat with an anonymous app user id.",
-  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 5 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+  "confirm": "Read from the app's own code on 2026-12-17: no account or login in lib/, no analytics or crash SDK, the AdMob SDK is never initialised because AdConfig carries no ids, and purchases go through RevenueCat with an anonymous app user id.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/visualschedule.csv"
 }
