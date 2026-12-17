@@ -4,25 +4,25 @@
   "ar": "ASVAB Prep 2027 طريق التجنيد",
   "name": "ASVAB Prep Enlist Path 2027",
   "package": "com.roidnet.asvabprep",
-  "version": "1.2.0+3",
+  "version": "1.3.0+4",
   "icon": "",
   "current": true
  },
  {
   "id": "nclexrn",
   "ar": "تحضير NCLEX-RN",
-  "name": "NCLEX RN Rounds: 728 Qs",
+  "name": "NCLEX RN Prep 2027: Questions",
   "package": "com.roidnet.nclexrn",
-  "version": "1.4.0+6",
+  "version": "1.2.0+4",
   "icon": "",
   "current": true
  },
  {
   "id": "pmpprep",
-  "ar": "لوحة PMP لاختبار 2027",
-  "name": "PMP Board: Exam Prep 2027",
+  "ar": "اختبارات PMP تحضير 2027",
+  "name": "PMP Practice Test Prep 2027",
   "package": "com.roidnet.pmpprep",
-  "version": "1.3.0+4",
+  "version": "1.2.0+3",
   "icon": "",
   "current": true
  },
@@ -39,7 +39,7 @@
   "ar": "رحلة IELTS: شرح بالعربية",
   "name": "IELTS Band Journey: Arabic",
   "package": "com.roidnet.ielts",
-  "version": "1.3.0+4",
+  "version": "1.2.0+3",
   "icon": "",
   "current": true
  },
@@ -48,7 +48,7 @@
   "ar": "تحضير SAT: مهمة النتيجة",
   "name": "SAT Prep: Score Quest",
   "package": "com.roidnet.satprep",
-  "version": "1.2.0+3",
+  "version": "1.1.0+2",
   "icon": "",
   "current": true
  },
