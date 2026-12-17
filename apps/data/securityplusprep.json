@@ -1,9 +1,9 @@
 {
  "id": "securityplusprep",
  "verifiedStorePage": true,
- "name": "Security+ SY0-801 Exam Prep",
- "ar": "تحضير Security+‎",
- "storeTitle": "Security+ SY0-801 Exam Prep",
+ "name": "CompTIA Security+ Prep SY0-801",
+ "ar": "تحضير أمن المعلومات SY0-801",
+ "storeTitle": "CompTIA Security+ Prep SY0-801",
  "deviceName": {
   "android": "Security+ Prep",
   "ios": "Security+ Prep"
@@ -351,7 +351,7 @@
   ],
   "verified": "5 units each platform verified run 49520565606; IDs from repo lib/core/ads/ad_config.dart. Only banner + rewarded are shown."
  },
- "short": "CompTIA Security+ SY0-801 practice tests with explanations.",
+ "short": "CompTIA Security+ prep: practice by domain, take a mock exam, review mistakes.",
  "support": "info@roidnet.com",
  "email": "info@roidnet.com",
  "repoUrl": "https://github.com/RoidNet-Ai/securityplusprep",

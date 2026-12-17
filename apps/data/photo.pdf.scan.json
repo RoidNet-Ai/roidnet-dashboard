@@ -1,8 +1,8 @@
 {
  "id": "photo.pdf.scan",
  "verifiedStorePage": true,
- "name": "Photo to PDF & Compress",
- "ar": "تحويل الصور إلى بي دي إف",
+ "name": "Photo to PDF: Scan & Compress",
+ "ar": "تحويل الصور إلى بي دي إف مضغوط",
  "deviceName": {
   "android": "تحويل الصور إلى بي دي إف",
   "ios": "Photo to PDF & Compress"
@@ -300,7 +300,7 @@
   ],
   "verified": "Live-verified 2026-12-15: Android app ~9029684808, iOS app ~4954708423, 5 units/platform. Pro removes ads."
  },
- "short": "Photos to one PDF: reorder, edit, cap the size, then save or share.",
+ "short": "Photo to PDF: arrange pages, edit images and set a file size before export.",
  "support": "info@roidnet.com",
  "email": "info@roidnet.com",
  "repoUrl": "https://github.com/RoidNet-Ai/photo.pdf.scan",
@@ -309,7 +309,7 @@
  "versionCode": 6,
  "buildLabel": "1.0.3+6",
  "phone": "+905510185488",
- "storeTitle": "Photo to PDF & Compress",
+ "storeTitle": "Photo to PDF: Scan & Compress",
  "freeTier": "Free: 2 of 6 paperwork guides + 10 pages per document. Rewarded ad: +1 guide (max 2/day) and +10 pages. Fail-closed if RevenueCat fails; Pro unlocks all guides/pages and removes ads.",
  "googlePlay": {
   "package": "com.roidnet.photo.pdf.scan",

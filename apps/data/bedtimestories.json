@@ -1,8 +1,8 @@
 {
  "id": "bedtimestories",
  "verifiedStorePage": true,
- "name": "Bedtime Stories in Arabic",
- "ar": "حكايات قبل النوم",
+ "name": "Arabic Bedtime Stories to Read",
+ "ar": "حكايات قبل النوم بصوت هادئ",
  "deviceName": {
   "android": "حكايات قبل النوم",
   "ios": "حكايات قبل النوم"
@@ -331,7 +331,7 @@
   ],
   "verified": "Android+iOS apps and 5 units each verified live via AdMob API run 49557281311. Only REWARDED is shown in app (parental-gated); other units exist but are unused."
  },
- "short": "70 calm bedtime stories in Arabic, written for this app, with narration.",
+ "short": "Arabic Bedtime Stories: read aloud or listen, then talk about the story.",
  "support": "info@roidnet.com",
  "email": "info@roidnet.com",
  "repoUrl": "https://github.com/RoidNet-Ai/bedtimestories",
@@ -352,5 +352,6 @@
   "products": "12 correct products attached to entitlement pro (Play yearly discount id pro_yrdisc:yearly-discount; 1 wrong-id product detached) run 49556566157",
   "credentials": "Play service account configured=true, ASC API key=true, subscription key=true, vendor 91129713 (runs 49555102463, 49556566157)"
  },
- "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
+ "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)",
+ "storeTitle": "Arabic Bedtime Stories to Read"
 }

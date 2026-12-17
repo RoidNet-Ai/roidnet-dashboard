@@ -1,9 +1,9 @@
 {
  "id": "awscloudpractitioner",
  "verifiedStorePage": true,
- "name": "AWS CLF-C02 Practice Tests",
- "ar": "تحضير AWS Cloud Practitioner",
- "storeTitle": "AWS CLF-C02 Practice Tests",
+ "name": "AWS Cloud Practitioner CLF-C02",
+ "ar": "اختبار أساسيات سحابة أمازون",
+ "storeTitle": "AWS Cloud Practitioner CLF-C02",
  "deviceName": {
   "android": "AWS Cloud Practitioner",
   "ios": "AWS Cloud Practitioner"
@@ -325,7 +325,7 @@
   ],
   "verified": "Android app ~8927798369, iOS app ~3483899991, 5 units each (banner/interstitial/rewarded/native/app-open), publisher 1953373847953177. NOTE: UMP consent form not configured in AdMob (consent misconfiguration in log) — owner step in AdMob console."
  },
- "short": "AWS Cloud Practitioner CLF-C02 practice tests with explanations.",
+ "short": "AWS Cloud Practitioner: practice questions, timed tests and answer review.",
  "support": "info@roidnet.com",
  "email": "info@roidnet.com",
  "repoUrl": "https://github.com/RoidNet-Ai/awscloudpractitioner",

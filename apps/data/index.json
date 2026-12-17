@@ -162,8 +162,8 @@
  },
  {
   "id": "series7series63",
-  "ar": "تحضير Series 7 و63 وSIE",
-  "name": "Series 7, 63 & SIE Prep",
+  "ar": "تحضير Series 7 وSeries 63 وSIE",
+  "name": "Series 7 63 SIE Exam Prep 2027",
   "package": "com.roidnet.series7series63",
   "version": "1.0.1+18",
   "icon": "img/series7series63/icon.png",
@@ -270,8 +270,8 @@
  },
  {
   "id": "budgetplanner",
-  "ar": "مخطط الميزانية 50/30/20",
-  "name": "50/30/20 Budget Planner",
+  "ar": "مخطط الميزانية: فواتير وأهداف",
+  "name": "Budget Planner: Bills & Goals",
   "package": "com.roidnet.budgetplanner",
   "version": "1.0.3+7",
   "current": true
@@ -286,16 +286,16 @@
  },
  {
   "id": "photo.pdf.scan",
-  "ar": "تحويل الصور إلى بي دي إف",
-  "name": "Photo to PDF & Compress",
+  "ar": "تحويل الصور إلى بي دي إف مضغوط",
+  "name": "Photo to PDF: Scan & Compress",
   "package": "com.roidnet.photo.pdf.scan",
   "version": "1.0.3+6",
   "current": true
  },
  {
   "id": "home.cleaning.rotation",
-  "ar": "جدول تنظيف البيت",
-  "name": "Cleaning Schedule by Room",
+  "ar": "جدول تنظيف البيت غرفة بغرفة",
+  "name": "Cleaning Schedule: Room Tasks",
   "package": "com.roidnet.home.cleaning.rotation",
   "version": "1.1.1+5",
   "current": true
@@ -310,8 +310,8 @@
  },
  {
   "id": "bedtimestories",
-  "ar": "حكايات قبل النوم",
-  "name": "Bedtime Stories in Arabic",
+  "ar": "حكايات قبل النوم بصوت هادئ",
+  "name": "Arabic Bedtime Stories to Read",
   "package": "com.roidnet.bedtimestories",
   "version": "1.0.0+3",
   "current": true
@@ -326,16 +326,16 @@
  },
  {
   "id": "securityplusprep",
-  "ar": "تحضير Security+‎",
-  "name": "Security+ SY0-801 Exam Prep",
+  "ar": "تحضير أمن المعلومات SY0-801",
+  "name": "CompTIA Security+ Prep SY0-801",
   "package": "com.roidnet.securityplusprep",
-  "version": "1.0.0+4",
+  "version": "1.0.1+5",
   "current": true
  },
  {
   "id": "awscloudpractitioner",
-  "ar": "تحضير AWS Cloud Practitioner",
-  "name": "AWS CLF-C02 Practice Tests",
+  "ar": "اختبار أساسيات سحابة أمازون",
+  "name": "AWS Cloud Practitioner CLF-C02",
   "package": "com.roidnet.awscloudpractitioner",
   "version": "1.0.4+6",
   "current": true

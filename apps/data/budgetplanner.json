@@ -1,9 +1,9 @@
 {
  "id": "budgetplanner",
  "verifiedStorePage": true,
- "name": "50/30/20 Budget Planner",
- "ar": "مخطط الميزانية 50/30/20",
- "storeTitle": "50/30/20 Budget Planner",
+ "name": "Budget Planner: Bills & Goals",
+ "ar": "مخطط الميزانية: فواتير وأهداف",
+ "storeTitle": "Budget Planner: Bills & Goals",
  "deviceName": {
   "android": "Budget Planner",
   "ios": "Budget Planner"
@@ -187,7 +187,7 @@
   ],
   "unitsPerPlatform": 5
  },
- "short": "50/30/20 budget planner: split income into needs, wants and savings.",
+ "short": "Budget Planner: safe to spend today, bills, goals, lessons and payday plan.",
  "support": "info@roidnet.com",
  "email": "info@roidnet.com",
  "repoUrl": "https://github.com/RoidNet-Ai/budgetplanner",
