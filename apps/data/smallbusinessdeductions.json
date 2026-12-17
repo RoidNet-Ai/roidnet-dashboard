@@ -1,0 +1,38 @@
+{
+ "id": "smallbusinessdeductions",
+ "name": "Small Business Tax Deductions",
+ "ar": "خصومات المشاريع الصغيرة",
+ "storeTitle": "Small Business Tax Deductions",
+ "deviceName": {
+  "android": "Small Business Tax Deductions",
+  "ios": "Small Business Tax Deductions"
+ },
+ "package": "com.roidnet.smallbusinessdeductions",
+ "bundle": "com.roidnet.smallbusinessdeductions",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Small Business Tax Deductions"
+  },
+  {
+   "loc": "ar",
+   "title": "خصومات المشاريع الصغيرة"
+  }
+ ],
+ "playType": "App",
+ "source": "https://github.com/RoidNet-Ai/smallbusinessdeductions",
+ "repoUrl": "https://github.com/RoidNet-Ai/smallbusinessdeductions",
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Small Business Tax Deductions"
+  },
+  {
+   "loc": "ar-SA",
+   "name": ""
+  }
+ ]
+}

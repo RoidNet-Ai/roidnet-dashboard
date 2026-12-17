@@ -1,0 +1,28 @@
+{
+ "id": "freelancecontracts",
+ "name": "Freelance Contract Kit",
+ "ar": "عقود العمل الحر",
+ "storeTitle": "Freelance Contract Kit",
+ "deviceName": {
+  "android": "Freelance Contract Kit",
+  "ios": ""
+ },
+ "package": "com.roidnet.freelancecontracts",
+ "bundle": "com.roidnet.freelancecontracts",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Freelance Contract Kit"
+  },
+  {
+   "loc": "ar",
+   "title": "عقود العمل الحر"
+  }
+ ],
+ "playType": "App",
+ "source": "https://github.com/RoidNet-Ai/freelancecontracts",
+ "repoUrl": "https://github.com/RoidNet-Ai/freelancecontracts"
+}

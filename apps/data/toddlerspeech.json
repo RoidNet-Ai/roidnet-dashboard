@@ -1,0 +1,38 @@
+{
+ "id": "toddlerspeech",
+ "name": "Toddler Speech: First Words",
+ "ar": "كلام طفلي: أول الكلمات",
+ "storeTitle": "Toddler Speech: First Words",
+ "deviceName": {
+  "android": "Toddler Speech",
+  "ios": "Toddler Speech: First Words"
+ },
+ "package": "com.roidnet.toddlerspeech",
+ "bundle": "com.roidnet.toddlerspeech",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Toddler Speech: First Words"
+  },
+  {
+   "loc": "ar",
+   "title": "كلام طفلي: أول الكلمات"
+  }
+ ],
+ "playType": "App",
+ "source": "https://github.com/RoidNet-Ai/toddlerspeech",
+ "repoUrl": "https://github.com/RoidNet-Ai/toddlerspeech",
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Toddler Speech: First Words"
+  },
+  {
+   "loc": "ar-SA",
+   "name": "كلام طفلي: أول الكلمات"
+  }
+ ]
+}

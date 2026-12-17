@@ -1,0 +1,38 @@
+{
+ "id": "visualschedule",
+ "name": "Visual Schedule for Kids",
+ "ar": "جدول طفلي المصور",
+ "storeTitle": "Visual Schedule for Kids",
+ "deviceName": {
+  "android": "Visual Schedule for Kids",
+  "ios": "Visual Schedule for Kids"
+ },
+ "package": "com.roidnet.visualschedule",
+ "bundle": "com.roidnet.visualschedule",
+ "version": "1.0.0+1",
+ "privacy": "",
+ "terms": "",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Visual Schedule for Kids"
+  },
+  {
+   "loc": "ar",
+   "title": "جدول طفلي المصور"
+  }
+ ],
+ "playType": "App",
+ "source": "https://github.com/RoidNet-Ai/visualschedule",
+ "repoUrl": "https://github.com/RoidNet-Ai/visualschedule",
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Visual Schedule for Kids"
+  },
+  {
+   "loc": "ar-SA",
+   "name": "جدول طفلي المصور"
+  }
+ ]
+}

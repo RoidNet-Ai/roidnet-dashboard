@@ -1,0 +1,38 @@
+{
+ "id": "sleepresetcoach",
+ "name": "Sleep Reset: Insomnia Coach",
+ "ar": "إعادة النوم: علاج الأرق",
+ "storeTitle": "Sleep Reset: Insomnia Coach",
+ "deviceName": {
+  "android": "Sleep Reset",
+  "ios": "Sleep Reset: Insomnia Coach"
+ },
+ "package": "com.roidnet.sleepresetcoach",
+ "bundle": "com.roidnet.sleepresetcoach",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Sleep Reset: Insomnia Coach"
+  },
+  {
+   "loc": "ar",
+   "title": "إعادة النوم: علاج الأرق"
+  }
+ ],
+ "playType": "App",
+ "source": "https://github.com/RoidNet-Ai/sleepresetcoach",
+ "repoUrl": "https://github.com/RoidNet-Ai/sleepresetcoach",
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Sleep Reset: Insomnia Coach"
+  },
+  {
+   "loc": "ar-SA",
+   "name": "إعادة النوم: علاج الأرق"
+  }
+ ]
+}
