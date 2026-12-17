@@ -78,7 +78,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="95";
+const DATA_V="96";
 function field(label,val,ltr){
   if(val==null||val==="")return "";
   const i=vals.push(String(val))-1;
@@ -158,7 +158,17 @@ function playSec(a){
   if(/finance/i.test(cat))h+=ynField("إقرار الميزات المالية (Financial features declaration)",a.financeDeclaration||"No — لا بنك ولا قروض ولا دفع ولا استثمار");
   const ans=Array.isArray(a.playAnswers)?a.playAnswers:[];
   h+=ans.map(x=>ynField(PLAY_LABELS[x.key]||x.key,x.value,x.note)).join("");
-  if(!ans.length)h+=`<div class="note empty">إجابات أسئلة Play التفصيلية غير موثقة هنا بعد؛ التصنيف والوسوم وملف Data Safety جاهزون.</div>`;
+  if(!ans.length){
+    const have=[];
+    if(a.playCat)have.push("التصنيف: "+esc(a.playCat));
+    if(Array.isArray(a.tags)&&a.tags.length)have.push("الوسوم: "+esc(a.tags.join(", ")));
+    if(a.dataSafetyCsv)have.push("ملف Data Safety: "+esc(a.dataSafetyCsv));
+    const missing=[];
+    if(!a.playCat)missing.push("التصنيف");
+    if(!(Array.isArray(a.tags)&&a.tags.length))missing.push("الوسوم");
+    if(!a.dataSafetyCsv)missing.push("ملف Data Safety");
+    h+=`<div class="note empty">إجابات أسئلة Play التفصيلية غير موثقة هنا بعد.${have.length?" · "+have.join(" · "):""}${missing.length?" · ناقص: "+missing.join("، "):""}</div>`;
+  }
   return h;
 }
 async function copy(t){
@@ -207,7 +217,7 @@ async function app(id){
     ${field("رابط الشروط (Terms of Use URL)",a.terms||"https://roidnet.com/links/app-terms.html",true)}
     ${field("الباكج الكامل (Package)",pkg,true)}
     ${field("الباكج بدون com.roidnet",suffix,true)}
-    <a class="dl" href="${esc(a.dataSafetyCsv||("data-safety/"+a.id+".csv"))}" download="data_safety_${esc(a.id)}.csv">تحميل ملف Data Safety (CSV)</a>
+    ${a.dataSafetyCsv?`<a class="dl" href="${esc(a.dataSafetyCsv)}" download="data_safety_${esc(a.id)}.csv">تحميل ملف Data Safety (CSV)</a>`:`<div class="note empty">لا يوجد ملف Data Safety (CSV) لهذا التطبيق بعد، فلا يُعرض زر تحميل فارغ.</div>`}
   </section>
   <section id="apple"><h2>أسئلة خصوصية Apple</h2>${applePrivacy(a)}</section>
   <section id="play"><h2>أسئلة وتصنيفات Google Play</h2>${playSec(a)}</section>`;
