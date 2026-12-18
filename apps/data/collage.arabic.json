@@ -1,25 +1,25 @@
 {
  "id": "collage.arabic",
- "name": "Arabic Photo Collage",
- "ar": "دمج الصور بالعربي",
- "storeTitle": "Arabic Photo Collage Maker",
+ "name": "Collage Studio",
+ "ar": "استوديو الكولاج",
+ "storeTitle": "Photo Collage Maker & Grid",
  "deviceName": {
-  "android": "Arabic Photo Collage",
-  "ios": "Arabic Photo Collage"
+  "android": "Collage Studio",
+  "ios": "Collage Studio"
  },
  "package": "com.roidnet.collage.arabic",
  "bundle": "com.roidnet.collage.arabic",
- "version": "1.0.0+1",
+ "version": "1.0.1+2",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
   {
    "loc": "en-US",
-   "title": "Arabic Photo Collage Maker"
+   "title": "Photo Collage Maker & Grid"
   },
   {
    "loc": "ar",
-   "title": "دمج الصور: تركيب صور بالعربي"
+   "title": "دمج الصور: كولاج وشبكة صور"
   }
  ],
  "playType": "App",
@@ -28,11 +28,11 @@
  "ios": [
   {
    "loc": "en-US",
-   "name": "Arabic Photo Collage"
+   "name": "Collage Studio"
   },
   {
    "loc": "ar-SA",
-   "name": "دمج الصور بالعربي"
+   "name": "استوديو الكولاج"
   }
  ],
  "playCat": "Photography",
