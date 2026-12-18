@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.visualschedule",
  "bundle": "com.roidnet.visualschedule",
- "version": "1.0.0+1",
+ "version": "1.0.0+3",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -35,7 +35,7 @@
    "name": "جدول طفلي المصور"
   }
  ],
- "playCat": "Parenting",
+ "playCat": "Education",
  "tags": [
   "Parenting",
   "Early childhood education",
@@ -44,12 +44,12 @@
   "Primary education"
  ],
  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
- "short": "Picture routines: 85 ready schedules and 652 cards for the whole day.",
+ "short": "Picture routines for kids: 85 ready schedules, 652 cards, first-then boards.",
  "playAnswers": [
   {
    "key": "ads",
-   "value": "No",
-   "note": "google_mobile_ads is in the build, but AdConfig holds no AdMob app id and no unit id, so isConfigured is false, the SDK never initialises and no ad is requested. Declare Yes only after his AdMob record exists and its ids are pasted into ad_config.dart."
+   "value": "Yes",
+   "note": "Google AdMob: banner, interstitial, app-open, native labelled Ad, rewarded. Child-directed + under-age-of-consent, G-rated, non-personalized on both platforms; parent gate before purchases/external links. Pro removes all ads. UMP form still to configure in AdMob console for both app records."
   },
   {
    "key": "purchases",
@@ -58,8 +58,8 @@
   },
   {
    "key": "targetAudience",
-   "value": "18+",
-   "note": "No account, no user-generated content, no social features; the app is a reference and tool for adults."
+   "value": "Parents (18+)",
+   "note": "Parent-facing Education tool, not Designed for Families and not Apple Kids Category. Children view the boards, so ad requests are child-directed regardless."
   },
   {
    "key": "contentRating",
@@ -68,13 +68,13 @@
   },
   {
    "key": "dataSafety",
-   "value": "Purchase collected for app functionality. Nothing else leaves the device: no analytics SDK, no ad SDK runs, no account.",
-   "note": "Read from the app's own code on 2026-12-17: no account, no analytics or crash SDK, no ad SDK runs because AdConfig has no ids, purchases through RevenueCat with an anonymous app user id. Matches apps/data-safety/visualschedule.csv."
+   "value": "Device or other IDs + Approximate location collected and shared with Google (AdMob, non-personalized child-directed ads, Advertising purpose); Purchase collected for app functionality (RevenueCat). Encrypted in transit: Yes. No account.",
+   "note": "Matches apps/data-safety/visualschedule.csv and PrivacyInfo.xcprivacy (tracking No)."
   },
   {
    "key": "access",
    "value": "All functionality is available without restrictions",
-   "note": "No app has a sign-in, an account or a locked section; everything opens on first launch."
+   "note": "No sign-in/account. Free: 4 routines, 60 cards, today board, 1 first-then board; rewarded ad opens full library 24 hours; Pro via store purchase."
   },
   {
    "key": "notifications",
@@ -96,12 +96,12 @@
   {
    "key": "ageRating",
    "value": "4+",
-   "note": "No objectionable content; the questionnaire answers are all None."
+   "note": "Verified live 2026-12-18: FOUR_PLUS, all questionnaire items None/No, Education primary category, not Kids Category."
   },
   {
    "key": "encryption",
    "value": "No",
-   "note": "No non-exempt encryption: the app makes no network calls of its own; only the store, RevenueCat and AdMob use standard HTTPS."
+   "note": "No non-exempt encryption: standard HTTPS only (store, RevenueCat, AdMob)."
   }
  ],
  "appPrivacy": {
@@ -112,10 +112,12 @@
    "None. The app has no account, no login and no identifier that names the user."
   ],
   "notLinked": [
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
+   "Coarse Location | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Read from the app's own code on 2026-12-17: no account or login in lib/, no analytics or crash SDK, the AdMob SDK is never initialised because AdConfig carries no ids, and purchases go through RevenueCat with an anonymous app user id.",
-  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+  "confirm": "Read from code 2026-12-18: AdMob child-directed non-personalized (no ATT, NSPrivacyTracking=false), RevenueCat anonymous entitlement, no account/login.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/visualschedule.csv",
  "healthDeclaration": "No — picture routines for a child's day. No health content and no health data."
