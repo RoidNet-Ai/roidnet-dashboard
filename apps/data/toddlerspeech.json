@@ -96,7 +96,7 @@
   {
    "key": "ageRating",
    "value": "13+ (12+ on iOS before 26)",
-   "note": "Apple's current values: advertising alone stays 4+, health and wellness topics 9+, infrequent medical or treatment information 13+. This app gives milestone and red-flag guidance to parents, so declare Advertising Yes, Health or Wellness Topics Infrequent/Mild and Medical or Treatment Information Infrequent; everything else None. The repo doc docs/store/store-forms.md still says 4+ and under-declares the medical content; needs Muhammad's decision."
+   "note": "Apple's current values: advertising alone stays 4+, health and wellness topics 9+, infrequent medical or treatment information 13+. This app gives milestone and red-flag guidance to parents, so declare Advertising Yes, Health or Wellness Topics Infrequent/Mild and Medical or Treatment Information Infrequent; everything else None. The app repo's own doc (docs/store/store-forms.md) still says 4+ - do not paste that; 4+ under-declares the medical content."
   },
   {
    "key": "encryption",
