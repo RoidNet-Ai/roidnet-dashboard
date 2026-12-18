@@ -102,11 +102,11 @@
    "None. No account, no login, no identifier that names the user."
   ],
   "notLinked": [
-   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No",
+   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No",
    "Photos stay on the device and are not collected."
   ],
   "confirm": "Read from code 2026-12-18: photos processed on device, no server, no analytics; purchases via RevenueCat anonymous id; AdMob SDK not initialised while ids empty.",
-  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU:\nNone while AdMob ids are empty\nDATA LINKED TO YOU:\nNone\nDATA NOT LINKED TO YOU:\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nSave then Publish"
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU:\nNone while AdMob ids are empty\nDATA LINKED TO YOU:\nNone\nDATA NOT LINKED TO YOU:\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nSave then Publish"
  },
  "dataSafetyCsv": "data-safety/collage.arabic.csv"
 }
