@@ -78,7 +78,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="107";
+const DATA_V="108";
 function field(label,val,ltr){
   if(val==null||val==="")return "";
   const i=vals.push(String(val))-1;
@@ -213,6 +213,7 @@ async function app(id){
   $("#root").innerHTML=`<div class="top"><div class="trow"><a class="back" href="../">RoidNet — التطبيقات</a><h1>${esc(a.ar||a.name)}</h1><p class="sub">${esc(a.name||"")}</p></div>
   <nav class="nav"><a href="#${esc(id)}" data-go="basic">الأساسية</a><a href="#${esc(id)}" data-go="apple">Apple</a><a href="#${esc(id)}" data-go="play">Google Play</a></nav></div>
   <section id="basic"><h2>البيانات الأساسية</h2>
+    ${field("اسم التطبيق بالإنجليزي (Store name)",a.storeTitle||a.name,true)}
     ${field("رابط سياسة الخصوصية (Privacy policy URL)",a.privacy||"https://roidnet.com/links/app-privacy.html",true)}
     ${field("رابط الشروط (Terms of Use URL)",a.terms||"https://roidnet.com/links/app-terms.html",true)}
     ${field("الباكج الكامل (Package)",pkg,true)}

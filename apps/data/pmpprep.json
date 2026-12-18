@@ -77,7 +77,7 @@
   },
   {
    "key": "dataSafety",
-   "value": "Device or other IDs + App interactions collected and shared for advertising; Purchase history collected for app functionality. Encrypted in transit, no account, no data deletion request (nothing stored server-side under a user identity).",
+   "value": "Device or other IDs + App interactions collected and shared for advertising; Purchase collected for app functionality. Encrypted in transit, no account, no data deletion request (nothing stored server-side under a user identity).",
    "note": "Matches apps/data-safety/pmpprep.csv and the Apple App Privacy answers on this page."
   }
  ],
@@ -103,10 +103,10 @@
    "None. The app has no account, no login and no identifier that names the user."
   ],
   "notLinked": [
-   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
+   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Verified 2026-12-17 against the app code: ATT requested before ads, personalised only when authorised (nonPersonalized when not granted); RevenueCat anonymous (no login); no account. PrivacyInfo.xcprivacy NSPrivacyTracking=true with Device ID / Advertising Data / Product Interaction (Tracking) + Purchase History (Not linked).",
-  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+  "confirm": "Verified 2026-12-17 against the app code: ATT requested before ads, personalised only when authorised (nonPersonalized when not granted); RevenueCat anonymous (no login); no account. PrivacyInfo.xcprivacy NSPrivacyTracking=true with Device ID / Advertising Data / Product Interaction (Tracking) + Purchase (Not linked).",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/pmpprep.csv"
 }

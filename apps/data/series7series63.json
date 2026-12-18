@@ -131,7 +131,7 @@
       "p": "$59.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
     }
   ],
-  "appPrivacy": "App Store Connect > Apps > Series 7, 63 & SIE Prep > App Privacy\nDATA USED TO TRACK YOU (tick 1 box):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nDATA NOT LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + App Functionality | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: App Functionality | Linked to you: No | Tracking: No",
+  "appPrivacy": "App Store Connect > Apps > Series 7, 63 & SIE Prep > App Privacy\nDATA USED TO TRACK YOU (tick 1 box):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nDATA NOT LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: App Functionality | Linked to you: No | Tracking: No",
   "versionName": "1.0.1",
   "versionCode": "18",
   "pubspecName": "series7series63",
@@ -186,7 +186,7 @@
     },
     {
       "label": "App Privacy — منشورة ✅",
-      "value": "نشر Muhammad إجابات App Privacy في App Store Connect، فزال مانع الإرسال. الإجابات المنشورة: Tracking: Device ID فقط. Linked to you: لا شيء. Not linked: Device ID (Third-Party Advertising + App Functionality)، Purchase History (App Functionality)، Product Interaction (Analytics)، Crash Data (App Functionality). التفاصيل القابلة للنسخ في قسم App Privacy أدناه."
+      "value": "نشر Muhammad إجابات App Privacy في App Store Connect، فزال مانع الإرسال. الإجابات المنشورة: Tracking: Device ID فقط. Linked to you: لا شيء. Not linked: Device ID (Third-Party Advertising + App Functionality)، Purchase (App Functionality)، Product Interaction (Analytics)، Crash Data (App Functionality). التفاصيل القابلة للنسخ في قسم App Privacy أدناه."
     },
     {
       "label": "الأسعار الموحدة Play + Apple (USD)",
@@ -210,7 +210,7 @@
     },
     {
       "label": "Data Safety وإعلانات Play",
-      "value": "Advertising ID: نعم، يُستخدم للتحليلات والإعلانات ومنع الاحتيال. الجمهور المستهدف: 18+. يحتوي إعلانات. التصنيف: IARC 3+ / ESRB Everyone / PEGI 3. Data Safety: يجمع ويشارك Device/other IDs للإعلانات، ويجمع Purchase history وApp interactions وCrash logs؛ مشفر أثناء النقل؛ لا إنشاء حساب. ملف CSV جاهز للتحميل من قسم البيانات العامة أدناه."
+      "value": "Advertising ID: نعم، يُستخدم للتحليلات والإعلانات ومنع الاحتيال. الجمهور المستهدف: 18+. يحتوي إعلانات. التصنيف: IARC 3+ / ESRB Everyone / PEGI 3. Data Safety: يجمع ويشارك Device/other IDs للإعلانات، ويجمع Purchase وApp interactions وCrash logs؛ مشفر أثناء النقل؛ لا إنشاء حساب. ملف CSV جاهز للتحميل من قسم البيانات العامة أدناه."
     },
     {
       "label": "المحتوى المجاني",
