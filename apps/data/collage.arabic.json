@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.collage.arabic",
  "bundle": "com.roidnet.collage.arabic",
- "version": "1.0.1+2",
+ "version": "1.1.0+3",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -48,65 +48,72 @@
  "playAnswers": [
   {
    "key": "ads",
-   "value": "No",
-   "note": "AdConfig ids are empty until the AdMob record is created manually (API create 403 PERMISSION_DENIED, run 50307007813); SDK never initialises and no ad is requested. Declare Yes and fill ids once the record exists."
+   "value": "Yes",
+   "note": "Google AdMob live with the app's own unit ids: banner, interstitial, app-open, native and rewarded, one per format per platform (10 units, verified 2026-12-18). UMP consent runs on both platforms. On iOS ads are non-personalised only and no tracking prompt is shown. Pro removes all ads."
   },
   {
    "key": "purchases",
    "value": "Yes",
-   "note": "RevenueCat entitlement pro. pro_weekly 1.99, pro_monthly 3.99, pro_yearly 19.99, pro_lifetime 39.99, pro_yearly_discount 14.99, pro_lifetime_discount 29.99 USD."
+   "note": "purchases_flutter (RevenueCat), entitlement pro. Subscriptions pro_weekly, pro_monthly, pro_yearly and one-time pro_lifetime; discount ids pro_yearly_discount and pro_lifetime_discount appear after the first paywall closes. Prices live in Play and App Store Connect and are read back at runtime."
   },
   {
    "key": "targetAudience",
    "value": "18+",
-   "note": "No account, no social features; general photo tool."
+   "note": "General photo tool for adults: no account, no user-generated content, no social features."
   },
   {
    "key": "contentRating",
    "value": "Everyone / PEGI 3 expected",
-   "note": "No violence, gambling or unrestricted web. User picks own photos on device."
+   "note": "No violence, gambling, user content or unrestricted web. The user's own photos stay on the device."
   },
   {
    "key": "dataSafety",
-   "value": "Purchase collected for app functionality. Photos stay on the device and are never uploaded. Nothing else leaves the device while AdMob ids are empty.",
-   "note": "Matches apps/data-safety/collage.arabic.csv. Re-declare device/advertising data when AdMob ids land."
+   "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs and App activity (ad interactions) collected and shared with Google for advertising (AdMob). Photos are read, arranged and saved on the device and never uploaded. Encrypted in transit: Yes. No account.",
+   "note": "Matches apps/data-safety/collage.arabic.csv and the shipped AdMob + RevenueCat code."
   },
   {
    "key": "access",
-   "value": "All functionality is available without restrictions",
-   "note": "No sign-in or account; free frames open on first launch."
+   "value": "Some functionality is restricted",
+   "note": "The free tier covers 24 of the 42 frames, and saving and export are free. The other 18 frames need Pro, or a rewarded ad that opens them for the current collage only."
+  },
+  {
+   "key": "notifications",
+   "value": "No",
+   "note": "No notification permission and no local or push notifications."
   },
   {
    "key": "financialFeatures",
    "value": "No — my app doesn't provide any financial features",
-   "note": "Photo collage maker only."
+   "note": "Google asks this of every app. This app does not lend, bank, transfer money, trade or insure."
   }
  ],
  "appleAnswers": [
   {
    "key": "ageRating",
    "value": "4+",
-   "note": "No objectionable content; questionnaire answers None."
+   "note": "Advertising declared Yes (banner, interstitial, app-open, native and rewarded ads in the free version); every content descriptor None/No; no health or medical content. Apple computes 4+."
   },
   {
    "key": "encryption",
    "value": "No",
-   "note": "Only standard HTTPS via store/RevenueCat/AdMob; no non-exempt encryption."
+   "note": "No non-exempt encryption: standard HTTPS only (store, RevenueCat, AdMob)."
   }
  ],
  "appPrivacy": {
   "tracking": [
-   "None while AdMob ids are empty. When ids land: Device ID and Advertising Data for Third-Party Advertising."
+   "None. Ads are non-personalised on iOS: the app shows no tracking prompt and uses no advertising identifier."
   ],
   "linked": [
-   "None. No account, no login, no identifier that names the user."
+   "None. The app has no account, no login and no identifier that names the user."
   ],
   "notLinked": [
-   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No",
-   "Photos stay on the device and are not collected."
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
+   "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
+   "Product Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
+   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Read from code 2026-12-18: photos processed on device, no server, no analytics; purchases via RevenueCat anonymous id; AdMob SDK not initialised while ids empty.",
-  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU:\nNone while AdMob ids are empty\nDATA LINKED TO YOU:\nNone\nDATA NOT LINKED TO YOU:\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nSave then Publish"
+  "confirm": "Read from code 2026-12-18: AdMob non-personalised on iOS (no ATT prompt, no advertising identifier), RevenueCat anonymous entitlement, no analytics or crash SDK, photos processed on device. Note: ios/Runner/PrivacyInfo.xcprivacy still sets NSPrivacyTracking=true; the manifest has to match this answer before the next iOS build.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Ads are non-personalised on iOS: no tracking prompt, no advertising identifier.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/collage.arabic.csv"
 }

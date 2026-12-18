@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.sleepresetcoach",
  "bundle": "com.roidnet.sleepresetcoach",
- "version": "1.0.0+5",
+ "version": "1.0.0+7",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -49,32 +49,37 @@
   {
    "key": "ads",
    "value": "Yes",
-   "note": "AdMob records wired 2026-12-18: 5 formats Android+iOS (banner, interstitial, app open, rewarded, native). Banner proven filled on release emulator. Pro removes all ads."
+   "note": "Google AdMob with the app's own unit ids: banner, interstitial, app-open, native and rewarded. The UMP consent form and the iOS tracking prompt (ATT) run before the ads SDK starts; Pro removes all ads."
   },
   {
    "key": "purchases",
    "value": "Yes",
-   "note": "RevenueCat entitlement pro. Play: pro_lifetime 49.99 USD + pro_lifetime_discount 29.99 USD ACTIVE. Apple: pro_lifetime 49.99 + pro_lifetime_offer 29.99 (plain discount id was already used/removed on ASC)."
+   "note": "purchases_flutter (RevenueCat), entitlement pro. Subscriptions pro_weekly 4.99, pro_monthly 12.99 and pro_yearly 39.99 USD, one-time pro_lifetime 49.99 USD, and the discount ids pro_yearly_discount 24.99 and pro_lifetime_discount 29.99 shown after the first paywall closes. Apple carries the lifetime discount as pro_lifetime_offer."
   },
   {
    "key": "targetAudience",
    "value": "18+",
-   "note": "No account, no user-generated content, no social features; the app is a reference and tool for adults."
+   "note": "Adult sleep programme: no account, no user-generated content, no social features."
   },
   {
    "key": "contentRating",
    "value": "Everyone / PEGI 3 expected",
-   "note": "No violence, no gambling, no user content, no unrestricted web."
+   "note": "No violence, gambling, user content or unrestricted web."
   },
   {
    "key": "dataSafety",
-   "value": "Device or other IDs + App activity (ad interactions) collected/shared for advertising; Purchase history collected for app functionality. Diary stays on device, no account.",
-   "note": "Verified against shipped code 2026-12-18: AdMob SDK runs with this app's own ids, RevenueCat anonymous id, no analytics/crash SDK, no login."
+   "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs and App activity (ad interactions) collected and shared with Google for advertising (AdMob). The sleep diary, the sleep window and progress stay on the device. Encrypted in transit: Yes. No account.",
+   "note": "Matches apps/data-safety/sleepresetcoach.csv and the shipped AdMob + RevenueCat code."
   },
   {
    "key": "access",
-   "value": "All functionality is available without restrictions",
-   "note": "No app has a sign-in, an account or a locked section; everything opens on first launch."
+   "value": "Some functionality is restricted",
+   "note": "The diary, the sleep window, the facts and 28 of the 78 lessons are free; the rest need Pro or a rewarded ad, which opens one more lesson."
+  },
+  {
+   "key": "notifications",
+   "value": "No",
+   "note": "No notification permission and no local or push notifications; this build has no bedtime reminders."
   },
   {
    "key": "financialFeatures",
@@ -85,13 +90,13 @@
  "appleAnswers": [
   {
    "key": "ageRating",
-   "value": "4+",
-   "note": "No objectionable content; the questionnaire answers are all None."
+   "value": "13+",
+   "note": "Advertising Yes; Health or wellness topics Yes; Medical or treatment information Infrequent (CBT-I education with cautions and a \"not medical advice\" disclaimer); every other item None/No. Apple computes 13+."
   },
   {
    "key": "encryption",
    "value": "No",
-   "note": "No non-exempt encryption: the app makes no network calls of its own; only the store, RevenueCat and use standard HTTPS."
+   "note": "No non-exempt encryption: standard HTTPS only (store, RevenueCat, AdMob)."
   }
  ],
  "appPrivacy": {
@@ -104,10 +109,10 @@
    "None. The app has no account, no login and no identifier that names the user."
   ],
   "notLinked": [
-   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
+   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Matches PrivacyInfo.xcprivacy in the shipped build (NSPrivacyTracking=true, googleads domains) and AdMob wired 2026-12-18. ATT prompt before ads; refusal = non-personalized ads.",
-  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3):\nDevice ID | Third-Party Advertising | Linked: No | Tracking: Yes\nAdvertising Data | Third-Party Advertising | Linked: No | Tracking: Yes\nProduct Interaction | Third-Party Advertising | Linked: No | Tracking: Yes\nDATA LINKED TO YOU: None\nDATA NOT LINKED TO YOU (tick 1):\nPurchase History | App Functionality | Linked: No | Tracking: No\nSave then Publish"
+  "confirm": "Matches PrivacyInfo.xcprivacy in the shipped build (NSPrivacyTracking=true, googleads domains) and the ATT prompt in lib/core/ads/ads_init.dart. Refusing tracking keeps every part of the app working and serves non-personalised ads. No account, no analytics or crash SDK; the diary stays on the device.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 box):\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/sleepresetcoach.csv",
  "healthDeclaration": "Sleep management"
