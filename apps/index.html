@@ -144,6 +144,12 @@ function applePrivacy(a){
   if(p.confirm)h+=`<div class="note"><b>${esc(p.confirm)}</b></div>`;
   return h;
 }
+const APPLE_LABELS={ageRating:"تصنيف العمر (Age rating)",encryption:"التشفير (Export compliance)"};
+function appleAnswers(a){
+  const ans=Array.isArray(a.appleAnswers)?a.appleAnswers:[];
+  if(!ans.length)return "";
+  return `<div class="l" style="margin-top:14px">أسئلة App Store Connect</div>`+ans.map(x=>ynField(APPLE_LABELS[x.key]||x.key,x.value,x.note)).join("");
+}
 const PLAY_LABELS={dataSafety:"أمان البيانات (Data Safety)",ads:"إقرار الإعلانات (Ads)",access:"الوصول للتطبيق (App access)",contentRating:"تصنيف المحتوى (Content rating)",targetAudience:"الفئة العمرية المستهدفة (Target audience)",notifications:"الإشعارات (Notifications)",purchases:"المشتريات داخل التطبيق (In-app purchases)",healthApps:"إقرار التطبيقات الصحية (Health apps declaration)",financialFeatures:"إقرار الميزات المالية (Financial features declaration)"};
 function playSec(a){
   let h="";
@@ -220,7 +226,7 @@ async function app(id){
     ${field("الباكج بدون com.roidnet",suffix,true)}
     ${a.dataSafetyCsv?`<a class="dl" href="${esc(a.dataSafetyCsv)}" download="data_safety_${esc(a.id)}.csv">تحميل ملف Data Safety (CSV)</a>`:`<div class="note empty">لا يوجد ملف Data Safety (CSV) لهذا التطبيق بعد، فلا يُعرض زر تحميل فارغ.</div>`}
   </section>
-  <section id="apple"><h2>أسئلة خصوصية Apple</h2>${applePrivacy(a)}</section>
+  <section id="apple"><h2>أسئلة خصوصية Apple</h2>${applePrivacy(a)}${appleAnswers(a)}</section>
   <section id="play"><h2>أسئلة وتصنيفات Google Play</h2>${playSec(a)}</section>`;
   document.querySelectorAll("[data-go]").forEach(x=>x.addEventListener("click",ev=>{ev.preventDefault();document.getElementById(x.dataset.go).scrollIntoView({behavior:"smooth"})}));
   scrollTo(0,0);
