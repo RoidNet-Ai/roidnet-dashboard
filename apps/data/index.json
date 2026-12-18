@@ -81,7 +81,7 @@
  },
  {
   "id": "sleepresetcoach",
-  "ar": "إعادة النوم: علاج الأرق",
+  "ar": "إعادة النوم: مدرب الأرق",
   "name": "Sleep Reset: Insomnia Coach",
   "package": "com.roidnet.sleepresetcoach",
   "version": "1.0.0+7",
