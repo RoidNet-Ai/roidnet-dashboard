@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.visualschedule",
  "bundle": "com.roidnet.visualschedule",
- "version": "1.0.0+4",
+ "version": "1.0.0+5",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -49,7 +49,7 @@
   {
    "key": "ads",
    "value": "Yes",
-   "note": "Verified in the shipped code on 2026-12-18: google_mobile_ads with all five formats - banner above the bottom bar, interstitial at natural breaks, app-open on warm resume, native labelled Ad with MediaView, rewarded entry on the main tabs. Every request is child-directed and under-age-of-consent (AgeRestrictedTreatment.child), G content ceiling, non-personalized; UMP consent runs at launch and a missing consent form no longer blocks ads (non-personalized requests still go out); a parent gate (a sum) sits before purchases, rewarded ads and external links; Pro blocks every format. The AdMob privacy message still has to be published in the console for this app record."
+   "note": "Verified in shipped code 2026-12-18: google_mobile_ads, five formats (banner above bottom bar, interstitial, app-open, native labelled Ad with MediaView, rewarded). Adult 18+ audience: normal adult requests like the other apps, PG ceiling, no age-restricted treatment, personalised on Android, non-personalised on iOS; UMP at launch, missing form does not block ads; no parent gate; Pro blocks every format. AdMob privacy message still to publish in console."
   },
   {
    "key": "purchases",
@@ -58,8 +58,8 @@
   },
   {
    "key": "targetAudience",
-   "value": "Parents (18+)",
-   "note": "Parent-facing Education tool, not Designed for Families and not the Apple Kids Category. Children view the boards, so ad requests are child-directed and under-age-of-consent regardless."
+   "value": "18+",
+   "note": "Adults only: parents/caregivers aged 18+ who build boards for their child. Not Designed for Families, not Apple Kids Category, no child-directed treatment."
   },
   {
    "key": "contentRating",
@@ -68,8 +68,8 @@
   },
   {
    "key": "dataSafety",
-   "value": "Purchase collected for app functionality. Device ID and approximate location collected and shared for advertising (AdMob, non-personalized, child-directed requests). No account. Encrypted in transit: yes.",
-   "note": "Matches apps/data-safety/visualschedule.csv after this pass, and PrivacyInfo.xcprivacy (tracking No): RevenueCat entitlement, AdMob child-directed non-personalized ads, no analytics or crash SDK of our own, no account."
+   "value": "Purchase collected for app functionality. Device ID and approximate location collected and shared for advertising (AdMob). No account. Encrypted in transit: yes.",
+   "note": "Adult 18+ audience, normal AdMob requests (personalised Android, non-personalised iOS), RevenueCat entitlement, no account. PrivacyInfo tracking No."
   },
   {
    "key": "access",
@@ -96,7 +96,7 @@
   {
    "key": "ageRating",
    "value": "4+",
-   "note": "Advertising Yes and Parental controls Yes keep it at 4+; there is no medical or health-topic content, so nothing pushes it to 9+ or 13+ (health and wellness topics would be 9+, infrequent medical information 13+). Not the Kids Category."
+   "note": "4+ content, made for adult parents/caregivers 18+, not for children, not Kids Category. Advertising Yes; no parental controls (adult user); no medical content."
   },
   {
    "key": "encryption",
@@ -116,7 +116,7 @@
    "Coarse Location | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Read from code 2026-12-18: AdMob child-directed non-personalized (no ATT, NSPrivacyTracking=false), RevenueCat anonymous entitlement, no account/login.",
+  "confirm": "Read from code 2026-12-18: AdMob adult requests non-personalised on iOS (no ATT, NSPrivacyTracking=false), RevenueCat anonymous entitlement, no account/login.",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/visualschedule.csv",
