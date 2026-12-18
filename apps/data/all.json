@@ -4977,6 +4977,13 @@
   "rest": true
  },
  {
+  "id": "pelvicfloortrainer",
+  "ar": "تمارين كيجل: قاع الحوض",
+  "name": "Pelvic Floor Trainer: Kegel",
+  "package": "com.roidnet.pelvicfloortrainer",
+  "rest": true
+ },
+ {
   "id": "pendulumcalc",
   "ar": "Period and swing frequency from pendulum length. EN+AR lessons.",
   "name": "pendulumcalc",
