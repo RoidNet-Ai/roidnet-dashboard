@@ -1,7 +1,7 @@
 {
  "id": "sleepresetcoach",
  "name": "Sleep Reset: Insomnia Coach",
- "ar": "إعادة النوم: علاج الأرق",
+ "ar": "إعادة النوم: مدرب الأرق",
  "storeTitle": "Sleep Reset: Insomnia Coach",
  "deviceName": {
   "android": "Sleep Reset",
@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.sleepresetcoach",
  "bundle": "com.roidnet.sleepresetcoach",
- "version": "1.3.0+4",
+ "version": "1.0.0+5",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -19,7 +19,7 @@
   },
   {
    "loc": "ar",
-   "title": "إعادة النوم: علاج الأرق"
+   "title": "إعادة النوم: مدرب الأرق"
   }
  ],
  "playType": "App",
@@ -32,7 +32,7 @@
   },
   {
    "loc": "ar-SA",
-   "name": "إعادة النوم: علاج الأرق"
+   "name": "إعادة النوم: مدرب الأرق"
   }
  ],
  "playCat": "Health & Fitness",
@@ -40,21 +40,21 @@
   "Sleep",
   "Health & fitness",
   "Self-help",
-  "Medical",
-  "Notebook"
+  "Education",
+  "Lifestyle"
  ],
  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
  "short": "CBT-I sleep diary, sleep window and 78 lessons for insomnia.",
  "playAnswers": [
   {
    "key": "ads",
-   "value": "No",
-   "note": "google_mobile_ads is in the build, but AdConfig holds no AdMob app id and no unit id, so isConfigured is false, the SDK never initialises and no ad is requested. Declare Yes only after his AdMob record exists and its ids are pasted into ad_config.dart."
+   "value": "Yes",
+   "note": "AdMob records wired 2026-12-18: 5 formats Android+iOS (banner, interstitial, app open, rewarded, native). Banner proven filled on release emulator. Pro removes all ads."
   },
   {
    "key": "purchases",
    "value": "Yes",
-   "note": "purchases_flutter (RevenueCat), entitlement pro. Products pro_lifetime (49.99 USD) and pro_lifetime_discount (29.99 USD), both one-time and ACTIVE on Play."
+   "note": "RevenueCat entitlement pro. Play: pro_lifetime 49.99 USD + pro_lifetime_discount 29.99 USD ACTIVE. Apple: pro_lifetime 49.99 + pro_lifetime_offer 29.99 (plain discount id was already used/removed on ASC)."
   },
   {
    "key": "targetAudience",
@@ -68,8 +68,8 @@
   },
   {
    "key": "dataSafety",
-   "value": "Purchase collected for app functionality. Nothing else leaves the device: no analytics SDK, no ad SDK runs, no account.",
-   "note": "Read from the app's own code on 2026-12-17: no account or login, no analytics or crash SDK, no ad SDK runs because AdConfig has no ids, purchases through RevenueCat with an anonymous app user id. Matches apps/data-safety/sleepresetcoach.csv."
+   "value": "Device or other IDs + App activity (ad interactions) collected/shared for advertising; Purchase history collected for app functionality. Diary stays on device, no account.",
+   "note": "Verified against shipped code 2026-12-18: AdMob SDK runs with this app's own ids, RevenueCat anonymous id, no analytics/crash SDK, no login."
   },
   {
    "key": "access",
@@ -96,17 +96,19 @@
  ],
  "appPrivacy": {
   "tracking": [
-   "None. Nothing the app collects is used to track across apps or websites."
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+   "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+   "Product Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes"
   ],
   "linked": [
    "None. The app has no account, no login and no identifier that names the user."
   ],
   "notLinked": [
-   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
+   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Read from the app's own code on 2026-12-17: no account or login anywhere in lib/, no analytics or crash SDK, the AdMob SDK is never initialised because AdConfig has no app id, and purchases go through RevenueCat with an anonymous app user id.",
-  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+  "confirm": "Matches PrivacyInfo.xcprivacy in the shipped build (NSPrivacyTracking=true, googleads domains) and AdMob wired 2026-12-18. ATT prompt before ads; refusal = non-personalized ads.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3):\nDevice ID | Third-Party Advertising | Linked: No | Tracking: Yes\nAdvertising Data | Third-Party Advertising | Linked: No | Tracking: Yes\nProduct Interaction | Third-Party Advertising | Linked: No | Tracking: Yes\nDATA LINKED TO YOU: None\nDATA NOT LINKED TO YOU (tick 1):\nPurchase History | App Functionality | Linked: No | Tracking: No\nSave then Publish"
  },
  "dataSafetyCsv": "data-safety/sleepresetcoach.csv",
- "healthDeclaration": "Yes — health app: a self-guided CBT-I programme for chronic insomnia. It does not diagnose, treat or act as a medical device."
+ "healthDeclaration": "Sleep management"
 }
