@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.visualschedule",
  "bundle": "com.roidnet.visualschedule",
- "version": "1.0.0+3",
+ "version": "1.0.0+4",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -49,7 +49,7 @@
   {
    "key": "ads",
    "value": "Yes",
-   "note": "Verified in the shipped code on 2026-12-18: google_mobile_ads with all five formats - banner, interstitial, app-open, native labelled Ad, rewarded. Every request is child-directed and under-age-of-consent (ConsentRequestParameters(tagForUnderAgeOfConsent: true)), G content ceiling, non-personalized, UMP consent before the SDK; a parent gate (a sum) sits before purchases and external links; Pro blocks every format. The AdMob privacy message still has to be published in the console for this app record - not checked today."
+   "note": "Verified in the shipped code on 2026-12-18: google_mobile_ads with all five formats - banner above the bottom bar, interstitial at natural breaks, app-open on warm resume, native labelled Ad with MediaView, rewarded entry on the main tabs. Every request is child-directed and under-age-of-consent (AgeRestrictedTreatment.child), G content ceiling, non-personalized; UMP consent runs at launch and a missing consent form no longer blocks ads (non-personalized requests still go out); a parent gate (a sum) sits before purchases, rewarded ads and external links; Pro blocks every format. The AdMob privacy message still has to be published in the console for this app record."
   },
   {
    "key": "purchases",
@@ -68,13 +68,13 @@
   },
   {
    "key": "dataSafety",
-   "value": "Purchase history collected for app functionality. Device ID and approximate location collected and shared for advertising and analytics (AdMob, non-personalized, child-directed requests). No account. Encrypted in transit: yes.",
+   "value": "Purchase collected for app functionality. Device ID and approximate location collected and shared for advertising (AdMob, non-personalized, child-directed requests). No account. Encrypted in transit: yes.",
    "note": "Matches apps/data-safety/visualschedule.csv after this pass, and PrivacyInfo.xcprivacy (tracking No): RevenueCat entitlement, AdMob child-directed non-personalized ads, no analytics or crash SDK of our own, no account."
   },
   {
    "key": "access",
    "value": "All functionality is available without restrictions",
-   "note": "No sign-in or account. Free: 4 routines, 60 cards, today board, 1 first-then board; a rewarded ad opens the full library for 24 hours; Pro opens all 85 routines and 652 cards."
+   "note": "No sign-in or account. Free: 35% of every section - 30 of 85 routines, 228 of 652 cards (35% in each of the 14 groups), 47 of 133 first-then pairs, today board; a rewarded ad opens the full library for 24 hours; Pro opens everything."
   },
   {
    "key": "notifications",

@@ -120,7 +120,7 @@
   "ar": "جدول طفلي المصور",
   "name": "Visual Schedule for Kids",
   "package": "com.roidnet.visualschedule",
-  "version": "1.0.0+3",
+  "version": "1.0.0+4",
   "icon": "img/visualschedule/icon.png",
   "current": true
  },
