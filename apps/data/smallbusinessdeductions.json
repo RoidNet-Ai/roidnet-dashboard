@@ -69,7 +69,7 @@
   {
    "key": "dataSafety",
    "value": "Purchase collected for app functionality; device/other IDs, app interactions and diagnostics collected and shared for advertising/analytics (AdMob). Nothing else leaves the device: no account, no analytics SDK of our own.",
-   "note": "Verified 2026-12-18 against code: google_mobile_ads with UMP consent, purchases_flutter anonymous, no account/login, expense log on-device only. Matches apps/data-safety/smallbusinessdeductions.csv."
+   "note": "Verified 2026-12-18 against code incl. 1.1.0: google_mobile_ads with UMP consent, purchases_flutter anonymous, no account/login. Expense log, receipt photos, checklist marks and quarterly reminders stay on the device only (photos never uploaded, deleted with the entry; reminders are local notifications). Photos are NOT collected. Matches apps/data-safety/smallbusinessdeductions.csv; answers unchanged."
   },
   {
    "key": "access",
@@ -111,7 +111,7 @@
   "notLinked": [
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Verified 2026-12-18 against code and PrivacyInfo.xcprivacy (NSPrivacyTracking=true; DeviceID/AdvertisingData/ProductInteraction tracking, not linked, Third-Party Advertising; Purchase not linked, App Functionality). AdMob with UMP consent + ATT prompt; RevenueCat anonymous; no account, no analytics/crash SDK of our own.",
+  "confirm": "Verified 2026-12-18 against code and PrivacyInfo.xcprivacy incl. 1.1.0 (NSPrivacyTracking=true; DeviceID/AdvertisingData/ProductInteraction tracking, not linked, Third-Party Advertising; Purchase not linked, App Functionality). Receipt photos, checklist and reminders are on-device only and are not collected data; no new type. AdMob with UMP consent + ATT prompt; RevenueCat anonymous; no account, no analytics/crash SDK of our own.",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/smallbusinessdeductions.csv",
