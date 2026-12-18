@@ -1,15 +1,15 @@
 {
  "id": "collage.arabic",
- "name": "Collage Studio",
+ "name": "Photo Collage Studio Grid",
  "ar": "استوديو الكولاج",
- "storeTitle": "Photo Collage Maker & Grid",
+ "storeTitle": "Photo Collage Studio Grid",
  "deviceName": {
   "android": "Collage Studio",
   "ios": "Collage Studio"
  },
  "package": "com.roidnet.collage.arabic",
  "bundle": "com.roidnet.collage.arabic",
- "version": "1.1.0+3",
+ "version": "1.1.0+4",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -28,7 +28,7 @@
  "ios": [
   {
    "loc": "en-US",
-   "name": "Collage Studio"
+   "name": "Photo Collage Studio Grid"
   },
   {
    "loc": "ar-SA",
@@ -112,7 +112,7 @@
    "Product Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Read from code 2026-12-18: AdMob non-personalised on iOS (no ATT prompt, no advertising identifier), RevenueCat anonymous entitlement, no analytics or crash SDK, photos processed on device. Note: ios/Runner/PrivacyInfo.xcprivacy still sets NSPrivacyTracking=true; the manifest has to match this answer before the next iOS build.",
+  "confirm": "Read from code 2026-12-18: AdMob non-personalised on iOS (no ATT prompt, no advertising identifier), RevenueCat anonymous entitlement, no analytics or crash SDK, photos processed on device. PrivacyInfo.xcprivacy matches: NSPrivacyTracking=false, no tracking domains (fixed in 1.1.0+4).",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Ads are non-personalised on iOS: no tracking prompt, no advertising identifier.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/collage.arabic.csv"
