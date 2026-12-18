@@ -32,7 +32,7 @@
   },
   {
    "loc": "ar-SA",
-   "name": ""
+   "name": "خصومات المشاريع الصغيرة"
   }
  ],
  "playCat": "Business",
@@ -48,13 +48,13 @@
  "playAnswers": [
   {
    "key": "ads",
-   "value": "No",
-   "note": "google_mobile_ads is in the build, but AdConfig holds no AdMob app id and no unit id, so isConfigured is false, the SDK never initialises and no ad is requested. Declare Yes only after his AdMob record exists and its ids are pasted into ad_config.dart."
+   "value": "Yes",
+   "note": "AdMob apps and 5 units per platform exist (Android + iOS, verified live 2026-12-18); banner/interstitial/app-open/native/rewarded for free users, Pro removes all. UMP consent + ATT on iOS."
   },
   {
    "key": "purchases",
    "value": "Yes",
-   "note": "purchases_flutter (RevenueCat), entitlement pro. Products pro_yearly (subscription, 19.99 USD) and pro_lifetime (one-time, 49.99 USD), both ACTIVE on Play."
+   "note": "purchases_flutter (RevenueCat), entitlement pro. pro_yearly 29.99 USD/year, pro_yearly_discount 19.99, pro_lifetime 59.99, pro_lifetime_discount 39.99 (competitor study 2026-12-18)."
   },
   {
    "key": "targetAudience",
@@ -68,13 +68,13 @@
   },
   {
    "key": "dataSafety",
-   "value": "Purchase history collected for app functionality. Nothing else leaves the device: no analytics SDK, no ad SDK runs, no account.",
-   "note": "Read from the app's own code on 2026-12-17: no account, no analytics or crash SDK, no ad SDK runs because AdConfig has no ids, purchases through RevenueCat with an anonymous app user id. Matches apps/data-safety/smallbusinessdeductions.csv."
+   "value": "Purchase history collected for app functionality; device/other IDs, app interactions and diagnostics collected and shared for advertising/analytics (AdMob). Nothing else leaves the device: no account, no analytics SDK of our own.",
+   "note": "Verified 2026-12-18 against code: google_mobile_ads with UMP consent, purchases_flutter anonymous, no account/login, expense log on-device only. Matches apps/data-safety/smallbusinessdeductions.csv."
   },
   {
    "key": "access",
    "value": "All functionality is available without restrictions",
-   "note": "No app has a sign-in, an account or a locked section; everything opens on first launch."
+   "note": "No sign-in or account; free content opens on first launch, Pro unlocks the rest."
   },
   {
    "key": "healthApps",
@@ -96,12 +96,14 @@
   {
    "key": "encryption",
    "value": "No",
-   "note": "No non-exempt encryption: the app makes no network calls of its own; only the store, RevenueCat and use standard HTTPS."
+   "note": "No non-exempt encryption: standard HTTPS only (App Store, RevenueCat, AdMob)."
   }
  ],
  "appPrivacy": {
   "tracking": [
-   "None. Nothing the app collects is used to track across apps or websites."
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+   "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+   "Product Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes"
   ],
   "linked": [
    "None. The app has no account, no login and no identifier that names the user."
@@ -109,8 +111,8 @@
   "notLinked": [
    "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Read from the app's own code on 2026-12-17: no account or login anywhere in lib/, no analytics or crash SDK, the AdMob SDK is never initialised because AdConfig has no app id, and purchases go through RevenueCat with an anonymous app user id.",
-  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+  "confirm": "Verified 2026-12-18 against code and PrivacyInfo.xcprivacy (NSPrivacyTracking=true; DeviceID/AdvertisingData/ProductInteraction tracking, not linked, Third-Party Advertising; PurchaseHistory not linked, App Functionality). AdMob with UMP consent + ATT prompt; RevenueCat anonymous; no account, no analytics/crash SDK of our own.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/smallbusinessdeductions.csv",
  "healthDeclaration": "No — a US tax reference for small businesses. No health content and no health data."
