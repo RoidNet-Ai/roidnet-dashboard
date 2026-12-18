@@ -1,0 +1,112 @@
+{
+ "id": "collage.arabic",
+ "name": "Arabic Photo Collage",
+ "ar": "دمج الصور بالعربي",
+ "storeTitle": "Arabic Photo Collage Maker",
+ "deviceName": {
+  "android": "Arabic Photo Collage",
+  "ios": "Arabic Photo Collage"
+ },
+ "package": "com.roidnet.collage.arabic",
+ "bundle": "com.roidnet.collage.arabic",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Arabic Photo Collage Maker"
+  },
+  {
+   "loc": "ar",
+   "title": "دمج الصور: تركيب صور بالعربي"
+  }
+ ],
+ "playType": "App",
+ "source": "https://github.com/RoidNet-Ai/collage.arabic",
+ "repoUrl": "https://github.com/RoidNet-Ai/collage.arabic",
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Arabic Photo Collage"
+  },
+  {
+   "loc": "ar-SA",
+   "name": "دمج الصور بالعربي"
+  }
+ ],
+ "playCat": "Photography",
+ "tags": [
+  "Photo editor",
+  "Photo frame",
+  "Photography",
+  "Art & design",
+  "Camera"
+ ],
+ "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
+ "short": "Photo collage with Arabic captions, saved at full quality on your phone.",
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "No",
+   "note": "AdConfig ids are empty until the AdMob record is created manually (API create 403 PERMISSION_DENIED, run 50307007813); SDK never initialises and no ad is requested. Declare Yes and fill ids once the record exists."
+  },
+  {
+   "key": "purchases",
+   "value": "Yes",
+   "note": "RevenueCat entitlement pro. pro_weekly 1.99, pro_monthly 3.99, pro_yearly 19.99, pro_lifetime 39.99, pro_yearly_discount 14.99, pro_lifetime_discount 29.99 USD."
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+",
+   "note": "No account, no social features; general photo tool."
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected",
+   "note": "No violence, gambling or unrestricted web. User picks own photos on device."
+  },
+  {
+   "key": "dataSafety",
+   "value": "Purchase history collected for app functionality. Photos stay on the device and are never uploaded. Nothing else leaves the device while AdMob ids are empty.",
+   "note": "Matches apps/data-safety/collage.arabic.csv. Re-declare device/advertising data when AdMob ids land."
+  },
+  {
+   "key": "access",
+   "value": "All functionality is available without restrictions",
+   "note": "No sign-in or account; free frames open on first launch."
+  },
+  {
+   "key": "financialFeatures",
+   "value": "No — my app doesn't provide any financial features",
+   "note": "Photo collage maker only."
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "ageRating",
+   "value": "4+",
+   "note": "No objectionable content; questionnaire answers None."
+  },
+  {
+   "key": "encryption",
+   "value": "No",
+   "note": "Only standard HTTPS via store/RevenueCat/AdMob; no non-exempt encryption."
+  }
+ ],
+ "appPrivacy": {
+  "tracking": [
+   "None while AdMob ids are empty. When ids land: Device ID and Advertising Data for Third-Party Advertising."
+  ],
+  "linked": [
+   "None. No account, no login, no identifier that names the user."
+  ],
+  "notLinked": [
+   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No",
+   "Photos stay on the device and are not collected."
+  ],
+  "confirm": "Read from code 2026-12-18: photos processed on device, no server, no analytics; purchases via RevenueCat anonymous id; AdMob SDK not initialised while ids empty.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU:\nNone while AdMob ids are empty\nDATA LINKED TO YOU:\nNone\nDATA NOT LINKED TO YOU:\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nSave then Publish"
+ },
+ "dataSafetyCsv": "data-safety/collage.arabic.csv"
+}
