@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.freelancecontracts",
  "bundle": "com.roidnet.freelancecontracts",
- "version": "1.0.0+2",
+ "version": "1.0.1+3",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -38,13 +38,13 @@
  "playAnswers": [
   {
    "key": "ads",
-   "value": "No",
-   "note": "google_mobile_ads is in the build, but AdConfig holds no AdMob app id and no unit id, so isConfigured is false, the SDK never initialises and no ad is requested. Declare Yes only after his AdMob record exists and its ids are pasted into ad_config.dart."
+   "value": "Yes",
+   "note": "google_mobile_ads with real AdMob ids built in (Android ~1178112922, iOS ~3672414322, five units each, read live 2026-12-18); UMP consent first; Pro removes all ads."
   },
   {
    "key": "purchases",
    "value": "Yes",
-   "note": "purchases_flutter (RevenueCat), entitlement pro. Products pro_yearly (subscription) and pro_lifetime (one-time), both ACTIVE on Play."
+   "note": "purchases_flutter (RevenueCat), entitlement pro. pro_yearly $19.99, pro_yearly_discount $9.99 (offering welcome), pro_lifetime $49.99, pro_lifetime_discount $29.99; all ACTIVE on Play, matched on Apple."
   },
   {
    "key": "targetAudience",
@@ -58,8 +58,8 @@
   },
   {
    "key": "dataSafety",
-   "value": "Purchase history collected for app functionality. Nothing else leaves the device: no analytics SDK, no ad SDK runs, no account.",
-   "note": "Read from the app's own code on 2026-12-17: no account, no analytics or crash SDK, no ad SDK runs because AdConfig has no ids, purchases through RevenueCat with an anonymous app user id. Matches apps/data-safety/freelancecontracts.csv."
+   "value": "AdMob + RevenueCat standard set: device/other IDs, app interactions, crash logs/diagnostics, purchase history; encrypted in transit. No account.",
+   "note": "Matched to code 2026-12-18 after AdMob ids went built-in; CSV is the fleet AdMob+RevenueCat pattern."
   },
   {
    "key": "access",
@@ -91,7 +91,9 @@
  ],
  "appPrivacy": {
   "tracking": [
-   "None. Nothing the app collects is used to track across apps or websites."
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+   "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+   "Product Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes"
   ],
   "linked": [
    "None. The app has no account, no login and no identifier that names the user."
@@ -99,8 +101,8 @@
   "notLinked": [
    "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Read from the app's own code on 2026-12-17: no account or login anywhere in lib/, no analytics or crash SDK, the AdMob SDK is never initialised because AdConfig has no app id, and purchases go through RevenueCat with an anonymous app user id.",
-  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+  "confirm": "Verified 2026-12-18 against code: AdMob ids built in, UMP consent then ATT on iOS, PrivacyInfo NSPrivacyTracking=true with exactly these 4 data types; RevenueCat anonymous.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/freelancecontracts.csv",
  "healthDeclaration": "No — contract templates and client letters. No health content and no health data."
