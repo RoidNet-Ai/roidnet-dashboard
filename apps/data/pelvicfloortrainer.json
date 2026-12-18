@@ -1,0 +1,116 @@
+{
+ "id": "pelvicfloortrainer",
+ "name": "Pelvic Floor Trainer: Kegel",
+ "ar": "تمارين كيجل: قاع الحوض",
+ "storeTitle": "Pelvic Floor Trainer: Kegel",
+ "deviceName": {
+  "android": "Pelvic Floor Trainer",
+  "ios": "Pelvic Floor Trainer"
+ },
+ "package": "com.roidnet.pelvicfloortrainer",
+ "bundle": "com.roidnet.pelvicfloortrainer",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Pelvic Floor Trainer: Kegel"
+  },
+  {
+   "loc": "ar",
+   "title": "تمارين كيجل: قاع الحوض"
+  }
+ ],
+ "playType": "App",
+ "source": "https://github.com/RoidNet-Ai/pelvicfloortrainer",
+ "repoUrl": "https://github.com/RoidNet-Ai/pelvicfloortrainer",
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Pelvic Floor Trainer: Kegel"
+  },
+  {
+   "loc": "ar-SA",
+   "name": "تمارين كيجل: قاع الحوض"
+  }
+ ],
+ "playCat": "Health & Fitness",
+ "tags": [
+  "Health & fitness",
+  "Workout",
+  "Self-help",
+  "Activity tracker",
+  "Lifestyle"
+ ],
+ "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, ordered by relevance",
+ "short": "Three pelvic floor sessions a day, twelve weeks. Free, offline.",
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "No",
+   "note": "No ad SDK in the build: google_mobile_ads is not a dependency and there is no AdMob code. Declare Yes only after an AdMob record exists and its units are wired in."
+  },
+  {
+   "key": "purchases",
+   "value": "No",
+   "note": "No in-app purchases and no subscription: purchases_flutter is not a dependency. The whole twelve-week programme, the symptom log, the report and the PDF are free."
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+",
+   "note": "Adult health programme; no account, no social features, no user-generated content."
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected",
+   "note": "No violence, gambling, user content or unrestricted web."
+  },
+  {
+   "key": "dataSafety",
+   "value": "No data is collected or shared. Sessions, the symptom log and the reminders stay in the app's own storage on the phone; there is no analytics, no ad SDK, no crash reporter and no server.",
+   "note": "Read from the app's own code on 2026-12-18: no account or login, no network client, no analytics or crash SDK; the PDF leaves only through the system share sheet when the person chooses it. Matches apps/data-safety/pelvicfloortrainer.csv."
+  },
+  {
+   "key": "access",
+   "value": "All functionality available without an account or a login.",
+   "note": "Nothing is locked: the full programme, the log and the report are free."
+  },
+  {
+   "key": "notifications",
+   "value": "Yes",
+   "note": "flutter_local_notifications with POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED and VIBRATE in the manifest: the reminders the person sets are scheduled on the phone itself, with no push service."
+  },
+  {
+   "key": "financialFeatures",
+   "value": "No — my app doesn't provide any financial features",
+   "note": "Google asks this of every app. This app does not lend, bank, transfer money, trade or insure."
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "ageRating",
+   "value": "13+",
+   "note": "Advertising No; Health or wellness topics Yes; Medical or treatment information Infrequent (it states the NICE NG123 training dose and keeps a symptom log, behind a \"not a medical device, does not diagnose, treat or cure\" screen shown before the first session); every other item None/No. Apple computes 13+."
+  },
+  {
+   "key": "encryption",
+   "value": "No",
+   "note": "No non-exempt encryption: the app makes no network calls of its own, and the source links open in the browser. Info.plist does not set ITSAppUsesNonExemptEncryption, so answer No at the export-compliance prompt."
+  }
+ ],
+ "appPrivacy": {
+  "none": true,
+  "tracking": [
+   "None. Nothing the app collects is used to track across apps or websites."
+  ],
+  "linked": [
+   "None. There is no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [],
+  "confirm": "Read from the app's own code on 2026-12-18: no account or login anywhere in lib/, no analytics or crash SDK, no network client; sessions, the symptom log and the reminder times are written to the app's own storage, and the PDF leaves only through the system share sheet.",
+  "paste": "App Store Connect > App Privacy\nDoes the app collect data? No\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone.\nDATA LINKED TO YOU (tick 0 boxes):\nNone.\nDATA NOT LINKED TO YOU (tick 0 boxes):\nNone.\nIn the end: Save then Publish"
+ },
+ "dataSafetyCsv": "data-safety/pelvicfloortrainer.csv",
+ "healthDeclaration": "Yes - health app: a guided pelvic floor muscle training programme with a symptom log. It follows the dose stated in NICE NG123, records only what the person enters, and does not diagnose, treat or act as a medical device."
+}

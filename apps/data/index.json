@@ -9,6 +9,24 @@
   "current": true
  },
  {
+  "id": "pelvicfloortrainer",
+  "ar": "تمارين كيجل: قاع الحوض",
+  "name": "Pelvic Floor Trainer: Kegel",
+  "package": "com.roidnet.pelvicfloortrainer",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "mileagetracker",
+  "ar": "مسجل المسافات: سجل الرحلات",
+  "name": "Mileage Tracker: Trip Log",
+  "package": "com.roidnet.mileagetracker",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
   "id": "asvabprep",
   "ar": "ASVAB Prep 2027 طريق التجنيد",
   "name": "ASVAB Prep Enlist Path 2027",

@@ -22,8 +22,9 @@ No redesign or extra sections without Muhammad's explicit order.
 - Home filters: «شغالين عليها حاليًا» first and default, then «تحضير»
   (Muhammad, 2026-12-18 — the seven taken over from Omar: anxietytoolkit,
   sleepresetcoach, smallbusinessdeductions, freelancecontracts,
-  toddlerspeech, visualschedule, collage.arabic), then الكل / منتهي نهائيًا /
-  باقي التطبيقات. One dashboard only, full app list kept.
+  toddlerspeech, visualschedule, collage.arabic; the same day he asked for
+  pelvicfloortrainer, migrainediary and mileagetracker to join them), then
+  الكل / منتهي نهائيًا / باقي التطبيقات. One dashboard only, full app list kept.
 - Apple: App Privacy answers as numbered colored cards grouped
   Tracking / Linked / Not linked; purposes amber, Linked blue/gray,
   Tracking Yes green / No red; copy per item. Never an all-in-one text block.

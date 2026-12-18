@@ -69,7 +69,7 @@
   },
   {
    "key": "dataSafety",
-   "value": "No data collected, no data shared. Every entry stays in one JSON file in the app's own storage on the phone; the app has no network permission use at all.",
+   "value": "No data is collected or shared. Every entry stays in one JSON file in the app's own storage on the phone; the app has no network permission use at all.",
    "note": "Read from the app's own code on 2026-12-18: no analytics or crash SDK, no account, no server, no http client; export happens only through the system share sheet when the person chooses it."
   },
   {
@@ -81,8 +81,8 @@
  "appleAnswers": [
   {
    "key": "ageRating",
-   "value": "4+",
-   "note": "No objectionable content; the questionnaire answers are all None. Health content is a personal log, not advice."
+   "value": "13+",
+   "note": "Advertising No; Health or wellness topics Yes; Medical or treatment information Infrequent (it quotes NICE CG150 red flags and the medication-overuse threshold, and warns when to see a doctor); every other item None/No. Apple computes 13+. This corrects the 4+ that was on this page: the app does present treatment guidance, so 4+ and the answers disagreed. The repo has no ios/ folder yet, so these answers apply once an iOS record exists."
   },
   {
    "key": "encryption",
@@ -98,8 +98,9 @@
    "None. There is no account, no login and no identifier that names the user."
   ],
   "notLinked": [],
-  "confirm": "Read from the app's own code on 2026-12-18: no account or login anywhere in lib/, no analytics or crash SDK, no network client, entries written to one JSON file in the app documents directory, export only through the system share sheet.",
-  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. There is no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 0 boxes):\nNone.\nIn the end: Save then Publish"
+  "confirm": "Read from the app's own code on 2026-12-18: no account or login anywhere in lib/, no analytics or crash SDK, no network client; entries are written to one JSON file in the app documents directory, and export happens only through the system share sheet.",
+  "paste": "App Store Connect > App Privacy\nDoes the app collect data? No\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone.\nDATA LINKED TO YOU (tick 0 boxes):\nNone.\nDATA NOT LINKED TO YOU (tick 0 boxes):\nNone.\nIn the end: Save then Publish",
+  "none": true
  },
  "dataSafetyCsv": "data-safety/migrainediary.csv",
  "healthDeclaration": "Yes - health app: a headache and migraine diary. It records what the person enters, quotes NICE CG150, and does not diagnose, treat, or act as a medical device."
