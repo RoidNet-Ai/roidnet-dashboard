@@ -30,9 +30,10 @@
   "Business",
   "Productivity",
   "Notebook",
-  "Personal assistant"
+  "Personal assistant",
+  "Tools"
  ],
- "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
+ "tagsSource": "chosen verbatim from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md; five tags, the maximum Play Console accepts",
  "short": "Contracts, clauses and client letters for freelancers. Fill, copy, send.",
  "playAnswers": [
   {
@@ -43,7 +44,7 @@
   {
    "key": "purchases",
    "value": "Yes",
-   "note": "purchases_flutter (RevenueCat), entitlement pro. Products pro_yearly (subscription, 19.99 USD) and pro_lifetime (one-time, 49.99 USD), both ACTIVE on Play."
+   "note": "purchases_flutter (RevenueCat), entitlement pro. Products pro_yearly (subscription) and pro_lifetime (one-time), both ACTIVE on Play."
   },
   {
    "key": "targetAudience",
