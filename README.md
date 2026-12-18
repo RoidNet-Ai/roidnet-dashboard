@@ -12,9 +12,18 @@ No redesign or extra sections without Muhammad's explicit order.
   copyable in one tap, no wasted space. No AdMob units, prices, or status blocks.
 - Compact sticky header: one title row (back link + app name) plus a slim
   nav (الأساسية / Apple / Google Play). No tall reserved/floating header space.
-- الأساسية (basic): privacy policy URL, Terms URL, full package, package
-  without `com.roidnet.`, and the Data Safety CSV download directly under
-  this section.
+- الأساسية (basic): the app's English store name first (copyable by tap,
+  like every field), then privacy policy URL, Terms URL, full package,
+  package without `com.roidnet.`, and the Data Safety CSV download directly
+  under this section. (Muhammad, 2026-12-18)
+- Write "Purchase" only, never "Purchase History", anywhere on a dashboard
+  page. (Muhammad, 2026-12-18; the downloadable Data Safety CSV keeps
+  Google's official machine-readable labels so the import still works.)
+- Home filters: «شغالين عليها حاليًا» first and default, then «تحضير»
+  (Muhammad, 2026-12-18 — the seven taken over from Omar: anxietytoolkit,
+  sleepresetcoach, smallbusinessdeductions, freelancecontracts,
+  toddlerspeech, visualschedule, collage.arabic), then الكل / منتهي نهائيًا /
+  باقي التطبيقات. One dashboard only, full app list kept.
 - Apple: App Privacy answers as numbered colored cards grouped
   Tracking / Linked / Not linked; purposes amber, Linked blue/gray,
   Tracking Yes green / No red; copy per item. Never an all-in-one text block.

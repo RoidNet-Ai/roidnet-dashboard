@@ -145,7 +145,7 @@
       "p": "$44.99 · Play ACTIVE · Apple READY_TO_SUBMIT"
     }
   ],
-  "appPrivacy": "App Store Connect > Apps > Turkish for Arabic Speakers > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes): none — Tracking: No (no ATT prompt, IDFA not accessed)\nDATA LINKED TO YOU (tick 0 boxes): none\nDATA NOT LINKED TO YOU (tick 5 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Analytics + Third-Party Advertising | Linked to you: No | Tracking: No\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nSource: store/app_privacy.md in the app repo; matches ios/Runner/PrivacyInfo.xcprivacy. No account, no Firebase.",
+  "appPrivacy": "App Store Connect > Apps > Turkish for Arabic Speakers > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes): none — Tracking: No (no ATT prompt, IDFA not accessed)\nDATA LINKED TO YOU (tick 0 boxes): none\nDATA NOT LINKED TO YOU (tick 5 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Analytics + Third-Party Advertising | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nSource: store/app_privacy.md in the app repo; matches ios/Runner/PrivacyInfo.xcprivacy. No account, no Firebase.",
   "versionName": "1.3.5",
   "versionCode": 28,
   "pubspecName": "turkishforarabic",
@@ -216,11 +216,11 @@
     },
     {
       "label": "Data Safety وإعلانات Play — إجابات جاهزة",
-      "value": "يحتوي إعلانات (AdMob). Advertising ID: نعم، يُستخدم للتحليلات والإعلانات أو التسويق ومنع الاحتيال والأمان والامتثال. لا إنشاء حساب. Data Safety (من store/data_safety.csv): يجمع ويشارك Approximate location وApp interactions وDevice or other IDs (تحليلات/إعلانات/منع احتيال)، ويجمع ويشارك Diagnostics (تحليلات/منع احتيال)، ويجمع فقط User IDs (وظيفة التطبيق/تحليلات) وPurchase history (وظيفة التطبيق)؛ كلها مطلوبة؛ مشفر أثناء النقل؛ لا حذف بيانات عند الطلب. ملف CSV جاهز للتحميل من قسم البيانات العامة أدناه وللاستيراد في Play Console (App content > Data safety > Import)."
+      "value": "يحتوي إعلانات (AdMob). Advertising ID: نعم، يُستخدم للتحليلات والإعلانات أو التسويق ومنع الاحتيال والأمان والامتثال. لا إنشاء حساب. Data Safety (من store/data_safety.csv): يجمع ويشارك Approximate location وApp interactions وDevice or other IDs (تحليلات/إعلانات/منع احتيال)، ويجمع ويشارك Diagnostics (تحليلات/منع احتيال)، ويجمع فقط User IDs (وظيفة التطبيق/تحليلات) وPurchase (وظيفة التطبيق)؛ كلها مطلوبة؛ مشفر أثناء النقل؛ لا حذف بيانات عند الطلب. ملف CSV جاهز للتحميل من قسم البيانات العامة أدناه وللاستيراد في Play Console (App content > Data safety > Import)."
     },
     {
       "label": "App Privacy — إجابات جاهزة",
-      "value": "لا تتبع (لا ATT ولا IDFA)، لا بيانات مرتبطة بالهوية. غير المرتبطة: Device ID (إعلانات طرف ثالث + تحليلات)، Coarse Location (إعلانات طرف ثالث)، Product Interaction (تحليلات + إعلانات طرف ثالث)، Purchase History (وظيفة التطبيق)، User ID (وظيفة التطبيق). التفاصيل القابلة للنسخ في قسم App Store Connect أدناه."
+      "value": "لا تتبع (لا ATT ولا IDFA)، لا بيانات مرتبطة بالهوية. غير المرتبطة: Device ID (إعلانات طرف ثالث + تحليلات)، Coarse Location (إعلانات طرف ثالث)، Product Interaction (تحليلات + إعلانات طرف ثالث)، Purchase (وظيفة التطبيق)، User ID (وظيفة التطبيق). التفاصيل القابلة للنسخ في قسم App Store Connect أدناه."
     },
     {
       "label": "المحتوى المجاني",

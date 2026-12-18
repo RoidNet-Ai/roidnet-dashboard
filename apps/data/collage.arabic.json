@@ -68,7 +68,7 @@
   },
   {
    "key": "dataSafety",
-   "value": "Purchase history collected for app functionality. Photos stay on the device and are never uploaded. Nothing else leaves the device while AdMob ids are empty.",
+   "value": "Purchase collected for app functionality. Photos stay on the device and are never uploaded. Nothing else leaves the device while AdMob ids are empty.",
    "note": "Matches apps/data-safety/collage.arabic.csv. Re-declare device/advertising data when AdMob ids land."
   },
   {

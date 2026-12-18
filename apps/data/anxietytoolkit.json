@@ -68,7 +68,7 @@
   },
   {
    "key": "dataSafety",
-   "value": "Purchase history collected for app functionality. Nothing else leaves the device: no analytics SDK, no ad SDK runs, no account.",
+   "value": "Purchase collected for app functionality. Nothing else leaves the device: no analytics SDK, no ad SDK runs, no account.",
    "note": "Read from the app's own code on 2026-12-17: no account or login in lib/, no analytics or crash SDK, the AdMob SDK is never initialised because AdConfig has no ids, and purchases go through RevenueCat with an anonymous app user id. Matches apps/data-safety/anxietytoolkit.csv."
   },
   {
@@ -102,10 +102,10 @@
    "None. The app has no account, no login and no identifier that names the user."
   ],
   "notLinked": [
-   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
+   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
   "confirm": "Read from the app's own code on 2026-12-17: no account or login anywhere in lib/, no analytics or crash SDK, the AdMob SDK is never initialised because AdConfig has no app id, and purchases go through RevenueCat with an anonymous app user id.",
-  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/anxietytoolkit.csv",
  "healthDeclaration": "Yes — mental health app: CBT skills for panic and worry. It does not diagnose, treat or act as a medical device."
