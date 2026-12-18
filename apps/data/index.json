@@ -84,7 +84,7 @@
   "ar": "كلام طفلي: أول الكلمات",
   "name": "Toddler Speech: First Words",
   "package": "com.roidnet.toddlerspeech",
-  "version": "1.0.0+1",
+  "version": "1.0.1+2",
   "icon": "img/toddlerspeech/icon.png",
   "current": true
  },

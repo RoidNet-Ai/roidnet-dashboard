@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.toddlerspeech",
  "bundle": "com.roidnet.toddlerspeech",
- "version": "1.0.0+1",
+ "version": "1.0.1+2",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -41,20 +41,20 @@
   "Early childhood education",
   "Language education",
   "Education",
-  "Primary education"
+  "Baby care"
  ],
  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
  "short": "Milestones, 569 play activities and a first-word tracker for parents.",
  "playAnswers": [
   {
    "key": "ads",
-   "value": "No",
-   "note": "google_mobile_ads is in the build, but AdConfig holds no AdMob app id and no unit id, so isConfigured is false, the SDK never initialises and no ad is requested. Declare Yes only after his AdMob record exists and its ids are pasted into ad_config.dart."
+   "value": "Yes",
+   "note": "Google AdMob: banner, interstitial, app-open, native and rewarded. Non-personalized, PG ceiling, UMP consent first. Pro removes all ads. Parent-facing app, target audience 18+."
   },
   {
    "key": "purchases",
    "value": "Yes",
-   "note": "purchases_flutter (RevenueCat), entitlement pro. Six products, all ACTIVE on Play: pro_weekly 1.99, pro_monthly 3.99, pro_yearly 19.99, pro_yearly_discount 12.99, pro_lifetime 49.99, pro_lifetime_discount 29.99 USD."
+   "note": "purchases_flutter (RevenueCat), entitlement pro. Six products matched in code, Play, Apple and RevenueCat."
   },
   {
    "key": "targetAudience",
@@ -68,13 +68,13 @@
   },
   {
    "key": "dataSafety",
-   "value": "Purchase history collected for app functionality. Nothing else leaves the device: no analytics SDK, no ad SDK runs, no account.",
-   "note": "Read from the app's own code on 2026-12-17: no account, no analytics or crash SDK, no ad SDK runs because AdConfig has no ids, purchases through RevenueCat with an anonymous app user id. Matches apps/data-safety/toddlerspeech.csv."
+   "value": "Purchase, Device ID and approximate location collected and shared for app functionality and advertising. Child name and birth date stay on the device only. No account.",
+   "note": "Read from the app code on 2026-12-18: RevenueCat purchase state, AdMob non-personalized ads behind UMP, no analytics or crash SDK, no account. Matches apps/data-safety/toddlerspeech.csv."
   },
   {
    "key": "access",
    "value": "All functionality is available without restrictions",
-   "note": "No app has a sign-in, an account or a locked section; everything opens on first launch."
+   "note": "No sign-in or account. Free tier opens 202 of 569 activities plus milestones and word log; Pro or a rewarded ad opens more."
   },
   {
    "key": "notifications",
@@ -95,13 +95,13 @@
  "appleAnswers": [
   {
    "key": "ageRating",
-   "value": "4+",
-   "note": "No objectionable content; the questionnaire answers are all None."
+   "value": "12+ expected",
+   "note": "Advertising yes, health/wellness topics yes, infrequent or mild medical information (milestones and red-flag guidance for parents). Everything else None/No. Not a Kids app; made for parents."
   },
   {
    "key": "encryption",
    "value": "No",
-   "note": "No non-exempt encryption: the app makes no network calls of its own; only the store, RevenueCat and AdMob use standard HTTPS."
+   "note": "No non-exempt encryption: only the store, RevenueCat and AdMob use standard HTTPS."
   }
  ],
  "appPrivacy": {
@@ -112,10 +112,11 @@
    "None. The app has no account, no login and no identifier that names the user."
   ],
   "notLinked": [
-   "Purchase History | Purposes: App Functionality | Linked to you: No | Tracking: No"
+   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No",
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
+   "Coarse Location | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Read from the app's own code on 2026-12-17: no account or login in lib/, no analytics or crash SDK, the AdMob SDK is never initialised because AdConfig carries no ids, and purchases go through RevenueCat with an anonymous app user id.",
-  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase History | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+  "confirm": "Read from the app code on 2026-12-18: no account, no ATT prompt, non-personalized AdMob ads, RevenueCat purchase state with an anonymous app user id, child name and birth date stored on device only."
  },
  "dataSafetyCsv": "data-safety/toddlerspeech.csv",
  "healthDeclaration": "No — it informs parents and points them to a professional on its red-flag screen. It does not diagnose or treat."
