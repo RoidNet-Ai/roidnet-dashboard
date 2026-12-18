@@ -53,6 +53,15 @@
   "current": true
  },
  {
+  "id": "collage.arabic",
+  "ar": "دمج الصور بالعربي",
+  "name": "Arabic Photo Collage",
+  "package": "com.roidnet.collage.arabic",
+  "version": "1.0.0+1",
+  "icon": "img/collage.arabic/icon.png",
+  "current": true
+ },
+ {
   "id": "anxietytoolkit",
   "ar": "عدة القلق: الهلع والخوف",
   "name": "Anxiety Toolkit: Panic & Worry",
