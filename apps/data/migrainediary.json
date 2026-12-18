@@ -1,0 +1,106 @@
+{
+ "id": "migrainediary",
+ "name": "Migraine Diary & Headache Log",
+ "ar": "مذكرة الصداع النصفي والنوبات",
+ "storeTitle": "Migraine Diary & Headache Log",
+ "deviceName": {
+  "android": "Migraine Diary",
+  "ios": "Migraine Diary & Headache Log"
+ },
+ "package": "com.roidnet.migrainediary",
+ "bundle": "com.roidnet.migrainediary",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Migraine Diary & Headache Log"
+  },
+  {
+   "loc": "ar",
+   "title": "مذكرة الصداع النصفي والنوبات"
+  }
+ ],
+ "playType": "App",
+ "source": "https://github.com/RoidNet-Ai/migrainediary",
+ "repoUrl": "https://github.com/RoidNet-Ai/migrainediary",
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Migraine Diary & Headache Log"
+  },
+  {
+   "loc": "ar-SA",
+   "name": "مذكرة الصداع النصفي والنوبات"
+  }
+ ],
+ "playCat": "Health & Fitness",
+ "tags": [
+  "Health & fitness",
+  "Medical",
+  "Notebook",
+  "Self-help",
+  "Lifestyle",
+  "Productivity"
+ ],
+ "tagsSource": "six tags chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, ordered by relevance",
+ "short": "Log a migraine in 20 seconds. Free doctor-ready PDF. Offline, no account.",
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "No",
+   "note": "No ad SDK is in the build at all: google_mobile_ads is not a dependency. Declare Yes only after his AdMob record exists and units are wired."
+  },
+  {
+   "key": "purchases",
+   "value": "No",
+   "note": "No in-app purchases and no subscription. The report, the PDF and the CSV are free."
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+",
+   "note": "A personal health log for adults; no account, no social features, no user-generated content."
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected",
+   "note": "No violence, no gambling, no user content, no web browsing inside the app."
+  },
+  {
+   "key": "dataSafety",
+   "value": "No data collected, no data shared. Every entry stays in one JSON file in the app's own storage on the phone; the app has no network permission use at all.",
+   "note": "Read from the app's own code on 2026-12-18: no analytics or crash SDK, no account, no server, no http client; export happens only through the system share sheet when the person chooses it."
+  },
+  {
+   "key": "access",
+   "value": "All functionality available without an account or a login.",
+   "note": "There is nothing to sign into."
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "ageRating",
+   "value": "4+",
+   "note": "No objectionable content; the questionnaire answers are all None. Health content is a personal log, not advice."
+  },
+  {
+   "key": "encryption",
+   "value": "No",
+   "note": "No non-exempt encryption: the app makes no network calls of its own."
+  }
+ ],
+ "appPrivacy": {
+  "tracking": [
+   "None. Nothing the app collects is used to track across apps or websites."
+  ],
+  "linked": [
+   "None. There is no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [],
+  "confirm": "Read from the app's own code on 2026-12-18: no account or login anywhere in lib/, no analytics or crash SDK, no network client, entries written to one JSON file in the app documents directory, export only through the system share sheet.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. There is no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 0 boxes):\nNone.\nIn the end: Save then Publish"
+ },
+ "dataSafetyCsv": "data-safety/migrainediary.csv",
+ "healthDeclaration": "Yes - health app: a headache and migraine diary. It records what the person enters, quotes NICE CG150, and does not diagnose, treat, or act as a medical device."
+}

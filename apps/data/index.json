@@ -1,5 +1,14 @@
 [
  {
+  "id": "migrainediary",
+  "ar": "مذكرة الصداع النصفي والنوبات",
+  "name": "Migraine Diary & Headache Log",
+  "package": "com.roidnet.migrainediary",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
   "id": "asvabprep",
   "ar": "ASVAB Prep 2027 طريق التجنيد",
   "name": "ASVAB Prep Enlist Path 2027",
