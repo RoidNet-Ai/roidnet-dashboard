@@ -81,10 +81,10 @@
  },
  {
   "id": "collage.arabic",
-  "ar": "دمج الصور بالعربي",
-  "name": "Arabic Photo Collage",
+  "ar": "استوديو الكولاج",
+  "name": "Photo Collage Studio Grid",
   "package": "com.roidnet.collage.arabic",
-  "version": "1.1.0+3",
+  "version": "1.1.0+4",
   "icon": "img/collage.arabic/icon.png",
   "current": true
  },
