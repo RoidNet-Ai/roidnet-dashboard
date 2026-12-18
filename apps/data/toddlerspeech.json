@@ -49,42 +49,42 @@
   {
    "key": "ads",
    "value": "Yes",
-   "note": "Google AdMob: banner, interstitial, app-open, native and rewarded. Non-personalized, PG ceiling, UMP consent first. Pro removes all ads. Parent-facing app, target audience 18+."
+   "note": "Verified in the shipped code on 2026-12-18: google_mobile_ads with all five formats - banner, interstitial, app-open, native labelled Ad, rewarded. Every request is non-personalized (AdConfig.nonPersonalized is a const true), PG content ceiling, UMP consent before the SDK starts, no ATT prompt. Pro blocks every format."
   },
   {
    "key": "purchases",
    "value": "Yes",
-   "note": "purchases_flutter (RevenueCat), entitlement pro. Six products matched in code, Play, Apple and RevenueCat."
+   "note": "purchases_flutter 11 through RevenueCat, entitlement pro. Six product ids in lib/iap_config.dart: pro_weekly $1.99, pro_monthly $3.99, pro_yearly $19.99, pro_yearly_discount $12.99, pro_lifetime $49.99, pro_lifetime_discount $29.99 USD."
   },
   {
    "key": "targetAudience",
    "value": "18+",
-   "note": "No account, no user-generated content, no social features; the app is a reference and tool for adults."
+   "note": "Parents, 18+. No account, no user-generated content, no social features and no child-directed content; ad requests carry no child-directed or under-age-of-consent tag."
   },
   {
    "key": "contentRating",
    "value": "Everyone / PEGI 3 expected",
-   "note": "No violence, no gambling, no user content, no unrestricted web."
+   "note": "IARC: every content question No; digital purchases Yes; contains ads Yes. No violence, gambling, user content or unrestricted web."
   },
   {
    "key": "dataSafety",
-   "value": "Purchase, Device ID and approximate location collected and shared for app functionality and advertising. Child name and birth date stay on the device only. No account.",
-   "note": "Read from the app code on 2026-12-18: RevenueCat purchase state, AdMob non-personalized ads behind UMP, no analytics or crash SDK, no account. Matches apps/data-safety/toddlerspeech.csv."
+   "value": "Purchase history collected for app functionality. Device ID and approximate location collected and shared for advertising and analytics (AdMob, non-personalized). Child name, birth date, progress and logged words stay on the device only. No account. Encrypted in transit: yes.",
+   "note": "Verified against the code and apps/data-safety/toddlerspeech.csv on 2026-12-18: RevenueCat purchase state; AdMob non-personalized ads behind UMP; no analytics or crash SDK of our own; no account. The CSV lists Advertising and Analytics as the purposes for device ID and approximate location, matching Google's Mobile Ads SDK disclosure."
   },
   {
    "key": "access",
    "value": "All functionality is available without restrictions",
-   "note": "No sign-in or account. Free tier opens 202 of 569 activities plus milestones and word log; Pro or a rewarded ad opens more."
+   "note": "No sign-in or account. Free tier: 202 of 569 activities, the daily plan of 3, all 115 milestones, the red-flag screen and 30 logged words; a rewarded ad opens 10 more; Pro opens all 569."
   },
   {
    "key": "notifications",
    "value": "Yes",
-   "note": "Yes — a daily reminder the parent sets, delivered by flutter_local_notifications on the device. Nothing is sent from a server."
+   "note": "One daily reminder the parent sets at a chosen time, delivered on the device by flutter_local_notifications (POST_NOTIFICATIONS). Nothing is sent from a server."
   },
   {
    "key": "healthApps",
    "value": "No",
-   "note": "it informs parents and points them to a professional on its red-flag screen. It does not diagnose or treat."
+   "note": "Not a health app: parent education about speech and language development. No health data is collected, nothing is diagnosed or treated, and the red-flag screen points to a qualified professional."
   },
   {
    "key": "financialFeatures",
@@ -95,13 +95,13 @@
  "appleAnswers": [
   {
    "key": "ageRating",
-   "value": "12+ expected",
-   "note": "Advertising yes, health/wellness topics yes, infrequent or mild medical information (milestones and red-flag guidance for parents). Everything else None/No. Not a Kids app; made for parents."
+   "value": "13+ (12+ on iOS before 26)",
+   "note": "Apple's current values: advertising alone stays 4+, health and wellness topics 9+, infrequent medical or treatment information 13+. This app gives milestone and red-flag guidance to parents, so declare Advertising Yes, Health or Wellness Topics Infrequent/Mild and Medical or Treatment Information Infrequent; everything else None. The repo doc docs/store/store-forms.md still says 4+ and under-declares the medical content; needs Muhammad's decision."
   },
   {
    "key": "encryption",
    "value": "No",
-   "note": "No non-exempt encryption: only the store, RevenueCat and AdMob use standard HTTPS."
+   "note": "Only standard HTTPS (store, RevenueCat, AdMob). ITSAppUsesNonExemptEncryption is not set in ios/Runner/Info.plist, so App Store Connect asks on every upload: answer No."
   }
  ],
  "appPrivacy": {
@@ -116,8 +116,8 @@
    "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
    "Coarse Location | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Read from the app code on 2026-12-18: no account, no ATT prompt, non-personalized AdMob ads, RevenueCat purchase state with an anonymous app user id, child name and birth date stored on device only."
+  "confirm": "Verified 2026-12-18 against ios/Runner/PrivacyInfo.xcprivacy (NSPrivacyTracking false, no tracking domains) and the code: no account, no ATT prompt, non-personalized AdMob ads, RevenueCat purchase state with an anonymous app user id, child name and birth date on the device only."
  },
  "dataSafetyCsv": "data-safety/toddlerspeech.csv",
- "healthDeclaration": "No — it informs parents and points them to a professional on its red-flag screen. It does not diagnose or treat."
+ "healthDeclaration": "No — parent education about speech and language development: no health data, no diagnosis or treatment, and the red-flag screen points to a qualified professional."
 }

@@ -49,42 +49,42 @@
   {
    "key": "ads",
    "value": "Yes",
-   "note": "Google AdMob: banner, interstitial, app-open, native labelled Ad, rewarded. Child-directed + under-age-of-consent, G-rated, non-personalized on both platforms; parent gate before purchases/external links. Pro removes all ads. UMP form still to configure in AdMob console for both app records."
+   "note": "Verified in the shipped code on 2026-12-18: google_mobile_ads with all five formats - banner, interstitial, app-open, native labelled Ad, rewarded. Every request is child-directed and under-age-of-consent (ConsentRequestParameters(tagForUnderAgeOfConsent: true)), G content ceiling, non-personalized, UMP consent before the SDK; a parent gate (a sum) sits before purchases and external links; Pro blocks every format. The AdMob privacy message still has to be published in the console for this app record - not checked today."
   },
   {
    "key": "purchases",
    "value": "Yes",
-   "note": "purchases_flutter (RevenueCat), entitlement pro. Six products, all ACTIVE on Play: pro_weekly 1.99, pro_monthly 3.99, pro_yearly 19.99, pro_yearly_discount 12.99, pro_lifetime 49.99, pro_lifetime_discount 29.99 USD."
+   "note": "purchases_flutter 11 through RevenueCat, entitlement pro, six product ids in lib/iap_config.dart (weekly $1.99, monthly $3.99, yearly $19.99, yearly_discount $12.99, lifetime $49.99, lifetime_discount $29.99 USD). Product state in Play, Apple and RevenueCat was not re-checked today."
   },
   {
    "key": "targetAudience",
    "value": "Parents (18+)",
-   "note": "Parent-facing Education tool, not Designed for Families and not Apple Kids Category. Children view the boards, so ad requests are child-directed regardless."
+   "note": "Parent-facing Education tool, not Designed for Families and not the Apple Kids Category. Children view the boards, so ad requests are child-directed and under-age-of-consent regardless."
   },
   {
    "key": "contentRating",
    "value": "Everyone / PEGI 3 expected",
-   "note": "No violence, no gambling, no user content, no unrestricted web."
+   "note": "IARC: every content question No; digital purchases Yes; contains ads Yes. No violence, gambling, user content or unrestricted web."
   },
   {
    "key": "dataSafety",
-   "value": "Device or other IDs + Approximate location collected and shared with Google (AdMob, non-personalized child-directed ads, Advertising purpose); Purchase collected for app functionality (RevenueCat). Encrypted in transit: Yes. No account.",
-   "note": "Matches apps/data-safety/visualschedule.csv and PrivacyInfo.xcprivacy (tracking No)."
+   "value": "Purchase history collected for app functionality. Device ID and approximate location collected and shared for advertising and analytics (AdMob, non-personalized, child-directed requests). No account. Encrypted in transit: yes.",
+   "note": "Matches apps/data-safety/visualschedule.csv after this pass, and PrivacyInfo.xcprivacy (tracking No): RevenueCat entitlement, AdMob child-directed non-personalized ads, no analytics or crash SDK of our own, no account."
   },
   {
    "key": "access",
    "value": "All functionality is available without restrictions",
-   "note": "No sign-in/account. Free: 4 routines, 60 cards, today board, 1 first-then board; rewarded ad opens full library 24 hours; Pro via store purchase."
+   "note": "No sign-in or account. Free: 4 routines, 60 cards, today board, 1 first-then board; a rewarded ad opens the full library for 24 hours; Pro opens all 85 routines and 652 cards."
   },
   {
    "key": "notifications",
    "value": "Yes",
-   "note": "Yes — reminders the parent sets for a routine, delivered by flutter_local_notifications on the device. Nothing is sent from a server."
+   "note": "One daily reminder the parent sets at a chosen time, delivered on the device by flutter_local_notifications (POST_NOTIFICATIONS). Nothing is sent from a server."
   },
   {
    "key": "healthApps",
    "value": "No",
-   "note": "picture routines for a child's day. No health content and no health data."
+   "note": "Picture routines for a child's day. No health content and no health data."
   },
   {
    "key": "financialFeatures",
@@ -96,12 +96,12 @@
   {
    "key": "ageRating",
    "value": "4+",
-   "note": "FOUR_PLUS, Education primary category, not Kids Category. Advertising and parental controls declared Yes (free version shows child-directed ads; parent gate protects purchases and external links); all content items None/No."
+   "note": "Advertising Yes and Parental controls Yes keep it at 4+; there is no medical or health-topic content, so nothing pushes it to 9+ or 13+ (health and wellness topics would be 9+, infrequent medical information 13+). Not the Kids Category."
   },
   {
    "key": "encryption",
    "value": "No",
-   "note": "No non-exempt encryption: standard HTTPS only (store, RevenueCat, AdMob)."
+   "note": "Only standard HTTPS (store, RevenueCat, AdMob). ITSAppUsesNonExemptEncryption is not set in ios/Runner/Info.plist, so App Store Connect asks on every upload: answer No."
   }
  ],
  "appPrivacy": {
