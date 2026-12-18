@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.freelancecontracts",
  "bundle": "com.roidnet.freelancecontracts",
- "version": "1.1.0+4",
+ "version": "1.1.0+6",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -59,7 +59,7 @@
   {
    "key": "dataSafety",
    "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs, app interactions, crash logs, diagnostics and approximate location (from the IP address) collected and shared with Google for advertising, analytics and fraud prevention (AdMob). Encrypted in transit: Yes. No account.",
-   "note": "Read from the shipped code 2026-12-18 (1.1.0+4): google_mobile_ads with UMP consent and the ATT prompt, purchases_flutter anonymous, no account and no analytics or crash SDK of our own; contracts, letters and PDFs stay on the phone and leave only through the system share sheet. Matches apps/data-safety/freelancecontracts.csv."
+   "note": "Read from the shipped code 2026-12-18 (1.1.0+6): google_mobile_ads with UMP consent and the ATT prompt, purchases_flutter anonymous, no account and no analytics or crash SDK of our own; contracts, letters and PDFs stay on the phone and leave only through the system share sheet. Matches apps/data-safety/freelancecontracts.csv."
   },
   {
    "key": "access",
@@ -106,7 +106,7 @@
   "notLinked": [
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Read from the code 2026-12-18 (1.1.0+4): AdMob ids built in, UMP consent then the ATT prompt on iOS (NSUserTrackingUsageDescription present, PrivacyInfo NSPrivacyTracking=true with exactly these four types), RevenueCat anonymous entitlement, no analytics or crash SDK of our own, contracts and PDFs processed on the device and shared only by the user.",
+  "confirm": "Read from the code 2026-12-18 (1.1.0+6): AdMob ids built in, UMP consent then the ATT prompt on iOS (NSUserTrackingUsageDescription present, PrivacyInfo NSPrivacyTracking=true with exactly these four types), RevenueCat anonymous entitlement, no analytics or crash SDK of our own, contracts and PDFs processed on the device and shared only by the user.",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 boxes):\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/freelancecontracts.csv",
