@@ -78,7 +78,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="117";
+const DATA_V="118";
 function field(label,val,ltr){
   if(val==null||val==="")return "";
   const i=vals.push(String(val))-1;
@@ -90,7 +90,7 @@ function ynField(label,val,note){
   const chip=m?`<span class="yn ${m[1].toLowerCase()==="yes"?"y":"no"}">${m[1]}</span>`:"";
   const rest=m?String(val).trim().slice(m[1].length).replace(/^\s*[—\-:]\s*/,""):"";
   const i=vals.push(String(val))-1;
-  return `<div class="ans"><div class="l">${esc(label)}</div><div class="v" data-i="${i}" title="اضغط للنسخ">${chip} ${esc(rest||(!m?val:""))}</div>${note?`<div class="note">${esc(note)}</div>`:""}</div>`;
+  return `<div class="ans"><div class="l">${esc(label)}</div><div class="v ltr" data-i="${i}" title="اضغط للنسخ">${chip} ${esc(rest||(!m?val:""))}</div>${note?`<div class="note" dir="ltr" style="text-align:left">${esc(note)}</div>`:""}</div>`;
 }
 /* Parse App Privacy items from structured arrays (preferred) or paste text. */
 function privacyItems(p){
@@ -103,6 +103,7 @@ function privacyItems(p){
     return true;
   };
   if(p&&typeof p==="object"){
+    if(p.none)return groups;
     let any=false;
     for(const [k,g] of [["tracking","t"],["linked","l"],["notLinked","u"]])
       for(const line of (Array.isArray(p[k])?p[k]:[])) any=parse(line,g)||any;
@@ -126,9 +127,13 @@ function applePrivacy(a){
   if(typeof p==="string")return field("أسئلة خصوصية Apple (App Privacy)",p,true);
   const g=privacyItems(p);
   if(!g)return `<div class="note empty">إجابات App Privacy غير منظمة بعد.</div>`;
+  const total=g.t.length+g.l.length+g.u.length;
   let h=`<div class="note" dir="ltr" style="text-align:left">App Store Connect &gt; Apps &gt; ${esc(a.name||a.id)} &gt; App Privacy</div>
-  <div class="compact"><b>Does the app collect data?</b><span class="yn y">Yes</span></div>
-  <div class="sum"><span class="st">Tracking: ${g.t.length}</span><span class="sl">Linked: ${g.l.length}</span><span class="su">Not linked: ${g.u.length}</span></div>`;
+  <div class="compact"><b dir="ltr">Does the app collect data?</b><span class="yn ${total?"y":"no"}">${total?"Yes":"No"}</span></div>`;
+  if(!total){
+    h+=`<div class="note"><b>لا شيء يُجمع ولا يُشارك: أجب No على هذا السؤال، ثم Save ثم Publish. لا تفتح أي قسم من الأقسام الثلاثة.</b></div>`;
+  }else{
+  h+=`<div class="sum"><span class="st">Tracking: ${g.t.length}</span><span class="sl">Linked: ${g.l.length}</span><span class="su">Not linked: ${g.u.length}</span></div>`;
   const defs=[["t","تُستخدم للتتبع (Used to Track You)"],["l","مرتبطة بك (Linked to You)"],["u","غير مرتبطة بك (Not Linked to You)"]];
   for(const [k,label] of defs){
     h+=`<div class="gh ${k}">${label} — ${g[k].length}</div>`;
@@ -140,8 +145,9 @@ function applePrivacy(a){
       return `<div class="it ${k}" data-i="${vals.push(it.name)-1}" title="اضغط للنسخ"><div class="n">${i+1}</div><div class="bd"><div class="nm"><span>${esc(it.name)}</span></div><div class="ch">${ch}</div></div></div>`;
     }).join("");
   }
+  }
   h+=`<div style="font-size:18px;font-weight:800;margin-top:12px">في النهاية: Save ثم Publish</div>`;
-  if(p.confirm)h+=`<div class="note"><b>${esc(p.confirm)}</b></div>`;
+  if(p.confirm)h+=`<div class="note" dir="ltr" style="text-align:left"><b>${esc(p.confirm)}</b></div>`;
   return h;
 }
 const APPLE_LABELS={ageRating:"تصنيف العمر (Age rating)",encryption:"التشفير (Export compliance)"};
