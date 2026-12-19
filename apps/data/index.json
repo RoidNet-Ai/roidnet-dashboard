@@ -521,7 +521,8 @@
   "pending": {
    "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
    "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
-  }
+  },
+  "approvedOn": "19 ديسمبر 2026"
  },
  {
   "id": "renewalguard",
@@ -538,7 +539,8 @@
   "pending": {
    "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
    "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
-  }
+  },
+  "approvedOn": "19 ديسمبر 2026"
  },
  {
   "id": "homevault",
@@ -555,7 +557,8 @@
   "pending": {
    "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
    "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
-  }
+  },
+  "approvedOn": "19 ديسمبر 2026"
  },
  {
   "id": "movingday",
@@ -572,7 +575,8 @@
   "pending": {
    "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
    "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
-  }
+  },
+  "approvedOn": "19 ديسمبر 2026"
  },
  {
   "id": "emergencybinder",
@@ -589,7 +593,8 @@
   "pending": {
    "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
    "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
-  }
+  },
+  "approvedOn": "19 ديسمبر 2026"
  },
  {
   "id": "coparenting",
@@ -606,7 +611,8 @@
   "pending": {
    "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
    "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
-  }
+  },
+  "approvedOn": "19 ديسمبر 2026"
  },
  {
   "id": "giftplanner",
@@ -623,6 +629,7 @@
   "pending": {
    "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
    "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
-  }
+  },
+  "approvedOn": "19 ديسمبر 2026"
  }
 ]
