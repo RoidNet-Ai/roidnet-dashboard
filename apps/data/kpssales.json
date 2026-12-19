@@ -1,142 +1,162 @@
 {
-  "id": "kpssales",
-  "ar": "KPSS وALES: اختبارات تدريبية",
-  "name": "KPSS & ALES Practice Tests",
-  "short": "Original KPSS and ALES questions, timed mocks and topic tracking. Offline.",
-  "package": "com.roidnet.kpssales",
-  "bundle": "com.roidnet.kpssales",
-  "playCat": "Education",
-  "tags": [
-    "Test preparation",
-    "Education",
-    "Study guide",
-    "Mathematics",
-    "Job seeking",
-    "Language education",
-    "Science education"
-  ],
-  "appleCat": "Education",
-  "privacy": "https://roidnet.com/links/app-privacy.html",
-  "support": "https://roidnet.com",
-  "marketing": "https://roidnet.com",
-  "email": "info@roidnet.com",
+ "id": "kpssales",
+ "ar": "KPSS وALES: اختبارات تدريبية",
+ "name": "KPSS & ALES Practice Tests",
+ "short": "Original KPSS and ALES questions, timed mocks and topic tracking. Offline.",
+ "package": "com.roidnet.kpssales",
+ "bundle": "com.roidnet.kpssales",
+ "playCat": "Education",
+ "tags": [
+  "Test preparation",
+  "Education",
+  "Study guide",
+  "Mathematics",
+  "Job seeking",
+  "Language education",
+  "Science education"
+ ],
+ "appleCat": "Education",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "support": "https://roidnet.com",
+ "marketing": "https://roidnet.com",
+ "email": "info@roidnet.com",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "KPSS & ALES Practice Tests",
+   "short": "Original KPSS and ALES questions, timed mocks and topic tracking. Offline.",
+   "full": "Original questions for KPSS (General Aptitude - General Culture) and ALES in one app. Lisans, Önlisans and Ortaöğretim levels.\n\nTopics: Turkish, Mathematics, History, Geography, Citizenship, ALES Quantitative and ALES Verbal.\n\n- Explained solutions\n- Timed mock exams\n- Topic statistics and a wrong-answers list\n- Glossary and short notes\n- Works offline, no account\n- Optional: watch a short ad for +10 extra questions a day\n\nFree: 35% of each bank, up to 100 questions, 25 practice answers a day and 1 full mock exam a day, with ads. Pro: unlimited practice and mock exams, and all ads removed.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (weekly, monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions. A one-time lifetime Pro purchase is also available.\n\nQuestions are original, not past ÖSYM questions. Not affiliated with ÖSYM."
+  },
+  {
+   "loc": "ar",
+   "title": "KPSS وALES: اختبارات تدريبية",
+   "short": "أسئلة KPSS وALES أصلية واختبارات بوقت محدد ومتابعة المواضيع. بدون إنترنت.",
+   "full": "أسئلة أصلية لامتحاني KPSS (القدرة العامة - الثقافة العامة) وALES في تطبيق واحد. مستويات البكالوريوس والدبلوم والثانوية.\n\nالمواضيع: التركية، الرياضيات، التاريخ، الجغرافيا، المواطنة، ALES الكمي وALES اللفظي.\n\n- حلول مشروحة\n- اختبارات تجريبية بوقت محدد\n- إحصاءات لكل موضوع وقائمة الأخطاء\n- قاموس وملاحظات مختصرة\n- يعمل بدون إنترنت وبدون حساب\n- اختياري: شاهد إعلاناً قصيراً لتحصل على 10 أسئلة إضافية يومياً\n\nمجاني: 35% من كل قسم (حتى 100 سؤال)، و25 إجابة تدريب يومياً واختبار تجريبي كامل واحد يومياً مع الإعلانات. Pro: تدريب واختبارات تجريبية بلا حدود وإزالة كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (أسبوعي، شهري أو سنوي) تتجدد تلقائياً ما لم تُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارتها وإلغاؤها من إعدادات اشتراكات Google Play. وهناك أيضاً خيار شراء Pro مرة واحدة مدى الحياة.\n\nالأسئلة أصلية وليست من أسئلة ÖSYM السابقة. التطبيق غير تابع لـ ÖSYM."
+  },
+  {
+   "loc": "tr-TR",
+   "title": "KPSS & ALES Deneme Sınavı",
+   "short": "KPSS ve ALES için özgün sorular, süreli deneme ve konu takibi. İnternetsiz.",
+   "full": "KPSS (Genel Yetenek - Genel Kültür) ve ALES için özgün sorular, tek uygulamada. Lisans, Önlisans ve Ortaöğretim düzeyleri.\n\nKonular: Türkçe, Matematik, Tarih, Coğrafya, Vatandaşlık, ALES Sayısal ve ALES Sözel.\n\n- Açıklamalı çözümler\n- Süreli deneme sınavı\n- Konu bazlı istatistik ve yanlış listesi\n- Sözlük ve kısa notlar\n- İnternet olmadan çalışır, hesap yok\n- İsteğe bağlı: günde +10 ek soru için kısa bir reklam izle\n\nÜcretsiz: her bankanın %35'i (en fazla 100 soru), günde 25 alıştırma cevabı ve günde 1 tam deneme, reklamlarla. Pro: sınırsız alıştırma ve deneme, tüm reklamlar kaldırılır.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (haftalık, aylık veya yıllık) yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir. Tek seferlik ömür boyu Pro satın alma seçeneği de vardır.\n\nSorular özgündür, çıkmış ÖSYM sorusu değildir. ÖSYM ile bağlantılı değildir."
+  }
+ ],
+ "ios": [
+  {
+   "loc": "tr",
+   "name": "KPSS ALES Deneme 2027",
+   "subtitle": "Deneme ve soru bankası",
+   "keywords": "kpss,ales,deneme,kpss soru,ales soru,genel yetenek,genel kültür",
+   "description": "KPSS (Genel Yetenek - Genel Kültür) ve ALES hazırlığı için kapsamlı bir çalışma uygulaması.\n\n- Konu bankaları: Türkçe, Matematik, Tarih, Coğrafya, Vatandaşlık, ALES Sayısal ve Sözel, her biri çalışma notlarıyla\n- Süreli denemeler: GY, GK, ALES, karışık ve konu bazlı; net hesabı (doğru - yanlış/4)\n- Hata defteri: yanlış sorular otomatik kuyruğa girer\n- Kaydedilen sorular ve aralıklı tekrar sistemi (1, 3, 7, 14, 30 gün)\n- ÖSYM soruları kopyalanmamıştır; sorular, sınavların resmî konu kapsamı esas alınarak yazılmış ya da hesaplanarak üretilmiştir\n- Sorular ve çalışma notları çevrimdışı çalışır, Türkçe.\n\nÜcretsiz: her bankanın %35'i (en fazla 100 soru), reklamlarla. İsteğe bağlı Pro aboneliği (haftalık, aylık, yıllık) veya ömür boyu satın alma ile tüm reklamlar kaldırılır ve tüm içerik açılır.",
+   "promotional_text": "KPSS ve ALES denemeleri, soru bankası ve konu notları."
+  }
+ ],
+ "admob": {
   "android": [
-    {
-      "loc": "en-US",
-      "title": "KPSS & ALES Practice Tests",
-      "short": "Original KPSS and ALES questions, timed mocks and topic tracking. Offline.",
-      "full": "Original questions for KPSS (General Aptitude - General Culture) and ALES in one app. Lisans, Önlisans and Ortaöğretim levels.\n\nTopics: Turkish, Mathematics, History, Geography, Citizenship, ALES Quantitative and ALES Verbal.\n\n- Explained solutions\n- Timed mock exams\n- Topic statistics and a wrong-answers list\n- Glossary and short notes\n- Works offline, no account\n- Optional: watch a short ad for +10 extra questions a day\n\nFree: 35% of each bank, up to 100 questions, 25 practice answers a day and 1 full mock exam a day, with ads. Pro: unlimited practice and mock exams, and all ads removed.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (weekly, monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions. A one-time lifetime Pro purchase is also available.\n\nQuestions are original, not past ÖSYM questions. Not affiliated with ÖSYM."
-    },
-    {
-      "loc": "ar",
-      "title": "KPSS وALES: اختبارات تدريبية",
-      "short": "أسئلة KPSS وALES أصلية واختبارات بوقت محدد ومتابعة المواضيع. بدون إنترنت.",
-      "full": "أسئلة أصلية لامتحاني KPSS (القدرة العامة - الثقافة العامة) وALES في تطبيق واحد. مستويات البكالوريوس والدبلوم والثانوية.\n\nالمواضيع: التركية، الرياضيات، التاريخ، الجغرافيا، المواطنة، ALES الكمي وALES اللفظي.\n\n- حلول مشروحة\n- اختبارات تجريبية بوقت محدد\n- إحصاءات لكل موضوع وقائمة الأخطاء\n- قاموس وملاحظات مختصرة\n- يعمل بدون إنترنت وبدون حساب\n- اختياري: شاهد إعلاناً قصيراً لتحصل على 10 أسئلة إضافية يومياً\n\nمجاني: 35% من كل قسم (حتى 100 سؤال)، و25 إجابة تدريب يومياً واختبار تجريبي كامل واحد يومياً مع الإعلانات. Pro: تدريب واختبارات تجريبية بلا حدود وإزالة كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (أسبوعي، شهري أو سنوي) تتجدد تلقائياً ما لم تُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارتها وإلغاؤها من إعدادات اشتراكات Google Play. وهناك أيضاً خيار شراء Pro مرة واحدة مدى الحياة.\n\nالأسئلة أصلية وليست من أسئلة ÖSYM السابقة. التطبيق غير تابع لـ ÖSYM."
-    },
-    {
-      "loc": "tr-TR",
-      "title": "KPSS & ALES Deneme Sınavı",
-      "short": "KPSS ve ALES için özgün sorular, süreli deneme ve konu takibi. İnternetsiz.",
-      "full": "KPSS (Genel Yetenek - Genel Kültür) ve ALES için özgün sorular, tek uygulamada. Lisans, Önlisans ve Ortaöğretim düzeyleri.\n\nKonular: Türkçe, Matematik, Tarih, Coğrafya, Vatandaşlık, ALES Sayısal ve ALES Sözel.\n\n- Açıklamalı çözümler\n- Süreli deneme sınavı\n- Konu bazlı istatistik ve yanlış listesi\n- Sözlük ve kısa notlar\n- İnternet olmadan çalışır, hesap yok\n- İsteğe bağlı: günde +10 ek soru için kısa bir reklam izle\n\nÜcretsiz: her bankanın %35'i (en fazla 100 soru), günde 25 alıştırma cevabı ve günde 1 tam deneme, reklamlarla. Pro: sınırsız alıştırma ve deneme, tüm reklamlar kaldırılır.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (haftalık, aylık veya yıllık) yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir. Tek seferlik ömür boyu Pro satın alma seçeneği de vardır.\n\nSorular özgündür, çıkmış ÖSYM sorusu değildir. ÖSYM ile bağlantılı değildir."
-    }
+   {
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~8203796093"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/3786359735"
+   },
+   {
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/7812526810"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/1638387745"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/1236218011"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/2549299681"
+   }
   ],
   "ios": [
-    {
-      "loc": "tr",
-      "name": "KPSS ALES Deneme 2027",
-      "subtitle": "Deneme ve soru bankası",
-      "keywords": "kpss,ales,deneme,kpss soru,ales soru,genel yetenek,genel kültür",
-      "description": "KPSS (Genel Yetenek - Genel Kültür) ve ALES hazırlığı için kapsamlı bir çalışma uygulaması.\n\n- Konu bankaları: Türkçe, Matematik, Tarih, Coğrafya, Vatandaşlık, ALES Sayısal ve Sözel, her biri çalışma notlarıyla\n- Süreli denemeler: GY, GK, ALES, karışık ve konu bazlı; net hesabı (doğru - yanlış/4)\n- Hata defteri: yanlış sorular otomatik kuyruğa girer\n- Kaydedilen sorular ve aralıklı tekrar sistemi (1, 3, 7, 14, 30 gün)\n- ÖSYM soruları kopyalanmamıştır; sorular, sınavların resmî konu kapsamı esas alınarak yazılmış ya da hesaplanarak üretilmiştir\n- Sorular ve çalışma notları çevrimdışı çalışır, Türkçe.\n\nÜcretsiz: her bankanın %35'i (en fazla 100 soru), reklamlarla. İsteğe bağlı Pro aboneliği (haftalık, aylık, yıllık) veya ömür boyu satın alma ile tüm reklamlar kaldırılır ve tüm içerik açılır.",
-      "promotional_text": "KPSS ve ALES denemeleri, soru bankası ve konu notları."
-    }
+   {
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~6157372202"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/4787295264"
+   },
+   {
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/2357727995"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/3531208865"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/8287556577"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/1913719916"
+   }
+  ]
+ },
+ "plans": [],
+ "appPrivacy": {
+  "tracking": [
+   "None. Nothing the app collects is used to track across apps or websites."
   ],
-  "admob": {
-    "android": [
-      {
-        "format": "APP_ID",
-        "unit_id": "ca-app-pub-1953373847953177~8203796093"
-      },
-      {
-        "format": "APP_OPEN",
-        "unit_id": "ca-app-pub-1953373847953177/3786359735"
-      },
-      {
-        "format": "BANNER",
-        "unit_id": "ca-app-pub-1953373847953177/7812526810"
-      },
-      {
-        "format": "INTERSTITIAL",
-        "unit_id": "ca-app-pub-1953373847953177/1638387745"
-      },
-      {
-        "format": "NATIVE",
-        "unit_id": "ca-app-pub-1953373847953177/1236218011"
-      },
-      {
-        "format": "REWARDED",
-        "unit_id": "ca-app-pub-1953373847953177/2549299681"
-      }
-    ],
-    "ios": [
-      {
-        "format": "APP_ID",
-        "unit_id": "ca-app-pub-1953373847953177~6157372202"
-      },
-      {
-        "format": "APP_OPEN",
-        "unit_id": "ca-app-pub-1953373847953177/4787295264"
-      },
-      {
-        "format": "BANNER",
-        "unit_id": "ca-app-pub-1953373847953177/2357727995"
-      },
-      {
-        "format": "INTERSTITIAL",
-        "unit_id": "ca-app-pub-1953373847953177/3531208865"
-      },
-      {
-        "format": "NATIVE",
-        "unit_id": "ca-app-pub-1953373847953177/8287556577"
-      },
-      {
-        "format": "REWARDED",
-        "unit_id": "ca-app-pub-1953373847953177/1913719916"
-      }
-    ]
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [
+   "Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
+   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
+  ],
+  "confirm": "Checked 2026-12-19: Tracking 0, Linked 0, Not Linked 9 by SDK total (Mobile Ads SDK 7 types + RevenueCat User ID/Purchase); no ATT request, no NSUserTrackingUsageDescription, ads non-personalised, purchases anonymous/no account. App PrivacyInfo.xcprivacy currently lists 4 type(s) and must be completed to the 9 SDK types; the SDK manifests declare the rest, so answers are not shrunk to the app manifest alone.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+ },
+ "versionName": "1.0.0",
+ "versionCode": "1",
+ "pubspecName": "kpssales",
+ "pubspecDescription": "KPSS ALES Deneme ve Soru: original practice questions and timed mock exams for KPSS and ALES.",
+ "manifestLabel": "KPSS & ALES",
+ "manifestLabelRef": "@string/app_name",
+ "icon": "img/kpssales/icon.png",
+ "feature": "img/kpssales/feature.png",
+ "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
+ "screenshots": [
+  "img/kpssales/shot-1.png",
+  "img/kpssales/shot-2.png",
+  "img/kpssales/shot-3.png"
+ ],
+ "playCatSource": "store/google-play/tr-TR/categories_tags.txt",
+ "appleCatSource": "board",
+ "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)",
+ "repoUrl": "https://github.com/RoidNet-Ai/kpssales",
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/kpssales.csv",
+ "priceTable": true,
+ "buildLabel": "1.0.0+1",
+ "status": [
+  {
+   "label": "حالة المراجعة 2026-12-16",
+   "value": "Apple: النسخة 1.2.2 WAITING_FOR_REVIEW (فحص 2026-12-16 02:00 بلا تغيير)، إصدار يدوي MANUAL، التوفر 175/175. Google Play: production completed. أصول header/search في مكتبة Apple والوضع بعد قرار المراجعة."
   },
-  "plans": [],
-  "appPrivacy": "App Store Connect > Apps > KPSS & ALES Practice Tests > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
-  "versionName": "1.0.0",
-  "versionCode": "1",
-  "pubspecName": "kpssales",
-  "pubspecDescription": "KPSS ALES Deneme ve Soru: original practice questions and timed mock exams for KPSS and ALES.",
-  "manifestLabel": "KPSS & ALES",
-  "manifestLabelRef": "@string/app_name",
-  "icon": "img/kpssales/icon.png",
-  "feature": "img/kpssales/feature.png",
-  "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
-  "screenshots": [
-    "img/kpssales/shot-1.png",
-    "img/kpssales/shot-2.png",
-    "img/kpssales/shot-3.png"
-  ],
-  "playCatSource": "store/google-play/tr-TR/categories_tags.txt",
-  "appleCatSource": "board",
-  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)",
-  "repoUrl": "https://github.com/RoidNet-Ai/kpssales",
-  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/kpssales.csv",
-  "priceTable": true,
-  "buildLabel": "1.0.0+1",
-  "status": [
-    {
-      "label": "حالة المراجعة 2026-12-16",
-      "value": "Apple: النسخة 1.2.2 WAITING_FOR_REVIEW (فحص 2026-12-16 02:00 بلا تغيير)، إصدار يدوي MANUAL، التوفر 175/175. Google Play: production completed. أصول header/search في مكتبة Apple والوضع بعد قرار المراجعة."
-    },
-    {
-      "label": "حالة المراجعة 2026-12-13",
-      "value": "النسخة 1.2.2 (18) — Apple: REJECTED (workflow 49079901432 / تأكيد 49080664059). Google Play: production completed (workflow 49079911884 / تأكيد 49080729678)، بعد أن كانت draft بتاريخ 2026-12-12. سبب رفض Apple غير مكشوف بالـAPI؛ النص في Resolution Center/الإيميل هو الدليل."
-    }
-  ],
-  "terms": "https://roidnet.com/links/app-terms.html",
-  "phone": "+905510185488"
+  {
+   "label": "حالة المراجعة 2026-12-13",
+   "value": "النسخة 1.2.2 (18) — Apple: REJECTED (workflow 49079901432 / تأكيد 49080664059). Google Play: production completed (workflow 49079911884 / تأكيد 49080729678)، بعد أن كانت draft بتاريخ 2026-12-12. سبب رفض Apple غير مكشوف بالـAPI؛ النص في Resolution Center/الإيميل هو الدليل."
+  }
+ ],
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "phone": "+905510185488"
 }

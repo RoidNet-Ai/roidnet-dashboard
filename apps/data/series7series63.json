@@ -1,230 +1,250 @@
 {
-  "id": "series7series63",
-  "ar": "تحضير Series 7 وSeries 63 وSIE",
-  "name": "Series 7 63 SIE Exam Prep 2027",
-  "short": "Series 7 exam, SIE & Series 63 practice tests, timed mocks",
-  "package": "com.roidnet.series7series63",
-  "bundle": "com.roidnet.series7series63",
-  "playCat": "Education",
-  "tags": [
-    "Test preparation",
-    "Finance",
-    "Investment",
-    "Education",
-    "Study guide",
-    "Job seeking"
-  ],
-  "appleCat": "Education",
-  "privacy": "https://roidnet.com/links/app-privacy.html",
-  "support": "https://roidnet.com",
-  "marketing": "https://roidnet.com",
-  "email": "info@roidnet.com",
+ "id": "series7series63",
+ "ar": "تحضير Series 7 وSeries 63 وSIE",
+ "name": "Series 7 63 SIE Exam Prep 2027",
+ "short": "Series 7 exam, SIE & Series 63 practice tests, timed mocks",
+ "package": "com.roidnet.series7series63",
+ "bundle": "com.roidnet.series7series63",
+ "playCat": "Education",
+ "tags": [
+  "Test preparation",
+  "Finance",
+  "Investment",
+  "Education",
+  "Study guide",
+  "Job seeking"
+ ],
+ "appleCat": "Education",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "support": "https://roidnet.com",
+ "marketing": "https://roidnet.com",
+ "email": "info@roidnet.com",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Series 7, 63 & SIE Prep",
+   "short": "Practice questions for SIE, Series 7 and Series 63 with explained answers.",
+   "full": "One app for three securities exams: SIE, Series 7 and Series 63.\n\nOriginal practice questions on options, trading, packaged products, regulations, state law, remedies and markets, plus a glossary.\n\n- Explained answer for every question\n- Topic quizzes and mock exams\n- Glossary of key terms\n- Works offline, no account\n\nFree: 35% of each bank, up to 100 questions, 25 practice answers a day and 1 full mock exam a day, with ads. Pro: unlimited practice and mock exams, and all ads removed.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (weekly, monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions. A one-time lifetime Pro purchase is also available.\n\nOriginal practice material, not real exam questions. Not affiliated with FINRA or NASAA. Check the official exam outlines for the current syllabus."
+  },
+  {
+   "loc": "ar",
+   "title": "تحضير Series 7 و63 وSIE",
+   "short": "أسئلة تدريبية لامتحانات SIE وSeries 7 وSeries 63 مع إجابات مشروحة.",
+   "full": "تطبيق واحد لثلاثة امتحانات في الأوراق المالية: SIE وSeries 7 وSeries 63.\n\nأسئلة تدريبية أصلية عن الخيارات والتداول والمنتجات المجمّعة والأنظمة وقوانين الولايات والأسواق، مع قاموس مصطلحات.\n\n- إجابة مشروحة لكل سؤال\n- اختبارات حسب الموضوع واختبارات تجريبية\n- قاموس للمصطلحات الأساسية\n- يعمل بدون إنترنت وبدون حساب\n\nملاحظة: الأسئلة والشروح باللغة الإنجليزية فقط، كما في الامتحان الحقيقي.\n\nمجاني: 35% من كل قسم (حتى 100 سؤال)، و25 إجابة تدريب يومياً واختبار تجريبي كامل واحد يومياً مع الإعلانات. Pro: تدريب واختبارات تجريبية بلا حدود وإزالة كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (أسبوعي، شهري أو سنوي) تتجدد تلقائياً ما لم تُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارتها وإلغاؤها من إعدادات اشتراكات Google Play. وهناك أيضاً خيار شراء Pro مرة واحدة مدى الحياة.\n\nمواد تدريبية أصلية وليست أسئلة الامتحان الحقيقية. التطبيق غير تابع لـ FINRA أو NASAA. راجع المخطط الرسمي للامتحان لمعرفة المنهج الحالي."
+  }
+ ],
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Series 7, 63 & SIE Prep",
+   "subtitle": "FINRA & NASAA prep",
+   "keywords": "series 7,series 63,sie exam,finra,series 7 prep,sie practice,exam",
+   "description": "Original practice questions and timed mock exams for the SIE, Series 7 and Series 63.\n\n- Topic practice per exam, with explanations and rule references on every question\n- Mock exams at the real question count, time limit and pass mark (SIE 75q/105min, Series 7 125q/225min, Series 63 60q/75min)\n- Missed-question queue, bookmarks, search and stats by topic\n- See your own accuracy next to the pass mark\n- Offline-first, English.\n\nPrep material, not affiliated with FINRA or NASAA.",
+   "promotional_text": "Practice questions and timed mocks for SIE, Series 7 and 63."
+  },
+  {
+   "loc": "ar-SA",
+   "name": "تحضير Series 7 وSeries 63 وSIE",
+   "subtitle": "اختبارات FINRA وNASAA للتدريب",
+   "keywords": "series 63,series 7,sie,finra,nasaa,اختبار,تحضير,ترخيص,وسيط,أوراق مالية",
+   "description": "يقدم Series & SIE Prep أسئلة تدريبية لثلاثة اختبارات من FINRA وNASAA: اختبار أساسيات صناعة الأوراق المالية (SIE)، واختبار ممثل الأوراق المالية العام (Series 7)، واختبار قانون الولاية لوكلاء الأوراق المالية (Series 63).\n\nكل سؤال أصلي وكُتب لهذا التطبيق، ومعه شرح ومرجع للمصدر لتتحقق من القاعدة بنفسك. الأسئلة غير منسوخة من أي جهة اختبارات وليست أسئلة الاختبار الحقيقي.\n\nماذا ستجد\n\n- أسئلة مقسمة حسب المواضيع لكل اختبار: الأسواق المالية، والمنتجات ومخاطرها، والتداول والحسابات، والإطار التنظيمي لاختبار SIE؛ والأسهم والسندات والخيارات والمنتجات المجمّعة والحسابات والهامش والتسوية والقواعد لاختبار Series 7؛ ومستشارو الاستثمار والوسطاء والوكلاء والأوراق المالية والإعفاءات وصلاحيات الجهة المنظمة والتعويضات لاختبار Series 63.\n- اختبارات تجريبية بوقت محدد لكل اختبار، بعدد الأسئلة والمدة المنشورين من FINRA: SIE بـ75 سؤالاً في ساعة و45 دقيقة (درجة النجاح 70 بالمئة)، وSeries 7 بـ125 سؤالاً محتسباً في 3 ساعات و45 دقيقة (درجة النجاح 72 بالمئة)، وSeries 63 بـ60 سؤالاً محتسباً في 75 دقيقة. شرط النجاح المنشور من NASAA هو الإجابة الصحيحة عن 43 سؤالاً على الأقل من 60 سؤالاً محتسباً.\n- أنماط تدريب: مجموعات عشوائية، والأسئلة التي تخطئ فيها كثيراً، وإشارات مرجعية، واختبار تشخيصي.\n- قائمة بالأسئلة الخاطئة تُزيل السؤال بعد إجابتين صحيحتين متتاليتين.\n- إحصاءات حسب الموضوع لترى أين ضعفك، وهدف يومي مع تتابع الأيام.\n- بحث في كل الأسئلة والشروح.\n- كل شيء يعمل دون إنترنت. لا حاجة إلى حساب.\n\nمجاني وPro\n\nمجاني: 35% من كل قسم (حتى 100 سؤال)، و25 إجابة تدريب يوميًا واختبار تجريبي كامل واحد يوميًا مع الإعلانات. يزيل Pro حد الاختبارات اليومي، ويفتح تدريبات نقاط الضعف المبنية على أخطائك، ويدعم استمرار التطوير. يُعرض Pro باشتراك شهري أو سنوي، أو بشراء لمرة واحدة مدى الحياة. تتجدد الاشتراكات تلقائياً بالسعر المعروض في المتجر حتى تلغيها، ويمكنك إدارتها أو إلغاؤها من إعدادات حسابك في المتجر. يحدد المتجر الأسعار حسب بلدك.\n\nللعلم\n\nيضم التطبيق حالياً 1,205 سؤالاً: 206 لاختبار SIE و580 لاختبار Series 7 و419 لاختبار Series 63. وهذا أقل من بنوك الأسئلة في الاختبارات الحقيقية، والبنك يواصل النمو. يستخدم الاختبار التجريبي الكامل أكبر عدد من الأسئلة يتيحه البنك حتى طول الاختبار الحقيقي. تُظهر دقتك في التدريب أداءك داخل هذا التطبيق فقط، ولا تتنبأ بنتيجتك في الاختبار الحقيقي.\n\nواجهة التطبيق متاحة بالعربية، أما الأسئلة والخيارات والشروح فبالإنجليزية، مثل الاختبار الحقيقي.\n\nSeries & SIE Prep تطبيق مستقل، وليس تابعاً لـ FINRA أو NASAA أو SEC أو أي جهة اختبارات ولا معتمداً منها. لا يقدم التطبيق نصائح استثمارية أو قانونية أو ضريبية. تتغير القواعد وصيغ الاختبارات، لذا تأكد من مخططات المحتوى الحالية من FINRA وNASAA قبل الاعتماد عليها.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك.",
+   "promotional_text": "أسئلة أصلية مع شروح ومصادر، واختبارات تجريبية بوقت محدد لـ SIE وSeries 7 وSeries 63."
+  }
+ ],
+ "admob": {
   "android": [
-    {
-      "loc": "en-US",
-      "title": "Series 7, 63 & SIE Prep",
-      "short": "Practice questions for SIE, Series 7 and Series 63 with explained answers.",
-      "full": "One app for three securities exams: SIE, Series 7 and Series 63.\n\nOriginal practice questions on options, trading, packaged products, regulations, state law, remedies and markets, plus a glossary.\n\n- Explained answer for every question\n- Topic quizzes and mock exams\n- Glossary of key terms\n- Works offline, no account\n\nFree: 35% of each bank, up to 100 questions, 25 practice answers a day and 1 full mock exam a day, with ads. Pro: unlimited practice and mock exams, and all ads removed.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (weekly, monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions. A one-time lifetime Pro purchase is also available.\n\nOriginal practice material, not real exam questions. Not affiliated with FINRA or NASAA. Check the official exam outlines for the current syllabus."
-    },
-    {
-      "loc": "ar",
-      "title": "تحضير Series 7 و63 وSIE",
-      "short": "أسئلة تدريبية لامتحانات SIE وSeries 7 وSeries 63 مع إجابات مشروحة.",
-      "full": "تطبيق واحد لثلاثة امتحانات في الأوراق المالية: SIE وSeries 7 وSeries 63.\n\nأسئلة تدريبية أصلية عن الخيارات والتداول والمنتجات المجمّعة والأنظمة وقوانين الولايات والأسواق، مع قاموس مصطلحات.\n\n- إجابة مشروحة لكل سؤال\n- اختبارات حسب الموضوع واختبارات تجريبية\n- قاموس للمصطلحات الأساسية\n- يعمل بدون إنترنت وبدون حساب\n\nملاحظة: الأسئلة والشروح باللغة الإنجليزية فقط، كما في الامتحان الحقيقي.\n\nمجاني: 35% من كل قسم (حتى 100 سؤال)، و25 إجابة تدريب يومياً واختبار تجريبي كامل واحد يومياً مع الإعلانات. Pro: تدريب واختبارات تجريبية بلا حدود وإزالة كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (أسبوعي، شهري أو سنوي) تتجدد تلقائياً ما لم تُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارتها وإلغاؤها من إعدادات اشتراكات Google Play. وهناك أيضاً خيار شراء Pro مرة واحدة مدى الحياة.\n\nمواد تدريبية أصلية وليست أسئلة الامتحان الحقيقية. التطبيق غير تابع لـ FINRA أو NASAA. راجع المخطط الرسمي للامتحان لمعرفة المنهج الحالي."
-    }
+   {
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~6152347825"
+   },
+   {
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/8283687140"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/4404151884"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/1845884260"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/7342461360"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/5733158382"
+   }
   ],
   "ios": [
-    {
-      "loc": "en-US",
-      "name": "Series 7, 63 & SIE Prep",
-      "subtitle": "FINRA & NASAA prep",
-      "keywords": "series 7,series 63,sie exam,finra,series 7 prep,sie practice,exam",
-      "description": "Original practice questions and timed mock exams for the SIE, Series 7 and Series 63.\n\n- Topic practice per exam, with explanations and rule references on every question\n- Mock exams at the real question count, time limit and pass mark (SIE 75q/105min, Series 7 125q/225min, Series 63 60q/75min)\n- Missed-question queue, bookmarks, search and stats by topic\n- See your own accuracy next to the pass mark\n- Offline-first, English.\n\nPrep material, not affiliated with FINRA or NASAA.",
-      "promotional_text": "Practice questions and timed mocks for SIE, Series 7 and 63."
-    },
-    {
-      "loc": "ar-SA",
-      "name": "تحضير Series 7 وSeries 63 وSIE",
-      "subtitle": "اختبارات FINRA وNASAA للتدريب",
-      "keywords": "series 63,series 7,sie,finra,nasaa,اختبار,تحضير,ترخيص,وسيط,أوراق مالية",
-      "description": "يقدم Series & SIE Prep أسئلة تدريبية لثلاثة اختبارات من FINRA وNASAA: اختبار أساسيات صناعة الأوراق المالية (SIE)، واختبار ممثل الأوراق المالية العام (Series 7)، واختبار قانون الولاية لوكلاء الأوراق المالية (Series 63).\n\nكل سؤال أصلي وكُتب لهذا التطبيق، ومعه شرح ومرجع للمصدر لتتحقق من القاعدة بنفسك. الأسئلة غير منسوخة من أي جهة اختبارات وليست أسئلة الاختبار الحقيقي.\n\nماذا ستجد\n\n- أسئلة مقسمة حسب المواضيع لكل اختبار: الأسواق المالية، والمنتجات ومخاطرها، والتداول والحسابات، والإطار التنظيمي لاختبار SIE؛ والأسهم والسندات والخيارات والمنتجات المجمّعة والحسابات والهامش والتسوية والقواعد لاختبار Series 7؛ ومستشارو الاستثمار والوسطاء والوكلاء والأوراق المالية والإعفاءات وصلاحيات الجهة المنظمة والتعويضات لاختبار Series 63.\n- اختبارات تجريبية بوقت محدد لكل اختبار، بعدد الأسئلة والمدة المنشورين من FINRA: SIE بـ75 سؤالاً في ساعة و45 دقيقة (درجة النجاح 70 بالمئة)، وSeries 7 بـ125 سؤالاً محتسباً في 3 ساعات و45 دقيقة (درجة النجاح 72 بالمئة)، وSeries 63 بـ60 سؤالاً محتسباً في 75 دقيقة. شرط النجاح المنشور من NASAA هو الإجابة الصحيحة عن 43 سؤالاً على الأقل من 60 سؤالاً محتسباً.\n- أنماط تدريب: مجموعات عشوائية، والأسئلة التي تخطئ فيها كثيراً، وإشارات مرجعية، واختبار تشخيصي.\n- قائمة بالأسئلة الخاطئة تُزيل السؤال بعد إجابتين صحيحتين متتاليتين.\n- إحصاءات حسب الموضوع لترى أين ضعفك، وهدف يومي مع تتابع الأيام.\n- بحث في كل الأسئلة والشروح.\n- كل شيء يعمل دون إنترنت. لا حاجة إلى حساب.\n\nمجاني وPro\n\nمجاني: 35% من كل قسم (حتى 100 سؤال)، و25 إجابة تدريب يوميًا واختبار تجريبي كامل واحد يوميًا مع الإعلانات. يزيل Pro حد الاختبارات اليومي، ويفتح تدريبات نقاط الضعف المبنية على أخطائك، ويدعم استمرار التطوير. يُعرض Pro باشتراك شهري أو سنوي، أو بشراء لمرة واحدة مدى الحياة. تتجدد الاشتراكات تلقائياً بالسعر المعروض في المتجر حتى تلغيها، ويمكنك إدارتها أو إلغاؤها من إعدادات حسابك في المتجر. يحدد المتجر الأسعار حسب بلدك.\n\nللعلم\n\nيضم التطبيق حالياً 1,205 سؤالاً: 206 لاختبار SIE و580 لاختبار Series 7 و419 لاختبار Series 63. وهذا أقل من بنوك الأسئلة في الاختبارات الحقيقية، والبنك يواصل النمو. يستخدم الاختبار التجريبي الكامل أكبر عدد من الأسئلة يتيحه البنك حتى طول الاختبار الحقيقي. تُظهر دقتك في التدريب أداءك داخل هذا التطبيق فقط، ولا تتنبأ بنتيجتك في الاختبار الحقيقي.\n\nواجهة التطبيق متاحة بالعربية، أما الأسئلة والخيارات والشروح فبالإنجليزية، مثل الاختبار الحقيقي.\n\nSeries & SIE Prep تطبيق مستقل، وليس تابعاً لـ FINRA أو NASAA أو SEC أو أي جهة اختبارات ولا معتمداً منها. لا يقدم التطبيق نصائح استثمارية أو قانونية أو ضريبية. تتغير القواعد وصيغ الاختبارات، لذا تأكد من مخططات المحتوى الحالية من FINRA وNASAA قبل الاعتماد عليها.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك.",
-      "promotional_text": "أسئلة أصلية مع شروح ومصادر، واختبارات تجريبية بوقت محدد لـ SIE وSeries 7 وSeries 63."
-    }
-  ],
-  "admob": {
-    "android": [
-      {
-        "format": "APP_ID",
-        "unit_id": "ca-app-pub-1953373847953177~6152347825"
-      },
-      {
-        "format": "BANNER",
-        "unit_id": "ca-app-pub-1953373847953177/8283687140"
-      },
-      {
-        "format": "INTERSTITIAL",
-        "unit_id": "ca-app-pub-1953373847953177/4404151884"
-      },
-      {
-        "format": "REWARDED",
-        "unit_id": "ca-app-pub-1953373847953177/1845884260"
-      },
-      {
-        "format": "NATIVE",
-        "unit_id": "ca-app-pub-1953373847953177/7342461360"
-      },
-      {
-        "format": "APP_OPEN",
-        "unit_id": "ca-app-pub-1953373847953177/5733158382"
-      }
-    ],
-    "ios": [
-      {
-        "format": "APP_ID",
-        "unit_id": "ca-app-pub-1953373847953177~1718278791"
-      },
-      {
-        "format": "BANNER",
-        "unit_id": "ca-app-pub-1953373847953177/4269575462"
-      },
-      {
-        "format": "INTERSTITIAL",
-        "unit_id": "ca-app-pub-1953373847953177/9405197129"
-      },
-      {
-        "format": "REWARDED",
-        "unit_id": "ca-app-pub-1953373847953177/9777053016"
-      },
-      {
-        "format": "NATIVE",
-        "unit_id": "ca-app-pub-1953373847953177/2956493794"
-      },
-      {
-        "format": "APP_OPEN",
-        "unit_id": "ca-app-pub-1953373847953177/5465952116"
-      }
-    ]
+   {
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~1718278791"
+   },
+   {
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/4269575462"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/9405197129"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/9777053016"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/2956493794"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/5465952116"
+   }
+  ]
+ },
+ "plans": [
+  {
+   "n": "pro_weekly — أسبوعي",
+   "p": "$3.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
   },
-  "plans": [
-    {
-      "n": "pro_weekly — أسبوعي",
-      "p": "$3.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
-    },
-    {
-      "n": "pro_monthly — شهري",
-      "p": "$9.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
-    },
-    {
-      "n": "pro_yearly — سنوي",
-      "p": "$39.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
-    },
-    {
-      "n": "pro_yrdisc — سنوي مخفض",
-      "p": "$29.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
-    },
-    {
-      "n": "pro_lifetime — مدى الحياة",
-      "p": "$79.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
-    },
-    {
-      "n": "pro_lifetime_discount — مدى الحياة مخفض",
-      "p": "$59.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
-    }
+  {
+   "n": "pro_monthly — شهري",
+   "p": "$9.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
+  },
+  {
+   "n": "pro_yearly — سنوي",
+   "p": "$39.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
+  },
+  {
+   "n": "pro_yrdisc — سنوي مخفض",
+   "p": "$29.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
+  },
+  {
+   "n": "pro_lifetime — مدى الحياة",
+   "p": "$79.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
+  },
+  {
+   "n": "pro_lifetime_discount — مدى الحياة مخفض",
+   "p": "$59.99 · Play ACTIVE · Apple WAITING_FOR_REVIEW"
+  }
+ ],
+ "appPrivacy": {
+  "tracking": [
+   "None. Nothing the app collects is used to track across apps or websites."
   ],
-  "appPrivacy": "App Store Connect > Apps > Series 7, 63 & SIE Prep > App Privacy\nDATA USED TO TRACK YOU (tick 1 box):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nDATA NOT LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: App Functionality | Linked to you: No | Tracking: No",
-  "versionName": "1.0.1",
-  "versionCode": "18",
-  "pubspecName": "series7series63",
-  "pubspecDescription": "Practice questions for the FINRA SIE, Series 7 and Series 63 exams.",
-  "manifestLabel": "Series 7, 63 & SIE Prep",
-  "manifestLabelRef": "@string/app_name",
-  "icon": "img/series7series63/icon.png",
-  "feature": "img/series7series63/feature.png",
-  "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
-  "screenshots": [
-    "img/series7series63/shot-1.png",
-    "img/series7series63/shot-2.png",
-    "img/series7series63/shot-3.png"
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
   ],
-  "playCatSource": "board",
-  "appleCatSource": "board",
-  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)",
-  "repoUrl": "https://github.com/RoidNet-Ai/series7series63",
-  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/series7series63.csv",
-  "priceTable": true,
-  "buildLabel": "1.0.1+18",
-  "terms": "https://roidnet.com/links/app-terms.html",
-  "phone": "+905510185488",
-  "status": [
-    {
-      "label": "فحص وقائي Apple 2026-12-15",
-      "value": "النسخة 1.0.1 WAITING_FOR_REVIEW. فحص حي (asc_preventive_check inspect 49522723283) وجد: وصف en-US/ar-SA فيه رابطا Terms/Privacy موسومين لكن بلا (EULA)، appAvailability غير موجود (0 دولة)، releaseType=AFTER_APPROVAL. أُصلح بالAPI دون سحب النسخة: وسم Terms of Use (EULA)/شروط الاستخدام (EULA) + Privacy Policy/سياسة الخصوصية باللغتين (PATCH 200)، releaseType=MANUAL (PATCH 200، apply 49522857175)، إنشاء appAvailability كل الدول (POST /v2/appAvailabilities 201، apply 49526923171). تحقق مستقل inspect 49528887054: الوصفان مكتملان، التوفر 175/175 incl TUR/USA، availableInNewTerritories=true، releaseType MANUAL، RESULT OK. أداة قابلة لإعادة التشغيل: asc_preventive_check.yml (PRs #39-#42 في ريبو التطبيق)."
-    },
-    {
-      "label": "حالة المراجعة 2026-12-13",
-      "value": "النسخة 1.0.1 (18) — Apple: REJECTED — submission UNRESOLVED_ISSUES (workflow 49079944072 / تأكيد 49080674749). Google Play: production completed (workflow 49079957013 / تأكيد 49080752367)، بعد أن كانت draft بتاريخ 2026-12-12. سبب رفض Apple غير مكشوف بالـAPI؛ النص في Resolution Center/الإيميل هو الدليل."
-    },
-    {
-      "label": "رد Resolution Center جاهز للصق — Guideline 2.1 (2026-12-13)",
-      "value": "الصق النص التالي في Resolution Center مع إرفاق فيديو تسجيل الشاشة (يُجهَّز عبر CI). الملف في الريبو: store/resolution_center_reply.txt\n\nHello App Review team,\n\nThank you for your message. Below is the requested information about Series 7 63 SIE Exam Prep 2027 (version 1.0.1). A screen recording showing the app from launch is attached.\n\n1. Purpose of the app\nThe app helps candidates prepare for three US securities licensing exams: FINRA SIE, FINRA Series 7, and NASAA Series 63. It contains 1,205 original practice questions in 15 topic banks (SIE 206, Series 7 580, Series 63 419), each with an explanation, plus timed mock exams, a glossary, search, and progress statistics. The interface is in English and Arabic; the questions are in English, as in the real exams.\n\n2. Target audience\nAdults (18+) who are preparing for securities licensing exams, i.e. prospective securities representatives and agents. It is a study tool for exam candidates, not a service for investors or the general public seeking financial products.\n\n3. How users access the main features\nThere is no account, sign-up, or login, and no demo account is needed. After a short first-launch onboarding, the home screen shows the three exam tracks and topic banks with the number of free questions in each. Tapping a bank starts a practice quiz; answering a question shows whether it was correct together with an explanation. Mock exams, glossary, search, statistics, and settings (including language) are reachable from the bottom navigation.\n\n4. Free and paid content\n423 of the 1,205 questions are free: 35% of each topic bank, capped at 100 per bank, plus a daily free allowance (25 practice answers and 1 mock exam per day). Locked questions are marked with a lock; tapping one opens the paywall. Free users may optionally watch a rewarded ad to unlock 10 more questions in a bank. Paid \"Pro\" access unlocks all 1,205 questions, unlimited mock exams, and removes all ads.\n\n5. In-app purchases\nAll six products unlock the same full Pro entitlement described above:\n- pro_weekly: auto-renewable subscription, $3.99/week\n- pro_monthly: auto-renewable subscription, $9.99/month\n- pro_yearly: auto-renewable subscription, $39.99/year\n- pro_yrdisc: auto-renewable subscription, $29.99/year (discounted welcome price)\n- pro_lifetime: one-time purchase, $79.99, permanent Pro access\n- pro_lifetime_discount: one-time purchase, $59.99 (discounted welcome price), permanent Pro access\nThe paywall appears after onboarding and when a locked item is tapped. \"Restore Purchases\" is available on the paywall and in Settings. Subscriptions are managed in the user's App Store account settings.\n\n6. Regulated content / original material\nAlthough the subject is securities licensing, all questions and explanations are original practice material written for this app. They are not FINRA, NASAA, or any exam provider's questions, and no protected or copyrighted exam content is reproduced. The app is not affiliated with or endorsed by FINRA or NASAA, and this disclaimer is shown in the app and in the store description. The app provides no financial advice, no investment recommendations, no trading, no brokerage or account services, and no user-generated content. There are no accounts and no way for users to post or share content.\n\n7. External services and regional differences\nExternal services: RevenueCat (in-app purchase management and entitlement checks), Google AdMob (ads for free users only; the App Tracking Transparency prompt is shown before any tracking, and ads are removed for Pro users), and Firebase Analytics/Crashlytics/Remote Config (anonymous diagnostics and configuration). Study progress is stored on the device. There are no regional differences: the same content, features, and products are offered in all regions; only store-localized pricing differs.\n\nWe have also added these details to the App Review Notes for this version. Please let us know if you need anything else.\n\nThank you,\nRoidNet team\n"
-    },
-    {
-      "label": "App Review Notes — عُبّئت ✅ 2026-12-13",
-      "value": "كانت ملاحظات مراجعة Apple فارغة (NOTES_LEN 0، inspect run 49108672501؛ بيانات التواصل موجودة: +905510185488 / info@roidnet.com، لا حساب تجريبي). عُبّئت عبر ASC API (apply run 49108726941، PATCH appStoreReviewDetails 200، تحقق بإعادة القراءة VERIFY_MATCH True، 2539 حرفًا): هدف التطبيق (SIE/Series 7/Series 63، 1205 أسئلة)، الجمهور 18+، الوصول بلا حساب (423 مجانيًا 35%/بنك، إعلان مكافأة +10)، ماذا يفتح كل منتج من الستة (كلها Pro كامل)، الخدمات الخارجية (RevenueCat/AdMob+ATT/Firebase)، لا فروق إقليمية. النص في الريبو: store/app_review_notes.txt، والأداة tools/ios/asc_review_notes.py + workflow asc_review_notes.yml (PR #26). تحديث Guideline 2.1 (2026-12-13): أُضيف قسم صريح لنقطة 6 (أسئلة أصلية مكتوبة للتطبيق، ليست مادة FINRA/NASAA محمية، لا انتماء، لا نصيحة مالية/تداول/حسابات/محتوى مستخدمين) + الأسعار بالدولار؛ PATCH 200 وتحقق VERIFY_MATCH True (apply run 49109077988، 3378 حرفًا، PR #27). حالة النسخة REJECTED والإرسال UNRESOLVED_ISSUES (inspect run 49109114805)."
-    },
-    {
-      "label": "الحالة العامة (2026-12-12)",
-      "value": "الإصدار 1.0.1+18 — المتجران الآن في المراجعة: Google Play أُرسل، وApple أُرسل بعد نشر إجابات App Privacy."
-    },
-    {
-      "label": "Google Play — الحالة",
-      "value": "AAB 1.0.1 (18) على production بحالة draft (إلزامية لأول إصدار)، ملاحظات إصدار en-US (284 حرفًا) وar (232 حرفًا)، edits:validate 200 (run 49018964950)، وإرسال صريح commit changesNotSentForReview=false رجع COMMIT_SEND_FOR_REVIEW 200 (run 49019018520)، تحقق مستقل play_state run 49019089969: production draft 18 والمنتجات الستة ACTIVE. يُنشر بعد موافقة المراجعة."
-    },
-    {
-      "label": "Apple — الحالة",
-      "value": "أُرسل للمراجعة: النسخة 1.0.1 WAITING_FOR_REVIEW، Build 18 VALID مرفق، submittedDate 2026-12-12T17:24:04Z (asc_submit mode=submit run 49003463971 نجاح؛ تحقق مستقل inspect run 49003530392). منتجا lifetime ومجموعة الاشتراكات والاشتراكات الأربعة كلها WAITING_FOR_REVIEW. الوصف و8 لقطات لكل لغة (en-US/ar-SA) مرفوعة."
-    },
-    {
-      "label": "App Privacy — منشورة ✅",
-      "value": "نشر Muhammad إجابات App Privacy في App Store Connect، فزال مانع الإرسال. الإجابات المنشورة: Tracking: Device ID فقط. Linked to you: لا شيء. Not linked: Device ID (Third-Party Advertising + App Functionality)، Purchase (App Functionality)، Product Interaction (Analytics)، Crash Data (App Functionality). التفاصيل القابلة للنسخ في قسم App Privacy أدناه."
-    },
-    {
-      "label": "الأسعار الموحدة Play + Apple (USD)",
-      "value": "أسبوعي 3.99 · شهري 9.99 · سنوي 39.99 · سنوي مخفض (yrdisc) 29.99 · مدى الحياة 79.99 · مدى الحياة مخفض 59.99. دراسة المنافسين: store/pricing-study-2026-12-12.md في ريبو التطبيق."
-    },
-    {
-      "label": "المنتجات الستة وحالاتها",
-      "value": "pro_weekly / pro_monthly / pro_yearly / pro_yrdisc / pro_lifetime / pro_lifetime_discount — Google Play: كلها ACTIVE. Apple: كلها WAITING_FOR_REVIEW مع النسخة 1.0.1."
-    },
-    {
-      "label": "RevenueCat",
-      "value": "المشروع proje0e35229 — 12 منتجًا (6 لكل منصة)، entitlement: pro، عرضا default + welcome كاملان. الأعلام كلها true: ASC API key، subscription key، رقم البائع مضبوط، Play service account مربوط."
-    },
-    {
-      "label": "AdMob",
-      "value": "تطبيقا Android وiOS، 5 وحدات لكل منصة (banner / interstitial / app open / rewarded / native)، المعرّفات في قسم AdMob أدناه. التطبيقان يدويان غير مرتبطين بالمتجر بعد (يُربطان بعد النشر)."
-    },
-    {
-      "label": "روابط وتواصل",
-      "value": "Privacy: https://roidnet.com/links/app-privacy.html\nTerms: https://roidnet.com/links/app-terms.html\nPhone: +905510185488\nEmail: info@roidnet.com"
-    },
-    {
-      "label": "Data Safety وإعلانات Play",
-      "value": "Advertising ID: نعم، يُستخدم للتحليلات والإعلانات ومنع الاحتيال. الجمهور المستهدف: 18+. يحتوي إعلانات. التصنيف: IARC 3+ / ESRB Everyone / PEGI 3. Data Safety: يجمع ويشارك Device/other IDs للإعلانات، ويجمع Purchase وApp interactions وCrash logs؛ مشفر أثناء النقل؛ لا إنشاء حساب. ملف CSV جاهز للتحميل من قسم البيانات العامة أدناه."
-    },
-    {
-      "label": "المحتوى المجاني",
-      "value": "423 من 1,205 سؤالًا مجانيًا (35% من كل بنك من البنوك الـ15، بحد أقصى 100/بنك)، 25 إجابة تدريب/يوم + امتحان تجريبي/يوم، وإعلان مكافأة يفتح 10 أسئلة/بنك (حد 3 فيديوهات/بنك/يوم)."
-    },
-    {
-      "label": "روابط الملفات",
-      "value": "Repo: https://github.com/RoidNet-Ai/series7series63\nApp Privacy answers: https://github.com/RoidNet-Ai/series7series63/blob/main/store/app_privacy.md\nPricing study: https://github.com/RoidNet-Ai/series7series63/blob/main/store/pricing-study-2026-12-12.md"
-    },
-    {
-      "label": "أصول المتاجر — اكتمال الصور 2026-12-12",
-      "value": "Apple حيًا: en-US/ar-SA iPhone67 ‏8/8 + iPad129 ‏5/5 COMPLETE. جُهّزت 09/10 (بحث/وضع ليلي) في الريبو للوصول إلى 10/10 iPhone وiPad، لكن Apple رفض الإضافة أثناء WAITING_FOR_REVIEW ‏(409: Can't Create Screenshot while Waiting For Review) — تُرفع فور انتهاء المراجعة بأداة asc_add_screenshots. الهيدر 3840x1646 وصورة نتائج البحث 3840x2560 باللغتين رُفعتا إلى Asset Library ‏(CREATIVE_ASSETS ‏4، PREPARE_FOR_SUBMISSION) ورفض Apple وضعهما أثناء المراجعة ‏(409 placement not permitted) — يُوضعان بعد الموافقة بأداة asc_assets. Play حيًا: en-US/ar icon ‏1 + featureGraphic ‏1 + phoneScreenshots ‏8 (حد Play الأقصى 8؛ رفض 10 حرفيًا)؛ 09/10 جاهزتان في الريبو. الأدلة: runs 49003926146/49004285886/49005163069/49007134094/49007137505/49007384645."
-    }
+  "notLinked": [
+   "Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
+   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "storeTitle": "Series 7 63 SIE Exam Prep 2027",
-  "version": "1.0.1+18"
+  "confirm": "Checked 2026-12-19: Tracking 0, Linked 0, Not Linked 9 by SDK total (Mobile Ads SDK 7 types + RevenueCat User ID/Purchase); no ATT request, no NSUserTrackingUsageDescription, ads non-personalised, purchases anonymous/no account. App PrivacyInfo.xcprivacy currently lists 4 type(s) and must be completed to the 9 SDK types; the SDK manifests declare the rest, so answers are not shrunk to the app manifest alone.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+ },
+ "versionName": "1.0.1",
+ "versionCode": "18",
+ "pubspecName": "series7series63",
+ "pubspecDescription": "Practice questions for the FINRA SIE, Series 7 and Series 63 exams.",
+ "manifestLabel": "Series 7, 63 & SIE Prep",
+ "manifestLabelRef": "@string/app_name",
+ "icon": "img/series7series63/icon.png",
+ "feature": "img/series7series63/feature.png",
+ "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
+ "screenshots": [
+  "img/series7series63/shot-1.png",
+  "img/series7series63/shot-2.png",
+  "img/series7series63/shot-3.png"
+ ],
+ "playCatSource": "board",
+ "appleCatSource": "board",
+ "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)",
+ "repoUrl": "https://github.com/RoidNet-Ai/series7series63",
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/series7series63.csv",
+ "priceTable": true,
+ "buildLabel": "1.0.1+18",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "phone": "+905510185488",
+ "status": [
+  {
+   "label": "فحص وقائي Apple 2026-12-15",
+   "value": "النسخة 1.0.1 WAITING_FOR_REVIEW. فحص حي (asc_preventive_check inspect 49522723283) وجد: وصف en-US/ar-SA فيه رابطا Terms/Privacy موسومين لكن بلا (EULA)، appAvailability غير موجود (0 دولة)، releaseType=AFTER_APPROVAL. أُصلح بالAPI دون سحب النسخة: وسم Terms of Use (EULA)/شروط الاستخدام (EULA) + Privacy Policy/سياسة الخصوصية باللغتين (PATCH 200)، releaseType=MANUAL (PATCH 200، apply 49522857175)، إنشاء appAvailability كل الدول (POST /v2/appAvailabilities 201، apply 49526923171). تحقق مستقل inspect 49528887054: الوصفان مكتملان، التوفر 175/175 incl TUR/USA، availableInNewTerritories=true، releaseType MANUAL، RESULT OK. أداة قابلة لإعادة التشغيل: asc_preventive_check.yml (PRs #39-#42 في ريبو التطبيق)."
+  },
+  {
+   "label": "حالة المراجعة 2026-12-13",
+   "value": "النسخة 1.0.1 (18) — Apple: REJECTED — submission UNRESOLVED_ISSUES (workflow 49079944072 / تأكيد 49080674749). Google Play: production completed (workflow 49079957013 / تأكيد 49080752367)، بعد أن كانت draft بتاريخ 2026-12-12. سبب رفض Apple غير مكشوف بالـAPI؛ النص في Resolution Center/الإيميل هو الدليل."
+  },
+  {
+   "label": "رد Resolution Center جاهز للصق — Guideline 2.1 (2026-12-13)",
+   "value": "الصق النص التالي في Resolution Center مع إرفاق فيديو تسجيل الشاشة (يُجهَّز عبر CI). الملف في الريبو: store/resolution_center_reply.txt\n\nHello App Review team,\n\nThank you for your message. Below is the requested information about Series 7 63 SIE Exam Prep 2027 (version 1.0.1). A screen recording showing the app from launch is attached.\n\n1. Purpose of the app\nThe app helps candidates prepare for three US securities licensing exams: FINRA SIE, FINRA Series 7, and NASAA Series 63. It contains 1,205 original practice questions in 15 topic banks (SIE 206, Series 7 580, Series 63 419), each with an explanation, plus timed mock exams, a glossary, search, and progress statistics. The interface is in English and Arabic; the questions are in English, as in the real exams.\n\n2. Target audience\nAdults (18+) who are preparing for securities licensing exams, i.e. prospective securities representatives and agents. It is a study tool for exam candidates, not a service for investors or the general public seeking financial products.\n\n3. How users access the main features\nThere is no account, sign-up, or login, and no demo account is needed. After a short first-launch onboarding, the home screen shows the three exam tracks and topic banks with the number of free questions in each. Tapping a bank starts a practice quiz; answering a question shows whether it was correct together with an explanation. Mock exams, glossary, search, statistics, and settings (including language) are reachable from the bottom navigation.\n\n4. Free and paid content\n423 of the 1,205 questions are free: 35% of each topic bank, capped at 100 per bank, plus a daily free allowance (25 practice answers and 1 mock exam per day). Locked questions are marked with a lock; tapping one opens the paywall. Free users may optionally watch a rewarded ad to unlock 10 more questions in a bank. Paid \"Pro\" access unlocks all 1,205 questions, unlimited mock exams, and removes all ads.\n\n5. In-app purchases\nAll six products unlock the same full Pro entitlement described above:\n- pro_weekly: auto-renewable subscription, $3.99/week\n- pro_monthly: auto-renewable subscription, $9.99/month\n- pro_yearly: auto-renewable subscription, $39.99/year\n- pro_yrdisc: auto-renewable subscription, $29.99/year (discounted welcome price)\n- pro_lifetime: one-time purchase, $79.99, permanent Pro access\n- pro_lifetime_discount: one-time purchase, $59.99 (discounted welcome price), permanent Pro access\nThe paywall appears after onboarding and when a locked item is tapped. \"Restore Purchases\" is available on the paywall and in Settings. Subscriptions are managed in the user's App Store account settings.\n\n6. Regulated content / original material\nAlthough the subject is securities licensing, all questions and explanations are original practice material written for this app. They are not FINRA, NASAA, or any exam provider's questions, and no protected or copyrighted exam content is reproduced. The app is not affiliated with or endorsed by FINRA or NASAA, and this disclaimer is shown in the app and in the store description. The app provides no financial advice, no investment recommendations, no trading, no brokerage or account services, and no user-generated content. There are no accounts and no way for users to post or share content.\n\n7. External services and regional differences\nExternal services: RevenueCat (in-app purchase management and entitlement checks), Google AdMob (ads for free users only; the App Tracking Transparency prompt is shown before any tracking, and ads are removed for Pro users), and Firebase Analytics/Crashlytics/Remote Config (anonymous diagnostics and configuration). Study progress is stored on the device. There are no regional differences: the same content, features, and products are offered in all regions; only store-localized pricing differs.\n\nWe have also added these details to the App Review Notes for this version. Please let us know if you need anything else.\n\nThank you,\nRoidNet team\n"
+  },
+  {
+   "label": "App Review Notes — عُبّئت ✅ 2026-12-13",
+   "value": "كانت ملاحظات مراجعة Apple فارغة (NOTES_LEN 0، inspect run 49108672501؛ بيانات التواصل موجودة: +905510185488 / info@roidnet.com، لا حساب تجريبي). عُبّئت عبر ASC API (apply run 49108726941، PATCH appStoreReviewDetails 200، تحقق بإعادة القراءة VERIFY_MATCH True، 2539 حرفًا): هدف التطبيق (SIE/Series 7/Series 63، 1205 أسئلة)، الجمهور 18+، الوصول بلا حساب (423 مجانيًا 35%/بنك، إعلان مكافأة +10)، ماذا يفتح كل منتج من الستة (كلها Pro كامل)، الخدمات الخارجية (RevenueCat/AdMob+ATT/Firebase)، لا فروق إقليمية. النص في الريبو: store/app_review_notes.txt، والأداة tools/ios/asc_review_notes.py + workflow asc_review_notes.yml (PR #26). تحديث Guideline 2.1 (2026-12-13): أُضيف قسم صريح لنقطة 6 (أسئلة أصلية مكتوبة للتطبيق، ليست مادة FINRA/NASAA محمية، لا انتماء، لا نصيحة مالية/تداول/حسابات/محتوى مستخدمين) + الأسعار بالدولار؛ PATCH 200 وتحقق VERIFY_MATCH True (apply run 49109077988، 3378 حرفًا، PR #27). حالة النسخة REJECTED والإرسال UNRESOLVED_ISSUES (inspect run 49109114805)."
+  },
+  {
+   "label": "الحالة العامة (2026-12-12)",
+   "value": "الإصدار 1.0.1+18 — المتجران الآن في المراجعة: Google Play أُرسل، وApple أُرسل بعد نشر إجابات App Privacy."
+  },
+  {
+   "label": "Google Play — الحالة",
+   "value": "AAB 1.0.1 (18) على production بحالة draft (إلزامية لأول إصدار)، ملاحظات إصدار en-US (284 حرفًا) وar (232 حرفًا)، edits:validate 200 (run 49018964950)، وإرسال صريح commit changesNotSentForReview=false رجع COMMIT_SEND_FOR_REVIEW 200 (run 49019018520)، تحقق مستقل play_state run 49019089969: production draft 18 والمنتجات الستة ACTIVE. يُنشر بعد موافقة المراجعة."
+  },
+  {
+   "label": "Apple — الحالة",
+   "value": "أُرسل للمراجعة: النسخة 1.0.1 WAITING_FOR_REVIEW، Build 18 VALID مرفق، submittedDate 2026-12-12T17:24:04Z (asc_submit mode=submit run 49003463971 نجاح؛ تحقق مستقل inspect run 49003530392). منتجا lifetime ومجموعة الاشتراكات والاشتراكات الأربعة كلها WAITING_FOR_REVIEW. الوصف و8 لقطات لكل لغة (en-US/ar-SA) مرفوعة."
+  },
+  {
+   "label": "App Privacy — منشورة ✅",
+   "value": "نشر Muhammad إجابات App Privacy في App Store Connect، فزال مانع الإرسال. الإجابات المنشورة: Tracking: Device ID فقط. Linked to you: لا شيء. Not linked: Device ID (Third-Party Advertising + App Functionality)، Purchase (App Functionality)، Product Interaction (Analytics)، Crash Data (App Functionality). التفاصيل القابلة للنسخ في قسم App Privacy أدناه."
+  },
+  {
+   "label": "الأسعار الموحدة Play + Apple (USD)",
+   "value": "أسبوعي 3.99 · شهري 9.99 · سنوي 39.99 · سنوي مخفض (yrdisc) 29.99 · مدى الحياة 79.99 · مدى الحياة مخفض 59.99. دراسة المنافسين: store/pricing-study-2026-12-12.md في ريبو التطبيق."
+  },
+  {
+   "label": "المنتجات الستة وحالاتها",
+   "value": "pro_weekly / pro_monthly / pro_yearly / pro_yrdisc / pro_lifetime / pro_lifetime_discount — Google Play: كلها ACTIVE. Apple: كلها WAITING_FOR_REVIEW مع النسخة 1.0.1."
+  },
+  {
+   "label": "RevenueCat",
+   "value": "المشروع proje0e35229 — 12 منتجًا (6 لكل منصة)، entitlement: pro، عرضا default + welcome كاملان. الأعلام كلها true: ASC API key، subscription key، رقم البائع مضبوط، Play service account مربوط."
+  },
+  {
+   "label": "AdMob",
+   "value": "تطبيقا Android وiOS، 5 وحدات لكل منصة (banner / interstitial / app open / rewarded / native)، المعرّفات في قسم AdMob أدناه. التطبيقان يدويان غير مرتبطين بالمتجر بعد (يُربطان بعد النشر)."
+  },
+  {
+   "label": "روابط وتواصل",
+   "value": "Privacy: https://roidnet.com/links/app-privacy.html\nTerms: https://roidnet.com/links/app-terms.html\nPhone: +905510185488\nEmail: info@roidnet.com"
+  },
+  {
+   "label": "Data Safety وإعلانات Play",
+   "value": "Advertising ID: نعم، يُستخدم للتحليلات والإعلانات ومنع الاحتيال. الجمهور المستهدف: 18+. يحتوي إعلانات. التصنيف: IARC 3+ / ESRB Everyone / PEGI 3. Data Safety: يجمع ويشارك Device/other IDs للإعلانات، ويجمع Purchase وApp interactions وCrash logs؛ مشفر أثناء النقل؛ لا إنشاء حساب. ملف CSV جاهز للتحميل من قسم البيانات العامة أدناه."
+  },
+  {
+   "label": "المحتوى المجاني",
+   "value": "423 من 1,205 سؤالًا مجانيًا (35% من كل بنك من البنوك الـ15، بحد أقصى 100/بنك)، 25 إجابة تدريب/يوم + امتحان تجريبي/يوم، وإعلان مكافأة يفتح 10 أسئلة/بنك (حد 3 فيديوهات/بنك/يوم)."
+  },
+  {
+   "label": "روابط الملفات",
+   "value": "Repo: https://github.com/RoidNet-Ai/series7series63\nApp Privacy answers: https://github.com/RoidNet-Ai/series7series63/blob/main/store/app_privacy.md\nPricing study: https://github.com/RoidNet-Ai/series7series63/blob/main/store/pricing-study-2026-12-12.md"
+  },
+  {
+   "label": "أصول المتاجر — اكتمال الصور 2026-12-12",
+   "value": "Apple حيًا: en-US/ar-SA iPhone67 ‏8/8 + iPad129 ‏5/5 COMPLETE. جُهّزت 09/10 (بحث/وضع ليلي) في الريبو للوصول إلى 10/10 iPhone وiPad، لكن Apple رفض الإضافة أثناء WAITING_FOR_REVIEW ‏(409: Can't Create Screenshot while Waiting For Review) — تُرفع فور انتهاء المراجعة بأداة asc_add_screenshots. الهيدر 3840x1646 وصورة نتائج البحث 3840x2560 باللغتين رُفعتا إلى Asset Library ‏(CREATIVE_ASSETS ‏4، PREPARE_FOR_SUBMISSION) ورفض Apple وضعهما أثناء المراجعة ‏(409 placement not permitted) — يُوضعان بعد الموافقة بأداة asc_assets. Play حيًا: en-US/ar icon ‏1 + featureGraphic ‏1 + phoneScreenshots ‏8 (حد Play الأقصى 8؛ رفض 10 حرفيًا)؛ 09/10 جاهزتان في الريبو. الأدلة: runs 49003926146/49004285886/49005163069/49007134094/49007137505/49007384645."
+  }
+ ],
+ "storeTitle": "Series 7 63 SIE Exam Prep 2027",
+ "version": "1.0.1+18"
 }
