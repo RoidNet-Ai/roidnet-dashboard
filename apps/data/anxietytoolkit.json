@@ -53,7 +53,7 @@
   {
    "key": "purchases",
    "value": "Yes",
-   "note": "One-time unlock only: pro_lifetime, plus pro_lifetime_discount after the first paywall closes. purchases_flutter (RevenueCat), entitlement pro. No subscription."
+   "note": "One-time unlock only: pro_lifetime, plus the discount offer after the first paywall closes (Play pro_lifetime_discount, Apple pro_lifetime_offer). purchases_flutter (RevenueCat), entitlement pro. No subscription."
   },
   {
    "key": "targetAudience",
