@@ -1,7 +1,7 @@
 {
  "id": "renovationledger",
  "name": "Renovation Budget Ledger",
- "ar": "دفتر الترميم: الميزانية",
+ "ar": "دفتر ميزانية الترميم",
  "storeTitle": "Renovation Budget Ledger",
  "package": "com.roidnet.renovationledger",
  "bundle": "com.roidnet.renovationledger",
@@ -18,7 +18,7 @@
    "title_en": "Renovation Budget Ledger",
    "short_en": "Every quote, payment and change order in one place",
    "full_en": "The money side of a renovation, kept where you can check it: the original scope, every approved change order, each stage payment, what is committed, what is still pending, and what is still owed to each contractor. Works offline, in Arabic and English. The change order is the point: an unapproved price never enters the total.\n\nFor support and inquiries: info@roidnet.com",
-   "title_ar": "دفتر الترميم: الميزانية",
+   "title_ar": "دفتر ميزانية الترميم",
    "short_ar": "كل عرض ودفعة وأمر تغيير في مكان واحد",
    "full_ar": "الجانب المالي من الترميم، محفوظ حيث تستطيع التحقق منه: النطاق الأصلي، وكل أمر تغيير معتمد، ودفعة كل مرحلة، وما التزمت به، وما لا يزال معلقاً، وما بقي لكل مقاول. يعمل دون إنترنت، بالعربية والإنجليزية. أمر التغيير هو المقصد: السعر غير المعتمد لا يدخل في الإجمالي أبداً.\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "House & Home,Finance,Productivity,Business"
@@ -28,7 +28,7 @@
    "sub_en": "Stage payments, change orders",
    "kw_en": "contractor,invoice,home,build,quote,finance,productivity,business,what,still,owed,house,renovations",
    "desc_en": "The money side of a renovation, kept where you can check it: the original scope, every approved change order, each stage payment, what is committed, what is still pending, and what is still owed to each contractor. Works offline, in Arabic and English. The change order is the point: an unapproved price never enters the total.\n\nFor support and inquiries: info@roidnet.com",
-   "name_ar": "دفتر الترميم: الميزانية",
+   "name_ar": "دفتر ميزانية الترميم",
    "sub_ar": "دفعات المراحل وأوامر التغيير",
    "kw_ar": "ترميم,ميزانية,مقاول,فاتورة,بيت,بناء,مرحلة,ودفعات,وما,بقي,مستحقًا,لكل,يفسد,المال,البلاط,يحفظ,وكل,دفعة",
    "desc_ar": "الجانب المالي من الترميم، محفوظ حيث تستطيع التحقق منه: النطاق الأصلي، وكل أمر تغيير معتمد، ودفعة كل مرحلة، وما التزمت به، وما لا يزال معلقاً، وما بقي لكل مقاول. يعمل دون إنترنت، بالعربية والإنجليزية. أمر التغيير هو المقصد: السعر غير المعتمد لا يدخل في الإجمالي أبداً.\n\nللدعم والاستفسارات: info@roidnet.com",

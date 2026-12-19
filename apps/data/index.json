@@ -378,7 +378,7 @@
  },
  {
   "id": "renovationledger",
-  "ar": "دفتر الترميم: الميزانية",
+  "ar": "دفتر ميزانية الترميم",
   "name": "Renovation Budget Ledger",
   "package": "com.roidnet.renovationledger",
   "version": "1.0.0+1",
@@ -400,14 +400,14 @@
  },
  {
   "id": "weddingledger",
-  "ar": "دفتر الزفاف: الميزانية",
-  "name": "Wedding Ledger: Budget",
+  "ar": "دفتر الزفاف: الميزانية والمدعوون",
+  "name": "Wedding Ledger: Budget & Guests",
   "package": "com.roidnet.weddingledger",
   "version": "1.0.0+1",
   "icon": "",
   "current": false,
   "short": "Every cost, every deposit, and what is still unpaid",
-  "storeTitle": "Wedding Ledger: Budget"
+  "storeTitle": "Wedding Ledger: Budget & Guests"
  },
  {
   "id": "medicationreminder",
