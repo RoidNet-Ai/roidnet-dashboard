@@ -34,7 +34,6 @@ h2{font-size:20px;margin:0 0 10px}
 .v:active{background:#eef2ff}
 button.cp{flex:0 0 auto;min-width:78px;font:800 16px system-ui,sans-serif;border:0;border-radius:10px;background:var(--ink);color:#fff;cursor:pointer;padding:10px 14px}
 button.cp.ok{background:var(--green)}
-a.dl{display:block;margin-top:12px;padding:15px;text-align:center;font-weight:800;font-size:19px;border-radius:12px;background:var(--blue);color:#fff;text-decoration:none}
 .note{color:#444;font-size:15px;padding:9px 0;white-space:pre-wrap;word-break:break-word}
 .empty{color:#888}
 #copy .v{white-space:pre-wrap;line-height:1.6}
@@ -79,7 +78,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="134";
+const DATA_V="135";
 const LOAD_TIMEOUT=12000;
 async function getRes(url){const c=new AbortController();const t=setTimeout(()=>c.abort(),LOAD_TIMEOUT);try{return await fetch(url,{signal:c.signal,cache:"no-store"})}finally{clearTimeout(t)}}
 function shell(inner){return `<div class="top"><div class="trow"><a class="back" href="../">RoidNet — التطبيقات</a></div></div><section>${inner}</section>`}
@@ -162,7 +161,7 @@ function appleAnswers(a){
   if(!ans.length)return "";
   return `<div class="l" style="margin-top:14px">أسئلة App Store Connect</div>`+ans.map(x=>ynField(APPLE_LABELS[x.key]||x.key,x.value,x.note)).join("");
 }
-const PLAY_LABELS={dataSafety:"أمان البيانات (Data Safety)",ads:"إقرار الإعلانات (Ads)",access:"الوصول للتطبيق (App access)",contentRating:"تصنيف المحتوى (Content rating)",targetAudience:"الفئة العمرية المستهدفة (Target audience)",notifications:"الإشعارات (Notifications)",purchases:"المشتريات داخل التطبيق (In-app purchases)",healthApps:"إقرار التطبيقات الصحية (Health apps declaration)",financialFeatures:"إقرار الميزات المالية (Financial features declaration)"};
+const PLAY_LABELS={ads:"إقرار الإعلانات (Ads)",access:"الوصول للتطبيق (App access)",contentRating:"تصنيف المحتوى (Content rating)",targetAudience:"الفئة العمرية المستهدفة (Target audience)",notifications:"الإشعارات (Notifications)",purchases:"المشتريات داخل التطبيق (In-app purchases)",healthApps:"إقرار التطبيقات الصحية (Health apps declaration)",financialFeatures:"إقرار الميزات المالية (Financial features declaration)"};
 function playSec(a){
   let h="";
   const type=a.playType||"App",cat=a.playCat||a.playCategoryRecommendation||"";
@@ -174,17 +173,15 @@ function playSec(a){
   }
   if(/health/i.test(cat))h+=ynField("إقرار التطبيقات الصحية (Health apps declaration)",a.healthDeclaration||"No — ليس تطبيقًا صحيًا/طبيًا");
   if(/finance/i.test(cat))h+=ynField("إقرار الميزات المالية (Financial features declaration)",a.financeDeclaration||"No — لا بنك ولا قروض ولا دفع ولا استثمار");
-  const ans=Array.isArray(a.playAnswers)?a.playAnswers:[];
+  const ans=(Array.isArray(a.playAnswers)?a.playAnswers:[]).filter(x=>x.key!=="dataSafety");
   h+=ans.map(x=>ynField(PLAY_LABELS[x.key]||x.key,x.value,x.note)).join("");
   if(!ans.length){
     const have=[];
     if(a.playCat)have.push("التصنيف: "+esc(a.playCat));
     if(Array.isArray(a.tags)&&a.tags.length)have.push("الوسوم: "+esc(a.tags.join(", ")));
-    if(a.dataSafetyCsv)have.push("ملف Data Safety: "+esc(a.dataSafetyCsv));
     const missing=[];
     if(!a.playCat)missing.push("التصنيف");
     if(!(Array.isArray(a.tags)&&a.tags.length))missing.push("الوسوم");
-    if(!a.dataSafetyCsv)missing.push("ملف Data Safety");
     h+=`<div class="note empty">إجابات أسئلة Play التفصيلية غير موثقة هنا بعد.${have.length?" · "+have.join(" · "):""}${missing.length?" · ناقص: "+missing.join("، "):""}</div>`;
   }
   return h;
@@ -248,7 +245,6 @@ async function app(id){
     ${field("رابط الشروط (Terms of Use URL)",a.terms||"https://roidnet.com/links/app-terms.html",true)}
     ${field("الباكج الكامل (Package)",pkg,true)}
     ${field("الباكج بدون com.roidnet",suffix,true)}
-    ${a.dataSafetyCsv?`<a class="dl" href="${esc(a.dataSafetyCsv)}" download="data_safety_${esc(a.id)}.csv">تحميل ملف Data Safety (CSV)</a>`:`<div class="note empty">لا يوجد ملف Data Safety (CSV) لهذا التطبيق بعد، فلا يُعرض زر تحميل فارغ.</div>`}
   </section>
   <section id="apple"><h2>أسئلة خصوصية Apple</h2>${applePrivacy(a)}${appleAnswers(a)}</section>
   <section id="play"><h2>أسئلة وتصنيفات Google Play</h2>${playSec(a)}</section>
@@ -277,7 +273,6 @@ function listingSec(a){
    + blk("النماذج")
    + field("الإعلانات",a.forms.ads) + field("الفئة العمرية",a.forms.audience)
    + field("تصنيف المحتوى",a.forms.rating.join(" · "))
-   + field("أمان البيانات",a.forms.data.join("\n"))
    + field("خصوصية Apple",a.forms.apple.join("\n"))
    + (a.forms.note?`<div class="note" style="color:#7a4f00;background:var(--amber);border-radius:10px;padding:10px 12px;margin-top:10px">${esc(a.forms.note)}</div>`:"");
 }
