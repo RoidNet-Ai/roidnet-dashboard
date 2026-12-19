@@ -11,7 +11,78 @@
  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
  "pending": {
-  "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
-  "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
- }
+  "ar": "أسئلة المتجرين وملف سلامة البيانات جاهزان. نص المتجر غير مولَّد بعد: لا يوجد ملف نص في المستودع.",
+  "en": "store answers and the Data safety CSV are built; the store copy is not generated in the repo yet"
+ },
+ "consoleAnswers": [
+  {
+   "q": "Privacy policy",
+   "ar": "سياسة الخصوصية",
+   "a": "نعم",
+   "links": [
+    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/ar/"
+   ]
+  },
+  {
+   "q": "App access",
+   "ar": "الوصول للتطبيق",
+   "a": "كل الوظائف متاحة بلا تسجيل دخول"
+  },
+  {
+   "q": "Ads",
+   "ar": "الإعلانات",
+   "a": "نعم، يحتوي إعلانات"
+  },
+  {
+   "q": "Content rating",
+   "ar": "تصنيف المحتوى",
+   "a": "كل البنود: لا، إلا الإعلانات: نعم، والمشتريات داخل التطبيق: نعم"
+  },
+  {
+   "q": "Target audience and content",
+   "ar": "الجمهور المستهدف",
+   "a": "18+"
+  },
+  {
+   "q": "News app",
+   "ar": "تطبيق أخبار",
+   "a": "لا"
+  },
+  {
+   "q": "Government app",
+   "ar": "تطبيق حكومي",
+   "a": "لا"
+  },
+  {
+   "q": "Financial features",
+   "ar": "ميزات مالية",
+   "a": "لا"
+  },
+  {
+   "q": "Health apps",
+   "ar": "تطبيقات الصحة",
+   "a": "لا"
+  },
+  {
+   "q": "Advertising ID",
+   "ar": "معرّف الإعلان",
+   "a": "نعم"
+  },
+  {
+   "q": "Photo and video permissions",
+   "ar": "أذونات الصور والفيديو",
+   "a": "لا أذونات مطلوبة"
+  },
+  {
+   "q": "Data safety",
+   "ar": "سلامة البيانات",
+   "a": "يُرفع عبر الـ API، ولا خطوة يدوية"
+  },
+  {
+   "q": "App Privacy (Apple)",
+   "ar": "خصوصية Apple",
+   "a": "معرّفات الجهاز والمشتريات، مرتبطة بك، والتتبع: لا"
+  }
+ ]
 }
