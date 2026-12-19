@@ -476,17 +476,6 @@
   "short": "Twelve weeks of exercises, walking targets and signs after joint surgery."
  },
  {
-  "id": "postpartumrecovery",
-  "ar": "خطة التعافي بعد الولادة",
-  "name": "Postpartum Recovery Plan",
-  "package": "com.roidnet.postpartumrecovery",
-  "version": "1.0.0+1",
-  "icon": "",
-  "current": false,
-  "storeTitle": "Postpartum Recovery Plan",
-  "short": "Twelve weeks after birth or caesarean, with pelvic floor, mood and red flags."
- },
- {
   "id": "quitsmoking",
   "ar": "خطة الإقلاع عن التدخين",
   "name": "Quit Smoking Plan",
@@ -543,25 +532,24 @@
  },
  {
   "id": "attendance",
-  "ar": "سجل الحضور للمعلم",
-  "name": "Attendance Tracker: Teacher",
+  "ar": "حزمة المعلم",
+  "name": "Teacher Kit",
   "package": "com.roidnet.attendance",
   "version": "1.0.0+1",
   "icon": "",
   "current": false,
   "short": "Daily attendance per class, with the rate and the record.",
-  "storeTitle": "Attendance Tracker: Teacher"
- },
- {
-  "id": "lessonplanner",
-  "ar": "مخطط الدروس للمعلم",
-  "name": "Lesson Planner: Teacher",
-  "package": "com.roidnet.lessonplanner",
-  "version": "1.0.0+1",
-  "icon": "",
-  "current": false,
-  "short": "Units, lessons and objectives, planned and exported.",
-  "storeTitle": "Lesson Planner: Teacher"
+  "storeTitle": "Teacher Kit",
+  "merge": {
+   "host": "attendance",
+   "from": [
+    "attendance",
+    "lessonplanner",
+    "seatingplan",
+    "rubricmaker"
+   ],
+   "note": "أربعة تطبيقات في واحد: الحضور وخطة الدرس وخطة الجلوس وشبكة التقييم. الباكج يبقى com.roidnet.attendance، والنص الكامل لـ Teacher Kit لم يصل بعد فوُضع نص الحضور مؤقتًا."
+  }
  },
  {
   "id": "readinglog",
@@ -586,17 +574,6 @@
   "storeTitle": "Vocabulary Notebook: Words"
  },
  {
-  "id": "rubricmaker",
-  "ar": "صانع سلّم التقييم",
-  "name": "Rubric Maker: Marking Grid",
-  "package": "com.roidnet.rubricmaker",
-  "version": "1.0.0+1",
-  "icon": "",
-  "current": false,
-  "short": "Criteria, four bands, and a weighted total you can defend.",
-  "storeTitle": "Rubric Maker: Marking Grid"
- },
- {
   "id": "flashcardmaker",
   "ar": "صانع البطاقات: بناء المجموعات",
   "name": "Flashcard Maker: Deck Builder",
@@ -619,14 +596,21 @@
   "storeTitle": "Citation Builder: Five Styles"
  },
  {
-  "id": "seatingplan",
-  "ar": "خطة الجلوس: الفصل",
-  "name": "Seating Plan: Classroom",
-  "package": "com.roidnet.seatingplan",
-  "version": "1.0.0+1",
+  "id": "pregnancytrackerdaybydaycalculator",
+  "ar": "تطبيق الحمل على المتجر",
+  "name": "Pregnancy app - store name not confirmed",
+  "package": "com.roidnet.pregnancytrackerdaybydaycalculator",
+  "version": "-",
   "icon": "",
-  "current": false,
-  "short": "Drag desks, keep two students apart, see the warnings first.",
-  "storeTitle": "Seating Plan: Classroom"
+  "current": true,
+  "short": "المرحلة الثانية من postpartumrecovery تندمج هنا",
+  "storeTitle": "",
+  "merge": {
+   "host": "pregnancytrackerdaybydaycalculator",
+   "from": [
+    "postpartumrecovery"
+   ],
+   "note": "postpartumrecovery يصبح المرحلة الثانية لهذا التطبيق، بنفس الباكج، فيصل كتحديث للتطبيق الموجود على المتجر. لا ريبو لهذا الباكج في المنظمة، واسمه على المتجر غير مؤكد."
+  }
  }
 ]

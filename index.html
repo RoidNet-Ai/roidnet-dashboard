@@ -45,7 +45,9 @@ dialog::backdrop{background:#0008}.rulesbar{display:flex;align-items:center;gap:
 <script>
 const PREP=["anxietytoolkit","sleepresetcoach","smallbusinessdeductions","freelancecontracts","toddlerspeech","visualschedule","collage.arabic","pelvicfloortrainer","migrainediary","mileagetracker"];
 const CUR=["securityplusprep","budgetplanner","awscloudpractitioner","travel.packinglist","mealplangrocerylist","islamicquiz","walkingplan","home.cleaning.rotation","photo.pdf.scan","bedtimestories","asvabprep","nclexrn","pmpprep","realestateprep","ielts","satprep"];
-const NEW30=["rentledger","renewalguard","homevault","movingday","renovationledger","emergencybinder","coparenting","petrecords","giftplanner","weddingledger","medicationreminder","ibsdiary","tinnitus","diabeticfootcare","bloodpressurelog","kneerehab","postpartumrecovery","quitsmoking","menopausetracker","couchto5k","gradebook","studyplanner","attendance","lessonplanner","readinglog","vocabnotebook","rubricmaker","flashcardmaker","citation","seatingplan"];
+const NEW30=["renovationledger", "petrecords", "weddingledger", "medicationreminder", "ibsdiary", "tinnitus", "diabeticfootcare", "bloodpressurelog", "kneerehab", "quitsmoking", "menopausetracker", "couchto5k", "gradebook", "studyplanner", "attendance", "readinglog", "vocabnotebook", "flashcardmaker", "citation", "pregnancytrackerdaybydaycalculator"];
+const MERGED={"lessonplanner":"attendance","seatingplan":"attendance","rubricmaker":"attendance","postpartumrecovery":"pregnancytrackerdaybydaycalculator"};
+const VERDICT={"renovationledger": "ملاحظة", "petrecords": "موافق", "weddingledger": "موافق", "medicationreminder": "موافق", "ibsdiary": "موافق", "tinnitus": "مرفوض", "diabeticfootcare": "مرفوض", "bloodpressurelog": "مرفوض", "kneerehab": "موافق", "quitsmoking": "مرفوض", "menopausetracker": "موافق", "couchto5k": "مرفوض", "gradebook": "مرفوض", "studyplanner": "مرفوض", "attendance": "موافق", "readinglog": "مرفوض", "vocabnotebook": "مرفوض", "flashcardmaker": "مرفوض", "citation": "ملاحظة", "pregnancytrackerdaybydaycalculator": "إضافة"};
 const G={new:{t:"الجدد",c:"b-new"},done:{t:"منتهي نهائيًا",c:"b-done"},cur:{t:"شغالين عليها حاليًا",c:"b-cur"},prep:{t:"تحضير",c:"b-prep"},rest:{t:"باقي التطبيقات",c:"b-rest"}};
 let apps=[],filter="cur",q="",shown=240;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -56,7 +58,7 @@ function render(){
   .map(([k,t])=>`<button class="fbtn ${filter===k?"on":""}" data-f="${k}">${t} <span class="n">${counts[k]}</span></button>`).join("");
  const list=apps.filter(a=>(filter==="all"||grp(a)===filter)&&(!q||(a.ar+" "+a.name+" "+a.package+" "+a.id).toLowerCase().includes(q)));
  document.getElementById("grid").innerHTML=list.map(a=>{const g=G[grp(a)],suf=a.package.replace(/^com\.roidnet\./,"");
-  return `<article class="card"><span class="badge ${g.c}">${g.t}</span><h2 dir="ltr">${esc(suf)}</h2><div class="ar">${esc(a.ar||a.name)}</div>
+  return `<article class="card"><span class="badge ${g.c}">${g.t}</span><h2 dir="ltr">${esc(suf)}</h2><div class="ar">${esc(a.ar||a.name)}</div>${VERDICT[a.id]?`<div class="ar" style="font-weight:700">${esc(VERDICT[a.id])}</div>`:""}${a.merge?`<div class="ar">${esc(a.merge.note)}</div>`:""}
   <div class="row"><button class="pkg" data-copy="${esc(suf)}" title="نسخ الباكج بدون com.roidnet">${esc(suf)} ⧉</button>
   <a class="open" href="${a.rest?"https://github.com/RoidNet-Ai/"+encodeURIComponent(a.id):"apps/#"+encodeURIComponent(a.id)}" target="_blank" rel="noopener">${a.rest?"الريبو":"صفحته"}</a></div></article>`}).join("");
  document.getElementById("empty").hidden=list.length>0;
@@ -87,5 +89,5 @@ document.getElementById("rulesBtn").onclick=()=>{document.getElementById("rulesD
 document.getElementById("rulesClose").onclick=()=>document.getElementById("rulesDlg").close();
 document.getElementById("rulesEditBtn").onclick=()=>{if(!rulesLoaded)return;const e=document.getElementById("rulesEdit");e.value=document.getElementById("rulesText").textContent;e.hidden=false;document.getElementById("rulesText").hidden=true;document.getElementById("rulesSave").hidden=false};
 document.getElementById("rulesSave").onclick=async()=>{try{await rulesFetch("/api/rules",{method:"PUT",body:JSON.stringify({project:"general",text:document.getElementById("rulesEdit").value})});document.getElementById("rulesText").textContent=document.getElementById("rulesEdit").value;document.getElementById("rulesText").hidden=false;document.getElementById("rulesEdit").hidden=true;document.getElementById("rulesSave").hidden=true}catch(e){alert("تعذر حفظ القواعد")}};
-Promise.all(["apps/data/index.json","apps/data/all.json"].map(u=>fetch(u+"?t="+Date.now()).then(r=>r.json()))).then(([a,b])=>{const seen=new Set();apps=a.concat(b).filter(x=>{const k=x.id||x.package||x.name;if(seen.has(k))return false;seen.add(k);return true});render()});
+Promise.all(["apps/data/index.json","apps/data/all.json"].map(u=>fetch(u+"?t="+Date.now()).then(r=>r.json()))).then(([a,b])=>{const seen=new Set();apps=a.concat(b).filter(x=>!MERGED[x.id]).filter(x=>{const k=x.id||x.package||x.name;if(seen.has(k))return false;seen.add(k);return true});render()});
 </script></body></html>
