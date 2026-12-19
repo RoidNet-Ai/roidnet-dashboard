@@ -51,7 +51,7 @@ let apps=[],filter="new",q="",shown=240;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function grp(a){return NEW30.includes(a.id)?"new":a.rest?"rest":PREP.includes(a.id)?"prep":CUR.includes(a.id)?"cur":"done"}
 function render(){
- const counts={all:apps.length,done:0,cur:0,prep:0,rest:0};apps.forEach(a=>counts[grp(a)]++);
+ const counts={all:apps.length,new:0,done:0,cur:0,prep:0,rest:0};apps.forEach(a=>counts[grp(a)]++);
  document.getElementById("filters").innerHTML=[["new","الثلاثون الجدد"],["cur","شغالين عليها حاليًا"],["prep","تحضير"],["all","الكل"],["done","منتهي نهائيًا"],["rest","باقي التطبيقات"]]
   .map(([k,t])=>`<button class="fbtn ${filter===k?"on":""}" data-f="${k}">${t} <span class="n">${counts[k]}</span></button>`).join("");
  const list=apps.filter(a=>(filter==="all"||grp(a)===filter)&&(!q||(a.ar+" "+a.name+" "+a.package+" "+a.id).toLowerCase().includes(q)));
