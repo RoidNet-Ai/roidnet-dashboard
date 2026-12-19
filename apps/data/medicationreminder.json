@@ -26,11 +26,11 @@
   "apple": {
    "name_en": "Med Reminder & Pill Log",
    "sub_en": "Schedules, late-dose rules",
-   "kw_en": "medication,pill,reminder,dose,schedule,adherence,medicine,log,health",
+   "kw_en": "medication,schedule,adherence,medicine,health,medical,productivity,lifestyle,per,rule,you,can,show",
    "desc_en": "Med Reminder keeps the schedule of each medicine and what happened to each dose.\n\n✅ A schedule per medicine, with the times you actually take it\n✅ A missed-dose rule stored per medicine, shown on the late row when a dose is late\n✅ A dose log: taken, not due yet, missed\n✅ Notes for side effects and a caregiver list\n✅ Works offline, English and Arabic, with no account\n\nThe guide explains the half-way rule and why doubling up is dangerous; the app reminds you of your own rule at the moment it matters.\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "تذكير الدواء وسجل الجرعات",
    "sub_ar": "جداول وقواعد الجرعة الفائتة",
-   "kw_ar": "دواء,حبوب,تذكير,جرعة,جدول,التزام,سجل,صيدلية,صحة",
+   "kw_ar": "دواء,حبوب,جرعة,جدول,التزام,سجل,صيدلية,صحة,الأدوية،,وقاعدة,فائتة,لكل,دواء،,جرعات,تعرضه,على,طبيبك,يحفظ",
    "desc_ar": "تذكير الدواء يحفظ جدول كل دواء وما جرى لكل جرعة.\n\n✅ جدول لكل دواء بالمواعيد التي تتناوله فعلًا\n✅ قاعدة الجرعة الفائتة محفوظة لكل دواء وتظهر في صف الجرعة المتأخرة\n✅ سجل جرعات: أُخذت، لم يحن وقتها، فائتة\n✅ ملاحظات للأعراض الجانبية وقائمة من يعتني بك\n✅ يعمل دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nيشرح الدليل قاعدة المنتصف ولماذا مضاعفة الجرعة خطرة، ويذكّرك التطبيق بقاعدتك في اللحظة التي تهم.\n\nللدعم والاستفسارات: info@roidnet.com"
   }
  },
