@@ -42,3 +42,7 @@ No redesign or extra sections without Muhammad's explicit order.
 The app pages fetch `apps/data/*.json` with a cache key: `DATA_V` in `apps/index.html`. If you edit an app JSON and do not bump `DATA_V`, the page keeps serving the old data from cache and it looks like your change never happened. Bump it by one in the same commit as the data change. GitHub Pages also caches for a few minutes, so allow a minute before concluding anything is broken.
 
 Two more things that bit us: the page heading comes from the app's own `ar` field (not `name`), and the home list comes from `apps/data/index.json`. And `appPrivacy` is read two ways - a copy-paste string and an object with tracking/linked/notLinked - so both shapes are supported; keep whichever one the app already has.
+
+## Data Safety CSV rule (2026-12-19)
+
+For every selected data type, `PSL_DATA_USAGE_EPHEMERAL` must carry an explicit value (`false` for AdMob/RevenueCat-collected types: app interactions, device IDs, crash logs, purchase history). A blank value makes Play Console reject the import with "Response missing for ...:PSL_DATA_USAGE_EPHEMERAL". Validate before publishing: no selected type may have a blank MAYBE_REQUIRED answer.
