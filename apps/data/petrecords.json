@@ -17,7 +17,7 @@
   "play": {
    "title_en": "Pet Records: Health & Costs",
    "short_en": "One health record per pet: next vaccine, medicines, weight and every vet bill.",
-   "full_en": "The vet asks when the last vaccine was and you are not sure. Pet Records keeps it.\n\n✅ Each vaccine with its date and the next one due\n✅ Medicines with dose and schedule\n✅ Weight over time, so a change is visible\n✅ Every vet visit and bill, so the yearly cost is a number\n✅ One record per pet, offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "full_en": "The record your vet clinic cannot hand you: one page per pet with the last vaccine and the next due date, the medicine in use, weight and the date it was taken, every visit, and what the year actually cost. Works offline, in Arabic and English. Booking and refills stay with your clinic's app; this is the copy you keep.\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "سجل الحيوان: الصحة والتكاليف",
    "short_ar": "سجل صحي لكل حيوان: التطعيم القادم والأدوية والوزن وكل فاتورة بيطرية.",
    "full_ar": "يسألك الطبيب البيطري عن آخر تطعيم ولا تتذكر. سجل الحيوان يحفظه.\n\n✅ كل تطعيم بتاريخه وبالموعد القادم\n✅ أدوية بجرعتها ومواعيدها\n✅ الوزن عبر الوقت، فيظهر التغير\n✅ كل زيارة بيطرية وكل فاتورة، فتصبح تكلفة السنة رقمًا\n✅ سجل لكل حيوان، دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
@@ -27,7 +27,7 @@
    "name_en": "Pet Records: Health & Costs",
    "sub_en": "Vaccines, meds, weight, bills",
    "kw_en": "dog,cat,vaccine,vet,medicine,care,lifestyle,medical,productivity,record,medicines,fitness,bill,asks",
-   "desc_en": "The vet asks when the last vaccine was and you are not sure. Pet Records keeps it.\n\n✅ Each vaccine with its date and the next one due\n✅ Medicines with dose and schedule\n✅ Weight over time, so a change is visible\n✅ Every vet visit and bill, so the yearly cost is a number\n✅ One record per pet, offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "desc_en": "The record your vet clinic cannot hand you: one page per pet with the last vaccine and the next due date, the medicine in use, weight and the date it was taken, every visit, and what the year actually cost. Works offline, in Arabic and English. Booking and refills stay with your clinic's app; this is the copy you keep.\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "سجل الحيوان: الصحة والتكاليف",
    "sub_ar": "تطعيمات وأدوية ووزن وفواتير",
    "kw_ar": "حيوان,قطة,كلب,تطعيم,بيطري,صحة,وزن,دواء,رعاية,صحي,لكل,التطعيم,القادم,والأدوية,والوزن,وكل,فاتورة",

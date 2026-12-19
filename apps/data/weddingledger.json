@@ -17,7 +17,7 @@
   "play": {
    "title_en": "Wedding Ledger: Budget",
    "short_en": "Every wedding cost with its deposit date, plus a cost per guest that updates.",
-   "full_en": "Weddings overspend in deposits, not in flowers. Wedding Ledger keeps every cost with its due date and its payment state.\n\n✅ Each cost with the deposit date and what is still owed\n✅ A guest list, and a cost per guest that updates as the list changes\n✅ Committed total against your budget, so the number is never a surprise\n✅ Export the ledger when the last invoice arrives\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "full_en": "The money side of a wedding, and only the money: every cost with its deposit date, what is paid, what is still owed, the next payment due, and a cost per guest that updates as the list changes. No marketplace, no vendor steering, nothing to sign up for. Works offline, in Arabic and English.\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "دفتر الزفاف: الميزانية",
    "short_ar": "كل تكلفة زفاف بتاريخ تأمينها، وتكلفة للضيف تتحدث مع القائمة.",
    "full_ar": "الزفاف يتجاوز الميزانية في التأمينات لا في الورد. دفتر الزفاف يحفظ كل تكلفة بتاريخها وحالة دفعها.\n\n✅ كل تكلفة بتاريخ تأمينها وما بقي منها\n✅ قائمة مدعوين وتكلفة للضيف تتحدث مع تغير القائمة\n✅ مجموع الملتزم به مقابل ميزانيتك، فلا يفاجئك الرقم\n✅ تصدير الدفتر عند وصول آخر فاتورة\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
@@ -27,7 +27,7 @@
    "name_en": "Wedding Ledger: Budget",
    "sub_en": "Deposits and cost per guest",
    "kw_en": "guests,deposit,vendor,planner,bride,list,lifestyle,shopping,finance,productivity,date,plus,updates",
-   "desc_en": "Weddings overspend in deposits, not in flowers. Wedding Ledger keeps every cost with its due date and its payment state.\n\n✅ Each cost with the deposit date and what is still owed\n✅ A guest list, and a cost per guest that updates as the list changes\n✅ Committed total against your budget, so the number is never a surprise\n✅ Export the ledger when the last invoice arrives\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "desc_en": "The money side of a wedding, and only the money: every cost with its deposit date, what is paid, what is still owed, the next payment due, and a cost per guest that updates as the list changes. No marketplace, no vendor steering, nothing to sign up for. Works offline, in Arabic and English.\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "دفتر الزفاف: الميزانية",
    "sub_ar": "تأمينات ومدعوون وتكلفة الضيف",
    "kw_ar": "زفاف,ميزانية,مدعوون,تأمين,مورد,تخطيط,عروس,تكلفة,قائمة,بتاريخ,تأمينها،,للضيف,تتحدث,القائمة,يتجاوز",
