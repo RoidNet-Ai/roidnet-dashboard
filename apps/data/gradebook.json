@@ -26,7 +26,7 @@
   "apple": {
    "name_en": "Gradebook: Teacher Grades",
    "sub_en": "Students, weights, averages",
-   "kw_en": "class,weighted,average,marks,school,education,productivity,teaching,business,assignments,and,with",
+   "kw_en": "class,weighted,average,marks,school,education,productivity,teaching,business,assignments,export",
    "desc_en": "Gradebook records a score against a student and an assignment, weights each assignment by category, and turns the records into numbers you can defend.\n\n✅ Students and assignments, with a weight per category\n✅ A weighted average per student and a class average\n✅ An export for the school office\n✅ Built for the teacher with five classes and a spreadsheet\n✅ Offline, English and Arabic, no account, no student logins\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "دفتر الدرجات للمعلم",
    "sub_ar": "طلاب وأوزان ومتوسطات",
