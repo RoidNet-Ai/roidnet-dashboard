@@ -89,5 +89,76 @@
   ],
   "note_ar": "أربعة تطبيقات في واحد: الحضور وخطة الدرس وخطة الجلوس وشبكة التقييم. النص على البطاقة هو نص حقيبة المعلم.",
   "note_ltr": "com.roidnet.attendance | lessonplanner + seatingplan + rubricmaker"
- }
+ },
+ "consoleAnswers": [
+  {
+   "q": "Privacy policy",
+   "ar": "سياسة الخصوصية",
+   "a": "نعم",
+   "links": [
+    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/ar/"
+   ]
+  },
+  {
+   "q": "App access",
+   "ar": "الوصول للتطبيق",
+   "a": "كل الوظائف متاحة بلا تسجيل دخول"
+  },
+  {
+   "q": "Ads",
+   "ar": "الإعلانات",
+   "a": "نعم، يحتوي إعلانات"
+  },
+  {
+   "q": "Content rating",
+   "ar": "تصنيف المحتوى",
+   "a": "كل البنود: لا، إلا الإعلانات: نعم، والمشتريات داخل التطبيق: نعم"
+  },
+  {
+   "q": "Target audience and content",
+   "ar": "الجمهور المستهدف",
+   "a": "18+"
+  },
+  {
+   "q": "News app",
+   "ar": "تطبيق أخبار",
+   "a": "لا"
+  },
+  {
+   "q": "Government app",
+   "ar": "تطبيق حكومي",
+   "a": "لا"
+  },
+  {
+   "q": "Financial features",
+   "ar": "ميزات مالية",
+   "a": "لا"
+  },
+  {
+   "q": "Health apps",
+   "ar": "تطبيقات الصحة",
+   "a": "لا"
+  },
+  {
+   "q": "Advertising ID",
+   "ar": "معرّف الإعلان",
+   "a": "نعم"
+  },
+  {
+   "q": "Photo and video permissions",
+   "ar": "أذونات الصور والفيديو",
+   "a": "لا أذونات مطلوبة"
+  },
+  {
+   "q": "Data safety",
+   "ar": "سلامة البيانات",
+   "a": "يُرفع عبر الـ API، ولا خطوة يدوية"
+  },
+  {
+   "q": "App Privacy (Apple)",
+   "ar": "خصوصية Apple",
+   "a": "معرّفات الجهاز والمشتريات، مرتبطة بك، والتتبع: لا"
+  }
+ ]
 }
