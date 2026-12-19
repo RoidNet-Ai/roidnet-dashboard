@@ -1,8 +1,8 @@
 {
  "id": "weddingledger",
- "name": "Wedding Ledger: Budget & Guests",
- "ar": "دفتر الزفاف: الميزانية والمدعوون",
- "storeTitle": "Wedding Ledger: Budget & Guests",
+ "name": "Wedding Ledger: Budget",
+ "ar": "دفتر الزفاف: الميزانية",
+ "storeTitle": "Wedding Ledger: Budget",
  "package": "com.roidnet.weddingledger",
  "bundle": "com.roidnet.weddingledger",
  "version": "1.0.0+1",
@@ -15,20 +15,20 @@
  "short": "Every cost, every deposit, and what is still unpaid",
  "listing": {
   "play": {
-   "title_en": "Wedding Ledger: Budget & Guests",
+   "title_en": "Wedding Ledger: Budget",
    "short_en": "Every cost, every deposit, and what is still unpaid",
    "full_en": "The money side of a wedding, and only the money: every cost with its deposit date, what is paid, what is still owed, the next payment due, and a cost per guest that updates as the list changes. No marketplace, no vendor steering, nothing to sign up for. Works offline, in Arabic and English.\n\nFor support and inquiries: info@roidnet.com",
-   "title_ar": "دفتر الزفاف: الميزانية والمدعوون",
+   "title_ar": "دفتر الزفاف: الميزانية",
    "short_ar": "كل تكلفة وكل عربون وما لم يُدفع بعد",
    "full_ar": "الجانب المالي من الزفاف، وهو فقط: كل تكلفة مع موعد عربونها، وما دُفع، وما بقي، والدفعة القادمة، وتكلفة الضيف الواحد التي تتغير مع تغير القائمة. لا سوق ولا توجيه إلى موردين، ولا حساب تسجّل فيه. يعمل دون إنترنت، بالعربية والإنجليزية.\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Lifestyle,Shopping,Finance,Productivity"
   },
   "apple": {
-   "name_en": "Wedding Ledger: Budget & Guests",
+   "name_en": "Wedding Ledger: Budget",
    "sub_en": "Deposits and cost per guest",
    "kw_en": "guests,deposit,vendor,planner,bride,list,lifestyle,shopping,finance,productivity,date,plus,updates",
    "desc_en": "The money side of a wedding, and only the money: every cost with its deposit date, what is paid, what is still owed, the next payment due, and a cost per guest that updates as the list changes. No marketplace, no vendor steering, nothing to sign up for. Works offline, in Arabic and English.\n\nFor support and inquiries: info@roidnet.com",
-   "name_ar": "دفتر الزفاف: الميزانية والمدعوون",
+   "name_ar": "دفتر الزفاف: الميزانية",
    "sub_ar": "تأمينات ومدعوون وتكلفة الضيف",
    "kw_ar": "زفاف,ميزانية,مدعوون,تأمين,مورد,تخطيط,عروس,تكلفة,قائمة,بتاريخ,تأمينها،,للضيف,تتحدث,القائمة,يتجاوز",
    "desc_ar": "الجانب المالي من الزفاف، وهو فقط: كل تكلفة مع موعد عربونها، وما دُفع، وما بقي، والدفعة القادمة، وتكلفة الضيف الواحد التي تتغير مع تغير القائمة. لا سوق ولا توجيه إلى موردين، ولا حساب تسجّل فيه. يعمل دون إنترنت، بالعربية والإنجليزية.\n\nللدعم والاستفسارات: info@roidnet.com",
