@@ -47,55 +47,45 @@
  "playAnswers": [
   {
    "key": "ads",
-   "value": "Yes",
-   "note": "Google AdMob with the app's own unit ids: banner, interstitial, app-open, native and rewarded. The UMP consent form and the iOS tracking prompt (ATT) run before the ads SDK starts; Pro removes all ads."
+   "value": "Yes"
   },
   {
    "key": "purchases",
-   "value": "Yes",
-   "note": "One-time unlock only: pro_lifetime, plus the discount offer after the first paywall closes (Play pro_lifetime_discount, Apple pro_lifetime_offer). purchases_flutter (RevenueCat), entitlement pro. No subscription."
+   "value": "Yes"
   },
   {
    "key": "targetAudience",
-   "value": "18+",
-   "note": "Adult self-help tool: no account, no user-generated content, no social features."
+   "value": "18+"
   },
   {
    "key": "contentRating",
-   "value": "Everyone / PEGI 3 expected",
-   "note": "No violence, gambling, user content or unrestricted web."
+   "value": "Everyone / PEGI 3 expected"
   },
   {
    "key": "dataSafety",
-   "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs and App activity (ad interactions) collected and shared with Google for advertising (AdMob). Lesson progress, check-ins and thought records stay on the device. Encrypted in transit: Yes. No account.",
-   "note": "Matches apps/data-safety/anxietytoolkit.csv and the shipped AdMob + RevenueCat code."
+   "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs and App activity (ad interactions) collected and shared with Google for advertising (AdMob). Lesson progress, check-ins and thought records stay on the device. Encrypted in transit: Yes. No account."
   },
   {
    "key": "access",
-   "value": "Some functionality is restricted",
-   "note": "All tools and 4 free lessons per stage (32 of the 88) open without payment; the remaining lessons need Pro or a rewarded ad, which opens one named lesson."
+   "value": "Some functionality is restricted"
   },
   {
    "key": "notifications",
-   "value": "No",
-   "note": "No notification permission and no local or push notifications; this build has no reminders."
+   "value": "No"
   },
   {
    "key": "financialFeatures",
-   "value": "No — my app doesn't provide any financial features",
-   "note": "Google asks this of every app. This app does not lend, bank, transfer money, trade or insure."
+   "value": "No — my app doesn't provide any financial features"
   }
  ],
  "appleAnswers": [
   {
    "key": "ageRating",
-   "value": "12+",
-   "note": "Live ASC read-back 2026-12-19: TWELVE_PLUS. Advertising Yes; Health or wellness topics Yes; Medical or treatment information Infrequent or mild (CBT self-help skills, with a \"not therapy, does not diagnose\" disclaimer); every other item None/No."
+   "value": "12+"
   },
   {
    "key": "encryption",
-   "value": "No",
-   "note": "No non-exempt encryption: standard HTTPS only (store, RevenueCat, AdMob)."
+   "value": "No"
   }
  ],
  "appPrivacy": {
@@ -110,7 +100,6 @@
   "notLinked": [
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Matches PrivacyInfo.xcprivacy in the shipped build (NSPrivacyTracking=true, googleads domains) and the ATT prompt in lib/core/ads/ads_init.dart. Refusing tracking keeps every part of the app working and serves non-personalised ads. No account, no analytics or crash SDK; entries stay on the device.",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 box):\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/anxietytoolkit.csv",

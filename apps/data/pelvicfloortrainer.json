@@ -57,55 +57,45 @@
  "playAnswers": [
   {
    "key": "ads",
-   "value": "Yes",
-   "note": "Google AdMob in the free tier only: banner above the bottom bar outside sessions, interstitial after a completed session, app-open on warm resume, native labelled Ad in the programme list, rewarded to open one week. Never inside a session or the symptom log. UMP consent and iOS ATT run before ads; Pro removes all ads."
+   "value": "Yes"
   },
   {
    "key": "purchases",
-   "value": "Yes",
-   "note": "RevenueCat entitlement pro: pro_weekly, pro_monthly, pro_yearly with 7-day trial, pro_yearly_discount, pro_lifetime and pro_lifetime_discount. Every plan unlocks weeks 3-12 and the report and removes ads; discount products show only after the first paywall closes."
+   "value": "Yes"
   },
   {
    "key": "targetAudience",
-   "value": "18+",
-   "note": "Adult health programme; no account, no social features, no user-generated content."
+   "value": "18+"
   },
   {
    "key": "contentRating",
-   "value": "Answer questionnaire truthfully",
-   "note": "No violence, gambling, user content or unrestricted web; health/wellness exercise content with a symptom log; ads and purchases present. Do not pre-claim a rating the console has not computed."
+   "value": "Answer questionnaire truthfully"
   },
   {
    "key": "dataSafety",
-   "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs and App activity (ad interactions) collected and shared with Google for advertising (AdMob). Sessions, the symptom log and reminders stay on the device. Encrypted in transit: Yes. No account.",
-   "note": "Matches apps/data-safety/pelvicfloortrainer.csv and the shipped AdMob + RevenueCat code."
+   "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs and App activity (ad interactions) collected and shared with Google for advertising (AdMob). Sessions, the symptom log and reminders stay on the device. Encrypted in transit: Yes. No account."
   },
   {
    "key": "access",
-   "value": "Some functionality is restricted",
-   "note": "Weeks 1-2, a daily beginner session, reminders, the symptom log and basic progress are free without an account. Weeks 3-12 and the report need Pro or a rewarded video opening one week for 7 days. No login exists."
+   "value": "Some functionality is restricted"
   },
   {
    "key": "notifications",
-   "value": "Yes",
-   "note": "Local session reminders scheduled on the phone itself; no push service."
+   "value": "Yes"
   },
   {
    "key": "financialFeatures",
-   "value": "No — my app doesn't provide any financial features",
-   "note": "Google asks this of every app. This app does not lend, bank, transfer money, trade or insure."
+   "value": "No — my app doesn't provide any financial features"
   }
  ],
  "appleAnswers": [
   {
    "key": "ageRating",
-   "value": "13+",
-   "note": "Advertising Yes; Health or wellness topics Yes; Medical or treatment information Infrequent or Mild (NICE NG123 training dose and symptom log, behind a not-a-medical-device screen); every other item None/No. Apple computes 13+."
+   "value": "13+"
   },
   {
    "key": "encryption",
-   "value": "No",
-   "note": "No non-exempt encryption: standard HTTPS only (store, RevenueCat, AdMob). ITSAppUsesNonExemptEncryption=false is set in Info.plist."
+   "value": "No"
   }
  ],
  "appPrivacy": {
@@ -120,7 +110,6 @@
   "notLinked": [
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Matches PrivacyInfo.xcprivacy in the shipped build (NSPrivacyTracking=true, googleads domains) and the ATT prompt before UMP/ads. Refusing tracking keeps every part of the app working and serves non-personalised ads. No account, no analytics or crash SDK; sessions and the symptom log stay on the device.",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 box):\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/pelvicfloortrainer.csv",

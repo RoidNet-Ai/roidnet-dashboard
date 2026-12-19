@@ -48,60 +48,49 @@
  "playAnswers": [
   {
    "key": "ads",
-   "value": "Yes",
-   "note": "google_mobile_ads 9.2.0 with UMP consent first. Banner, interstitial, app-open, native and rewarded units exist for both platforms; the AdMob app id and units are supplied at build time from the CI ADMOB_* values, so a build without them shows no ads. Pro removes every ad."
+   "value": "Yes"
   },
   {
    "key": "purchases",
-   "value": "Yes",
-   "note": "purchases_flutter 12 (RevenueCat), entitlement pro, anonymous app user id. pro_yearly and pro_lifetime, plus pro_yearly_discount and pro_lifetime_discount in the discount offering; the RevenueCat SDK keys ship inside the app. Prices live in Play Console and App Store Connect."
+   "value": "Yes"
   },
   {
    "key": "targetAudience",
-   "value": "18+",
-   "note": "A US tax reference and calculator for small-business owners: no account, no user-generated content, no social features."
+   "value": "18+"
   },
   {
    "key": "contentRating",
-   "value": "Everyone / PEGI 3 expected",
-   "note": "No violence, gambling, user content or unrestricted web; outside links open in the browser."
+   "value": "Everyone / PEGI 3 expected"
   },
   {
    "key": "dataSafety",
-   "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs, app interactions, crash logs, diagnostics and approximate location (from the IP address) collected and shared with Google for advertising and analytics (AdMob). Encrypted in transit: Yes. No account.",
-   "note": "Read from the shipped code 2026-12-18: google_mobile_ads with UMP consent, purchases_flutter anonymous, no account and no analytics or crash SDK of our own; the deduction library, notes and progress stay on the phone. Matches apps/data-safety/smallbusinessdeductions.csv."
+   "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs, app interactions, crash logs, diagnostics and approximate location (from the IP address) collected and shared with Google for advertising and analytics (AdMob). Encrypted in transit: Yes. No account."
   },
   {
    "key": "access",
-   "value": "Some functionality is restricted",
-   "note": "No sign-in and no account. The first 35% of each deduction family opens free; the rest needs Pro, or a rewarded ad that opens one deduction."
+   "value": "Some functionality is restricted"
   },
   {
    "key": "notifications",
-   "value": "No",
-   "note": "No notification permission and no local or push notifications in the code."
+   "value": "No"
   },
   {
    "key": "healthApps",
-   "value": "No",
-   "note": "A US tax reference for small businesses: no health content and no health data."
+   "value": "No"
   },
   {
    "key": "financialFeatures",
-   "value": "No — my app doesn't provide any financial features",
-   "note": "Google asks this of every app. It does not lend, bank, transfer money, trade or insure; the calculators only estimate a deduction and the quarterly set-aside."
+   "value": "No — my app doesn't provide any financial features"
   }
  ],
  "appleAnswers": [
   {
    "key": "ageRating",
-   "value": "4+",
-   "note": "Advertising declared Yes (banner, interstitial, app-open, native and rewarded in the free version); every content descriptor None/No; no health or medical content. Apple computes 4+."
+   "value": "4+"
   },
   {
    "key": "encryption",
-   "value": "No",
-   "note": "No non-exempt encryption: standard HTTPS only (store, RevenueCat, AdMob). Info.plist does not set ITSAppUsesNonExemptEncryption, so answer No at the export-compliance prompt."
+   "value": "No"
   }
  ],
  "appPrivacy": {
@@ -117,7 +106,6 @@
    "Product Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "⚠ Before you paste: the iOS privacy manifest still declares tracking (NSPrivacyTracking=true, three tracking types, Google's tracking domains) while the app never asks for ATT, so the manifest and these answers disagree until the manifest is corrected or an ATT prompt is added. Read from the code 2026-12-18: AdMob behind UMP consent only, so ads are non-personalised; RevenueCat keeps an anonymous entitlement; no analytics or crash SDK of our own; the library and progress stay on the device.",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Ads are non-personalised on iOS: no tracking prompt, no advertising identifier.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/smallbusinessdeductions.csv",

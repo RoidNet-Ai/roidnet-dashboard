@@ -61,50 +61,41 @@
   },
   {
    "key": "notifications",
-   "value": "Yes",
-   "note": "Local bedtime reminders; rescheduled after reboot."
+   "value": "Yes"
   }
  ],
  "appleAnswers": [
   {
    "key": "ageRating",
-   "value": "4+",
-   "note": "FOUR_PLUS live, advertising=true, kidsAgeBand=null - not Kids Category (run 49609149411). Category EDUCATION primary."
+   "value": "4+"
   },
   {
    "key": "encryption",
-   "value": "No",
-   "note": "ITSAppUsesNonExemptEncryption = false."
+   "value": "No"
   },
   {
    "key": "copyright",
-   "value": "2026 ROID GRUP E-TICARET LIMITED SIRKETI",
-   "note": "Present live on version 1.0, verified run 49555086356."
+   "value": "2026 ROID GRUP E-TICARET LIMITED SIRKETI"
   },
   {
    "key": "releaseType",
-   "value": "MANUAL",
-   "note": "Changed AFTER_APPROVAL -> MANUAL run 49555080001; release after approval is Muhammad decision."
+   "value": "MANUAL"
   },
   {
    "key": "availability",
-   "value": "175/175 territories",
-   "note": "appAvailability created run 49555080001 (201), availableInNewTerritories=true, TUR+USA available. Free app price schedule set 201."
+   "value": "175/175 territories"
   },
   {
    "key": "category",
-   "value": "Education (primary), no secondary",
-   "note": "Primary category was empty live; set EDUCATION run 49555086356."
+   "value": "Education (primary), no secondary"
   },
   {
    "key": "review",
-   "value": "Filled",
-   "note": "Review notes rewritten 2026-12-15 evening (not a kids app, Arabic only, 5 ad formats, Pro removes ads) in repo PR #9 and applied via ASC API; contact info@roidnet.com +905510185488, no demo account."
+   "value": "Filled"
   },
   {
    "key": "appPrivacy",
-   "value": "Tracking: Device ID (AdMob)",
-   "note": "General audience like other apps: tracking Device ID Third-Party Advertising with ATT; linked Purchase; not linked Coarse Location/Advertising Data/Product Interaction/Crash Data. Questionnaire has no API - paste-ready below."
+   "value": "Tracking: Device ID (AdMob)"
   }
  ],
  "playUploadNote": "يوثّق RELEASE.md بناء ملف AAB موقّع من خلال سير عمل الإصدار. لم يُتحقق هنا من وجود ملف رفع جاهز أو سجل على Google Play.",
@@ -127,7 +118,6 @@
    "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Verified 2026-12-16 against code: iOS non-personalised ads on every request, no ATT; RevenueCat anonymous (no logIn/attributes); PrivacyInfo NSPrivacyTracking=false.",
   "sourceCommit": "verified 2026-12-16 (dashboard audit)",
   "paste": "App Store Connect > Apps > Bedtime Stories in Arabic > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },

@@ -48,55 +48,45 @@
  "playAnswers": [
   {
    "key": "ads",
-   "value": "Yes",
-   "note": "Google AdMob with the app's own unit ids: banner, interstitial, app-open, native and rewarded. The UMP consent form and the iOS tracking prompt (ATT) run before the ads SDK starts; Pro removes all ads."
+   "value": "Yes"
   },
   {
    "key": "purchases",
-   "value": "Yes",
-   "note": "purchases_flutter (RevenueCat), entitlement pro. Subscriptions pro_weekly 4.99, pro_monthly 12.99 and pro_yearly 39.99 USD, one-time pro_lifetime 49.99 USD, and the discount ids pro_yearly_discount 24.99 and pro_lifetime_discount 29.99 shown after the first paywall closes. Apple carries the lifetime discount as pro_lifetime_offer."
+   "value": "Yes"
   },
   {
    "key": "targetAudience",
-   "value": "18+",
-   "note": "Adult sleep programme: no account, no user-generated content, no social features."
+   "value": "18+"
   },
   {
    "key": "contentRating",
-   "value": "Everyone / PEGI 3 expected",
-   "note": "No violence, gambling, user content or unrestricted web."
+   "value": "Everyone / PEGI 3 expected"
   },
   {
    "key": "dataSafety",
-   "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs and App activity (ad interactions) collected and shared with Google for advertising (AdMob). The sleep diary, the sleep window and progress stay on the device. Encrypted in transit: Yes. No account.",
-   "note": "Matches apps/data-safety/sleepresetcoach.csv and the shipped AdMob + RevenueCat code."
+   "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs and App activity (ad interactions) collected and shared with Google for advertising (AdMob). The sleep diary, the sleep window and progress stay on the device. Encrypted in transit: Yes. No account."
   },
   {
    "key": "access",
-   "value": "Some functionality is restricted",
-   "note": "The diary, the sleep window, the facts and 28 of the 78 lessons are free; the rest need Pro or a rewarded ad, which opens one more lesson."
+   "value": "Some functionality is restricted"
   },
   {
    "key": "notifications",
-   "value": "No",
-   "note": "No notification permission and no local or push notifications; this build has no bedtime reminders."
+   "value": "No"
   },
   {
    "key": "financialFeatures",
-   "value": "No — my app doesn't provide any financial features",
-   "note": "Google asks this of every app. This app does not lend, bank, transfer money, trade or insure."
+   "value": "No — my app doesn't provide any financial features"
   }
  ],
  "appleAnswers": [
   {
    "key": "ageRating",
-   "value": "13+",
-   "note": "Advertising Yes; Health or wellness topics Yes; Medical or treatment information Infrequent (CBT-I education with cautions and a \"not medical advice\" disclaimer); every other item None/No. Apple computes 13+."
+   "value": "13+"
   },
   {
    "key": "encryption",
-   "value": "No",
-   "note": "No non-exempt encryption: standard HTTPS only (store, RevenueCat, AdMob)."
+   "value": "No"
   }
  ],
  "appPrivacy": {
@@ -111,7 +101,6 @@
   "notLinked": [
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Matches PrivacyInfo.xcprivacy in the shipped build (NSPrivacyTracking=true, googleads domains) and the ATT prompt in lib/core/ads/ads_init.dart. Refusing tracking keeps every part of the app working and serves non-personalised ads. No account, no analytics or crash SDK; the diary stays on the device.",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 box):\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/sleepresetcoach.csv",

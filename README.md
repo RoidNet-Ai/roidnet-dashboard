@@ -8,14 +8,18 @@ Every current and future app page uses exactly this shape, verified and correcte
 against the app code, both stores, and the RoidNet skills before publishing.
 No redesign or extra sections without Muhammad's explicit order.
 
-- One concise page, only the information needed for store work, everything
-  copyable in one tap, no wasted space. No AdMob units, prices, or status blocks.
+- One concise page, only what Muhammad must copy/paste by hand, everything
+  copyable in one tap, no wasted space. No AdMob units, prices, or status
+  blocks. No automatic-item lines, no on-me/on-you text, and no explanatory
+  notes anywhere on the page (Muhammad, 2026-12-19: «احذف كل العلاك المصدي
+  علي وعليك وما شابه اريد بس ما يلزمني فقط لا تكتب ملاحظات لا فائدة
+  منها») — answer values only, no `note`/`confirm` text under them.
 - Compact sticky header: one title row (back link + app name) plus a slim
   nav (الأساسية / Apple / Google Play). No tall reserved/floating header space.
 - الأساسية (basic): the app's English store name first (copyable by tap,
   like every field), then privacy policy URL, Terms URL, full package,
-  package without `com.roidnet.`, and one line: «سلامة البيانات وبيانات
-  التواصل: آلي عبر API — لا عمل عليك». No Data Safety CSV download on the
+  package without `com.roidnet.`. No automatic-item line and no Data Safety
+  CSV download on the
   page (Muhammad, 2026-12-19): Data Safety is submitted via the Play
   Developer API `POST applications/{packageName}/dataSafety`
   (`safetyLabels`=CSV, write-only, HTTP 204 is the proof) and contact
@@ -36,27 +40,25 @@ No redesign or extra sections without Muhammad's explicit order.
   copyright, review contact + notes, listing texts, images, Header/Search,
   products, prices, availability, release type, submission/release and
   ratings are done via ASC API/CI (inventory: skills
-  `flutter/reference/ios-compliance.md` STEP 9, verified 2026-12-19); the
-  page carries one line «آلي عبر API — لا عمل عليك: …» instead of manual
-  instructions/copy blocks for them (no age-rating/encryption/review/
-  copyright/availability/category answers, no Apple listing-text copy
-  section). Manual (no API) only, stated in one line: publish App Privacy,
-  China SECURITY/AIGENERATE compliance, medical-device declaration when
-  required, Resolution Center replies, create the app record,
-  DSA/agreements/taxes/banking, keys/certificates. App Privacy answers stay
-  as numbered colored cards grouped Tracking / Linked / Not linked;
-  purposes amber, Linked blue/gray, Tracking Yes green / No red; copy per
-  item, exact path + Save then Publish steps. Never an all-in-one text
-  block. Per-app manual blockers (`appleAnswers` keys `appPrivacyBlocker`,
-  `chinaCompliance`, `medicalDevice`, `resolutionCenter`) stay copyable
-  with their ready answer; every other `appleAnswers` key is automatic and
-  filtered out by the renderer.
+  `flutter/reference/ios-compliance.md` STEP 9, verified 2026-12-19) and are
+  simply not shown — no automatic-item line, no manual instructions/copy
+  blocks for them (no age-rating/encryption/review/copyright/availability/
+  category answers, no Apple listing-text copy section). Shown only: the
+  App Privacy cards, China SECURITY/AIGENERATE compliance and the
+  medical-device declaration when required, each as a copyable answer with
+  no note under it. App Privacy answers stay as numbered colored cards
+  grouped Tracking / Linked / Not linked; purposes amber, Linked blue/gray,
+  Tracking Yes green / No red; copy per item, then Save then Publish. Never
+  an all-in-one text block. Per-app manual answers (`appleAnswers` keys
+  `chinaCompliance`, `medicalDevice`, `resolutionCenter`) stay copyable;
+  every other `appleAnswers` key is automatic and filtered out by the
+  renderer.
 - Google Play (Muhammad, 2026-12-19): proven-automatic items are never shown
   as manual work — Data Safety, contact details, listing texts, images,
-  products, prices, upload, release and send-for-review are done via API/CI;
-  the page carries one line «آلي عبر API — لا عمل عليك: …» instead of manual
+  products, prices, upload, release and send-for-review are done via API/CI
+  and are simply not shown — no automatic-item line, no manual
   instructions/copy blocks for them (no Play listing-text copy section, no
-  Data Safety / purchases / notifications answers). Manual (no API) only:
+  Data Safety / purchases / notifications answers, no notes). Shown only:
   create the record, privacy policy URL, ads declaration, advertising ID,
   app access, content rating, target audience, health/financial declarations
   when required, category + tags, first-publish countries. Type + category on
