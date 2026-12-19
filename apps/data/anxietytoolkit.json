@@ -89,8 +89,8 @@
  "appleAnswers": [
   {
    "key": "ageRating",
-   "value": "13+",
-   "note": "Advertising Yes; Health or wellness topics Yes; Medical or treatment information Infrequent (CBT self-help skills, with a \"not therapy, does not diagnose\" disclaimer); every other item None/No. Apple computes 13+."
+   "value": "12+",
+   "note": "Live ASC read-back 2026-12-19: TWELVE_PLUS. Advertising Yes; Health or wellness topics Yes; Medical or treatment information Infrequent or mild (CBT self-help skills, with a \"not therapy, does not diagnose\" disclaimer); every other item None/No."
   },
   {
    "key": "encryption",
