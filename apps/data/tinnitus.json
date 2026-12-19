@@ -11,7 +11,12 @@
  "playType": "App",
  "playCat": "Medical",
  "appleCat": "Medical",
- "tags": "Medical,Health & Fitness,Sleep,Lifestyle",
+ "tags": [
+  "Medical",
+  "Health & Fitness",
+  "Sleep",
+  "Lifestyle"
+ ],
  "short": "Sound enrichment, attention training, sleep and an audiology record.",
  "listing": {
   "play": {
@@ -66,5 +71,13 @@
    "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
   ],
   "note": "هذه الإجابات مكتوبة للتطبيق كما سيكون: SDK الإعلانات والمشتريات يُضاف اليوم؛ النسخة الحالية في المستودع لا تحملهما بعد، فأعد التحقق عند البناء."
+ },
+ "appPrivacy": {
+  "tracking": [],
+  "linked": [
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: Yes | Tracking: No",
+   "Purchases | Purposes: App Functionality | Linked to you: Yes | Tracking: No"
+  ],
+  "notLinked": []
  }
 }

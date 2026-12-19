@@ -11,7 +11,12 @@
  "playType": "App",
  "playCat": "Medical",
  "appleCat": "Health & Fitness",
- "tags": "Medical,Health & Fitness,Lifestyle,Education",
+ "tags": [
+  "Medical",
+  "Health & Fitness",
+  "Lifestyle",
+  "Education"
+ ],
  "short": "Record flushes, sleep and mood, and understand what the guidance says about HRT.",
  "listing": {
   "play": {
@@ -72,5 +77,13 @@
   "proposed": "Menopause Symptom Diary",
   "taken": "Menopause Symptom Tracker",
   "store": "متجر آبل، السعودية والولايات المتحدة"
+ },
+ "appPrivacy": {
+  "tracking": [],
+  "linked": [
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: Yes | Tracking: No",
+   "Purchases | Purposes: App Functionality | Linked to you: Yes | Tracking: No"
+  ],
+  "notLinked": []
  }
 }

@@ -11,7 +11,12 @@
  "playType": "App",
  "playCat": "House & Home",
  "appleCat": "Finance",
- "tags": "House & Home,Finance,Productivity,Business",
+ "tags": [
+  "House & Home",
+  "Finance",
+  "Productivity",
+  "Business"
+ ],
  "short": "Every quote, payment and change order in one place",
  "listing": {
   "play": {
@@ -74,5 +79,13 @@
   "proposed": "Renovation Budget Ledger",
   "taken": "Renovation Ledger: Budget",
   "store": "متجر آبل، السعودية والولايات المتحدة"
+ },
+ "appPrivacy": {
+  "tracking": [],
+  "linked": [
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: Yes | Tracking: No",
+   "Purchases | Purposes: App Functionality | Linked to you: Yes | Tracking: No"
+  ],
+  "notLinked": []
  }
 }

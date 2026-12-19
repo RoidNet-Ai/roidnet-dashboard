@@ -11,7 +11,12 @@
  "playType": "App",
  "playCat": "Lifestyle",
  "appleCat": "Lifestyle",
- "tags": "Lifestyle,Shopping,Finance,Productivity",
+ "tags": [
+  "Lifestyle",
+  "Shopping",
+  "Finance",
+  "Productivity"
+ ],
  "short": "Every cost, every deposit, and what is still unpaid",
  "listing": {
   "play": {
@@ -68,5 +73,13 @@
   ],
   "note": "الـ SDK موجود في التطبيق والوحدات تُحقن وقت البناء؛ لا وحدة اليوم فلا يطلب إعلانًا في هذه النسخة."
  },
- "fam": "A"
+ "fam": "A",
+ "appPrivacy": {
+  "tracking": [],
+  "linked": [
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: Yes | Tracking: No",
+   "Purchases | Purposes: App Functionality | Linked to you: Yes | Tracking: No"
+  ],
+  "notLinked": []
+ }
 }

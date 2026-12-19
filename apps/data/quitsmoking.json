@@ -11,7 +11,12 @@
  "playType": "App",
  "playCat": "Health & Fitness",
  "appleCat": "Health & Fitness",
- "tags": "Health & Fitness,Medical,Lifestyle,Productivity",
+ "tags": [
+  "Health & Fitness",
+  "Medical",
+  "Lifestyle",
+  "Productivity"
+ ],
  "short": "Ten weeks: quit date, craving tools, medicine timing, money saved and a log.",
  "listing": {
   "play": {
@@ -66,5 +71,13 @@
    "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
   ],
   "note": "هذه الإجابات مكتوبة للتطبيق كما سيكون: SDK الإعلانات والمشتريات يُضاف اليوم؛ النسخة الحالية في المستودع لا تحملهما بعد، فأعد التحقق عند البناء."
+ },
+ "appPrivacy": {
+  "tracking": [],
+  "linked": [
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: Yes | Tracking: No",
+   "Purchases | Purposes: App Functionality | Linked to you: Yes | Tracking: No"
+  ],
+  "notLinked": []
  }
 }
