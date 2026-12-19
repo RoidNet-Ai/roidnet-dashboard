@@ -12,26 +12,26 @@
  "playCat": "Education",
  "appleCat": "Education",
  "tags": "Education,Productivity,Teaching,Utilities",
- "short": "Plan a unit as lessons with objectives, standards and resources, then export it.",
+ "short": "Units, lessons and objectives, planned and exported.",
  "listing": {
   "play": {
    "title_en": "Lesson Planner: Teacher",
-   "short_en": "Plan a unit as lessons with objectives, standards and resources, then export it.",
-   "full_en": "Lesson Planner keeps a unit as a list of lessons, each with what it is for.\n\n✅ A unit as lessons, each with an objective\n✅ The standard it covers, the homework and the resources with the lesson\n✅ A week view that shows what you teach next\n✅ An export an administrator can read\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "short_en": "Units, lessons and objectives, planned and exported.",
+   "full_en": "Lesson Planner holds a unit as a list of lessons, each with its objective, the standard it covers, its resources and its homework.\n\nThe week view shows what you teach next, lesson by lesson, and the export gives an administrator the document they ask for as CSV or PDF.\n\nNo account, no server, no analytics.\n\n- Units, lessons and an objective per lesson\n- Standards, resources and homework kept with the lesson\n- A week view of what you teach next\n- CSV and PDF export for the file\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "مخطط الدروس للمعلم",
-   "short_ar": "خطط وحدة كدروس بأهداف ومعايير وموارد، ثم صدّرها.",
-   "full_ar": "مخطط الدروس يحفظ الوحدة قائمة دروس، ولكل درس هدفه.\n\n✅ وحدة كقائمة دروس، لكل درس هدف\n✅ المعيار الذي يغطيه، والواجب، والموارد مع الدرس\n✅ عرض أسبوعي يريك ما تدرّسه تاليًا\n✅ تصدير يقرأه المسؤول الإداري\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "short_ar": "الوحدات والدروس والأهداف، مخططة ومصدّرة.",
+   "full_ar": "يحفظ مخطط الدروس الوحدة قائمةَ دروس، لكل درس هدفه والمعيار الذي يغطيه وموارده وواجبه.\n\nويعرض عرض الأسبوع ما تدرّسه تالياً درساً بدرس، ويعطي التصدير الإدارة المستند الذي تطلبه بصيغة CSV أو PDF.\n\nلا حساب، ولا خادم، ولا تحليلات.\n\n- وحدات ودروس وهدف لكل درس\n- المعايير والموارد والواجب محفوظة مع الدرس\n- عرض أسبوعي لما تدرّسه تالياً\n- تصدير CSV وPDF للملف\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Education,Productivity,Teaching,Utilities"
   },
   "apple": {
    "name_en": "Lesson Planner: Teacher",
-   "sub_en": "Units, lessons, objectives",
-   "kw_en": "unit,curriculum,standards,class,school,education,productivity,teaching,utilities,plan,resources",
-   "desc_en": "Lesson Planner keeps a unit as a list of lessons, each with what it is for.\n\n✅ A unit as lessons, each with an objective\n✅ The standard it covers, the homework and the resources with the lesson\n✅ A week view that shows what you teach next\n✅ An export an administrator can read\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "sub_en": "Units, lessons and objectives",
+   "kw_en": "lesson planner,teacher plan,unit plan,objectives,standards,weekly plan,offline",
+   "desc_en": "Lesson Planner holds a unit as a list of lessons, each with its objective, the standard it covers, its resources and its homework.\n\nThe week view shows what you teach next, lesson by lesson, and the export gives an administrator the document they ask for as CSV or PDF.\n\nNo account, no server, no analytics.\n\n- Units, lessons and an objective per lesson\n- Standards, resources and homework kept with the lesson\n- A week view of what you teach next\n- CSV and PDF export for the file\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "مخطط الدروس للمعلم",
    "sub_ar": "وحدات ودروس وأهداف",
-   "kw_ar": "درس,تخطيط,معلم,وحدة,منهج,أهداف,معايير,صف,مدرسة,خطط,كدروس,بأهداف,ومعايير,وموارد،,صدّرها,يحفظ,الوحدة",
-   "desc_ar": "مخطط الدروس يحفظ الوحدة قائمة دروس، ولكل درس هدفه.\n\n✅ وحدة كقائمة دروس، لكل درس هدف\n✅ المعيار الذي يغطيه، والواجب، والموارد مع الدرس\n✅ عرض أسبوعي يريك ما تدرّسه تاليًا\n✅ تصدير يقرأه المسؤول الإداري\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "kw_ar": "مخطط الدروس,خطة المعلم,خطة وحدة,أهداف,معايير,خطة أسبوعية,دون إنترنت",
+   "desc_ar": "يحفظ مخطط الدروس الوحدة قائمةَ دروس، لكل درس هدفه والمعيار الذي يغطيه وموارده وواجبه.\n\nويعرض عرض الأسبوع ما تدرّسه تالياً درساً بدرس، ويعطي التصدير الإدارة المستند الذي تطلبه بصيغة CSV أو PDF.\n\nلا حساب، ولا خادم، ولا تحليلات.\n\n- وحدات ودروس وهدف لكل درس\n- المعايير والموارد والواجب محفوظة مع الدرس\n- عرض أسبوعي لما تدرّسه تالياً\n- تصدير CSV وPDF للملف\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "promo_en": "A unit as lessons with objectives, standards and resources, and a week view of what you teach next.",
    "promo_ar": "وحدة كدروس بأهداف ومعايير وموارد، وعرض أسبوعي لما تدرّسه تاليًا."
   }

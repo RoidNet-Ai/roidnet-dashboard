@@ -12,26 +12,26 @@
  "playCat": "Education",
  "appleCat": "Education",
  "tags": "Education,Productivity,Teaching,Business",
- "short": "Students, assignments and weighted grades, with a class average and an export.",
+ "short": "Students, assignments and weighted grades, offline.",
  "listing": {
   "play": {
    "title_en": "Gradebook: Teacher Grades",
-   "short_en": "Students, assignments and weighted grades, with a class average and an export.",
-   "full_en": "Gradebook records a score against a student and an assignment, weights each assignment by category, and turns the records into numbers you can defend.\n\n✅ Students and assignments, with a weight per category\n✅ A weighted average per student and a class average\n✅ An export for the school office\n✅ Built for the teacher with five classes and a spreadsheet\n✅ Offline, English and Arabic, no account, no student logins\n\nFor support and inquiries: info@roidnet.com",
+   "short_en": "Students, assignments and weighted grades, offline.",
+   "full_en": "Gradebook records a score against a student and an assignment, weights each assignment by category, and turns the records into the numbers a teacher has to report.\n\nEach student gets a weighted average and the class gets its own, with the arithmetic visible, so a mark that is questioned can be shown rather than defended from memory. Export the gradebook as CSV or a PDF you can hand in.\n\nNo student accounts, no server, no analytics.\n\n- Students, assignments, categories and weights\n- A weighted average per student and a class average\n- What a student needs on the next assignment to reach a target\n- CSV and PDF export\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "دفتر الدرجات للمعلم",
-   "short_ar": "طلاب وواجبات ودرجات موزونة، مع متوسط للصف وتصدير.",
-   "full_ar": "دفتر الدرجات يسجّل علامة لكل طالب وواجب، ويوزن كل واجب بفئته، ويحوّل السجلات إلى أرقام تدافع عنها.\n\n✅ طلاب وواجبات، ووزن لكل فئة\n✅ متوسط موزون لكل طالب ومتوسط للصف\n✅ تصدير لمكتب المدرسة\n✅ مصنوع للمعلم الذي عنده خمسة صفوف وجدول بيانات\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب أو دخول للطلاب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "short_ar": "الطلاب والواجبات والدرجات الموزونة، دون إنترنت.",
+   "full_ar": "يسجّل دفتر الدرجات درجة مقابل طالب وواجب، ويوزن كل واجب بفئته، ويحوّل السجلات إلى الأرقام التي يلزم على المعلم الإبلاغ عنها.\n\nولكل طالب متوسط موزون، وللصف متوسط خاص به، والحساب ظاهر، فتُعرض الدرجة إذا سُئل عنها بدل أن تُدافَع من الذاكرة. صدّر الدفتر CSV أو PDF يمكن تسليمه.\n\nلا حسابات طلاب، ولا خادم، ولا تحليلات.\n\n- الطلاب والواجبات والفئات والأوزان\n- متوسط موزون لكل طالب ومتوسط للصف\n- ما يحتاجه الطالب في الواجب القادم للوصول إلى هدف\n- تصدير CSV وPDF\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Education,Productivity,Teaching,Business"
   },
   "apple": {
    "name_en": "Gradebook: Teacher Grades",
-   "sub_en": "Students, weights, averages",
-   "kw_en": "class,weighted,average,marks,school,education,productivity,teaching,business,assignments,export",
-   "desc_en": "Gradebook records a score against a student and an assignment, weights each assignment by category, and turns the records into numbers you can defend.\n\n✅ Students and assignments, with a weight per category\n✅ A weighted average per student and a class average\n✅ An export for the school office\n✅ Built for the teacher with five classes and a spreadsheet\n✅ Offline, English and Arabic, no account, no student logins\n\nFor support and inquiries: info@roidnet.com",
+   "sub_en": "Weighted grades per student",
+   "kw_en": "gradebook,teacher grades,weighted average,class average,assignments,students,offline",
+   "desc_en": "Gradebook records a score against a student and an assignment, weights each assignment by category, and turns the records into the numbers a teacher has to report.\n\nEach student gets a weighted average and the class gets its own, with the arithmetic visible, so a mark that is questioned can be shown rather than defended from memory. Export the gradebook as CSV or a PDF you can hand in.\n\nNo student accounts, no server, no analytics.\n\n- Students, assignments, categories and weights\n- A weighted average per student and a class average\n- What a student needs on the next assignment to reach a target\n- CSV and PDF export\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "دفتر الدرجات للمعلم",
-   "sub_ar": "طلاب وأوزان ومتوسطات",
-   "kw_ar": "درجات,معلم,صف,أوزان,متوسط,علامات,مدرسة,وواجبات,ودرجات,موزونة،,للصف,وتصدير,يسجّل,علامة,لكل,طالب",
-   "desc_ar": "دفتر الدرجات يسجّل علامة لكل طالب وواجب، ويوزن كل واجب بفئته، ويحوّل السجلات إلى أرقام تدافع عنها.\n\n✅ طلاب وواجبات، ووزن لكل فئة\n✅ متوسط موزون لكل طالب ومتوسط للصف\n✅ تصدير لمكتب المدرسة\n✅ مصنوع للمعلم الذي عنده خمسة صفوف وجدول بيانات\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب أو دخول للطلاب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "sub_ar": "درجات موزونة لكل طالب",
+   "kw_ar": "دفتر الدرجات,درجات المعلم,متوسط موزون,متوسط الصف,واجبات,طلاب,دون إنترنت",
+   "desc_ar": "يسجّل دفتر الدرجات درجة مقابل طالب وواجب، ويوزن كل واجب بفئته، ويحوّل السجلات إلى الأرقام التي يلزم على المعلم الإبلاغ عنها.\n\nولكل طالب متوسط موزون، وللصف متوسط خاص به، والحساب ظاهر، فتُعرض الدرجة إذا سُئل عنها بدل أن تُدافَع من الذاكرة. صدّر الدفتر CSV أو PDF يمكن تسليمه.\n\nلا حسابات طلاب، ولا خادم، ولا تحليلات.\n\n- الطلاب والواجبات والفئات والأوزان\n- متوسط موزون لكل طالب ومتوسط للصف\n- ما يحتاجه الطالب في الواجب القادم للوصول إلى هدف\n- تصدير CSV وPDF\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "promo_en": "Weights per category and a weighted average you can show a parent, not just a number you keep.",
    "promo_ar": "أوزان لكل فئة ومتوسط موزون تعرضه على ولي الأمر، لا رقمًا تحتفظ به."
   }

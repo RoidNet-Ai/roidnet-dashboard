@@ -12,26 +12,26 @@
  "playCat": "Education",
  "appleCat": "Education",
  "tags": "Education,Productivity,Teaching,Business",
- "short": "Criteria with weights, four bands, and a weighted total you can defend.",
+ "short": "Criteria, four bands, and a weighted total you can defend.",
  "listing": {
   "play": {
    "title_en": "Rubric Maker: Marking Grid",
-   "short_en": "Criteria with weights, four bands, and a weighted total you can defend.",
-   "full_en": "Rubric Maker writes the grid once and marks on it.\n\n✅ Criteria, each with a weight\n✅ Four bands with the descriptions you write\n✅ A weighted total, so a mark is explained rather than announced\n✅ An export for students and for the file\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "short_en": "Criteria, four bands, and a weighted total you can defend.",
+   "full_en": "Rubric Maker builds the grid a teacher marks on: criteria down one side, four bands across the top, and a weight for each criterion.\n\nThe weighted total is shown with the arithmetic beside it, so a mark can be explained to a student, a parent or an administrator without opening a spreadsheet. The band descriptions are yours, written once and kept with the grid. Export the rubric as a PDF or CSV for the class and the file.\n\nNo account, no server, no analytics.\n\n- Criteria, four bands and a weight per criterion\n- A weighted total with the arithmetic on screen\n- Percentage and band wording kept with the rubric\n- PDF and CSV export\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "صانع سلّم التقييم",
-   "short_ar": "معايير بأوزان وأربع فئات ومجموع موزون تدافع عنه.",
-   "full_ar": "صانع سلّم التقييم يكتب الشبكة مرة ويصحح عليها.\n\n✅ معايير، ولكل معيار وزنه\n✅ أربع فئات بأوصاف تكتبها أنت\n✅ مجموع موزون، فتُشرح العلامة لا تُعلن\n✅ تصدير للطلاب وللملف\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "short_ar": "معايير وأربعة مستويات ومجموع موزون يمكن الدفاع عنه.",
+   "full_ar": "يبني صانع سلّم التقييم الشبكة التي يصحح عليها المعلم: المعايير في جانب، وأربعة مستويات في الأعلى، ووزن لكل معيار.\n\nويُعرض المجموع الموزون ومعه الحساب، فيمكن شرح الدرجة لطالب أو والد أو إدارة دون فتح جدول بيانات. ووصف المستويات من عندك، يُكتب مرة ويبقى مع السلّم. صدّر السلّم PDF أو CSV للصف وللملف.\n\nلا حساب، ولا خادم، ولا تحليلات.\n\n- معايير وأربعة مستويات ووزن لكل معيار\n- مجموع موزون ومعه الحساب على الشاشة\n- النسبة وصياغة المستويات محفوظة مع السلّم\n- تصدير PDF وCSV\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Education,Productivity,Teaching,Business"
   },
   "apple": {
    "name_en": "Rubric Maker: Marking Grid",
-   "sub_en": "Criteria, bands, total",
-   "kw_en": "grading,teacher,assessment,students,school,education,productivity,teaching,business,weights,four",
-   "desc_en": "Rubric Maker writes the grid once and marks on it.\n\n✅ Criteria, each with a weight\n✅ Four bands with the descriptions you write\n✅ A weighted total, so a mark is explained rather than announced\n✅ An export for students and for the file\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "sub_en": "Rubrics with a weighted total",
+   "kw_en": "rubric,marking grid,grading rubric,assessment criteria,weighted score,teacher,offline",
+   "desc_en": "Rubric Maker builds the grid a teacher marks on: criteria down one side, four bands across the top, and a weight for each criterion.\n\nThe weighted total is shown with the arithmetic beside it, so a mark can be explained to a student, a parent or an administrator without opening a spreadsheet. The band descriptions are yours, written once and kept with the grid. Export the rubric as a PDF or CSV for the class and the file.\n\nNo account, no server, no analytics.\n\n- Criteria, four bands and a weight per criterion\n- A weighted total with the arithmetic on screen\n- Percentage and band wording kept with the rubric\n- PDF and CSV export\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "صانع سلّم التقييم",
-   "sub_ar": "معايير وفئات ومجموع موزون",
-   "kw_ar": "تقييم,تصحيح,معلم,فئات,شبكة,طلاب,مدرسة,درجات,بأوزان,وأربع,تدافع,عنه,يكتب,الشبكة,مرة,ويصحح,عليها",
-   "desc_ar": "صانع سلّم التقييم يكتب الشبكة مرة ويصحح عليها.\n\n✅ معايير، ولكل معيار وزنه\n✅ أربع فئات بأوصاف تكتبها أنت\n✅ مجموع موزون، فتُشرح العلامة لا تُعلن\n✅ تصدير للطلاب وللملف\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "sub_ar": "سلالم تقييم بمجموع موزون",
+   "kw_ar": "سلّم تقييم,شبكة تصحيح,معايير التقييم,درجة موزونة,معلم,دون إنترنت",
+   "desc_ar": "يبني صانع سلّم التقييم الشبكة التي يصحح عليها المعلم: المعايير في جانب، وأربعة مستويات في الأعلى، ووزن لكل معيار.\n\nويُعرض المجموع الموزون ومعه الحساب، فيمكن شرح الدرجة لطالب أو والد أو إدارة دون فتح جدول بيانات. ووصف المستويات من عندك، يُكتب مرة ويبقى مع السلّم. صدّر السلّم PDF أو CSV للصف وللملف.\n\nلا حساب، ولا خادم، ولا تحليلات.\n\n- معايير وأربعة مستويات ووزن لكل معيار\n- مجموع موزون ومعه الحساب على الشاشة\n- النسبة وصياغة المستويات محفوظة مع السلّم\n- تصدير PDF وCSV\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "promo_en": "Criteria with weights and four bands, and a total that explains a mark instead of announcing it.",
    "promo_ar": "معايير بأوزان وأربع فئات، ومجموع يشرح العلامة بدل أن يعلنها."
   }

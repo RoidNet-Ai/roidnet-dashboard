@@ -12,26 +12,26 @@
  "playCat": "Education",
  "appleCat": "Productivity",
  "tags": "Education,Productivity,Writing,Books",
- "short": "Type the source once, read it in five styles, and copy the whole list in a tap.",
+ "short": "Type a source once, paste it in five citation styles.",
  "listing": {
   "play": {
    "title_en": "Citation Builder: Five Styles",
-   "short_en": "Type the source once, read it in five styles, and copy the whole list in a tap.",
-   "full_en": "Citation Builder holds the sources of a paper as records: author, year, title, type, publisher, journal, pages, URL and the date you accessed it.\n\n✅ One record per source, entered once\n✅ The same record shown in five styles\n✅ The whole list copies in one tap\n✅ A short guide to how each style orders a reference\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "short_en": "Type a source once, paste it in five citation styles.",
+   "full_en": "Citation Builder holds the sources of a paper once and shows them in APA 7, MLA 9, Harvard, Chicago or IEEE.\n\nEach source is a record: author, year, title, type, publisher, journal, pages, URL and the date you accessed it. Change the style and every reference changes with it, the list keeps the order IEEE needs, and the whole bibliography copies in one tap.\n\nSix chapters cover how each style orders a reference, how the common source types differ, what to do with no author or no date, and how to check a list before submitting.\n\nNo account, no server, no analytics, and it works offline.\n\n- One record per source, five styles out of it\n- In-text and list rules for each style\n- A list that sorts itself and copies in one tap\n- A checklist before you submit\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "منشئ المراجع: خمسة أنماط",
-   "short_ar": "اكتب المصدر مرة، واقرأه بخمسة أنماط، وانسخ القائمة كلها بلمسة.",
-   "full_ar": "منشئ المراجع يحفظ مصادر البحث سجلات: المؤلف والسنة والعنوان والنوع والناشر والدورية والصفحات والرابط وتاريخ الوصول.\n\n✅ سجل لكل مصدر يُدخل مرة واحدة\n✅ السجل نفسه معروضًا بخمسة أنماط\n✅ القائمة كلها تُنسخ بلمسة\n✅ دليل قصير لترتيب كل نمط\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "short_ar": "اكتب المصدر مرة، والصقه بخمسة أنماط للمراجع.",
+   "full_ar": "يحفظ منشئ المراجع مصادر البحث مرة واحدة ويعرضها بنمط APA 7 أو MLA 9 أو هارفارد أو شيكاغو أو IEEE.\n\nكل مصدر سجل: المؤلف والسنة والعنوان والنوع والناشر والدورية والصفحات والرابط وتاريخ الاطلاع. غيّر النمط فتتغير معه كل المراجع، ويحفظ الترتيب الذي يطلبه IEEE، وتُنسخ القائمة كاملة بلمسة واحدة.\n\nوتشرح ستة فصول كيف يرتب كل نمط المرجع، وكيف تختلف أنواع المصادر الشائعة، وما يُفعل عند غياب المؤلف أو التاريخ، وكيف تُراجع القائمة قبل التسليم.\n\nلا حساب، ولا خادم، ولا تحليلات، ويعمل دون إنترنت.\n\n- سجل واحد لكل مصدر، وخمسة أنماط منه\n- قواعد الإحالة داخل النص والقائمة لكل نمط\n- قائمة ترتب نفسها وتُنسخ بلمسة واحدة\n- قائمة تحقق قبل التسليم\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Education,Productivity,Writing,Books"
   },
   "apple": {
    "name_en": "Citation Builder: Five Styles",
-   "sub_en": "One source, five styles",
-   "kw_en": "bibliography,reference,apa,mla,chicago,harvard,student,paper,education,productivity,writing,books",
-   "desc_en": "Citation Builder holds the sources of a paper as records: author, year, title, type, publisher, journal, pages, URL and the date you accessed it.\n\n✅ One record per source, entered once\n✅ The same record shown in five styles\n✅ The whole list copies in one tap\n✅ A short guide to how each style orders a reference\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "sub_en": "Five styles, one source",
+   "kw_en": "citation,citation generator,APA,MLA,Harvard,Chicago,IEEE,references,bibliography,offline",
+   "desc_en": "Citation Builder holds the sources of a paper once and shows them in APA 7, MLA 9, Harvard, Chicago or IEEE.\n\nEach source is a record: author, year, title, type, publisher, journal, pages, URL and the date you accessed it. Change the style and every reference changes with it, the list keeps the order IEEE needs, and the whole bibliography copies in one tap.\n\nSix chapters cover how each style orders a reference, how the common source types differ, what to do with no author or no date, and how to check a list before submitting.\n\nNo account, no server, no analytics, and it works offline.\n\n- One record per source, five styles out of it\n- In-text and list rules for each style\n- A list that sorts itself and copies in one tap\n- A checklist before you submit\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "منشئ المراجع: خمسة أنماط",
-   "sub_ar": "مصدر واحد بخمسة أنماط",
-   "kw_ar": "مراجع,توثيق,مصادر,بحث,جامعة,طالب,قائمة,نمط,ورقة,اكتب,المصدر,مرة،,واقرأه,أنماط،,وانسخ,القائمة,كلها",
-   "desc_ar": "منشئ المراجع يحفظ مصادر البحث سجلات: المؤلف والسنة والعنوان والنوع والناشر والدورية والصفحات والرابط وتاريخ الوصول.\n\n✅ سجل لكل مصدر يُدخل مرة واحدة\n✅ السجل نفسه معروضًا بخمسة أنماط\n✅ القائمة كلها تُنسخ بلمسة\n✅ دليل قصير لترتيب كل نمط\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "sub_ar": "خمسة أنماط ومصدر واحد",
+   "kw_ar": "المراجع,منشئ المراجع,APA,MLA,هارفارد,شيكاغو,IEEE,قائمة المصادر,دون إنترنت",
+   "desc_ar": "يحفظ منشئ المراجع مصادر البحث مرة واحدة ويعرضها بنمط APA 7 أو MLA 9 أو هارفارد أو شيكاغو أو IEEE.\n\nكل مصدر سجل: المؤلف والسنة والعنوان والنوع والناشر والدورية والصفحات والرابط وتاريخ الاطلاع. غيّر النمط فتتغير معه كل المراجع، ويحفظ الترتيب الذي يطلبه IEEE، وتُنسخ القائمة كاملة بلمسة واحدة.\n\nوتشرح ستة فصول كيف يرتب كل نمط المرجع، وكيف تختلف أنواع المصادر الشائعة، وما يُفعل عند غياب المؤلف أو التاريخ، وكيف تُراجع القائمة قبل التسليم.\n\nلا حساب، ولا خادم، ولا تحليلات، ويعمل دون إنترنت.\n\n- سجل واحد لكل مصدر، وخمسة أنماط منه\n- قواعد الإحالة داخل النص والقائمة لكل نمط\n- قائمة ترتب نفسها وتُنسخ بلمسة واحدة\n- قائمة تحقق قبل التسليم\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "promo_en": "One source entered once, read in five styles, and the whole list copied in a tap.",
    "promo_ar": "مصدر يُدخل مرة، يُقرأ بخمسة أنماط، والقائمة كلها تُنسخ بلمسة."
   }

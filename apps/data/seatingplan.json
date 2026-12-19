@@ -12,26 +12,26 @@
  "playCat": "Education",
  "appleCat": "Education",
  "tags": "Education,Productivity,Teaching,Utilities",
- "short": "Seat the class on a grid and get warned before a keep-apart pair sits together.",
+ "short": "Drag desks, keep two students apart, see the warnings first.",
  "listing": {
   "play": {
    "title_en": "Seating Plan: Classroom",
-   "short_en": "Seat the class on a grid and get warned before a keep-apart pair sits together.",
-   "full_en": "Seating Plan builds the room once, then seats the class.\n\n✅ A grid for the room, with desks you place\n✅ Warnings when a keep-apart pair ends up side by side\n✅ Warnings when a student who needs the front is put at the back\n✅ Export the plan as a sheet or a document\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "short_en": "Drag desks, keep two students apart, see the warnings first.",
+   "full_en": "Seating Plan arranges a classroom: rows and desks you drag, and rules that hold while you move them.\n\nA keep-apart pair that ends up side by side is flagged before you print, and so is a student who needs the front being put at the back. The sightline check shows which desks cannot see the board. Export the plan as CSV or a printable PDF of seat cards.\n\nNo account, no server, no analytics.\n\n- A room you build once and reuse for every class\n- Keep-apart and near-the-front rules with warnings\n- A sightline check against the board\n- Seat cards and CSV export\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "خطة الجلوس: الفصل",
-   "short_ar": "اجلس الفصل على شبكة، ونبّهك قبل أن يجلس ثنائي ممنوع متجاورين.",
-   "full_ar": "خطة الجلوس تبني الغرفة مرة ثم تجلس الفصل.\n\n✅ شبكة للغرفة بمقاعد تضعها\n✅ تنبيه عندما يجلس ثنائي ممنوع متجاورين\n✅ تنبيه عندما يوضع طالب يحتاج الصف الأول في الخلف\n✅ تصدير الخطة ورقة أو مستندًا\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "short_ar": "اسحب المقاعد، وفرّق بين طالبين، واعرف التحذيرات أولاً.",
+   "full_ar": "يرتّب مخطط الجلوس فصلاً دراسياً: صفوف ومقاعد تسحبها، وقواعد تبقى سارية أثناء السحب.\n\nويُنبَّه قبل الطباعة إلى كل ثنائي مطلوب تفريقه إذا جلسا متجاورين، وإلى الطالب الذي يحتاج المقدمة إذا وُضع في المؤخرة. ويبيّن فحص خط النظر أي المقاعد لا ترى السبورة. صدّر الخطة CSV أو PDF بطاقات مقاعد للطباعة.\n\nلا حساب، ولا خادم، ولا تحليلات.\n\n- غرفة تُبنى مرة وتُستخدم لكل صف\n- قواعد للتفريق وللجلوس في المقدمة مع التحذيرات\n- فحص خط النظر إلى السبورة\n- بطاقات مقاعد وتصدير CSV\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Education,Productivity,Teaching,Utilities"
   },
   "apple": {
    "name_en": "Seating Plan: Classroom",
-   "sub_en": "Desks, keep-apart warnings",
-   "kw_en": "teacher,students,chart,school,layout,education,productivity,teaching,utilities,seat,class,grid,get",
-   "desc_en": "Seating Plan builds the room once, then seats the class.\n\n✅ A grid for the room, with desks you place\n✅ Warnings when a keep-apart pair ends up side by side\n✅ Warnings when a student who needs the front is put at the back\n✅ Export the plan as a sheet or a document\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "sub_en": "Classroom seating that warns",
+   "kw_en": "seating plan,classroom seating,seating chart,teacher,class layout,printable,offline",
+   "desc_en": "Seating Plan arranges a classroom: rows and desks you drag, and rules that hold while you move them.\n\nA keep-apart pair that ends up side by side is flagged before you print, and so is a student who needs the front being put at the back. The sightline check shows which desks cannot see the board. Export the plan as CSV or a printable PDF of seat cards.\n\nNo account, no server, no analytics.\n\n- A room you build once and reuse for every class\n- Keep-apart and near-the-front rules with warnings\n- A sightline check against the board\n- Seat cards and CSV export\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "خطة الجلوس: الفصل",
-   "sub_ar": "مقاعد وثنائيات ممنوعة وتنبيهات",
-   "kw_ar": "جلوس,فصل,معلم,طلاب,مخطط,مدرسة,ترتيب,تنبيه,اجلس,على,شبكة،,ونبّهك,قبل,يجلس,ثنائي,ممنوع,متجاورين,تبني",
-   "desc_ar": "خطة الجلوس تبني الغرفة مرة ثم تجلس الفصل.\n\n✅ شبكة للغرفة بمقاعد تضعها\n✅ تنبيه عندما يجلس ثنائي ممنوع متجاورين\n✅ تنبيه عندما يوضع طالب يحتاج الصف الأول في الخلف\n✅ تصدير الخطة ورقة أو مستندًا\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "sub_ar": "جلوس الفصل مع التحذيرات",
+   "kw_ar": "خطة الجلوس,ترتيب الفصل,مخطط المقاعد,معلم,توزيع الطلاب,للطباعة,دون إنترنت",
+   "desc_ar": "يرتّب مخطط الجلوس فصلاً دراسياً: صفوف ومقاعد تسحبها، وقواعد تبقى سارية أثناء السحب.\n\nويُنبَّه قبل الطباعة إلى كل ثنائي مطلوب تفريقه إذا جلسا متجاورين، وإلى الطالب الذي يحتاج المقدمة إذا وُضع في المؤخرة. ويبيّن فحص خط النظر أي المقاعد لا ترى السبورة. صدّر الخطة CSV أو PDF بطاقات مقاعد للطباعة.\n\nلا حساب، ولا خادم، ولا تحليلات.\n\n- غرفة تُبنى مرة وتُستخدم لكل صف\n- قواعد للتفريق وللجلوس في المقدمة مع التحذيرات\n- فحص خط النظر إلى السبورة\n- بطاقات مقاعد وتصدير CSV\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "promo_en": "Warned before a keep-apart pair sits together, and before a student who needs the front lands at the back.",
    "promo_ar": "تنبيه قبل أن يجلس ثنائي ممنوع متجاورين، وقبل أن يقع طالب يحتاج المقدمة في الخلف."
   }

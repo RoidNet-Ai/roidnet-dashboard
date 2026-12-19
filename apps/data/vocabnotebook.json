@@ -12,26 +12,26 @@
  "playCat": "Education",
  "appleCat": "Education",
  "tags": "Education,Productivity,Study,Books",
- "short": "Each word with its meaning and sentence, weakest word first.",
+ "short": "Every new word, its meaning, and one card at a time.",
  "listing": {
   "play": {
    "title_en": "Vocabulary Notebook: Words",
-   "short_en": "Each word with its meaning and sentence, weakest word first.",
-   "full_en": "Vocabulary Notebook holds the words you meet, with enough context to remember them.\n\n✅ A word, its meaning, and the sentence you found it in\n✅ A card screen that shows the weakest word first\n✅ The meaning stays hidden until you ask for it\n✅ Rating a word moves its strength\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "short_en": "Every new word, its meaning, and one card at a time.",
+   "full_en": "Vocabulary Notebook holds the words you meet: the word, its meaning, and the sentence you found it in.\n\nThe review card shows one word at a time and hides the meaning until you ask for it, then moves that word's strength when you rate your answer. The weakest word comes first, so the card works on what you do not know yet instead of what you already do. Strength is kept per word and shown as a number out of six.\n\nNo account, no server, no analytics.\n\n- Word, meaning and the sentence it came from\n- A review card that hides the meaning until you ask\n- Strength per word, weakest first\n- Tools for words a day and reviews remaining\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "دفتر المفردات: كلمات",
-   "short_ar": "كل كلمة جديدة بمعناها وجملتها، ثم بطاقات تعرض الأضعف أولًا.",
-   "full_ar": "دفتر المفردات يحفظ الكلمات التي تصادفها، مع سياق يكفي لتذكرها.\n\n✅ كلمة ومعناها والجملة التي رأيتها فيها\n✅ شاشة بطاقة تعرض الكلمة الأضعف أولًا\n✅ المعنى مخفي حتى تطلبه\n✅ تقييمك للكلمة يحرك قوتها\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "short_ar": "كل كلمة جديدة ومعناها، وبطاقة واحدة في كل مرة.",
+   "full_ar": "يحفظ دفتر المفردات الكلمات التي تصادفها: الكلمة، ومعناها، والجملة التي وجدتها فيها.\n\nتعرض بطاقة المراجعة كلمة واحدة في المرة وتخفي المعنى حتى تطلبه، ثم تغيّر قوة الكلمة عند تقييمك لإجابتك. وتأتي الكلمة الأضعف أولاً، فتعمل البطاقة على ما لا تعرفه بعد بدل ما تعرفه. وتُحفظ القوة لكل كلمة وتُعرض رقماً من ستة.\n\nلا حساب، ولا خادم، ولا تحليلات.\n\n- الكلمة والمعنى والجملة التي جاءت منها\n- بطاقة مراجعة تخفي المعنى حتى تطلبه\n- قوة لكل كلمة، والأضعف أولاً\n- أدوات لعدد الكلمات في اليوم والمراجعات المتبقية\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Education,Productivity,Study,Books"
   },
   "apple": {
    "name_en": "Vocabulary Notebook: Words",
-   "sub_en": "Meaning and sentence cards",
-   "kw_en": "learn,language,flashcards,study,english,education,productivity,books,word,weakest,first,holds,meet",
-   "desc_en": "Vocabulary Notebook holds the words you meet, with enough context to remember them.\n\n✅ A word, its meaning, and the sentence you found it in\n✅ A card screen that shows the weakest word first\n✅ The meaning stays hidden until you ask for it\n✅ Rating a word moves its strength\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "sub_en": "Words and meanings, one card",
+   "kw_en": "vocabulary,word list,flashcards,language learning,word meanings,offline,notebook",
+   "desc_en": "Vocabulary Notebook holds the words you meet: the word, its meaning, and the sentence you found it in.\n\nThe review card shows one word at a time and hides the meaning until you ask for it, then moves that word's strength when you rate your answer. The weakest word comes first, so the card works on what you do not know yet instead of what you already do. Strength is kept per word and shown as a number out of six.\n\nNo account, no server, no analytics.\n\n- Word, meaning and the sentence it came from\n- A review card that hides the meaning until you ask\n- Strength per word, weakest first\n- Tools for words a day and reviews remaining\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "دفتر المفردات: كلمات",
-   "sub_ar": "معنى وجملة وبطاقة للأضعف",
-   "kw_ar": "مفردات,تعلم,لغة,بطاقات,دراسة,انجليزي,كلمة,جديدة,بمعناها,وجملتها،,تعرض,الأضعف,أولًا,يحفظ,الكلمات,التي",
-   "desc_ar": "دفتر المفردات يحفظ الكلمات التي تصادفها، مع سياق يكفي لتذكرها.\n\n✅ كلمة ومعناها والجملة التي رأيتها فيها\n✅ شاشة بطاقة تعرض الكلمة الأضعف أولًا\n✅ المعنى مخفي حتى تطلبه\n✅ تقييمك للكلمة يحرك قوتها\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "sub_ar": "كلمات ومعانٍ وبطاقة",
+   "kw_ar": "مفردات,قائمة كلمات,بطاقات,تعلم اللغات,معاني الكلمات,دون إنترنت,دفتر",
+   "desc_ar": "يحفظ دفتر المفردات الكلمات التي تصادفها: الكلمة، ومعناها، والجملة التي وجدتها فيها.\n\nتعرض بطاقة المراجعة كلمة واحدة في المرة وتخفي المعنى حتى تطلبه، ثم تغيّر قوة الكلمة عند تقييمك لإجابتك. وتأتي الكلمة الأضعف أولاً، فتعمل البطاقة على ما لا تعرفه بعد بدل ما تعرفه. وتُحفظ القوة لكل كلمة وتُعرض رقماً من ستة.\n\nلا حساب، ولا خادم، ولا تحليلات.\n\n- الكلمة والمعنى والجملة التي جاءت منها\n- بطاقة مراجعة تخفي المعنى حتى تطلبه\n- قوة لكل كلمة، والأضعف أولاً\n- أدوات لعدد الكلمات في اليوم والمراجعات المتبقية\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "promo_en": "Cards that show the weakest word first and hide the meaning until you ask, with the sentence you met it in.",
    "promo_ar": "بطاقات تعرض الكلمة الأضعف أولًا وتخفي المعنى حتى تطلبه، مع الجملة التي رأيتها فيها."
   }

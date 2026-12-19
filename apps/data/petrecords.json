@@ -12,14 +12,14 @@
  "playCat": "Lifestyle",
  "appleCat": "Lifestyle",
  "tags": "Lifestyle,Medical,Productivity,Health & Fitness",
- "short": "One health record per pet: next vaccine, medicines, weight and every vet bill.",
+ "short": "Vaccines, medicine, weight and every vet bill",
  "listing": {
   "play": {
    "title_en": "Pet Records: Health & Costs",
-   "short_en": "One health record per pet: next vaccine, medicines, weight and every vet bill.",
+   "short_en": "Vaccines, medicine, weight and every vet bill",
    "full_en": "The record your vet clinic cannot hand you: one page per pet with the last vaccine and the next due date, the medicine in use, weight and the date it was taken, every visit, and what the year actually cost. Works offline, in Arabic and English. Booking and refills stay with your clinic's app; this is the copy you keep.\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "سجل الحيوان: الصحة والتكاليف",
-   "short_ar": "سجل صحي لكل حيوان: التطعيم القادم والأدوية والوزن وكل فاتورة بيطرية.",
+   "short_ar": "التطعيمات والأدوية والوزن وكل فاتورة بيطرية",
    "full_ar": "السجل الذي لا تستطيع عيادة بيطرية أن تسلمه لك: صفحة لكل حيوان فيها آخر تطعيم وموعد الجرعة القادمة، والدواء المستخدم الآن، والوزن وتاريخ قياسه، وكل زيارة، وكم كلّف العام فعلاً. يعمل دون إنترنت، بالعربية والإنجليزية. الحجز وطلب الوصفات يبقيان في تطبيق عيادتك؛ هذه هي النسخة التي تبقى معك.\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Lifestyle,Medical,Productivity,Health & Fitness"
   },

@@ -12,26 +12,26 @@
  "playCat": "Education",
  "appleCat": "Education",
  "tags": "Education,Productivity,Study,Utilities",
- "short": "Build a deck, set when each card comes back, and export it to study offline.",
+ "short": "Build a deck, set the next review, study it offline.",
  "listing": {
   "play": {
    "title_en": "Flashcard Maker: Deck Builder",
-   "short_en": "Build a deck, set when each card comes back, and export it to study offline.",
-   "full_en": "Flashcard Maker is for the student who makes their own cards.\n\n✅ A card's front and back, in a deck\n✅ A next review date on each card, and a stack that shows what is due\n✅ An export as a printable sheet or a file for another device\n✅ No account, no server, no analytics\n✅ Offline, English and Arabic\n\nFor support and inquiries: info@roidnet.com",
+   "short_en": "Build a deck, set the next review, study it offline.",
+   "full_en": "Flashcard Maker is for cards you write yourself. Give a card a front, a back, a deck and the date it should come back, and the stack shows what is due today.\n\nThe review screen asks one card at a time and counts what you knew, so a deck has a number instead of a feeling. Export the deck as a printable sheet, or as a CSV you can carry to another device, and the cards still work with no signal.\n\nNo account, no server, no analytics.\n\n- Front, back, deck and next review date per card\n- Due today, counted from the dates on the cards\n- A stack view of the deck, one card at a time\n- CSV and printable PDF export\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "صانع البطاقات: بناء المجموعات",
-   "short_ar": "ابنِ مجموعة، وحدد متى تعود كل بطاقة، وصدّرها للمراجعة دون إنترنت.",
-   "full_ar": "صانع البطاقات للطالب الذي يصنع بطاقاته بنفسه.\n\n✅ وجه البطاقة وظهرها داخل مجموعة\n✅ موعد مراجعة قادم لكل بطاقة، ورصة تعرض المستحق\n✅ تصدير ورقة للطباعة أو ملفًا لجهاز آخر\n✅ دون حساب، ودون خادم، ودون تحليلات\n✅ دون إنترنت، بالعربية والإنجليزية\n\nللدعم والاستفسارات: info@roidnet.com",
+   "short_ar": "ابنِ مجموعة، وحدّد المراجعة القادمة، وادرسها دون إنترنت.",
+   "full_ar": "صانع البطاقات لمن يكتب بطاقاته بنفسه. أعطِ البطاقة وجهاً وظهراً ومجموعة وتاريخاً تعود فيه، وتعرض المجموعة ما حان موعده اليوم.\n\nتسأل شاشة المراجعة بطاقة واحدة في المرة وتحصي ما عرفته، فتكون للمجموعة نتيجة بدل إحساس. صدّر المجموعة ورقةً للطباعة أو ملف CSV تنقله إلى جهاز آخر، وتبقى البطاقات تعمل بلا شبكة.\n\nلا حساب، ولا خادم، ولا تحليلات.\n\n- وجه وظهر ومجموعة وتاريخ المراجعة القادمة لكل بطاقة\n- ما حان موعده اليوم، محسوباً من التواريخ على البطاقات\n- عرض المجموعة بطاقةً واحدة في المرة\n- تصدير CSV وPDF للطباعة\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Education,Productivity,Study,Utilities"
   },
   "apple": {
    "name_en": "Flashcard Maker: Deck Builder",
-   "sub_en": "Cards, next review, export",
-   "kw_en": "flashcards,study,memory,learn,exam,notes,education,productivity,utilities,build,set,when,card,comes",
-   "desc_en": "Flashcard Maker is for the student who makes their own cards.\n\n✅ A card's front and back, in a deck\n✅ A next review date on each card, and a stack that shows what is due\n✅ An export as a printable sheet or a file for another device\n✅ No account, no server, no analytics\n✅ Offline, English and Arabic\n\nFor support and inquiries: info@roidnet.com",
+   "sub_en": "Make and review your own cards",
+   "kw_en": "flashcards,deck builder,study cards,spaced review,printable cards,offline,revision",
+   "desc_en": "Flashcard Maker is for cards you write yourself. Give a card a front, a back, a deck and the date it should come back, and the stack shows what is due today.\n\nThe review screen asks one card at a time and counts what you knew, so a deck has a number instead of a feeling. Export the deck as a printable sheet, or as a CSV you can carry to another device, and the cards still work with no signal.\n\nNo account, no server, no analytics.\n\n- Front, back, deck and next review date per card\n- Due today, counted from the dates on the cards\n- A stack view of the deck, one card at a time\n- CSV and printable PDF export\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "صانع البطاقات: بناء المجموعات",
-   "sub_ar": "بطاقات ومراجعة وتصدير",
-   "kw_ar": "مجموعة,دراسة,مراجعة,حفظ,تعلم,امتحان,ملاحظات,ذاكرة,ابنِ,مجموعة،,وحدد,متى,تعود,بطاقة،,وصدّرها,للمراجعة",
-   "desc_ar": "صانع البطاقات للطالب الذي يصنع بطاقاته بنفسه.\n\n✅ وجه البطاقة وظهرها داخل مجموعة\n✅ موعد مراجعة قادم لكل بطاقة، ورصة تعرض المستحق\n✅ تصدير ورقة للطباعة أو ملفًا لجهاز آخر\n✅ دون حساب، ودون خادم، ودون تحليلات\n✅ دون إنترنت، بالعربية والإنجليزية\n\nللدعم والاستفسارات: info@roidnet.com",
+   "sub_ar": "أنشئ بطاقاتك وراجعها",
+   "kw_ar": "بطاقات تعليمية,بناء المجموعات,بطاقات المراجعة,مراجعة متباعدة,بطاقات للطباعة,دون إنترنت",
+   "desc_ar": "صانع البطاقات لمن يكتب بطاقاته بنفسه. أعطِ البطاقة وجهاً وظهراً ومجموعة وتاريخاً تعود فيه، وتعرض المجموعة ما حان موعده اليوم.\n\nتسأل شاشة المراجعة بطاقة واحدة في المرة وتحصي ما عرفته، فتكون للمجموعة نتيجة بدل إحساس. صدّر المجموعة ورقةً للطباعة أو ملف CSV تنقله إلى جهاز آخر، وتبقى البطاقات تعمل بلا شبكة.\n\nلا حساب، ولا خادم، ولا تحليلات.\n\n- وجه وظهر ومجموعة وتاريخ المراجعة القادمة لكل بطاقة\n- ما حان موعده اليوم، محسوباً من التواريخ على البطاقات\n- عرض المجموعة بطاقةً واحدة في المرة\n- تصدير CSV وPDF للطباعة\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "promo_en": "A next review date on every card and a stack that shows what is due, so you study what is actually weak.",
    "promo_ar": "موعد مراجعة لكل بطاقة ورصة تعرض المستحق، فتدرس ما هو ضعيف فعلًا."
   }

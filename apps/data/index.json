@@ -379,11 +379,13 @@
  {
   "id": "renovationledger",
   "ar": "دفتر الترميم: الميزانية",
-  "name": "Renovation Ledger: Budget",
+  "name": "Renovation Budget Ledger",
   "package": "com.roidnet.renovationledger",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "short": "Every quote, payment and change order in one place",
+  "storeTitle": "Renovation Budget Ledger"
  },
  {
   "id": "petrecords",
@@ -392,7 +394,9 @@
   "package": "com.roidnet.petrecords",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "short": "Vaccines, medicine, weight and every vet bill",
+  "storeTitle": "Pet Records: Health & Costs"
  },
  {
   "id": "weddingledger",
@@ -401,7 +405,9 @@
   "package": "com.roidnet.weddingledger",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "short": "Every cost, every deposit, and what is still unpaid",
+  "storeTitle": "Wedding Ledger: Budget"
  },
  {
   "id": "medicationreminder",
@@ -500,7 +506,9 @@
   "package": "com.roidnet.gradebook",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "short": "Students, assignments and weighted grades, offline.",
+  "storeTitle": "Gradebook: Teacher Grades"
  },
  {
   "id": "studyplanner",
@@ -509,7 +517,9 @@
   "package": "com.roidnet.studyplanner",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "short": "One exam, your topics, the hours left and a plan for each day.",
+  "storeTitle": "Study Planner: Exam Timetable"
  },
  {
   "id": "attendance",
@@ -518,7 +528,9 @@
   "package": "com.roidnet.attendance",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "short": "Daily attendance per class, with the rate and the record.",
+  "storeTitle": "Attendance Tracker: Teacher"
  },
  {
   "id": "lessonplanner",
@@ -527,7 +539,9 @@
   "package": "com.roidnet.lessonplanner",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "short": "Units, lessons and objectives, planned and exported.",
+  "storeTitle": "Lesson Planner: Teacher"
  },
  {
   "id": "readinglog",
@@ -536,7 +550,9 @@
   "package": "com.roidnet.readinglog",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "short": "Every book, the pages read, and the pace to finish it.",
+  "storeTitle": "Reading Log: Books & Pages"
  },
  {
   "id": "vocabnotebook",
@@ -545,7 +561,9 @@
   "package": "com.roidnet.vocabnotebook",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "short": "Every new word, its meaning, and one card at a time.",
+  "storeTitle": "Vocabulary Notebook: Words"
  },
  {
   "id": "rubricmaker",
@@ -554,7 +572,9 @@
   "package": "com.roidnet.rubricmaker",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "short": "Criteria, four bands, and a weighted total you can defend.",
+  "storeTitle": "Rubric Maker: Marking Grid"
  },
  {
   "id": "flashcardmaker",
@@ -563,7 +583,9 @@
   "package": "com.roidnet.flashcardmaker",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "short": "Build a deck, set the next review, study it offline.",
+  "storeTitle": "Flashcard Maker: Deck Builder"
  },
  {
   "id": "citation",
@@ -572,7 +594,9 @@
   "package": "com.roidnet.citation",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "short": "Type a source once, paste it in five citation styles.",
+  "storeTitle": "Citation Builder: Five Styles"
  },
  {
   "id": "seatingplan",
@@ -581,6 +605,8 @@
   "package": "com.roidnet.seatingplan",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "short": "Drag desks, keep two students apart, see the warnings first.",
+  "storeTitle": "Seating Plan: Classroom"
  }
 ]

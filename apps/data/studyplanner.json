@@ -12,26 +12,26 @@
  "playCat": "Education",
  "appleCat": "Education",
  "tags": "Education,Productivity,Study,Utilities",
- "short": "Topics and hours become a daily plan for the days you have left.",
+ "short": "One exam, your topics, the hours left and a plan for each day.",
  "listing": {
   "play": {
    "title_en": "Study Planner: Exam Timetable",
-   "short_en": "Topics and hours become a daily plan for the days you have left.",
-   "full_en": "Study Planner turns an exam into a plan you can follow: topics, the hours each needs, and the days you have left.\n\n✅ Add the topics of one exam with the hours each needs\n✅ The app spreads them into sessions per day\n✅ What is left is always on screen\n✅ Export the plan as a sheet for the wall above the desk\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "short_en": "One exam, your topics, the hours left and a plan for each day.",
+   "full_en": "Study Planner turns one exam into a plan you can follow. Add each topic and the hours it needs, set the exam date, and the app works out what is left, how many days you still have, and the sessions that fit into them.\n\nThe Today screen shows what to study now. The Plan screen lists every subject with the hours left, the days to its nearest session and the sessions a day it takes, so a subject that has fallen behind is visible before it is too late. A session is 50 minutes and the screen says so, which means every figure on it can be checked with a pencil.\n\nNothing leaves the phone: no account, no server, no analytics. Export the plan as CSV or PDF and put it above the desk.\n\n- One exam at a time, with topics, hours and a date\n- Hours left per subject, days to the nearest session, sessions a day\n- A 50-minute session unit you can recompute from the numbers beside it\n- Tools for days left, hours a day, sessions remaining\n- Arabic and English, right to left included, and it works offline\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "مخطط الدراسة: جدول الامتحانات",
-   "short_ar": "المواضيع والساعات تصبح خطة يومية للأيام المتبقية.",
-   "full_ar": "مخطط الدراسة يحوّل الامتحان إلى خطة تتبعها: المواضيع، والساعات التي يحتاجها كل موضوع، والأيام المتبقية.\n\n✅ أضف مواضيع الامتحان بساعاتها\n✅ يوزعها التطبيق حصصًا على الأيام\n✅ ما بقي أمامك دائمًا\n✅ تصدير الخطة ورقة تعلّقها فوق مكتبك\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "short_ar": "امتحان واحد، مواضيعك، الساعات المتبقية وخطة لكل يوم.",
+   "full_ar": "يحوّل مخطط الدراسة امتحاناً واحداً إلى خطة يمكن اتباعها. أضف كل موضوع والساعات التي يحتاجها، وحدّد تاريخ الامتحان، فيحسب التطبيق ما تبقّى وعدد الأيام المتبقية والجلسات التي تتسع لها.\n\nتعرض شاشة اليوم ما ينبغي دراسته الآن. وتعرض شاشة الخطة كل مادة بالساعات المتبقية لها، والأيام حتى أقرب جلسة، وعدد الجلسات في اليوم، فتظهر المادة المتأخرة قبل فوات الوقت. الجلسة 50 دقيقة، والشاشة تنص على ذلك، فيمكن التحقق من كل رقم عليها بقلم وورقة.\n\nلا شيء يخرج من الهاتف: لا حساب، ولا خادم، ولا تحليلات. صدّر الخطة بصيغة CSV أو PDF وعلّقها فوق المكتب.\n\n- امتحان واحد في المرة، مع المواضيع والساعات والتاريخ\n- الساعات المتبقية لكل مادة، والأيام حتى أقرب جلسة، والجلسات في اليوم\n- وحدة جلسة من 50 دقيقة يمكن إعادة حسابها من الأرقام المجاورة\n- أدوات للأيام المتبقية والساعات في اليوم والجلسات المتبقية\n- العربية والإنجليزية مع دعم الاتجاه من اليمين إلى اليسار، ويعمل دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Education,Productivity,Study,Utilities"
   },
   "apple": {
    "name_en": "Study Planner: Exam Timetable",
-   "sub_en": "Topics, hours, days left",
-   "kw_en": "revision,schedule,student,plan,education,productivity,utilities,become,daily,turns,follow,needs,add",
-   "desc_en": "Study Planner turns an exam into a plan you can follow: topics, the hours each needs, and the days you have left.\n\n✅ Add the topics of one exam with the hours each needs\n✅ The app spreads them into sessions per day\n✅ What is left is always on screen\n✅ Export the plan as a sheet for the wall above the desk\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "sub_en": "Plan the days before an exam",
+   "kw_en": "study planner,exam timetable,revision plan,study sessions,exam countdown,topics,offline",
+   "desc_en": "Study Planner turns one exam into a plan you can follow. Add each topic and the hours it needs, set the exam date, and the app works out what is left, how many days you still have, and the sessions that fit into them.\n\nThe Today screen shows what to study now. The Plan screen lists every subject with the hours left, the days to its nearest session and the sessions a day it takes, so a subject that has fallen behind is visible before it is too late. A session is 50 minutes and the screen says so, which means every figure on it can be checked with a pencil.\n\nNothing leaves the phone: no account, no server, no analytics. Export the plan as CSV or PDF and put it above the desk.\n\n- One exam at a time, with topics, hours and a date\n- Hours left per subject, days to the nearest session, sessions a day\n- A 50-minute session unit you can recompute from the numbers beside it\n- Tools for days left, hours a day, sessions remaining\n- Arabic and English, right to left included, and it works offline\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "مخطط الدراسة: جدول الامتحانات",
-   "sub_ar": "مواضيع وساعات وأيام متبقية",
-   "kw_ar": "دراسة,امتحان,مراجعة,طالب,خطة,وقت,المواضيع,والساعات,تصبح,يومية,للأيام,المتبقية,يحوّل,الامتحان,إلى",
-   "desc_ar": "مخطط الدراسة يحوّل الامتحان إلى خطة تتبعها: المواضيع، والساعات التي يحتاجها كل موضوع، والأيام المتبقية.\n\n✅ أضف مواضيع الامتحان بساعاتها\n✅ يوزعها التطبيق حصصًا على الأيام\n✅ ما بقي أمامك دائمًا\n✅ تصدير الخطة ورقة تعلّقها فوق مكتبك\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "sub_ar": "خطة الأيام قبل الامتحان",
+   "kw_ar": "مخطط الدراسة,جدول الامتحانات,خطة المراجعة,جلسات الدراسة,العد التنازلي للامتحان,دون إنترنت",
+   "desc_ar": "يحوّل مخطط الدراسة امتحاناً واحداً إلى خطة يمكن اتباعها. أضف كل موضوع والساعات التي يحتاجها، وحدّد تاريخ الامتحان، فيحسب التطبيق ما تبقّى وعدد الأيام المتبقية والجلسات التي تتسع لها.\n\nتعرض شاشة اليوم ما ينبغي دراسته الآن. وتعرض شاشة الخطة كل مادة بالساعات المتبقية لها، والأيام حتى أقرب جلسة، وعدد الجلسات في اليوم، فتظهر المادة المتأخرة قبل فوات الوقت. الجلسة 50 دقيقة، والشاشة تنص على ذلك، فيمكن التحقق من كل رقم عليها بقلم وورقة.\n\nلا شيء يخرج من الهاتف: لا حساب، ولا خادم، ولا تحليلات. صدّر الخطة بصيغة CSV أو PDF وعلّقها فوق المكتب.\n\n- امتحان واحد في المرة، مع المواضيع والساعات والتاريخ\n- الساعات المتبقية لكل مادة، والأيام حتى أقرب جلسة، والجلسات في اليوم\n- وحدة جلسة من 50 دقيقة يمكن إعادة حسابها من الأرقام المجاورة\n- أدوات للأيام المتبقية والساعات في اليوم والجلسات المتبقية\n- العربية والإنجليزية مع دعم الاتجاه من اليمين إلى اليسار، ويعمل دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "promo_en": "Topics and hours become sessions on the days you have left, and the plan exports for the wall.",
    "promo_ar": "المواضيع والساعات تصبح حصصًا على الأيام المتبقية، وتُصدَّر الخطة لتعلّقها."
   }

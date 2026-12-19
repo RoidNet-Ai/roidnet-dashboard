@@ -12,26 +12,26 @@
  "playCat": "Education",
  "appleCat": "Books",
  "tags": "Education,Books,Productivity,Lifestyle",
- "short": "Every book, the pages read, and the daily pace needed to finish on your date.",
+ "short": "Every book, the pages read, and the pace to finish it.",
  "listing": {
   "play": {
    "title_en": "Reading Log: Books & Pages",
-   "short_en": "Every book, the pages read, and the daily pace needed to finish on your date.",
-   "full_en": "Reading Log keeps each book with its page count and how far you have read.\n\n✅ Every book, its pages, and where you are in it\n✅ The pages a day needed to finish by your date\n✅ A shelf of progress, for you or for a class challenge\n✅ No social network, no account, no server\n✅ Offline, English and Arabic\n\nFor support and inquiries: info@roidnet.com",
+   "short_en": "Every book, the pages read, and the pace to finish it.",
+   "full_en": "Reading Log keeps one reader's books in one place: the title, the total pages, how far you have read, and the date you want to finish.\n\nFor every book it works out the pages a day that get you to the last page by your date, and it keeps saying so when you fall behind, because a pace that is not recalculated is not a pace. The shelf shows what is half-read so a book is not quietly abandoned. Totals cover the pages read this week and the books finished.\n\nNo account, no server, no analytics, and the log exports as CSV or PDF.\n\n- Each book with pages read, progress and a target date\n- Pages a day needed to finish, recalculated as you read\n- A shelf that shows what is half-read and what is finished\n- Totals for pages read and books completed\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "سجل القراءة: كتب وصفحات",
-   "short_ar": "كل كتاب وما قرأت منه، والسرعة اليومية اللازمة لتنهيه في تاريخك.",
-   "full_ar": "سجل القراءة يحفظ كل كتاب بعدد صفحاته وما قرأت منه.\n\n✅ كل كتاب وصفحاته وموضعك فيه\n✅ الصفحات اليومية اللازمة لتنهيه بتاريخك\n✅ رف تقدم، لك أو لتحدي صف\n✅ دون شبكة اجتماعية، ودون حساب، ودون خادم\n✅ دون إنترنت، بالعربية والإنجليزية\n\nللدعم والاستفسارات: info@roidnet.com",
+   "short_ar": "كل كتاب، والصفحات المقروءة، والوتيرة لإتمامه.",
+   "full_ar": "يحفظ سجل القراءة كتب قارئ واحد في مكان واحد: العنوان، وعدد الصفحات، وما قرأته منها، والتاريخ الذي تريد الإنهاء فيه.\n\nولكل كتاب يحسب عدد الصفحات في اليوم التي توصلك إلى الصفحة الأخيرة في تاريخك، ويظل يقولها إن تأخرت، لأن وتيرة لا تُعاد حسابها ليست وتيرة. ويعرض الرفّ ما هو نصف مقروء كي لا يُترك كتاب بصمت. وتشمل المجاميع الصفحات المقروءة هذا الأسبوع والكتب المكتملة.\n\nلا حساب، ولا خادم، ولا تحليلات، ويُصدَّر السجل بصيغة CSV أو PDF.\n\n- كل كتاب مع الصفحات المقروءة والتقدم وتاريخ مستهدف\n- عدد الصفحات في اليوم اللازم للإنهاء، يُعاد حسابه مع كل قراءة\n- رفّ يعرض ما هو نصف مقروء وما اكتمل\n- مجاميع للصفحات المقروءة والكتب المكتملة\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Education,Books,Productivity,Lifestyle"
   },
   "apple": {
    "name_en": "Reading Log: Books & Pages",
-   "sub_en": "Pages read and pace to finish",
-   "kw_en": "book,tracker,reader,challenge,library,progress,education,productivity,lifestyle,daily,needed,date",
-   "desc_en": "Reading Log keeps each book with its page count and how far you have read.\n\n✅ Every book, its pages, and where you are in it\n✅ The pages a day needed to finish by your date\n✅ A shelf of progress, for you or for a class challenge\n✅ No social network, no account, no server\n✅ Offline, English and Arabic\n\nFor support and inquiries: info@roidnet.com",
+   "sub_en": "Books, pages and your pace",
+   "kw_en": "reading log,book tracker,pages read,reading challenge,reading pace,offline,books",
+   "desc_en": "Reading Log keeps one reader's books in one place: the title, the total pages, how far you have read, and the date you want to finish.\n\nFor every book it works out the pages a day that get you to the last page by your date, and it keeps saying so when you fall behind, because a pace that is not recalculated is not a pace. The shelf shows what is half-read so a book is not quietly abandoned. Totals cover the pages read this week and the books finished.\n\nNo account, no server, no analytics, and the log exports as CSV or PDF.\n\n- Each book with pages read, progress and a target date\n- Pages a day needed to finish, recalculated as you read\n- A shelf that shows what is half-read and what is finished\n- Totals for pages read and books completed\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "سجل القراءة: كتب وصفحات",
-   "sub_ar": "صفحات مقروءة وسرعة إتمام",
-   "kw_ar": "قراءة,كتاب,قارئ,تحدي,مكتبة,تقدم,متابعة,وما,قرأت,منه،,والسرعة,اليومية,اللازمة,لتنهيه,تاريخك,يحفظ,بعدد",
-   "desc_ar": "سجل القراءة يحفظ كل كتاب بعدد صفحاته وما قرأت منه.\n\n✅ كل كتاب وصفحاته وموضعك فيه\n✅ الصفحات اليومية اللازمة لتنهيه بتاريخك\n✅ رف تقدم، لك أو لتحدي صف\n✅ دون شبكة اجتماعية، ودون حساب، ودون خادم\n✅ دون إنترنت، بالعربية والإنجليزية\n\nللدعم والاستفسارات: info@roidnet.com",
+   "sub_ar": "كتب وصفحات ووتيرتك",
+   "kw_ar": "سجل القراءة,تتبع الكتب,الصفحات المقروءة,تحدي القراءة,وتيرة القراءة,دون إنترنت,كتب",
+   "desc_ar": "يحفظ سجل القراءة كتب قارئ واحد في مكان واحد: العنوان، وعدد الصفحات، وما قرأته منها، والتاريخ الذي تريد الإنهاء فيه.\n\nولكل كتاب يحسب عدد الصفحات في اليوم التي توصلك إلى الصفحة الأخيرة في تاريخك، ويظل يقولها إن تأخرت، لأن وتيرة لا تُعاد حسابها ليست وتيرة. ويعرض الرفّ ما هو نصف مقروء كي لا يُترك كتاب بصمت. وتشمل المجاميع الصفحات المقروءة هذا الأسبوع والكتب المكتملة.\n\nلا حساب، ولا خادم، ولا تحليلات، ويُصدَّر السجل بصيغة CSV أو PDF.\n\n- كل كتاب مع الصفحات المقروءة والتقدم وتاريخ مستهدف\n- عدد الصفحات في اليوم اللازم للإنهاء، يُعاد حسابه مع كل قراءة\n- رفّ يعرض ما هو نصف مقروء وما اكتمل\n- مجاميع للصفحات المقروءة والكتب المكتملة\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "promo_en": "The pages a day needed to finish by your date, so a reading goal becomes a pace rather than a wish.",
    "promo_ar": "الصفحات اليومية اللازمة لتنهي الكتاب بتاريخك، فتصبح القراءة سرعة لا أمنية."
   }

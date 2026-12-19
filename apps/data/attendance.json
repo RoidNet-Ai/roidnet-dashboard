@@ -12,26 +12,26 @@
  "playCat": "Education",
  "appleCat": "Education",
  "tags": "Education,Productivity,Teaching,Business",
- "short": "Daily attendance per class, rates per student, and an export.",
+ "short": "Daily attendance per class, with the rate and the record.",
  "listing": {
   "play": {
    "title_en": "Attendance Tracker: Teacher",
-   "short_en": "Daily attendance per class, rates per student, and an export.",
-   "full_en": "Attendance Tracker records one line per student per day and does the counting.\n\n✅ A register per class, one tap per student\n✅ An attendance rate per student and per class\n✅ An export in the shape a school office asks for\n✅ Built for the teacher who keeps attendance on paper today\n✅ Offline, English and Arabic, no account, no student logins\n\nFor support and inquiries: info@roidnet.com",
+   "short_en": "Daily attendance per class, with the rate and the record.",
+   "full_en": "Attendance Tracker is a register, not a spreadsheet: one line per student per day, marked present, absent, late or excused.\n\nIt counts the rate per student and per class from those lines, shows how many absences are left before a limit is reached, and exports the register the way a school office asks for it.\n\nNo student accounts, no server, no analytics.\n\n- Present, absent, late and excused per student per day\n- An attendance rate per student and per class\n- Absences left before a limit\n- CSV and PDF export\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "سجل الحضور للمعلم",
-   "short_ar": "حضور يومي لكل صف بنسب لكل طالب وتصدير يقبله مكتب المدرسة.",
-   "full_ar": "سجل الحضور يسجّل سطرًا لكل طالب في اليوم ويتولى العد.\n\n✅ سجل لكل صف، بلمسة لكل طالب\n✅ نسبة حضور لكل طالب ولكل صف\n✅ تصدير بالشكل الذي يطلبه مكتب المدرسة\n✅ مصنوع للمعلم الذي يحفظ الحضور على ورق اليوم\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب أو دخول للطلاب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "short_ar": "حضور يومي لكل صف، مع النسبة والسجل.",
+   "full_ar": "سجل الحضور دفتر لا جدول بيانات: سطر لكل طالب في اليوم، يُعلَّم حاضراً أو غائباً أو متأخراً أو بإذن.\n\nويحسب النسبة لكل طالب ولكل صف من هذه السطور، ويبيّن كم غياباً بقي قبل بلوغ حدّ ما، ويصدّر السجل بالشكل الذي يطلبه مكتب المدرسة.\n\nلا حسابات طلاب، ولا خادم، ولا تحليلات.\n\n- حاضر وغائب ومتأخر وبإذن لكل طالب في اليوم\n- نسبة حضور لكل طالب ولكل صف\n- الغيابات المتبقية قبل الحد\n- تصدير CSV وPDF\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Education,Productivity,Teaching,Business"
   },
   "apple": {
    "name_en": "Attendance Tracker: Teacher",
-   "sub_en": "Daily register and rates",
-   "kw_en": "class,students,school,absent,record,education,productivity,teaching,business,student,export,records",
-   "desc_en": "Attendance Tracker records one line per student per day and does the counting.\n\n✅ A register per class, one tap per student\n✅ An attendance rate per student and per class\n✅ An export in the shape a school office asks for\n✅ Built for the teacher who keeps attendance on paper today\n✅ Offline, English and Arabic, no account, no student logins\n\nFor support and inquiries: info@roidnet.com",
+   "sub_en": "Daily attendance and rates",
+   "kw_en": "attendance,class register,attendance rate,teacher,absent,late,excused,offline",
+   "desc_en": "Attendance Tracker is a register, not a spreadsheet: one line per student per day, marked present, absent, late or excused.\n\nIt counts the rate per student and per class from those lines, shows how many absences are left before a limit is reached, and exports the register the way a school office asks for it.\n\nNo student accounts, no server, no analytics.\n\n- Present, absent, late and excused per student per day\n- An attendance rate per student and per class\n- Absences left before a limit\n- CSV and PDF export\n- Arabic and English, offline\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "سجل الحضور للمعلم",
-   "sub_ar": "سجل يومي ونسب حضور",
-   "kw_ar": "غياب,معلم,صف,طلاب,مدرسة,نسب,متابعة,لكل,بنسب,طالب,وتصدير,يقبله,مكتب,المدرسة,يسجّل,سطرًا,اليوم,ويتولى",
-   "desc_ar": "سجل الحضور يسجّل سطرًا لكل طالب في اليوم ويتولى العد.\n\n✅ سجل لكل صف، بلمسة لكل طالب\n✅ نسبة حضور لكل طالب ولكل صف\n✅ تصدير بالشكل الذي يطلبه مكتب المدرسة\n✅ مصنوع للمعلم الذي يحفظ الحضور على ورق اليوم\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب أو دخول للطلاب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "sub_ar": "حضور يومي ونسب",
+   "kw_ar": "الحضور,سجل الصف,نسبة الحضور,معلم,غياب,تأخر,إذن,دون إنترنت",
+   "desc_ar": "سجل الحضور دفتر لا جدول بيانات: سطر لكل طالب في اليوم، يُعلَّم حاضراً أو غائباً أو متأخراً أو بإذن.\n\nويحسب النسبة لكل طالب ولكل صف من هذه السطور، ويبيّن كم غياباً بقي قبل بلوغ حدّ ما، ويصدّر السجل بالشكل الذي يطلبه مكتب المدرسة.\n\nلا حسابات طلاب، ولا خادم، ولا تحليلات.\n\n- حاضر وغائب ومتأخر وبإذن لكل طالب في اليوم\n- نسبة حضور لكل طالب ولكل صف\n- الغيابات المتبقية قبل الحد\n- تصدير CSV وPDF\n- العربية والإنجليزية، دون إنترنت\n\nللدعم والاستفسارات: info@roidnet.com",
    "promo_en": "One tap per student per day, a rate per student and per class, and the export the office asks for.",
    "promo_ar": "لمسة لكل طالب في اليوم، ونسبة لكل طالب وصف، وتصدير بالشكل الذي يطلبه المكتب."
   }

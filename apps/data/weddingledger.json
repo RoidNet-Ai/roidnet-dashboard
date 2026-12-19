@@ -12,14 +12,14 @@
  "playCat": "Lifestyle",
  "appleCat": "Lifestyle",
  "tags": "Lifestyle,Shopping,Finance,Productivity",
- "short": "Every wedding cost with its deposit date, plus a cost per guest that updates.",
+ "short": "Every cost, every deposit, and what is still unpaid",
  "listing": {
   "play": {
    "title_en": "Wedding Ledger: Budget",
-   "short_en": "Every wedding cost with its deposit date, plus a cost per guest that updates.",
+   "short_en": "Every cost, every deposit, and what is still unpaid",
    "full_en": "The money side of a wedding, and only the money: every cost with its deposit date, what is paid, what is still owed, the next payment due, and a cost per guest that updates as the list changes. No marketplace, no vendor steering, nothing to sign up for. Works offline, in Arabic and English.\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "دفتر الزفاف: الميزانية",
-   "short_ar": "كل تكلفة زفاف بتاريخ تأمينها، وتكلفة للضيف تتحدث مع القائمة.",
+   "short_ar": "كل تكلفة وكل عربون وما لم يُدفع بعد",
    "full_ar": "الجانب المالي من الزفاف، وهو فقط: كل تكلفة مع موعد عربونها، وما دُفع، وما بقي، والدفعة القادمة، وتكلفة الضيف الواحد التي تتغير مع تغير القائمة. لا سوق ولا توجيه إلى موردين، ولا حساب تسجّل فيه. يعمل دون إنترنت، بالعربية والإنجليزية.\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Lifestyle,Shopping,Finance,Productivity"
   },
