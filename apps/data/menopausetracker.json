@@ -1,8 +1,8 @@
 {
  "id": "menopausetracker",
- "name": "Menopause Symptom Tracker",
+ "name": "Menopause Symptom Diary",
  "ar": "سجل أعراض سن اليأس",
- "storeTitle": "Menopause Symptom Tracker",
+ "storeTitle": "Menopause Symptom Diary",
  "package": "com.roidnet.menopausetracker",
  "bundle": "com.roidnet.menopausetracker",
  "version": "1.0.0+1",
@@ -15,7 +15,7 @@
  "short": "Track perimenopause symptoms with clear guidance and a record for your doctor.",
  "listing": {
   "play": {
-   "title_en": "Menopause Symptom Tracker",
+   "title_en": "Menopause Symptom Diary",
    "short_en": "Track perimenopause symptoms with clear guidance and a record for your doctor.",
    "full_en": "Menopause Symptom Tracker keeps the record that makes a ten-minute appointment useful.\n\n✅ Symptom entries with intensity and timing\n✅ Guidance explained in plain words, with the sources named\n✅ Hormone therapy basics, without advice the app cannot give\n✅ A record you can show your doctor\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "سجل أعراض سن اليأس",
@@ -24,7 +24,7 @@
    "tags": "Medical,Health & Fitness,Lifestyle,Education"
   },
   "apple": {
-   "name_en": "Menopause Symptom Tracker",
+   "name_en": "Menopause Symptom Diary",
    "sub_en": "Symptoms and a doctor record",
    "kw_en": "perimenopause,hot,flashes,hormone,hrt,women,health,medical,lifestyle,education,track,clear,fitness",
    "desc_en": "Menopause Symptom Tracker keeps the record that makes a ten-minute appointment useful.\n\n✅ Symptom entries with intensity and timing\n✅ Guidance explained in plain words, with the sources named\n✅ Hormone therapy basics, without advice the app cannot give\n✅ A record you can show your doctor\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
@@ -68,6 +68,7 @@
   "note": "هذه الإجابات مكتوبة للتطبيق كما سيكون: SDK الإعلانات والمشتريات يُضاف اليوم؛ النسخة الحالية في المستودع لا تحملهما بعد، فأعد التحقق عند البناء."
  },
  "nameProposal": {
+  "applied": true,
   "proposed": "Menopause Symptom Diary",
   "taken": "Menopause Symptom Tracker",
   "store": "متجر آبل، السعودية والولايات المتحدة"

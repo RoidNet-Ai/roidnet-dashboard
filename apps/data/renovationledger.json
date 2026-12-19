@@ -1,8 +1,8 @@
 {
  "id": "renovationledger",
- "name": "Renovation Ledger: Budget",
+ "name": "Renovation Budget Ledger",
  "ar": "دفتر الترميم: الميزانية",
- "storeTitle": "Renovation Ledger: Budget",
+ "storeTitle": "Renovation Budget Ledger",
  "package": "com.roidnet.renovationledger",
  "bundle": "com.roidnet.renovationledger",
  "version": "1.0.0+1",
@@ -15,7 +15,7 @@
  "short": "Budget, stage payments and what is still owed to each contractor.",
  "listing": {
   "play": {
-   "title_en": "Renovation Ledger: Budget",
+   "title_en": "Renovation Budget Ledger",
    "short_en": "Budget, stage payments and what is still owed to each contractor.",
    "full_en": "Renovations go wrong in the money, not the tiles. Renovation Ledger keeps the budget, every payment by stage, every change order and every invoice in one ledger.\n\n✅ A budget you can compare against what you have actually spent\n✅ Payments recorded by stage, with what is still owed to each contractor\n✅ Change orders kept next to the invoice that followed them\n✅ Totals that answer \"how much is left\" before the next trade arrives\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "دفتر الترميم: الميزانية",
@@ -24,7 +24,7 @@
    "tags": "House & Home,Finance,Productivity,Business"
   },
   "apple": {
-   "name_en": "Renovation Ledger: Budget",
+   "name_en": "Renovation Budget Ledger",
    "sub_en": "Stage payments, change orders",
    "kw_en": "contractor,invoice,home,build,quote,finance,productivity,business,what,still,owed,house,renovations",
    "desc_en": "Renovations go wrong in the money, not the tiles. Renovation Ledger keeps the budget, every payment by stage, every change order and every invoice in one ledger.\n\n✅ A budget you can compare against what you have actually spent\n✅ Payments recorded by stage, with what is still owed to each contractor\n✅ Change orders kept next to the invoice that followed them\n✅ Totals that answer \"how much is left\" before the next trade arrives\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
@@ -70,6 +70,7 @@
  },
  "fam": "A",
  "nameProposal": {
+  "applied": true,
   "proposed": "Renovation Budget Ledger",
   "taken": "Renovation Ledger: Budget",
   "store": "متجر آبل، السعودية والولايات المتحدة"
