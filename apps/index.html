@@ -37,6 +37,7 @@ button.cp.ok{background:var(--green)}
 a.dl{display:block;margin-top:12px;padding:15px;text-align:center;font-weight:800;font-size:19px;border-radius:12px;background:var(--blue);color:#fff;text-decoration:none}
 .note{color:#444;font-size:15px;padding:9px 0;white-space:pre-wrap;word-break:break-word}
 .empty{color:#888}
+#copy .v{white-space:pre-wrap;line-height:1.6}
 .sum{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 6px}
 .sum span{font-weight:800;font-size:15px;border-radius:999px;padding:5px 13px;background:#eef2ff}
 .sum .st{background:#fde8e8}.sum .sl{background:#e3edfd}.sum .su{background:#e6f4ea}
@@ -78,7 +79,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="127";
+const DATA_V="128";
 function field(label,val,ltr){
   if(val==null||val==="")return "";
   const i=vals.push(String(val))-1;
