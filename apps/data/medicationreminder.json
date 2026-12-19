@@ -12,26 +12,26 @@
  "playCat": "Medical",
  "appleCat": "Medical",
  "tags": "Medical,Health & Fitness,Productivity,Lifestyle",
- "short": "Medicine schedules, a per-medicine late-dose rule, and a dose log you can show.",
+ "short": "Dose schedule, missed-dose rules and a log you can hand to your doctor.",
  "listing": {
   "play": {
    "title_en": "Med Reminder & Pill Log",
-   "short_en": "Medicine schedules, a per-medicine late-dose rule, and a dose log you can show.",
+   "short_en": "Dose schedule, missed-dose rules and a log you can hand to your doctor.",
    "full_en": "Med Reminder keeps the schedule of each medicine and what happened to each dose.\n\n✅ A schedule per medicine, with the times you actually take it\n✅ A missed-dose rule stored per medicine, shown on the late row when a dose is late\n✅ A dose log: taken, not due yet, missed\n✅ Notes for side effects and a caregiver list\n✅ Works offline, English and Arabic, with no account\n\nThe guide explains the half-way rule and why doubling up is dangerous; the app reminds you of your own rule at the moment it matters.\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "تذكير الدواء وسجل الجرعات",
-   "short_ar": "جداول الأدوية، وقاعدة جرعة فائتة لكل دواء، وسجل جرعات تعرضه على طبيبك.",
-   "full_ar": "تذكير الدواء يحفظ جدول كل دواء وما جرى لكل جرعة.\n\n✅ جدول لكل دواء بالمواعيد التي تتناوله فعلًا\n✅ قاعدة الجرعة الفائتة محفوظة لكل دواء وتظهر في صف الجرعة المتأخرة\n✅ سجل جرعات: أُخذت، لم يحن وقتها، فائتة\n✅ ملاحظات للأعراض الجانبية وقائمة من يعتني بك\n✅ يعمل دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nيشرح الدليل قاعدة المنتصف ولماذا مضاعفة الجرعة خطرة، ويذكّرك التطبيق بقاعدتك في اللحظة التي تهم.\n\nللدعم والاستفسارات: info@roidnet.com",
+   "short_ar": "جدول الجرعات وقواعد الجرعة الفائتة وسجل تعرضه على طبيبك.",
+   "full_ar": "تذكير الدواء وسجل الجرعات يجمع أدويتك في مكان واحد ويحفظ سجلاً صادقاً.\n\nأضف كل دواء مرة واحدة: الاسم والتركيز والمواعيد وهل يُؤخذ مع الطعام. يعرض التطبيق ما هو مستحق اليوم وما أخذته فعلاً، ويسجّل كل جرعة بما فيها الفائتة، لأن سجلاً يُظهر الأيام المثالية فقط لا يفيد الطبيب.\n\nلكل دواء تحفظ القاعدة التي أعطاك إياها الصيدلي عن الجرعة الفائتة، حتى لا يتحول تأخر المساء إلى تخمين. ويشرح الدليل المسائل العملية: ماذا تفعل عند الجرعة المزدوجة، وأي الأعراض الجانبية يستحق التدوين، وكيف تتعامل مع الصيام والسفر بين المناطق الزمنية والجراحة والحمل، وما يجب أن يراقبه من يساعدك.\n\nكل شيء يبقى على هاتفك. لا حساب ولا سحابة ولا تحليلات، ويعمل دون اتصال.\n\nبالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.\n\nهذا التطبيق تذكير وسجل، وليس جهازاً طبياً، ولا يحدد الجرعات ولا يستبدل طبيبك أو الصيدلي.\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Medical,Health & Fitness,Productivity,Lifestyle"
   },
   "apple": {
    "name_en": "Med Reminder & Pill Log",
    "sub_en": "Schedules, late-dose rules",
-   "kw_en": "medication,schedule,adherence,medicine,health,medical,productivity,lifestyle,rule,show,fitness,keeps",
+   "kw_en": "medication reminder, pill reminder, medication tracker, dose log, pill alarm, medicine reminder",
    "desc_en": "Med Reminder keeps the schedule of each medicine and what happened to each dose.\n\n✅ A schedule per medicine, with the times you actually take it\n✅ A missed-dose rule stored per medicine, shown on the late row when a dose is late\n✅ A dose log: taken, not due yet, missed\n✅ Notes for side effects and a caregiver list\n✅ Works offline, English and Arabic, with no account\n\nThe guide explains the half-way rule and why doubling up is dangerous; the app reminds you of your own rule at the moment it matters.\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "تذكير الدواء وسجل الجرعات",
    "sub_ar": "جداول وقواعد الجرعة الفائتة",
-   "kw_ar": "دواء,حبوب,جرعة,جدول,التزام,سجل,صيدلية,صحة,الأدوية،,وقاعدة,فائتة,لكل,دواء،,جرعات,تعرضه,على,طبيبك,يحفظ",
-   "desc_ar": "تذكير الدواء يحفظ جدول كل دواء وما جرى لكل جرعة.\n\n✅ جدول لكل دواء بالمواعيد التي تتناوله فعلًا\n✅ قاعدة الجرعة الفائتة محفوظة لكل دواء وتظهر في صف الجرعة المتأخرة\n✅ سجل جرعات: أُخذت، لم يحن وقتها، فائتة\n✅ ملاحظات للأعراض الجانبية وقائمة من يعتني بك\n✅ يعمل دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nيشرح الدليل قاعدة المنتصف ولماذا مضاعفة الجرعة خطرة، ويذكّرك التطبيق بقاعدتك في اللحظة التي تهم.\n\nللدعم والاستفسارات: info@roidnet.com",
+   "kw_ar": "تذكير الدواء, تذكير الحبوب, سجل الأدوية, منبه الدواء, جدول الجرعات",
+   "desc_ar": "تذكير الدواء وسجل الجرعات يجمع أدويتك في مكان واحد ويحفظ سجلاً صادقاً.\n\nأضف كل دواء مرة واحدة: الاسم والتركيز والمواعيد وهل يُؤخذ مع الطعام. يعرض التطبيق ما هو مستحق اليوم وما أخذته فعلاً، ويسجّل كل جرعة بما فيها الفائتة، لأن سجلاً يُظهر الأيام المثالية فقط لا يفيد الطبيب.\n\nلكل دواء تحفظ القاعدة التي أعطاك إياها الصيدلي عن الجرعة الفائتة، حتى لا يتحول تأخر المساء إلى تخمين. ويشرح الدليل المسائل العملية: ماذا تفعل عند الجرعة المزدوجة، وأي الأعراض الجانبية يستحق التدوين، وكيف تتعامل مع الصيام والسفر بين المناطق الزمنية والجراحة والحمل، وما يجب أن يراقبه من يساعدك.\n\nكل شيء يبقى على هاتفك. لا حساب ولا سحابة ولا تحليلات، ويعمل دون اتصال.\n\nبالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.\n\nهذا التطبيق تذكير وسجل، وليس جهازاً طبياً، ولا يحدد الجرعات ولا يستبدل طبيبك أو الصيدلي.\n\nللدعم والاستفسارات: info@roidnet.com",
    "promo_en": "Your own missed-dose rule for each medicine, shown at the moment a dose is late, not buried in a guide.",
    "promo_ar": "قاعدة الجرعة الفائتة لكل دواء، تظهر لحظة تأخر الجرعة ولا تبقى في دليل."
   }

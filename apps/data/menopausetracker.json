@@ -1,8 +1,8 @@
 {
  "id": "menopausetracker",
- "name": "Menopause Symptom Diary",
+ "name": "Menopause Symptom Tracker",
  "ar": "سجل أعراض سن اليأس",
- "storeTitle": "Menopause Symptom Diary",
+ "storeTitle": "Menopause Symptom Tracker",
  "package": "com.roidnet.menopausetracker",
  "bundle": "com.roidnet.menopausetracker",
  "version": "1.0.0+1",
@@ -12,26 +12,26 @@
  "playCat": "Medical",
  "appleCat": "Health & Fitness",
  "tags": "Medical,Health & Fitness,Lifestyle,Education",
- "short": "Track perimenopause symptoms with clear guidance and a record for your doctor.",
+ "short": "Record flushes, sleep and mood, and understand what the guidance says about HRT.",
  "listing": {
   "play": {
-   "title_en": "Menopause Symptom Diary",
-   "short_en": "Track perimenopause symptoms with clear guidance and a record for your doctor.",
-   "full_en": "Menopause Symptom Tracker keeps the record that makes a ten-minute appointment useful.\n\n✅ Symptom entries with intensity and timing\n✅ Guidance explained in plain words, with the sources named\n✅ Hormone therapy basics, without advice the app cannot give\n✅ A record you can show your doctor\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_en": "Menopause Symptom Tracker",
+   "short_en": "Record flushes, sleep and mood, and understand what the guidance says about HRT.",
+   "full_en": "Menopause Symptom Tracker is a record and a plain-language guide to what the guidance actually says.\n\nIt starts with what is happening: perimenopause is the years of change before the last period, menopause is twelve months after it, and over 45 the diagnosis is clinical rather than a hormone blood test.\n\nThe symptoms section covers the six that cause most distress, each with the first-line answer: hot flushes and night sweats, the sleep that is usually a flush, mood and anxiety, vaginal dryness and bladder symptoms, brain fog and joint pain.\n\nThe HRT section is plain and specific: oestrogen with a progestogen if you have a womb, transdermal often first choice, the absolute size of the breast cancer numbers, the yearly review, and why stopping suddenly on a scare story is a bad plan. The non-hormonal section covers CBT, non-hormonal medicines, local oestrogen, bone health and the weak evidence behind supplements.\n\nLog flushes, sleep, mood and joint pain. The summary is one page for the appointment, and it changes the conversation from opinion to evidence.\n\nWorks offline. No account and no cloud: your entries stay on the phone. English and Arabic with full right-to-left layout.\n\nThis app records symptoms and explains published guidance. It is not a medical device and it does not prescribe.\n\nFor support and inquiries: info@roidnet.com",
    "title_ar": "سجل أعراض سن اليأس",
-   "short_ar": "تابع أعراض سن اليأس بإرشاد واضح وسجل جاهز لطبيبتك.",
-   "full_ar": "سجل أعراض سن اليأس يحفظ السجل الذي يجعل موعدًا قصيرًا مفيدًا.\n\n✅ قيود أعراض بشدتها وتوقيتها\n✅ إرشاد بكلمات واضحة مع تسمية المصادر\n✅ أساسيات العلاج الهرموني دون نصائح لا يقدمها التطبيق\n✅ سجل تعرضينه على طبيبتك\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "short_ar": "سجلي الهبات والنوم والمزاج وافهمي ما تقوله الإرشادات عن الهرمونات البديلة.",
+   "full_ar": "سجل أعراض سن اليأس سجل ودليل بلغة واضحة لما تقوله الإرشادات فعلاً.\n\nيبدأ بما يحدث: سن اليأس المبكر هو سنوات التغير قبل آخر دورة وسن اليأس بعد اثني عشر شهراً منها، وبعد 45 يكون التشخيص سريرياً لا بتحليل هرمونات.\n\nقسم الأعراض يغطي الستة الأكثر إزعاجاً ومع كل واحد جوابه الأول: الهبات الساخنة والتعرق الليلي والنوم الذي هو غالباً هبة والمزاج والقلق وجفاف المهبل وأعراض المثانة وضباب الدماغ وألم المفاصل.\n\nقسم الهرمونات صريح ومحدد: إستروجين مع بروجستين إن كان الرحم موجوداً والطريق الجلدي غالباً الخيار الأول وحجم أرقام سرطان الثدي المطلق والمراجعة السنوية ولماذا التوقف المفاجئ بسبب خبر مخيف خطة سيئة. والقسم غير الهرموني يغطي العلاج المعرفي والأدوية غير الهرمونية والإستروجين الموضعي وصحة العظام وضعف دليل المكملات.\n\nسجلي الهبات والنوم والمزاج وألم المفاصل. والملخص صفحة واحدة للموعد ويحوّل الحوار من رأي إلى دليل.\n\nيعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.\n\nيسجّل هذا التطبيق الأعراض ويشرح إرشادات منشورة وليس جهازاً طبياً ولا يوصف دواءً.\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Medical,Health & Fitness,Lifestyle,Education"
   },
   "apple": {
-   "name_en": "Menopause Symptom Diary",
+   "name_en": "Menopause Symptom Tracker",
    "sub_en": "Symptoms and a doctor record",
-   "kw_en": "perimenopause,hot,flashes,hormone,hrt,women,health,medical,lifestyle,education,track,clear,fitness",
-   "desc_en": "Menopause Symptom Tracker keeps the record that makes a ten-minute appointment useful.\n\n✅ Symptom entries with intensity and timing\n✅ Guidance explained in plain words, with the sources named\n✅ Hormone therapy basics, without advice the app cannot give\n✅ A record you can show your doctor\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "kw_en": "menopause symptoms, perimenopause, menopause tracker, hot flushes, hrt, menopause app",
+   "desc_en": "Menopause Symptom Tracker is a record and a plain-language guide to what the guidance actually says.\n\nIt starts with what is happening: perimenopause is the years of change before the last period, menopause is twelve months after it, and over 45 the diagnosis is clinical rather than a hormone blood test.\n\nThe symptoms section covers the six that cause most distress, each with the first-line answer: hot flushes and night sweats, the sleep that is usually a flush, mood and anxiety, vaginal dryness and bladder symptoms, brain fog and joint pain.\n\nThe HRT section is plain and specific: oestrogen with a progestogen if you have a womb, transdermal often first choice, the absolute size of the breast cancer numbers, the yearly review, and why stopping suddenly on a scare story is a bad plan. The non-hormonal section covers CBT, non-hormonal medicines, local oestrogen, bone health and the weak evidence behind supplements.\n\nLog flushes, sleep, mood and joint pain. The summary is one page for the appointment, and it changes the conversation from opinion to evidence.\n\nWorks offline. No account and no cloud: your entries stay on the phone. English and Arabic with full right-to-left layout.\n\nThis app records symptoms and explains published guidance. It is not a medical device and it does not prescribe.\n\nFor support and inquiries: info@roidnet.com",
    "name_ar": "سجل أعراض سن اليأس",
    "sub_ar": "أعراض وإرشاد وسجل للطبيبة",
-   "kw_ar": "هبّات,حرارة,هرمونات,علاج,نساء,صحة,تابع,بإرشاد,واضح,جاهز,لطبيبتك,يحفظ,السجل,الذي,يجعل,موعدًا,قصيرًا",
-   "desc_ar": "سجل أعراض سن اليأس يحفظ السجل الذي يجعل موعدًا قصيرًا مفيدًا.\n\n✅ قيود أعراض بشدتها وتوقيتها\n✅ إرشاد بكلمات واضحة مع تسمية المصادر\n✅ أساسيات العلاج الهرموني دون نصائح لا يقدمها التطبيق\n✅ سجل تعرضينه على طبيبتك\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "kw_ar": "سن اليأس, أعراض سن اليأس, الهبات الساخنة, الهرمونات البديلة, سن الأمان",
+   "desc_ar": "سجل أعراض سن اليأس سجل ودليل بلغة واضحة لما تقوله الإرشادات فعلاً.\n\nيبدأ بما يحدث: سن اليأس المبكر هو سنوات التغير قبل آخر دورة وسن اليأس بعد اثني عشر شهراً منها، وبعد 45 يكون التشخيص سريرياً لا بتحليل هرمونات.\n\nقسم الأعراض يغطي الستة الأكثر إزعاجاً ومع كل واحد جوابه الأول: الهبات الساخنة والتعرق الليلي والنوم الذي هو غالباً هبة والمزاج والقلق وجفاف المهبل وأعراض المثانة وضباب الدماغ وألم المفاصل.\n\nقسم الهرمونات صريح ومحدد: إستروجين مع بروجستين إن كان الرحم موجوداً والطريق الجلدي غالباً الخيار الأول وحجم أرقام سرطان الثدي المطلق والمراجعة السنوية ولماذا التوقف المفاجئ بسبب خبر مخيف خطة سيئة. والقسم غير الهرموني يغطي العلاج المعرفي والأدوية غير الهرمونية والإستروجين الموضعي وصحة العظام وضعف دليل المكملات.\n\nسجلي الهبات والنوم والمزاج وألم المفاصل. والملخص صفحة واحدة للموعد ويحوّل الحوار من رأي إلى دليل.\n\nيعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.\n\nيسجّل هذا التطبيق الأعراض ويشرح إرشادات منشورة وليس جهازاً طبياً ولا يوصف دواءً.\n\nللدعم والاستفسارات: info@roidnet.com",
    "promo_en": "Symptom entries with intensity and timing, and a record your doctor can read in a short appointment.",
    "promo_ar": "قيود أعراض بشدتها وتوقيتها، وسجل يقرأه طبيبك في موعد قصير."
   }

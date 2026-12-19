@@ -416,7 +416,9 @@
   "package": "com.roidnet.medicationreminder",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "storeTitle": "Med Reminder & Pill Log",
+  "short": "Dose schedule, missed-dose rules and a log you can hand to your doctor."
  },
  {
   "id": "ibsdiary",
@@ -425,7 +427,9 @@
   "package": "com.roidnet.ibsdiary",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "storeTitle": "IBS Food & Symptom Diary",
+  "short": "Low-FODMAP stages, Bristol stool log and a two-week report for your dietitian."
  },
  {
   "id": "tinnitus",
@@ -434,7 +438,9 @@
   "package": "com.roidnet.tinnitus",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "storeTitle": "Tinnitus: Sound & Sleep Plan",
+  "short": "Sound enrichment, attention retraining, sleep steps and a trigger log."
  },
  {
   "id": "diabeticfootcare",
@@ -443,7 +449,9 @@
   "package": "com.roidnet.diabeticfootcare",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "storeTitle": "Diabetic Foot Check",
+  "short": "A daily foot check for diabetes: what to look for, and when to call today."
  },
  {
   "id": "bloodpressurelog",
@@ -452,7 +460,9 @@
   "package": "com.roidnet.bloodpressurelog",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "storeTitle": "Blood Pressure Log",
+  "short": "The seven-day home protocol: two readings a session, morning and evening."
  },
  {
   "id": "kneerehab",
@@ -461,7 +471,9 @@
   "package": "com.roidnet.kneerehab",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "storeTitle": "Knee & Hip Rehab Plan",
+  "short": "A twelve-week exercise plan after knee or hip replacement, with a pain log."
  },
  {
   "id": "postpartumrecovery",
@@ -470,7 +482,9 @@
   "package": "com.roidnet.postpartumrecovery",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "storeTitle": "Postpartum Recovery Plan",
+  "short": "Weekly steps for the twelve weeks after birth or a caesarean, with a log."
  },
  {
   "id": "quitsmoking",
@@ -479,7 +493,9 @@
   "package": "com.roidnet.quitsmoking",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "storeTitle": "Quit Smoking Plan",
+  "short": "Ten weeks: quit date, craving tools, money saved."
  },
  {
   "id": "menopausetracker",
@@ -488,7 +504,9 @@
   "package": "com.roidnet.menopausetracker",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "storeTitle": "Menopause Symptom Tracker",
+  "short": "Record flushes, sleep and mood, and understand what the guidance says about HRT."
  },
  {
   "id": "couchto5k",
@@ -497,7 +515,9 @@
   "package": "com.roidnet.couchto5k",
   "version": "1.0.0+1",
   "icon": "",
-  "current": false
+  "current": false,
+  "storeTitle": "Couch to 5K Plan",
+  "short": "Nine weeks, three runs a week, with pace, form and injury guidance."
  },
  {
   "id": "gradebook",
