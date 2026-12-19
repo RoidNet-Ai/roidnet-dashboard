@@ -79,7 +79,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="129";
+const DATA_V="130";
 function field(label,val,ltr){
   if(val==null||val==="")return "";
   const i=vals.push(String(val))-1;
@@ -221,7 +221,7 @@ async function app(id){
   const rs=await fetch("data/"+id+".json?v="+DATA_V);
   if(!rs.ok){$("#root").innerHTML=`<div class="top"><a class="back" href="../">RoidNet — التطبيقات</a></div><section><div class="note">لا بيانات لهذا التطبيق بعد.</div></section>`;return}
   const a=await rs.json();vals.length=0;
-  const prop=a.nameProposal?`<div class="note" style="background:#fff3cd;border-radius:10px;padding:10px 12px;margin:0 0 10px"><b>اقتراح اسم بديل</b> — الاسم الحالي «${esc(a.nameProposal.taken)}» مستخدم في ${esc(a.nameProposal.store)}، فالأقرب أن يُرفض عند الحفظ.<br>المقترح: <b dir="ltr">${esc(a.nameProposal.proposed)}</b> (${a.nameProposal.proposed.length} حرفًا) — لم يُطبَّق، الاسم أعلاه كما هو.</div>`:"";
+  const prop=a.nameProposal?`<div class="note" style="background:#fff3cd;border-radius:12px;padding:12px;margin:0 0 12px"><b>اقتراح اسم بديل</b><div style="margin:6px 0 8px">هذا الاسم مستخدم بالفعل في ${esc(a.nameProposal.store)}، فالأقرب أن يُرفض عند الحفظ.</div><div class="l">الاسم المستخدم حاليًا في المتجر</div><div class="v ltr" style="cursor:default">${esc(a.nameProposal.taken)}</div><div class="l" style="margin-top:8px">الاسم المقترح (${a.nameProposal.proposed.length} حرفًا)</div><div class="v ltr" style="cursor:default">${esc(a.nameProposal.proposed)}</div><div style="margin-top:8px">لم يُطبَّق. الاسم في الحقول أدناه كما هو.</div></div>`:"";
   const pkg=a.package||a.bundle||"";
   const suffix=pkg.replace(/^com\.roidnet\./,"");
   $("#root").innerHTML=`<div class="top"><div class="trow"><a class="back" href="../">RoidNet — التطبيقات</a><h1>${esc(a.ar||a.name)}</h1><p class="sub">${esc(a.name||"")}</p></div>
