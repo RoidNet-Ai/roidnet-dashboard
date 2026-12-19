@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.pelvicfloortrainer",
  "bundle": "com.roidnet.pelvicfloortrainer",
- "version": "1.0.0+1",
+ "version": "1.1.0+2",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -20,6 +20,10 @@
   {
    "loc": "ar",
    "title": "تمارين كيجل: قاع الحوض"
+  },
+  {
+   "loc": "tr-TR",
+   "title": "Pelvik Taban Egzersizleri"
   }
  ],
  "playType": "App",
@@ -33,6 +37,10 @@
   {
    "loc": "ar-SA",
    "name": "تمارين كيجل: قاع الحوض"
+  },
+  {
+   "loc": "tr",
+   "name": "Pelvik Taban Egzersizleri"
   }
  ],
  "playCat": "Health & Fitness",
@@ -41,20 +49,21 @@
   "Workout",
   "Self-help",
   "Activity tracker",
+  "Medical",
   "Lifestyle"
  ],
  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, ordered by relevance",
- "short": "Three pelvic floor sessions a day, twelve weeks. Free, offline.",
+ "short": "Pelvic floor sessions, three a day, twelve weeks. Two weeks free.",
  "playAnswers": [
   {
    "key": "ads",
-   "value": "No",
-   "note": "No ad SDK in the build: google_mobile_ads is not a dependency and there is no AdMob code. Declare Yes only after an AdMob record exists and its units are wired in."
+   "value": "Yes",
+   "note": "Google AdMob in the free tier only: banner above the bottom bar outside sessions, interstitial after a completed session, app-open on warm resume, native labelled Ad in the programme list, rewarded to open one week. Never inside a session or the symptom log. UMP consent and iOS ATT run before ads; Pro removes all ads."
   },
   {
    "key": "purchases",
-   "value": "No",
-   "note": "No in-app purchases and no subscription: purchases_flutter is not a dependency. The whole twelve-week programme, the symptom log, the report and the PDF are free."
+   "value": "Yes",
+   "note": "RevenueCat entitlement pro: pro_weekly, pro_monthly, pro_yearly with 7-day trial, pro_yearly_discount, pro_lifetime and pro_lifetime_discount. Every plan unlocks weeks 3-12 and the report and removes ads; discount products show only after the first paywall closes."
   },
   {
    "key": "targetAudience",
@@ -63,23 +72,23 @@
   },
   {
    "key": "contentRating",
-   "value": "Everyone / PEGI 3 expected",
-   "note": "No violence, gambling, user content or unrestricted web."
+   "value": "Answer questionnaire truthfully",
+   "note": "No violence, gambling, user content or unrestricted web; health/wellness exercise content with a symptom log; ads and purchases present. Do not pre-claim a rating the console has not computed."
   },
   {
    "key": "dataSafety",
-   "value": "No data is collected or shared. Sessions, the symptom log and the reminders stay in the app's own storage on the phone; there is no analytics, no ad SDK, no crash reporter and no server.",
-   "note": "Read from the app's own code on 2026-12-18: no account or login, no network client, no analytics or crash SDK; the PDF leaves only through the system share sheet when the person chooses it. Matches apps/data-safety/pelvicfloortrainer.csv."
+   "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs and App activity (ad interactions) collected and shared with Google for advertising (AdMob). Sessions, the symptom log and reminders stay on the device. Encrypted in transit: Yes. No account.",
+   "note": "Matches apps/data-safety/pelvicfloortrainer.csv and the shipped AdMob + RevenueCat code."
   },
   {
    "key": "access",
-   "value": "All functionality available without an account or a login.",
-   "note": "Nothing is locked: the full programme, the log and the report are free."
+   "value": "Some functionality is restricted",
+   "note": "Weeks 1-2, a daily beginner session, reminders, the symptom log and basic progress are free without an account. Weeks 3-12 and the report need Pro or a rewarded video opening one week for 7 days. No login exists."
   },
   {
    "key": "notifications",
    "value": "Yes",
-   "note": "flutter_local_notifications with POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED and VIBRATE in the manifest: the reminders the person sets are scheduled on the phone itself, with no push service."
+   "note": "Local session reminders scheduled on the phone itself; no push service."
   },
   {
    "key": "financialFeatures",
@@ -91,26 +100,29 @@
   {
    "key": "ageRating",
    "value": "13+",
-   "note": "Advertising No; Health or wellness topics Yes; Medical or treatment information Infrequent (it states the NICE NG123 training dose and keeps a symptom log, behind a \"not a medical device, does not diagnose, treat or cure\" screen shown before the first session); every other item None/No. Apple computes 13+."
+   "note": "Advertising Yes; Health or wellness topics Yes; Medical or treatment information Infrequent or Mild (NICE NG123 training dose and symptom log, behind a not-a-medical-device screen); every other item None/No. Apple computes 13+."
   },
   {
    "key": "encryption",
    "value": "No",
-   "note": "No non-exempt encryption: the app makes no network calls of its own, and the source links open in the browser. Info.plist does not set ITSAppUsesNonExemptEncryption, so answer No at the export-compliance prompt."
+   "note": "No non-exempt encryption: standard HTTPS only (store, RevenueCat, AdMob). ITSAppUsesNonExemptEncryption=false is set in Info.plist."
   }
  ],
  "appPrivacy": {
-  "none": true,
   "tracking": [
-   "None. Nothing the app collects is used to track across apps or websites."
+   "Device ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+   "Advertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes",
+   "Product Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes"
   ],
   "linked": [
-   "None. There is no account, no login and no identifier that names the user."
+   "None. The app has no account, no login and no identifier that names the user."
   ],
-  "notLinked": [],
-  "confirm": "Read from the app's own code on 2026-12-18: no account or login anywhere in lib/, no analytics or crash SDK, no network client; sessions, the symptom log and the reminder times are written to the app's own storage, and the PDF leaves only through the system share sheet.",
-  "paste": "App Store Connect > App Privacy\nDoes the app collect data? No\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone.\nDATA LINKED TO YOU (tick 0 boxes):\nNone.\nDATA NOT LINKED TO YOU (tick 0 boxes):\nNone.\nIn the end: Save then Publish"
+  "notLinked": [
+   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
+  ],
+  "confirm": "Matches PrivacyInfo.xcprivacy in the shipped build (NSPrivacyTracking=true, googleads domains) and the ATT prompt before UMP/ads. Refusing tracking keeps every part of the app working and serves non-personalised ads. No account, no analytics or crash SDK; sessions and the symptom log stay on the device.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nAdvertising Data | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nProduct Interaction | Purposes: Third-Party Advertising | Linked to you: No | Tracking: Yes\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 1 box):\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/pelvicfloortrainer.csv",
- "healthDeclaration": "Yes - health app: a guided pelvic floor muscle training programme with a symptom log. It follows the dose stated in NICE NG123, records only what the person enters, and does not diagnose, treat or act as a medical device."
+ "healthDeclaration": "Yes - health app: a guided pelvic floor muscle training programme with a symptom log. It follows the dose stated in NICE NG123, records only what the person enters on the device, and does not diagnose, treat, cure, prevent or monitor any condition and is not a medical device."
 }
