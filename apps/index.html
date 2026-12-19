@@ -174,6 +174,15 @@ function appleSec(a){
    category + tags, first-publish countries. No notes (2026-12-19). */
 const PLAY_MANUAL_KEYS=["ads","access","contentRating","targetAudience","healthApps","financialFeatures"];
 const PLAY_LABELS={ads:"إقرار الإعلانات (Ads)",access:"الوصول للتطبيق (App access)",contentRating:"تصنيف المحتوى (Content rating)",targetAudience:"الفئة العمرية المستهدفة (Target audience)",healthApps:"إقرار التطبيقات الصحية (Health apps declaration)",financialFeatures:"إقرار الميزات المالية (Financial features declaration)"};
+function answersSec(a){
+  const items=a.consoleAnswers; if(!items||!items.length) return "";
+  return items.map(it=>`<div style="border-top:1px solid var(--line);padding:9px 0">
+    <div style="font-weight:700;direction:ltr;text-align:left">${esc(it.q)}</div>
+    <div style="color:#5b6470;font-size:13px">${esc(it.ar)}</div>
+    <div style="font-weight:800;color:#137333;margin-top:3px">${esc(it.a)}</div>
+    ${(it.links||[]).map(u=>`<div style="direction:ltr;text-align:left;font:600 12px ui-monospace,monospace;color:#5b6470;word-break:break-all">${esc(u)}</div>`).join("")}
+  </div>`).join("");
+}
 function playSec(a){
   let h="";
   const type=a.playType||"App",cat=a.playCat||a.playCategoryRecommendation||"";
@@ -245,6 +254,7 @@ async function app(id){
   </section>
   <section id="apple"><h2>Apple</h2>${appleSec(a)}</section>
   <section id="play"><h2>Google Play</h2>${playSec(a)}</section>
+  ${a.consoleAnswers?`<section id="answers"><h2>أسئلة المتجرين</h2>${answersSec(a)}</section>`:""}
   ${a.listing?`<section id="copy"><h2>Google Play — النماذج</h2>${listingSec(a)}</section>
   <section id="dec"><h2>قرارك على هذا التطبيق</h2><div id="decbox" class="note">جارٍ التحميل…</div></section>`:""}`;
   document.querySelectorAll("[data-go]").forEach(x=>x.addEventListener("click",ev=>{ev.preventDefault();document.getElementById(x.dataset.go).scrollIntoView({behavior:"smooth"})}));
