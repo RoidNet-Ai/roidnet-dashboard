@@ -1,136 +1,156 @@
 {
-  "id": "ekpssprep",
-  "ar": "EKPSS: أسئلة واختبارات تجريبية",
-  "name": "EKPSS Prep: Questions & Mock",
-  "short": "EKPSS practice questions, mock exams and study cards.",
-  "package": "com.roidnet.ekpssprep",
-  "bundle": "com.roidnet.ekpssprep",
-  "playCat": "Education",
-  "tags": [
-    "Test preparation",
-    "Education",
-    "Study guide",
-    "Mathematics",
-    "Job seeking",
-    "Language education"
-  ],
-  "appleCat": "Education",
-  "privacy": "https://roidnet.com/links/app-privacy.html",
-  "support": "https://roidnet.com",
-  "marketing": "https://roidnet.com",
-  "email": "info@roidnet.com",
-  "android": [
-    {
-      "loc": "en-US",
-      "title": "EKPSS Prep: Questions & Mock",
-      "short": "EKPSS practice questions, mock exams and study cards.",
-      "full": "Practice for EKPSS candidates.\n\n1,100+ original questions. Question text is in Turkish, as in the exam. In the Arabic interface, many questions also have Arabic translations.\n\n- Original questions by topic with explained answers\n- Mock exams and progress tracking\n- Study cards\n- High contrast and large text\n- Works offline\n\nFree: 35% of each module, up to 100 questions, with ads. Pro: all questions, mock exams, and all ads removed.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (weekly, monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions. A one-time lifetime Pro purchase is also available.\n\nQuestions are original. Not affiliated with ÖSYM. Check ÖSYM's official site for current exam announcements."
-    },
-    {
-      "loc": "ar",
-      "title": "EKPSS: أسئلة واختبارات تجريبية",
-      "short": "أسئلة EKPSS واختبارات تجريبية وبطاقات.",
-      "full": "تطبيق تدريب للمتقدمين لامتحان EKPSS.\n\nأكثر من 1100 سؤال أصلي. نص الأسئلة بالتركية كما في الامتحان، ولكثير منها ترجمة عربية في واجهة اللغة العربية.\n\n- أسئلة أصلية حسب الموضوع مع إجابات مشروحة\n- اختبارات تجريبية ومتابعة التقدم\n- البطاقات\n- تباين عالٍ وخط كبير\n- يعمل بدون إنترنت\n\nمجاني: 35% من كل وحدة (حتى 100 سؤال) مع الإعلانات. Pro: كل الأسئلة والاختبارات التجريبية وإزالة كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (أسبوعي، شهري أو سنوي) تتجدد تلقائياً ما لم تُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارتها وإلغاؤها من إعدادات اشتراكات Google Play. وهناك أيضاً خيار شراء Pro مرة واحدة مدى الحياة.\n\nالأسئلة أصلية. التطبيق غير تابع لـ ÖSYM. راجع الموقع الرسمي لـ ÖSYM لمعرفة إعلانات الامتحان الحالية."
-    },
-    {
-      "loc": "tr-TR",
-      "title": "EKPSS Hazırlık: Soru Deneme",
-      "short": "EKPSS soru çözümü, deneme sınavı ve çalışma kartları.",
-      "full": "EKPSS'ye hazırlanan adaylar için soru çözme uygulaması.\n\n1.100'den fazla özgün soru. Soru metinleri sınavdaki gibi Türkçedir. Arapça arayüzde birçok sorunun Arapça çevirisi de vardır.\n\n- Konu bazlı özgün sorular ve açıklamalı cevaplar\n- Deneme sınavı ve ilerleme takibi\n- Bilgi kartları\n- Yüksek kontrast ve büyük yazı\n- İnternet olmadan çalışır\n\nÜcretsiz: her modülün %35'i (en fazla 100 soru), reklamlarla. Pro: tüm sorular, deneme sınavları ve tüm reklamlar kaldırılır.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (haftalık, aylık veya yıllık) yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir. Tek seferlik ömür boyu Pro satın alma seçeneği de vardır.\n\nSorular özgündür. ÖSYM ile bağlantılı değildir. Güncel sınav duyuruları için ÖSYM'nin resmî sitesine bakın."
-    }
-  ],
-  "ios": [],
-  "admob": {
-    "android": [
-      {
-        "format": "APP_ID",
-        "unit_id": "ca-app-pub-1953373847953177~3661915850"
-      },
-      {
-        "format": "APP_OPEN",
-        "unit_id": "ca-app-pub-1953373847953177/9504882430"
-      },
-      {
-        "format": "BANNER",
-        "unit_id": "ca-app-pub-1953373847953177/9393909630"
-      },
-      {
-        "format": "INTERSTITIAL",
-        "unit_id": "ca-app-pub-1953373847953177/4124950283"
-      },
-      {
-        "format": "NATIVE",
-        "unit_id": "ca-app-pub-1953373847953177/1035752510"
-      },
-      {
-        "format": "REWARDED",
-        "unit_id": "ca-app-pub-1953373847953177/8718801411"
-      }
-    ],
-    "ios": [
-      {
-        "format": "APP_ID",
-        "unit_id": "ca-app-pub-1953373847953177~8722670844"
-      },
-      {
-        "format": "APP_OPEN",
-        "unit_id": "ca-app-pub-1953373847953177/2939474085"
-      },
-      {
-        "format": "BANNER",
-        "unit_id": "ca-app-pub-1953373847953177/9185705278"
-      },
-      {
-        "format": "INTERSTITIAL",
-        "unit_id": "ca-app-pub-1953373847953177/3470344168"
-      },
-      {
-        "format": "NATIVE",
-        "unit_id": "ca-app-pub-1953373847953177/8531099157"
-      },
-      {
-        "format": "REWARDED",
-        "unit_id": "ca-app-pub-1953373847953177/6878719097"
-      }
-    ]
+ "id": "ekpssprep",
+ "ar": "EKPSS: أسئلة واختبارات تجريبية",
+ "name": "EKPSS Prep: Questions & Mock",
+ "short": "EKPSS practice questions, mock exams and study cards.",
+ "package": "com.roidnet.ekpssprep",
+ "bundle": "com.roidnet.ekpssprep",
+ "playCat": "Education",
+ "tags": [
+  "Test preparation",
+  "Education",
+  "Study guide",
+  "Mathematics",
+  "Job seeking",
+  "Language education"
+ ],
+ "appleCat": "Education",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "support": "https://roidnet.com",
+ "marketing": "https://roidnet.com",
+ "email": "info@roidnet.com",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "EKPSS Prep: Questions & Mock",
+   "short": "EKPSS practice questions, mock exams and study cards.",
+   "full": "Practice for EKPSS candidates.\n\n1,100+ original questions. Question text is in Turkish, as in the exam. In the Arabic interface, many questions also have Arabic translations.\n\n- Original questions by topic with explained answers\n- Mock exams and progress tracking\n- Study cards\n- High contrast and large text\n- Works offline\n\nFree: 35% of each module, up to 100 questions, with ads. Pro: all questions, mock exams, and all ads removed.\n\nContains ads (Google AdMob), which may use your device advertising ID. Any purchase removes all ads.\n\nPro subscriptions (weekly, monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in Google Play subscriptions. A one-time lifetime Pro purchase is also available.\n\nQuestions are original. Not affiliated with ÖSYM. Check ÖSYM's official site for current exam announcements."
   },
-  "plans": [],
-  "appPrivacy": "App Store Connect > Apps > EKPSS Prep: Questions & Mock > App Privacy\nDATA LINKED TO YOU (tick 4 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: Yes\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: Yes | Tracking: No\nDATA NOT LINKED TO YOU (tick 4 boxes):\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality + Analytics | Linked to you: No | Tracking: No",
-  "versionName": "1.0.0",
-  "versionCode": "1",
-  "pubspecName": "ekpssprep",
-  "pubspecDescription": "EKPSS practice questions, mock exam and study cards with an accessible theme",
-  "manifestLabel": "EKPSS Prep",
-  "manifestLabelRef": "@string/app_name",
-  "icon": "img/ekpssprep/icon.png",
-  "feature": "img/ekpssprep/feature.png",
-  "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
-  "screenshots": [
-    "img/ekpssprep/shot-1.png",
-    "img/ekpssprep/shot-2.png",
-    "img/ekpssprep/shot-3.png"
+  {
+   "loc": "ar",
+   "title": "EKPSS: أسئلة واختبارات تجريبية",
+   "short": "أسئلة EKPSS واختبارات تجريبية وبطاقات.",
+   "full": "تطبيق تدريب للمتقدمين لامتحان EKPSS.\n\nأكثر من 1100 سؤال أصلي. نص الأسئلة بالتركية كما في الامتحان، ولكثير منها ترجمة عربية في واجهة اللغة العربية.\n\n- أسئلة أصلية حسب الموضوع مع إجابات مشروحة\n- اختبارات تجريبية ومتابعة التقدم\n- البطاقات\n- تباين عالٍ وخط كبير\n- يعمل بدون إنترنت\n\nمجاني: 35% من كل وحدة (حتى 100 سؤال) مع الإعلانات. Pro: كل الأسئلة والاختبارات التجريبية وإزالة كل الإعلانات.\n\nيحتوي التطبيق على إعلانات (Google AdMob) قد تستخدم معرّف الإعلانات في جهازك. تُزيل عمليات الشراء كل الإعلانات.\n\nاشتراكات Pro (أسبوعي، شهري أو سنوي) تتجدد تلقائياً ما لم تُلغَ قبل موعد التجديد بـ 24 ساعة على الأقل، ويمكن إدارتها وإلغاؤها من إعدادات اشتراكات Google Play. وهناك أيضاً خيار شراء Pro مرة واحدة مدى الحياة.\n\nالأسئلة أصلية. التطبيق غير تابع لـ ÖSYM. راجع الموقع الرسمي لـ ÖSYM لمعرفة إعلانات الامتحان الحالية."
+  },
+  {
+   "loc": "tr-TR",
+   "title": "EKPSS Hazırlık: Soru Deneme",
+   "short": "EKPSS soru çözümü, deneme sınavı ve çalışma kartları.",
+   "full": "EKPSS'ye hazırlanan adaylar için soru çözme uygulaması.\n\n1.100'den fazla özgün soru. Soru metinleri sınavdaki gibi Türkçedir. Arapça arayüzde birçok sorunun Arapça çevirisi de vardır.\n\n- Konu bazlı özgün sorular ve açıklamalı cevaplar\n- Deneme sınavı ve ilerleme takibi\n- Bilgi kartları\n- Yüksek kontrast ve büyük yazı\n- İnternet olmadan çalışır\n\nÜcretsiz: her modülün %35'i (en fazla 100 soru), reklamlarla. Pro: tüm sorular, deneme sınavları ve tüm reklamlar kaldırılır.\n\nUygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.\n\nPro abonelikleri (haftalık, aylık veya yıllık) yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir. Tek seferlik ömür boyu Pro satın alma seçeneği de vardır.\n\nSorular özgündür. ÖSYM ile bağlantılı değildir. Güncel sınav duyuruları için ÖSYM'nin resmî sitesine bakın."
+  }
+ ],
+ "ios": [],
+ "admob": {
+  "android": [
+   {
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~3661915850"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/9504882430"
+   },
+   {
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/9393909630"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/4124950283"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/1035752510"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/8718801411"
+   }
   ],
-  "playCatSource": "board",
-  "appleCatSource": "board",
-  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)",
-  "repoUrl": "https://github.com/RoidNet-Ai/ekpssprep",
-  "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/ekpssprep.csv",
-  "priceTable": true,
-  "buildLabel": "1.0.0+1",
-  "status": [
-    {
-      "label": "حالة النشر 2026-12-15",
-      "value": "النسخة 1.0.7 (بناء 22) — Apple: READY_FOR_SALE / READY_FOR_DISTRIBUTION، المنتجات الستة APPROVED. كان يظهر Removed لأن appAvailability غير موجود (0 دولة)؛ أُنشئ التوفر لكل الدول عبر ASC API (apply run 49505217536، POST 201) وتُحقق مستقلًا (inspect run 49505337464): 175/175 دولة متاحة منها TUR وUSA، availableInNewTerritories=true. Google Play: production completed سابقًا."
-    },
-    {
-      "label": "حالة المراجعة 2026-12-14 22:00",
-      "value": "النسخة 1.0.7 — Apple: مقبولة PENDING_DEVELOPER_RELEASE (منتجاتها APPROVED)، بانتظار قرار إصدار محمد، لم يُنشر شيء (workflow 49367595591 / تأكيد 49368019297). Google Play: production completed سابقًا."
-    },
-    {
-      "label": "حالة المراجعة 2026-12-13",
-      "value": "النسخة 1.0.7 (22) — Apple: REJECTED — submission UNRESOLVED_ISSUES (workflow 49079969978 / تأكيد 49080685747). Google Play: production completed (workflow 49079982120 / تأكيد 49080763007)، بعد أن كانت draft بتاريخ 2026-12-12. سبب رفض Apple غير مكشوف بالـAPI؛ النص في Resolution Center/الإيميل هو الدليل."
-    }
+  "ios": [
+   {
+    "format": "APP_ID",
+    "unit_id": "ca-app-pub-1953373847953177~8722670844"
+   },
+   {
+    "format": "APP_OPEN",
+    "unit_id": "ca-app-pub-1953373847953177/2939474085"
+   },
+   {
+    "format": "BANNER",
+    "unit_id": "ca-app-pub-1953373847953177/9185705278"
+   },
+   {
+    "format": "INTERSTITIAL",
+    "unit_id": "ca-app-pub-1953373847953177/3470344168"
+   },
+   {
+    "format": "NATIVE",
+    "unit_id": "ca-app-pub-1953373847953177/8531099157"
+   },
+   {
+    "format": "REWARDED",
+    "unit_id": "ca-app-pub-1953373847953177/6878719097"
+   }
+  ]
+ },
+ "plans": [],
+ "appPrivacy": {
+  "tracking": [
+   "None. Nothing the app collects is used to track across apps or websites."
   ],
-  "terms": "https://roidnet.com/links/app-terms.html",
-  "phone": "+905510185488"
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [
+   "Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
+   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
+  ],
+  "confirm": "Checked 2026-12-19: Tracking 0, Linked 0, Not Linked 9 by SDK total (Mobile Ads SDK 7 types + RevenueCat User ID/Purchase); no ATT request, no NSUserTrackingUsageDescription, ads non-personalised, purchases anonymous/no account. App PrivacyInfo.xcprivacy currently lists 7 type(s) and must be completed to the 9 SDK types; the SDK manifests declare the rest, so answers are not shrunk to the app manifest alone.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+ },
+ "versionName": "1.0.0",
+ "versionCode": "1",
+ "pubspecName": "ekpssprep",
+ "pubspecDescription": "EKPSS practice questions, mock exam and study cards with an accessible theme",
+ "manifestLabel": "EKPSS Prep",
+ "manifestLabelRef": "@string/app_name",
+ "icon": "img/ekpssprep/icon.png",
+ "feature": "img/ekpssprep/feature.png",
+ "featureSource": "fastlane/metadata/android/ar/images/featureGraphic.png",
+ "screenshots": [
+  "img/ekpssprep/shot-1.png",
+  "img/ekpssprep/shot-2.png",
+  "img/ekpssprep/shot-3.png"
+ ],
+ "playCatSource": "board",
+ "appleCatSource": "board",
+ "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)",
+ "repoUrl": "https://github.com/RoidNet-Ai/ekpssprep",
+ "dataSafetyCsv": "/roidnet-dashboard/apps/data-safety/ekpssprep.csv",
+ "priceTable": true,
+ "buildLabel": "1.0.0+1",
+ "status": [
+  {
+   "label": "حالة النشر 2026-12-15",
+   "value": "النسخة 1.0.7 (بناء 22) — Apple: READY_FOR_SALE / READY_FOR_DISTRIBUTION، المنتجات الستة APPROVED. كان يظهر Removed لأن appAvailability غير موجود (0 دولة)؛ أُنشئ التوفر لكل الدول عبر ASC API (apply run 49505217536، POST 201) وتُحقق مستقلًا (inspect run 49505337464): 175/175 دولة متاحة منها TUR وUSA، availableInNewTerritories=true. Google Play: production completed سابقًا."
+  },
+  {
+   "label": "حالة المراجعة 2026-12-14 22:00",
+   "value": "النسخة 1.0.7 — Apple: مقبولة PENDING_DEVELOPER_RELEASE (منتجاتها APPROVED)، بانتظار قرار إصدار محمد، لم يُنشر شيء (workflow 49367595591 / تأكيد 49368019297). Google Play: production completed سابقًا."
+  },
+  {
+   "label": "حالة المراجعة 2026-12-13",
+   "value": "النسخة 1.0.7 (22) — Apple: REJECTED — submission UNRESOLVED_ISSUES (workflow 49079969978 / تأكيد 49080685747). Google Play: production completed (workflow 49079982120 / تأكيد 49080763007)، بعد أن كانت draft بتاريخ 2026-12-12. سبب رفض Apple غير مكشوف بالـAPI؛ النص في Resolution Center/الإيميل هو الدليل."
+  }
+ ],
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "phone": "+905510185488"
 }
