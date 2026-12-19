@@ -59,4 +59,13 @@ Two more things that bit us: the page heading comes from the app's own `ar` fiel
 
 ## Data Safety CSV rule (2026-12-19)
 
-For every selected data type, `PSL_DATA_USAGE_EPHEMERAL` must carry an explicit value (`false` for AdMob/RevenueCat-collected types: app interactions, device IDs, crash logs, purchase history). A blank value makes Play Console reject the import with "Response missing for ...:PSL_DATA_USAGE_EPHEMERAL". Validate before publishing: no selected type may have a blank MAYBE_REQUIRED answer.
+Data Safety is uploaded by automation through the Google Play Developer API
+(`applications.dataSafety`, POST of the safetyLabels CSV; write-only, there is
+no GET), so it is not shown or offered for manual download/upload on the app
+pages (Muhammad, 2026-12-19). The files under `apps/data-safety/*.csv` stay in
+this repo as the internal automation source for that API upload — do not delete
+them, or the automation breaks. Verified 2026-12-19 16:14 Istanbul: asvabprep,
+ielts, nclexrn, realestateprep and satprep were accepted with POST 204 in run
+50491768054.
+
+For every selected data type, `PSL_DATA_USAGE_EPHEMERAL` must carry an explicit value (`false` for AdMob/RevenueCat-collected types: app interactions, device IDs, crash logs, purchase history). A blank value makes Play reject the upload with "Response missing for ...:PSL_DATA_USAGE_EPHEMERAL". Validate before publishing: no selected type may have a blank MAYBE_REQUIRED answer.

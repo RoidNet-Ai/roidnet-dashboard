@@ -34,7 +34,6 @@ h2{font-size:20px;margin:0 0 10px}
 .v:active{background:#eef2ff}
 button.cp{flex:0 0 auto;min-width:78px;font:800 16px system-ui,sans-serif;border:0;border-radius:10px;background:var(--ink);color:#fff;cursor:pointer;padding:10px 14px}
 button.cp.ok{background:var(--green)}
-a.dl{display:block;margin-top:12px;padding:15px;text-align:center;font-weight:800;font-size:19px;border-radius:12px;background:var(--blue);color:#fff;text-decoration:none}
 .note{color:#444;font-size:15px;padding:9px 0;white-space:pre-wrap;word-break:break-word}
 .empty{color:#888}
 #copy .v{white-space:pre-wrap;line-height:1.6}
@@ -79,7 +78,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="135";
+const DATA_V="136";
 const LOAD_TIMEOUT=12000;
 async function getRes(url){const c=new AbortController();const t=setTimeout(()=>c.abort(),LOAD_TIMEOUT);try{return await fetch(url,{signal:c.signal,cache:"no-store"})}finally{clearTimeout(t)}}
 function shell(inner){return `<div class="top"><div class="trow"><a class="back" href="../">RoidNet — التطبيقات</a></div></div><section>${inner}</section>`}
