@@ -64,8 +64,12 @@ Data Safety is uploaded by automation through the Google Play Developer API
 no GET), so it is not shown or offered for manual download/upload on the app
 pages (Muhammad, 2026-12-19). The files under `apps/data-safety/*.csv` stay in
 this repo as the internal automation source for that API upload — do not delete
-them, or the automation breaks. Verified 2026-12-19 16:14 Istanbul: asvabprep,
-ielts, nclexrn, realestateprep and satprep were accepted with POST 204 in run
-50491768054.
+them, or the automation breaks. Verified 2026-12-19 17:08 Istanbul: realestateprep
+was accepted with POST 204 in run 50496963867 (job 155811684289, log line
+`OK    com.roidnet.realestateprep  204 accepted`). An earlier version of this
+paragraph cited run 50491768054 for asvabprep, ielts, nclexrn, realestateprep and
+satprep; that run does not exist in any repo either of us can read, so it is
+removed rather than left standing. Run 50496963867 is the only upload this repo
+can point at.
 
 For every selected data type, `PSL_DATA_USAGE_EPHEMERAL` must carry an explicit value (`false` for AdMob/RevenueCat-collected types: app interactions, device IDs, crash logs, purchase history). A blank value makes Play reject the upload with "Response missing for ...:PSL_DATA_USAGE_EPHEMERAL". Validate before publishing: no selected type may have a blank MAYBE_REQUIRED answer.
