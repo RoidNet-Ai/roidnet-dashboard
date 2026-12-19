@@ -30,9 +30,27 @@ No redesign or extra sections without Muhammad's explicit order.
   toddlerspeech, visualschedule, collage.arabic; the same day he asked for
   pelvicfloortrainer, migrainediary and mileagetracker to join them), then
   الكل / منتهي نهائيًا / باقي التطبيقات. One dashboard only, full app list kept.
-- Apple: App Privacy answers as numbered colored cards grouped
-  Tracking / Linked / Not linked; purposes amber, Linked blue/gray,
-  Tracking Yes green / No red; copy per item. Never an all-in-one text block.
+- Apple (Muhammad, 2026-12-19): proven-automatic items are never shown as
+  manual work — privacy/support/marketing URLs + EULA footer, age rating +
+  advertising, encryption/export compliance, content rights, category,
+  copyright, review contact + notes, listing texts, images, Header/Search,
+  products, prices, availability, release type, submission/release and
+  ratings are done via ASC API/CI (inventory: skills
+  `flutter/reference/ios-compliance.md` STEP 9, verified 2026-12-19); the
+  page carries one line «آلي عبر API — لا عمل عليك: …» instead of manual
+  instructions/copy blocks for them (no age-rating/encryption/review/
+  copyright/availability/category answers, no Apple listing-text copy
+  section). Manual (no API) only, stated in one line: publish App Privacy,
+  China SECURITY/AIGENERATE compliance, medical-device declaration when
+  required, Resolution Center replies, create the app record,
+  DSA/agreements/taxes/banking, keys/certificates. App Privacy answers stay
+  as numbered colored cards grouped Tracking / Linked / Not linked;
+  purposes amber, Linked blue/gray, Tracking Yes green / No red; copy per
+  item, exact path + Save then Publish steps. Never an all-in-one text
+  block. Per-app manual blockers (`appleAnswers` keys `appPrivacyBlocker`,
+  `chinaCompliance`, `medicalDevice`, `resolutionCenter`) stay copyable
+  with their ready answer; every other `appleAnswers` key is automatic and
+  filtered out by the renderer.
 - Google Play (Muhammad, 2026-12-19): proven-automatic items are never shown
   as manual work — Data Safety, contact details, listing texts, images,
   products, prices, upload, release and send-for-review are done via API/CI;
