@@ -5,7 +5,7 @@ Two things live here.
 ## The fleet pages
 
 `legal/apps/privacy/{en,ar}/index.html` and `legal/apps/terms/{en,ar}/index.html` are the
-fleet-wide policy and terms. They name RoidNet, list every app published today, and name
+fleet-wide policy and terms. They name the operator, list every app published today, and name
 the exceptions (the apps that use Firebase, the apps that fetch from a third party, the
 one that reads contacts, the four made for a parent and a young child).
 
@@ -43,6 +43,39 @@ To count what is actually live, ask the store: a Play package resolves publicly 
 19 December 2026 that returned 18 live listings for the 67 apps then in the dashboard,
 and every one of them linked `https://roidnet.com/links/app-privacy.html`, the legacy
 fleet policy — not a per-app page.
+
+## Who the pages name
+
+The pages name the operator and the brand: **KUNUZ (RoidNet)**. They assert no company form,
+no registration and no legal status.
+
+That is deliberate. A legal entity named in a privacy policy is a statement to a regulator,
+to a store reviewer and to a customer, and we do not state one we cannot source. The only
+verified facts were the developer name Google displays on the live listings (KUNUZ) and the
+brand (RoidNet). A company form typed from memory is not evidence of a registered company;
+one tell is that a name copied from a registry keeps its Turkish characters (İstanbul, Şti.)
+while a name typed from memory loses them. If a registered name is ever confirmed by the
+person who owns it, it goes in with that confirmation as its source and its characters intact.
+
+## Retention
+
+The pages do not quote retention periods. Firebase's retention is Google's to state and to
+change; asserting a number we do not control would be a promise we cannot keep. The pages say
+that records stay until Google's retention for that product ends, and link Google's own
+Firebase privacy page, which is the party that can answer it. This is a decision, not an
+omission.
+
+## Verifying a push
+
+Do not conclude a push failed from a check run immediately after it.
+
+- GitHub's raw CDN can serve the previous version of a file for several minutes after the
+  commit lands. Confirm through the API's contents endpoint, or wait and re-read.
+- GitHub Pages needs roughly ninety seconds to rebuild. A live page can show the old text
+  while the repo is already correct.
+
+Verify against the rendered page, not the write. On 20 December 2026 two files read as stale
+through raw and were already correct in the repo, and the Pages site caught up a minute later.
 
 ## What the pages state
 
