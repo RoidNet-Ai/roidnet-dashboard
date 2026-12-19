@@ -440,7 +440,7 @@
   "icon": "",
   "current": false,
   "storeTitle": "Tinnitus: Sound & Sleep Plan",
-  "short": "Sound enrichment, attention retraining, sleep steps and a trigger log."
+  "short": "Sound enrichment, attention training, sleep and an audiology record."
  },
  {
   "id": "diabeticfootcare",
@@ -451,7 +451,7 @@
   "icon": "",
   "current": false,
   "storeTitle": "Diabetic Foot Check",
-  "short": "A daily foot check for diabetes: what to look for, and when to call today."
+  "short": "A daily two-minute foot check, shoe and nail rules, and signs that need care."
  },
  {
   "id": "bloodpressurelog",
@@ -462,7 +462,7 @@
   "icon": "",
   "current": false,
   "storeTitle": "Blood Pressure Log",
-  "short": "The seven-day home protocol: two readings a session, morning and evening."
+  "short": "Seven-day protocol, correct technique and a clean average for the doctor."
  },
  {
   "id": "kneerehab",
@@ -473,7 +473,7 @@
   "icon": "",
   "current": false,
   "storeTitle": "Knee & Hip Rehab Plan",
-  "short": "A twelve-week exercise plan after knee or hip replacement, with a pain log."
+  "short": "Twelve weeks of exercises, walking targets and signs after joint surgery."
  },
  {
   "id": "postpartumrecovery",
@@ -484,7 +484,7 @@
   "icon": "",
   "current": false,
   "storeTitle": "Postpartum Recovery Plan",
-  "short": "Weekly steps for the twelve weeks after birth or a caesarean, with a log."
+  "short": "Twelve weeks after birth or caesarean, with pelvic floor, mood and red flags."
  },
  {
   "id": "quitsmoking",
@@ -495,7 +495,7 @@
   "icon": "",
   "current": false,
   "storeTitle": "Quit Smoking Plan",
-  "short": "Ten weeks: quit date, craving tools, money saved."
+  "short": "Ten weeks: quit date, craving tools, medicine timing, money saved and a log."
  },
  {
   "id": "menopausetracker",
@@ -510,7 +510,7 @@
  },
  {
   "id": "couchto5k",
-  "ar": "من الأريكة إلى خمسة كيلومترات",
+  "ar": "من الأريكة إلى خمسة كم",
   "name": "Couch to 5K Plan",
   "package": "com.roidnet.couchto5k",
   "version": "1.0.0+1",
