@@ -92,7 +92,7 @@ function save(){
    const r=await fetch(API,{method:"PUT",headers:{"content-type":"application/json","x-passcode":pass},body:JSON.stringify({apps:state})});
    if(r.status===401){localStorage.removeItem("roid.pass");pass="";el("passErr").textContent="كلمة المرور غير صحيحة";el("passDlg").showModal();return}
    const j=await r.json();
-   if(j.ok){toast("تم الحفظ ✓");document.title="RoidNet — مراجعة الثلاثين ✓";setTimeout(()=>document.title="RoidNet — مراجعة الثلاثين",1200)}
+   if(j.ok){localStorage.setItem("roid.review",JSON.stringify({state,updated:j.updated}));toast("تم الحفظ ✓");document.title="RoidNet — مراجعة الثلاثين ✓";setTimeout(()=>document.title="RoidNet — مراجعة الثلاثين",1200)}
    else toast("تعذر الحفظ");
   }catch(e){toast("تعذر الاتصال")}
  },700);
@@ -102,7 +102,11 @@ async function load(){
  try{
   const r=await fetch(API,{headers:{"x-passcode":pass}});
   if(r.status===401){localStorage.removeItem("roid.pass");pass="";el("passErr").textContent="كلمة المرور غير صحيحة";el("passDlg").showModal();return}
-  const j=await r.json();state=j.apps||{};render();
+  const j=await r.json();state=j.apps||{};
+  try{const loc=JSON.parse(localStorage.getItem("roid.review")||"null");
+    if(loc&&loc.updated&&(!j.updated||loc.updated>j.updated)){state=loc.state||state;save();}
+  }catch(_){}
+  render();
  }catch(e){toast("تعذر التحميل");render()}
 }
 document.addEventListener("click",async e=>{
