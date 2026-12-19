@@ -1,0 +1,68 @@
+{
+ "id": "medicationreminder",
+ "name": "Med Reminder & Pill Log",
+ "ar": "تذكير الدواء وسجل الجرعات",
+ "storeTitle": "Med Reminder & Pill Log",
+ "package": "com.roidnet.medicationreminder",
+ "bundle": "com.roidnet.medicationreminder",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Medical",
+ "appleCat": "Medical",
+ "tags": "Medical,Health & Fitness,Productivity,Lifestyle",
+ "short": "Medicine schedules, a per-medicine late-dose rule, and a dose log you can show.",
+ "listing": {
+  "play": {
+   "title_en": "Med Reminder & Pill Log",
+   "short_en": "Medicine schedules, a per-medicine late-dose rule, and a dose log you can show.",
+   "full_en": "Med Reminder keeps the schedule of each medicine and what happened to each dose.\n\n✅ A schedule per medicine, with the times you actually take it\n✅ A missed-dose rule stored per medicine, shown on the late row when a dose is late\n✅ A dose log: taken, not due yet, missed\n✅ Notes for side effects and a caregiver list\n✅ Works offline, English and Arabic, with no account\n\nThe guide explains the half-way rule and why doubling up is dangerous; the app reminds you of your own rule at the moment it matters.\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "تذكير الدواء وسجل الجرعات",
+   "short_ar": "جداول الأدوية، وقاعدة جرعة فائتة لكل دواء، وسجل جرعات تعرضه على طبيبك.",
+   "full_ar": "تذكير الدواء يحفظ جدول كل دواء وما جرى لكل جرعة.\n\n✅ جدول لكل دواء بالمواعيد التي تتناوله فعلًا\n✅ قاعدة الجرعة الفائتة محفوظة لكل دواء وتظهر في صف الجرعة المتأخرة\n✅ سجل جرعات: أُخذت، لم يحن وقتها، فائتة\n✅ ملاحظات للأعراض الجانبية وقائمة من يعتني بك\n✅ يعمل دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nيشرح الدليل قاعدة المنتصف ولماذا مضاعفة الجرعة خطرة، ويذكّرك التطبيق بقاعدتك في اللحظة التي تهم.\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Medical,Health & Fitness,Productivity,Lifestyle"
+  },
+  "apple": {
+   "name_en": "Med Reminder & Pill Log",
+   "sub_en": "Schedules, late-dose rules",
+   "kw_en": "medication,pill,reminder,dose,schedule,adherence,medicine,log,health",
+   "desc_en": "Med Reminder keeps the schedule of each medicine and what happened to each dose.\n\n✅ A schedule per medicine, with the times you actually take it\n✅ A missed-dose rule stored per medicine, shown on the late row when a dose is late\n✅ A dose log: taken, not due yet, missed\n✅ Notes for side effects and a caregiver list\n✅ Works offline, English and Arabic, with no account\n\nThe guide explains the half-way rule and why doubling up is dangerous; the app reminds you of your own rule at the moment it matters.\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "تذكير الدواء وسجل الجرعات",
+   "sub_ar": "جداول وقواعد الجرعة الفائتة",
+   "kw_ar": "دواء,حبوب,تذكير,جرعة,جدول,التزام,سجل,صيدلية,صحة",
+   "desc_ar": "تذكير الدواء يحفظ جدول كل دواء وما جرى لكل جرعة.\n\n✅ جدول لكل دواء بالمواعيد التي تتناوله فعلًا\n✅ قاعدة الجرعة الفائتة محفوظة لكل دواء وتظهر في صف الجرعة المتأخرة\n✅ سجل جرعات: أُخذت، لم يحن وقتها، فائتة\n✅ ملاحظات للأعراض الجانبية وقائمة من يعتني بك\n✅ يعمل دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nيشرح الدليل قاعدة المنتصف ولماذا مضاعفة الجرعة خطرة، ويذكّرك التطبيق بقاعدتك في اللحظة التي تهم.\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "هذه الإجابات مكتوبة للتطبيق كما سيكون: SDK الإعلانات والمشتريات يُضاف اليوم؛ النسخة الحالية في المستودع لا تحملهما بعد، فأعد التحقق عند البناء."
+ }
+}

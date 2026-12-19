@@ -1,0 +1,68 @@
+{
+ "id": "couchto5k",
+ "name": "Couch to 5K Plan",
+ "ar": "من الأريكة إلى خمسة كيلومترات",
+ "storeTitle": "Couch to 5K Plan",
+ "package": "com.roidnet.couchto5k",
+ "bundle": "com.roidnet.couchto5k",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Health & Fitness",
+ "appleCat": "Health & Fitness",
+ "tags": "Health & Fitness,Sports,Lifestyle,Medical",
+ "short": "A nine-week run-walk plan with pace and breathing guidance and a simple log.",
+ "listing": {
+  "play": {
+   "title_en": "Couch to 5K Plan",
+   "short_en": "A nine-week run-walk plan with pace and breathing guidance and a simple log.",
+   "full_en": "Couch to 5K Plan takes you from nothing to five kilometres in nine weeks.\n\n✅ Three sessions a week, each with its run and walk intervals\n✅ Pace and breathing guidance for each stage\n✅ A simple log, so you see the weeks add up\n✅ No account, no music service, no subscription\n✅ Offline, English and Arabic\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "من الأريكة إلى خمسة كيلومترات",
+   "short_ar": "خطة تسعة أسابيع من الجري والمشي بإرشاد للسرعة والتنفس وسجل بسيط.",
+   "full_ar": "خطة من الأريكة إلى خمسة كيلومترات تنقلك من الصفر إلى خمسة كيلومترات في تسعة أسابيع.\n\n✅ ثلاث حصص أسبوعيًا، لكل حصة فترات جريها ومشيها\n✅ إرشاد للسرعة والتنفس في كل مرحلة\n✅ سجل بسيط ترى فيه الأسابيع تتراكم\n✅ دون حساب، ودون خدمة موسيقى، ودون اشتراك\n✅ دون إنترنت، بالعربية والإنجليزية\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Health & Fitness,Sports,Lifestyle,Medical"
+  },
+  "apple": {
+   "name_en": "Couch to 5K Plan",
+   "sub_en": "Nine weeks, three runs a week",
+   "kw_en": "running,5k,couch,walk,jog,plan,beginner,training,pace",
+   "desc_en": "Couch to 5K Plan takes you from nothing to five kilometres in nine weeks.\n\n✅ Three sessions a week, each with its run and walk intervals\n✅ Pace and breathing guidance for each stage\n✅ A simple log, so you see the weeks add up\n✅ No account, no music service, no subscription\n✅ Offline, English and Arabic\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "من الأريكة إلى خمسة كيلومترات",
+   "sub_ar": "تسعة أسابيع وثلاث حصص أسبوعيًا",
+   "kw_ar": "جري,مشي,هرولة,خطة,مبتدئ,تدريب,سرعة,لياقة,خمسة",
+   "desc_ar": "خطة من الأريكة إلى خمسة كيلومترات تنقلك من الصفر إلى خمسة كيلومترات في تسعة أسابيع.\n\n✅ ثلاث حصص أسبوعيًا، لكل حصة فترات جريها ومشيها\n✅ إرشاد للسرعة والتنفس في كل مرحلة\n✅ سجل بسيط ترى فيه الأسابيع تتراكم\n✅ دون حساب، ودون خدمة موسيقى، ودون اشتراك\n✅ دون إنترنت، بالعربية والإنجليزية\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "هذه الإجابات مكتوبة للتطبيق كما سيكون: SDK الإعلانات والمشتريات يُضاف اليوم؛ النسخة الحالية في المستودع لا تحملهما بعد، فأعد التحقق عند البناء."
+ }
+}

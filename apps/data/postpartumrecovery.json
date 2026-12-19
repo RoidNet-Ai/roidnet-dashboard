@@ -1,0 +1,68 @@
+{
+ "id": "postpartumrecovery",
+ "name": "Postpartum Recovery Plan",
+ "ar": "خطة التعافي بعد الولادة",
+ "storeTitle": "Postpartum Recovery Plan",
+ "package": "com.roidnet.postpartumrecovery",
+ "bundle": "com.roidnet.postpartumrecovery",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Medical",
+ "appleCat": "Health & Fitness",
+ "tags": "Medical,Health & Fitness,Lifestyle,Parenting",
+ "short": "Weekly steps for the twelve weeks after birth or a caesarean, with a log.",
+ "listing": {
+  "play": {
+   "title_en": "Postpartum Recovery Plan",
+   "short_en": "Weekly steps for the twelve weeks after birth or a caesarean, with a log.",
+   "full_en": "Postpartum Recovery Plan is the twelve weeks after birth, written down.\n\n✅ One step per week, from the first days to the twelfth week\n✅ A bleeding and pain log, so a change is noticed\n✅ Pelvic floor steps and a mood check\n✅ The signs that need a doctor, stated plainly\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "خطة التعافي بعد الولادة",
+   "short_ar": "خطوات أسبوعية لاثني عشر أسبوعًا بعد الولادة أو القيصرية، مع سجل.",
+   "full_ar": "خطة التعافي بعد الولادة هي الأسابيع الاثنا عشر التي تلي الولادة، مكتوبة.\n\n✅ خطوة كل أسبوع، من الأيام الأولى إلى الأسبوع الثاني عشر\n✅ سجل نزيف وألم، فيُلاحظ أي تغير\n✅ خطوات لقاع الحوض وفحص مزاج\n✅ العلامات التي تحتاج طبيبة، بصراحة\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Medical,Health & Fitness,Lifestyle,Parenting"
+  },
+  "apple": {
+   "name_en": "Postpartum Recovery Plan",
+   "sub_en": "Twelve weeks after birth",
+   "kw_en": "postpartum,recovery,birth,caesarean,csection,pelvic,mother,baby,health",
+   "desc_en": "Postpartum Recovery Plan is the twelve weeks after birth, written down.\n\n✅ One step per week, from the first days to the twelfth week\n✅ A bleeding and pain log, so a change is noticed\n✅ Pelvic floor steps and a mood check\n✅ The signs that need a doctor, stated plainly\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "خطة التعافي بعد الولادة",
+   "sub_ar": "اثنا عشر أسبوعًا بعد الولادة",
+   "kw_ar": "نفاس,تعافي,ولادة,قيصرية,حوض,أم,طفل,صحة,رضاعة",
+   "desc_ar": "خطة التعافي بعد الولادة هي الأسابيع الاثنا عشر التي تلي الولادة، مكتوبة.\n\n✅ خطوة كل أسبوع، من الأيام الأولى إلى الأسبوع الثاني عشر\n✅ سجل نزيف وألم، فيُلاحظ أي تغير\n✅ خطوات لقاع الحوض وفحص مزاج\n✅ العلامات التي تحتاج طبيبة، بصراحة\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "هذه الإجابات مكتوبة للتطبيق كما سيكون: SDK الإعلانات والمشتريات يُضاف اليوم؛ النسخة الحالية في المستودع لا تحملهما بعد، فأعد التحقق عند البناء."
+ }
+}

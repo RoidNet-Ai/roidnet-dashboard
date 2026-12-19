@@ -78,7 +78,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="126";
+const DATA_V="127";
 function field(label,val,ltr){
   if(val==null||val==="")return "";
   const i=vals.push(String(val))-1;
@@ -260,7 +260,8 @@ function listingSec(a){
    + field("الإعلانات",a.forms.ads) + field("الفئة العمرية",a.forms.audience)
    + field("تصنيف المحتوى",a.forms.rating.join(" · "))
    + field("أمان البيانات",a.forms.data.join("\n"))
-   + field("خصوصية Apple",a.forms.apple.join("\n"));
+   + field("خصوصية Apple",a.forms.apple.join("\n"))
+   + (a.forms.note?`<div class="note" style="color:#7a4f00;background:var(--amber);border-radius:10px;padding:10px 12px;margin-top:10px">${esc(a.forms.note)}</div>`:"");
 }
 const REVIEW_API="https://roidnet-review.roidnet.workers.dev/api/review";
 async function decisionBox(id){

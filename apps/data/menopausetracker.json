@@ -1,0 +1,68 @@
+{
+ "id": "menopausetracker",
+ "name": "Menopause Symptom Tracker",
+ "ar": "سجل أعراض سن اليأس",
+ "storeTitle": "Menopause Symptom Tracker",
+ "package": "com.roidnet.menopausetracker",
+ "bundle": "com.roidnet.menopausetracker",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Medical",
+ "appleCat": "Health & Fitness",
+ "tags": "Medical,Health & Fitness,Lifestyle,Education",
+ "short": "Track perimenopause symptoms with clear guidance and a record for your doctor.",
+ "listing": {
+  "play": {
+   "title_en": "Menopause Symptom Tracker",
+   "short_en": "Track perimenopause symptoms with clear guidance and a record for your doctor.",
+   "full_en": "Menopause Symptom Tracker keeps the record that makes a ten-minute appointment useful.\n\n✅ Symptom entries with intensity and timing\n✅ Guidance explained in plain words, with the sources named\n✅ Hormone therapy basics, without advice the app cannot give\n✅ A record you can show your doctor\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "سجل أعراض سن اليأس",
+   "short_ar": "تابع أعراض سن اليأس بإرشاد واضح وسجل جاهز لطبيبتك.",
+   "full_ar": "سجل أعراض سن اليأس يحفظ السجل الذي يجعل موعدًا قصيرًا مفيدًا.\n\n✅ قيود أعراض بشدتها وتوقيتها\n✅ إرشاد بكلمات واضحة مع تسمية المصادر\n✅ أساسيات العلاج الهرموني دون نصائح لا يقدمها التطبيق\n✅ سجل تعرضينه على طبيبتك\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Medical,Health & Fitness,Lifestyle,Education"
+  },
+  "apple": {
+   "name_en": "Menopause Symptom Tracker",
+   "sub_en": "Symptoms and a doctor record",
+   "kw_en": "menopause,perimenopause,symptoms,hot,flashes,hormone,hrt,women,health",
+   "desc_en": "Menopause Symptom Tracker keeps the record that makes a ten-minute appointment useful.\n\n✅ Symptom entries with intensity and timing\n✅ Guidance explained in plain words, with the sources named\n✅ Hormone therapy basics, without advice the app cannot give\n✅ A record you can show your doctor\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "سجل أعراض سن اليأس",
+   "sub_ar": "أعراض وإرشاد وسجل للطبيبة",
+   "kw_ar": "سن اليأس,أعراض,هبّات,حرارة,هرمونات,علاج,نساء,صحة,سجل",
+   "desc_ar": "سجل أعراض سن اليأس يحفظ السجل الذي يجعل موعدًا قصيرًا مفيدًا.\n\n✅ قيود أعراض بشدتها وتوقيتها\n✅ إرشاد بكلمات واضحة مع تسمية المصادر\n✅ أساسيات العلاج الهرموني دون نصائح لا يقدمها التطبيق\n✅ سجل تعرضينه على طبيبتك\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "هذه الإجابات مكتوبة للتطبيق كما سيكون: SDK الإعلانات والمشتريات يُضاف اليوم؛ النسخة الحالية في المستودع لا تحملهما بعد، فأعد التحقق عند البناء."
+ }
+}

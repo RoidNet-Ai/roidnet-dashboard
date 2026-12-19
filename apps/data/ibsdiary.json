@@ -1,0 +1,68 @@
+{
+ "id": "ibsdiary",
+ "name": "IBS Food & Symptom Diary",
+ "ar": "سجل القولون العصبي والطعام",
+ "storeTitle": "IBS Food & Symptom Diary",
+ "package": "com.roidnet.ibsdiary",
+ "bundle": "com.roidnet.ibsdiary",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Medical",
+ "appleCat": "Medical",
+ "tags": "Medical,Health & Fitness,Lifestyle,Food & Drink",
+ "short": "Food and symptom diary with a staged low-FODMAP programme.",
+ "listing": {
+  "play": {
+   "title_en": "IBS Food & Symptom Diary",
+   "short_en": "Food and symptom diary with a staged low-FODMAP programme.",
+   "full_en": "IBS Food & Symptom Diary keeps what you ate, what your gut did, and what to do next.\n\n✅ A food and symptom log with a stool scale entry\n✅ A staged low-FODMAP programme, one stage at a time\n✅ A two-week summary with symptom averages and worst days\n✅ The summary is written to be read by a dietitian or a doctor\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "سجل القولون العصبي والطعام",
+   "short_ar": "سجل طعام وأعراض مع برنامج منخفض فودماب وملخص أسبوعين لطبيبك.",
+   "full_ar": "سجل القولون العصبي يحفظ ما أكلته وما فعلته أمعاؤك وما الخطوة التالية.\n\n✅ سجل طعام وأعراض مع مقياس لقوام البراز\n✅ برنامج منخفض فودماب على مراحل، مرحلة في كل مرة\n✅ ملخص أسبوعين بمتوسطات الأعراض وأسوأ الأيام\n✅ الملخص مكتوب ليقرأه أخصائي تغذية أو طبيب\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Medical,Health & Fitness,Lifestyle,Food & Drink"
+  },
+  "apple": {
+   "name_en": "IBS Food & Symptom Diary",
+   "sub_en": "FODMAP stages, a summary",
+   "kw_en": "ibs,fodmap,diary,symptom,gut,stomach,food,bloating,digestion",
+   "desc_en": "IBS Food & Symptom Diary keeps what you ate, what your gut did, and what to do next.\n\n✅ A food and symptom log with a stool scale entry\n✅ A staged low-FODMAP programme, one stage at a time\n✅ A two-week summary with symptom averages and worst days\n✅ The summary is written to be read by a dietitian or a doctor\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "سجل القولون العصبي والطعام",
+   "sub_ar": "مراحل منخفض فودماب وملخص",
+   "kw_ar": "قولون,فودماب,سجل,أعراض,هضم,انتفاخ,طعام,بطن,معدة",
+   "desc_ar": "سجل القولون العصبي يحفظ ما أكلته وما فعلته أمعاؤك وما الخطوة التالية.\n\n✅ سجل طعام وأعراض مع مقياس لقوام البراز\n✅ برنامج منخفض فودماب على مراحل، مرحلة في كل مرة\n✅ ملخص أسبوعين بمتوسطات الأعراض وأسوأ الأيام\n✅ الملخص مكتوب ليقرأه أخصائي تغذية أو طبيب\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "هذه الإجابات مكتوبة للتطبيق كما سيكون: SDK الإعلانات والمشتريات يُضاف اليوم؛ النسخة الحالية في المستودع لا تحملهما بعد، فأعد التحقق عند البناء."
+ }
+}

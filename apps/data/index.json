@@ -465,5 +465,95 @@
   "version": "1.0.0+1",
   "icon": "",
   "current": false
+ },
+ {
+  "id": "medicationreminder",
+  "ar": "تذكير الدواء وسجل الجرعات",
+  "name": "Med Reminder & Pill Log",
+  "package": "com.roidnet.medicationreminder",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "ibsdiary",
+  "ar": "سجل القولون العصبي والطعام",
+  "name": "IBS Food & Symptom Diary",
+  "package": "com.roidnet.ibsdiary",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "tinnitus",
+  "ar": "طنين الأذن: خطة الصوت والنوم",
+  "name": "Tinnitus: Sound & Sleep Plan",
+  "package": "com.roidnet.tinnitus",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "diabeticfootcare",
+  "ar": "فحص قدم السكري",
+  "name": "Diabetic Foot Check",
+  "package": "com.roidnet.diabeticfootcare",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "bloodpressurelog",
+  "ar": "سجل ضغط الدم",
+  "name": "Blood Pressure Log",
+  "package": "com.roidnet.bloodpressurelog",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "kneerehab",
+  "ar": "خطة تأهيل الركبة والورك",
+  "name": "Knee & Hip Rehab Plan",
+  "package": "com.roidnet.kneerehab",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "postpartumrecovery",
+  "ar": "خطة التعافي بعد الولادة",
+  "name": "Postpartum Recovery Plan",
+  "package": "com.roidnet.postpartumrecovery",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "quitsmoking",
+  "ar": "خطة الإقلاع عن التدخين",
+  "name": "Quit Smoking Plan",
+  "package": "com.roidnet.quitsmoking",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "menopausetracker",
+  "ar": "سجل أعراض سن اليأس",
+  "name": "Menopause Symptom Tracker",
+  "package": "com.roidnet.menopausetracker",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "couchto5k",
+  "ar": "من الأريكة إلى خمسة كيلومترات",
+  "name": "Couch to 5K Plan",
+  "package": "com.roidnet.couchto5k",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
  }
 ]

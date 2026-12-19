@@ -1,0 +1,68 @@
+{
+ "id": "quitsmoking",
+ "name": "Quit Smoking Plan",
+ "ar": "خطة الإقلاع عن التدخين",
+ "storeTitle": "Quit Smoking Plan",
+ "package": "com.roidnet.quitsmoking",
+ "bundle": "com.roidnet.quitsmoking",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Health & Fitness",
+ "appleCat": "Health & Fitness",
+ "tags": "Health & Fitness,Medical,Lifestyle,Productivity",
+ "short": "Ten weeks: quit date, craving tools, money saved.",
+ "listing": {
+  "play": {
+   "title_en": "Quit Smoking Plan",
+   "short_en": "Ten weeks: quit date, craving tools, money saved.",
+   "full_en": "Quit Smoking Plan is ten weeks of structure for the hardest part: the craving.\n\n✅ A quit date and a count of days since\n✅ Tools for the moment a craving arrives\n✅ Guidance on nicotine replacement, with the warnings\n✅ Money saved, counted for you\n✅ A daily log, offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "خطة الإقلاع عن التدخين",
+   "short_ar": "خطة إقلاع عشرة أسابيع: تاريخ الإقلاع وأدوات الرغبة والمال الموفّر.",
+   "full_ar": "خطة الإقلاع عن التدخين عشرة أسابيع من التنظيم لأصعب لحظة: الرغبة.\n\n✅ تاريخ إقلاع وعدّ الأيام منذ\n✅ أدوات للحظة التي تأتي فيها الرغبة\n✅ إرشاد بدائل النيكوتين مع تحذيراتها\n✅ المال الموفّر محسوبًا لك\n✅ سجل يومي، دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Health & Fitness,Medical,Lifestyle,Productivity"
+  },
+  "apple": {
+   "name_en": "Quit Smoking Plan",
+   "sub_en": "Ten weeks with a daily log",
+   "kw_en": "quit,smoking,nicotine,cigarette,craving,stop,health,tracker,savings",
+   "desc_en": "Quit Smoking Plan is ten weeks of structure for the hardest part: the craving.\n\n✅ A quit date and a count of days since\n✅ Tools for the moment a craving arrives\n✅ Guidance on nicotine replacement, with the warnings\n✅ Money saved, counted for you\n✅ A daily log, offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "خطة الإقلاع عن التدخين",
+   "sub_ar": "عشرة أسابيع مع سجل يومي",
+   "kw_ar": "إقلاع,تدخين,نيكوتين,سجائر,رغبة,توقف,صحة,متابعة,توفير",
+   "desc_ar": "خطة الإقلاع عن التدخين عشرة أسابيع من التنظيم لأصعب لحظة: الرغبة.\n\n✅ تاريخ إقلاع وعدّ الأيام منذ\n✅ أدوات للحظة التي تأتي فيها الرغبة\n✅ إرشاد بدائل النيكوتين مع تحذيراتها\n✅ المال الموفّر محسوبًا لك\n✅ سجل يومي، دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "هذه الإجابات مكتوبة للتطبيق كما سيكون: SDK الإعلانات والمشتريات يُضاف اليوم؛ النسخة الحالية في المستودع لا تحملهما بعد، فأعد التحقق عند البناء."
+ }
+}

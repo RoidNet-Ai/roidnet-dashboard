@@ -1,0 +1,68 @@
+{
+ "id": "bloodpressurelog",
+ "name": "Blood Pressure Log",
+ "ar": "سجل ضغط الدم",
+ "storeTitle": "Blood Pressure Log",
+ "package": "com.roidnet.bloodpressurelog",
+ "bundle": "com.roidnet.bloodpressurelog",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Medical",
+ "appleCat": "Medical",
+ "tags": "Medical,Health & Fitness,Lifestyle,Productivity",
+ "short": "The seven-day home protocol: two readings a session, morning and evening.",
+ "listing": {
+  "play": {
+   "title_en": "Blood Pressure Log",
+   "short_en": "The seven-day home protocol: two readings a session, morning and evening.",
+   "full_en": "Blood Pressure Log follows the home protocol doctors ask for: seven days, morning and evening, two readings a session.\n\n✅ Two readings per session, with their pair average\n✅ Weekly averages plotted against the usual bands\n✅ Measuring technique explained, because it changes the number\n✅ A record you can show at an appointment\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "سجل ضغط الدم",
+   "short_ar": "بروتوكول البيت سبعة أيام: قراءتان في الجلسة صباحًا ومساءً.",
+   "full_ar": "سجل ضغط الدم يتبع بروتوكول البيت الذي يطلبه الأطباء: سبعة أيام، صباحًا ومساءً، قراءتان في الجلسة.\n\n✅ قراءتان في كل جلسة بمتوسطهما\n✅ متوسطات أسبوعية معروضة مقابل النطاقات المعروفة\n✅ شرح طريقة القياس، لأنها تغيّر الرقم\n✅ سجل تعرضه في الموعد الطبي\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Medical,Health & Fitness,Lifestyle,Productivity"
+  },
+  "apple": {
+   "name_en": "Blood Pressure Log",
+   "sub_en": "Seven-day home protocol",
+   "kw_en": "blood,pressure,log,hypertension,reading,systolic,monitor,health,heart",
+   "desc_en": "Blood Pressure Log follows the home protocol doctors ask for: seven days, morning and evening, two readings a session.\n\n✅ Two readings per session, with their pair average\n✅ Weekly averages plotted against the usual bands\n✅ Measuring technique explained, because it changes the number\n✅ A record you can show at an appointment\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "سجل ضغط الدم",
+   "sub_ar": "بروتوكول البيت سبعة أيام",
+   "kw_ar": "ضغط,سجل,قياس,قراءة,انقباضي,انبساطي,قلب,صحة,متابعة",
+   "desc_ar": "سجل ضغط الدم يتبع بروتوكول البيت الذي يطلبه الأطباء: سبعة أيام، صباحًا ومساءً، قراءتان في الجلسة.\n\n✅ قراءتان في كل جلسة بمتوسطهما\n✅ متوسطات أسبوعية معروضة مقابل النطاقات المعروفة\n✅ شرح طريقة القياس، لأنها تغيّر الرقم\n✅ سجل تعرضه في الموعد الطبي\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "هذه الإجابات مكتوبة للتطبيق كما سيكون: SDK الإعلانات والمشتريات يُضاف اليوم؛ النسخة الحالية في المستودع لا تحملهما بعد، فأعد التحقق عند البناء."
+ }
+}

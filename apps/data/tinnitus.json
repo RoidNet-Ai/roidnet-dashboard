@@ -1,0 +1,68 @@
+{
+ "id": "tinnitus",
+ "name": "Tinnitus: Sound & Sleep Plan",
+ "ar": "طنين الأذن: خطة الصوت والنوم",
+ "storeTitle": "Tinnitus: Sound & Sleep Plan",
+ "package": "com.roidnet.tinnitus",
+ "bundle": "com.roidnet.tinnitus",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Medical",
+ "appleCat": "Medical",
+ "tags": "Medical,Health & Fitness,Sleep,Lifestyle",
+ "short": "Sound enrichment, attention retraining, sleep steps and a trigger log.",
+ "listing": {
+  "play": {
+   "title_en": "Tinnitus: Sound & Sleep Plan",
+   "short_en": "Sound enrichment, attention retraining, sleep steps and a trigger log.",
+   "full_en": "Tinnitus: Sound & Sleep Plan is an eight-week plan for living with the sound, not fighting it.\n\n✅ Six sound textures generated in the app, with a level that stays even\n✅ Attention retraining steps and a sleep routine\n✅ A trigger log, so patterns become visible\n✅ The hearing checks that actually matter\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "طنين الأذن: خطة الصوت والنوم",
+   "short_ar": "إثراء صوتي وتدريب انتباه وخطوات نوم وسجل محفزات.",
+   "full_ar": "طنين الأذن خطة ثمانية أسابيع للتعايش مع الصوت لا لمحاربته.\n\n✅ ستة أنواع صوت مولدة داخل التطبيق بمستوى ثابت\n✅ خطوات تدريب الانتباه وروتين نوم\n✅ سجل محفزات، فتظهر الأنماط\n✅ فحوص السمع التي تهم فعلًا\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Medical,Health & Fitness,Sleep,Lifestyle"
+  },
+  "apple": {
+   "name_en": "Tinnitus: Sound & Sleep Plan",
+   "sub_en": "Sound, attention, sleep",
+   "kw_en": "tinnitus,ear,ringing,sound,masker,sleep,hearing,relief,relax",
+   "desc_en": "Tinnitus: Sound & Sleep Plan is an eight-week plan for living with the sound, not fighting it.\n\n✅ Six sound textures generated in the app, with a level that stays even\n✅ Attention retraining steps and a sleep routine\n✅ A trigger log, so patterns become visible\n✅ The hearing checks that actually matter\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "طنين الأذن: خطة الصوت والنوم",
+   "sub_ar": "إثراء صوتي وخطوات نوم",
+   "kw_ar": "طنين,أذن,صوت,نوم,سمع,استرخاء,محفزات,تدريب,راحة",
+   "desc_ar": "طنين الأذن خطة ثمانية أسابيع للتعايش مع الصوت لا لمحاربته.\n\n✅ ستة أنواع صوت مولدة داخل التطبيق بمستوى ثابت\n✅ خطوات تدريب الانتباه وروتين نوم\n✅ سجل محفزات، فتظهر الأنماط\n✅ فحوص السمع التي تهم فعلًا\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "هذه الإجابات مكتوبة للتطبيق كما سيكون: SDK الإعلانات والمشتريات يُضاف اليوم؛ النسخة الحالية في المستودع لا تحملهما بعد، فأعد التحقق عند البناء."
+ }
+}

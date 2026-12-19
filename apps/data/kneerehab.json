@@ -1,0 +1,68 @@
+{
+ "id": "kneerehab",
+ "name": "Knee & Hip Rehab Plan",
+ "ar": "خطة تأهيل الركبة والورك",
+ "storeTitle": "Knee & Hip Rehab Plan",
+ "package": "com.roidnet.kneerehab",
+ "bundle": "com.roidnet.kneerehab",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Medical",
+ "appleCat": "Medical",
+ "tags": "Medical,Health & Fitness,Lifestyle,Education",
+ "short": "A twelve-week exercise plan after knee or hip replacement, with a pain log.",
+ "listing": {
+  "play": {
+   "title_en": "Knee & Hip Rehab Plan",
+   "short_en": "A twelve-week exercise plan after knee or hip replacement, with a pain log.",
+   "full_en": "Knee & Hip Rehab Plan walks the twelve weeks after surgery one day at a time.\n\n✅ Daily exercises with a timer and a cue for each one\n✅ Walking targets that build week by week\n✅ A swelling and pain log, so progress is visible\n✅ The signs that need the surgical team, stated plainly\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "خطة تأهيل الركبة والورك",
+   "short_ar": "برنامج اثني عشر أسبوعًا بعد استبدال الركبة أو الورك، مع سجل ألم.",
+   "full_ar": "خطة تأهيل الركبة والورك تمشي معك اثني عشر أسبوعًا بعد الجراحة، يومًا بيوم.\n\n✅ تمارين يومية بمؤقت وإشارة لكل تمرين\n✅ أهداف مشي تتصاعد أسبوعًا بأسبوع\n✅ سجل تورم وألم، فيظهر التقدم\n✅ العلامات التي تستدعي فريق الجراحة، بصراحة\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Medical,Health & Fitness,Lifestyle,Education"
+  },
+  "apple": {
+   "name_en": "Knee & Hip Rehab Plan",
+   "sub_en": "Twelve weeks after surgery",
+   "kw_en": "knee,hip,rehab,replacement,surgery,exercise,recovery,physio,walking",
+   "desc_en": "Knee & Hip Rehab Plan walks the twelve weeks after surgery one day at a time.\n\n✅ Daily exercises with a timer and a cue for each one\n✅ Walking targets that build week by week\n✅ A swelling and pain log, so progress is visible\n✅ The signs that need the surgical team, stated plainly\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "خطة تأهيل الركبة والورك",
+   "sub_ar": "اثنا عشر أسبوعًا بعد الجراحة",
+   "kw_ar": "ركبة,ورك,تأهيل,استبدال,جراحة,تمارين,تعافي,مشي,علاج طبيعي",
+   "desc_ar": "خطة تأهيل الركبة والورك تمشي معك اثني عشر أسبوعًا بعد الجراحة، يومًا بيوم.\n\n✅ تمارين يومية بمؤقت وإشارة لكل تمرين\n✅ أهداف مشي تتصاعد أسبوعًا بأسبوع\n✅ سجل تورم وألم، فيظهر التقدم\n✅ العلامات التي تستدعي فريق الجراحة، بصراحة\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "هذه الإجابات مكتوبة للتطبيق كما سيكون: SDK الإعلانات والمشتريات يُضاف اليوم؛ النسخة الحالية في المستودع لا تحملهما بعد، فأعد التحقق عند البناء."
+ }
+}
