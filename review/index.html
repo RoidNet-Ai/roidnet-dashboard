@@ -1,0 +1,128 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>RoidNet — مراجعة الثلاثين</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;background:#f6f7f9;color:#14161a;padding-bottom:40px}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e3e6ea;padding:10px 14px;z-index:5}
+.hrow{display:flex;align-items:center;gap:10px;max-width:1100px;margin:auto}
+h1{font-size:18px;margin:0}.sp{flex:1}
+a.nav,button.nav{color:#1457d9;text-decoration:none;font-weight:700;font-size:14px;padding:7px 10px;border:1px solid #d7dde6;border-radius:9px;background:#fff;cursor:pointer;font-family:inherit}
+.sum{max-width:1100px;margin:10px auto 0;display:flex;gap:8px;flex-wrap:wrap;font-size:13px;font-weight:700;color:#5b6470}
+.sum b{color:#14161a}
+main{max-width:1100px;margin:14px auto;padding:0 14px}
+.ghead{font-size:15px;font-weight:800;color:#3146b8;margin:18px 2px 8px}
+.card{background:#fff;border:1px solid #e3e6ea;border-radius:14px;padding:14px;margin-bottom:10px;display:flex;flex-direction:column;gap:9px}
+.top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.num{font:800 12px ui-monospace,monospace;color:#5b6470;background:#eceff3;border-radius:999px;padding:2px 8px}
+.card h2{font-size:16px;margin:0;line-height:1.4}
+.en{font-size:12px;color:#5b6470;direction:ltr;text-align:left}
+.pkg{font:600 12px ui-monospace,monospace;direction:ltr;text-align:left;background:#f0f2f5;border:1px solid #e3e6ea;border-radius:8px;padding:4px 8px;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.pkg:active{background:#dbe7fd}
+.lbl{font-size:12px;font-weight:800;color:#8a5a00;margin-bottom:2px}
+.lbl2{font-size:12px;font-weight:800;color:#3146b8;margin-bottom:2px}
+p{margin:0;font-size:14px;line-height:1.75}
+.dec{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+.dbtn{border:2px solid #d7dde6;background:#fff;border-radius:999px;padding:7px 15px;font-size:14px;font-weight:800;cursor:pointer;font-family:inherit;color:#5b6470}
+.dbtn.on-ok{background:#e2f4e5;border-color:#137333;color:#137333}
+.dbtn.on-no{background:#fde8e8;border-color:#b3261e;color:#b3261e}
+.dbtn.on-nt{background:#fff3d6;border-color:#8a5a00;color:#8a5a00}
+textarea{width:100%;min-height:44px;font:14px/1.6 system-ui,sans-serif;padding:9px 11px;border:1px solid #d7dde6;border-radius:10px;resize:vertical;font-family:inherit;background:#fff}
+textarea:focus{outline:2px solid #1457d9;outline-offset:-1px}
+.saved{font-size:12px;font-weight:700;color:#137333;min-height:16px}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#14161a;color:#fff;padding:9px 18px;border-radius:999px;font-weight:700;display:none;z-index:20}
+dialog{border:0;border-radius:16px;padding:18px;width:min(420px,calc(100vw - 28px))}
+dialog::backdrop{background:#0008}
+#pass{width:100%;padding:11px;border:1px solid #d7dde6;border-radius:10px;font-size:16px;margin:10px 0}
+.hint{font-size:13px;color:#5b6470;line-height:1.6}
+.err{color:#b3261e;font-weight:700;font-size:13px;min-height:16px}
+</style></head><body>
+<header><div class="hrow">
+<a class="nav" href="../">← اللوحة</a>
+<h1>مراجعة الثلاثين الجدد</h1>
+<span class="sp"></span>
+<button class="nav" id="passBtn" type="button">تغيير كلمة المرور</button>
+</div>
+<div class="sum" id="sum"></div></header>
+<main id="main"></main>
+<div id="toast">تم الحفظ ✓</div>
+<dialog id="passDlg"><h2 style="margin:0 0 6px;font-size:17px">كلمة مرور اللوحة</h2>
+<div class="hint">اكتبها مرة واحدة على هذا الجهاز، وتُحفظ فيه فقط. القرارات تُحفظ في اللوحة، لا في المتصفح.</div>
+<input id="pass" type="password" placeholder="كلمة المرور" autocomplete="current-password">
+<div class="err" id="passErr"></div>
+<button class="nav" id="passGo" type="button" style="width:100%">متابعة</button></dialog>
+<script>
+const API="https://roidnet-review.roidnet.workers.dev/api/review";
+const APPS=[{"id": "rentledger", "ar": "دفتر الإيجار: سجلات المالك", "en": "Rent Ledger: Landlord Records", "g": "home", "n": 1, "idea": "دفتر إيجار للمالك الذي يملك من شقة إلى عشر شقق: كل دفعة إيجار وتأمين وإصلاح بتاريخ استحقاق، ومجموع شهري ومجموع لكل وحدة، وكشف PDF أو CSV تعطيه للمحاسب. يعمل دون إنترنت ودون حساب، عربي وإنجليزي.", "comp": "لا منافس جدّي في المتجر السعودي: نتائج البحث كلها ألعاب محاكاة مالك عقار. في المتجر الأمريكي يقود Stessa وLandlordy، وكلاهما يطلب حسابًا وربطًا بنكيًا واشتراكًا لإدارة محفظة أكبر. الفرصة حقيقية للمالك الصغير، لكن البحث في هذه الفئة قليل، فالتطبيق يكسب بالعربية وبساطته لا بحجم السوق.", "pkg": "com.roidnet.rentledger"}, {"id": "renewalguard", "ar": "حارس التجديد: الاشتراكات", "en": "Renewal Guard: Subscriptions", "g": "home", "n": 2, "idea": "تقويم تجديدات تدخله بنفسك: ما تدفعه، وتاريخ التجديد، والتكلفة السنوية الحقيقية، وتنبيه قبل أن يخرج المال. ولكل تجربة مجانية تاريخ انتهاء حتى لا يأتي أول خصم مفاجئًا.", "comp": "Bobby يقود الفئة في المتجرين، وRocket Money أكبر منه في أمريكا لكنه يربط حسابًا بنكيًا. في السعودية الفئة شبه فارغة: أعلى نتيجة ليست تطبيق اشتراكات أصلًا. الفرصة متوسطة: الوظيفة موجودة مجانًا عند منافس جيد، فنحن نبيع الخصوصية (لا حساب ولا ربط بنك) واللغة، لا الوظيفة.", "pkg": "com.roidnet.renewalguard"}, {"id": "homevault", "ar": "خزنة المنزل: الجرد والمطالبات", "en": "Home Vault: Inventory & Claims", "g": "home", "n": 3, "idea": "جرد المنزل غرفة غرفة: ما هو الشيء، وكم كلّف، ومتى ينتهي ضمانه، وصورة الفاتورة، مع مجموع قيمة الاستبدال وملف مطالبة PDF جاهز لشركة التأمين.", "comp": "Sortly وHome Contents وUnder My Roof يقودون في أمريكا، وكلهم باشتراك أو بحدّ على عدد الأصناف. في السعودية لا منافس تقريبًا. الفرصة حقيقية في ميزة واحدة لا يقدمها أحد: ملف المطالبة الجاهز، لكن الفئة قليلة البحث ولا يبحث عنها الناس إلا بعد حادث.", "pkg": "com.roidnet.homevault"}, {"id": "movingday", "ar": "يوم الانتقال: قائمة وصناديق", "en": "Moving Day: Checklist & Boxes", "g": "home", "n": 4, "idea": "قائمة انتقال بمواعيد على مراحل، مع جرد صناديق: ماذا في كل صندوق، وإلى أي غرفة يذهب، وكم قيمته، والمجاميع تخبرك بما تنتقل قبل أن تصل الشاحنة.", "comp": "لا يقود أحد هذه الفئة: Updater وMinimaList في أمريكا أدوات قوائم عامة لا تعرف الصناديق. الفرصة ضعيفة الطلب لكنها خالية من منافس مباشر، والميزة الوحيدة التي لا تجدها في تطبيق آخر هي جرد الصناديق.", "pkg": "com.roidnet.movingday"}, {"id": "renovationledger", "ar": "دفتر الترميم: الميزانية والدفعات", "en": "Renovation Ledger: Budget & Payments", "g": "home", "n": 5, "idea": "دفتر ترميم: الميزانية، وكل دفعة بمرحلتها، وأوامر التغيير، والفواتير، وما بقي مستحقًا لكل مقاول، حتى تعرف قبل أن يصل العامل التالي أين وصل المال.", "comp": "لا يوجد تطبيق مخصص يقود هذه الفئة في أي من المتجرين: Houzz للتصميم لا للمال، وRenoBudget صغير جدًا. الفرصة حقيقية لأن الناس تدير الترميم بجدول إكسل أو دفتر، لكن البحث عن ميزانية ترميم قليل، والقيمة تأتي من الإحالة لا من البحث.", "pkg": "com.roidnet.renovationledger"}, {"id": "emergencybinder", "ar": "ملف العائلة: الوثائق والرغبات", "en": "Family Binder: Documents & Wishes", "g": "home", "n": 6, "idea": "مكان واحد يسجّل أين كل وثيقة مهمة، ومن غيرك يعرف مكانها، ومتى راجعتها آخر مرة: الهوية والتأمين والمال والعقار والطبي والحسابات الرقمية. ليس وصية ولا استشارة قانونية.", "comp": "المنافس القريب منظمات مستندات عامة (My File Organizer ونحوه) لا تفهم الفكرة: أين الأصل ومن يعرف عنه. النسخة الحقيقية من هذه الفكرة تعيش في الويب كملفات تُطبع. الفرصة متوسطة، والطلب يأتي من الخوف لا من البحث.", "pkg": "com.roidnet.emergencybinder"}, {"id": "coparenting", "ar": "تقويم الحضانة والمصاريف", "en": "Co-Parent Calendar & Costs", "g": "home", "n": 7, "idea": "سجل واحد بين بيتين: أيام الحضانة، ومواعيد التسليم، والتبديلات المتفق عليها، وكل مصروف مشترك مع إيصاله، ويُصدَّر عند الخلاف. سجل لا اتفاق قانوني.", "comp": "OurFamilyWizard وAppClose يقودان عالميًا، وكلاهما باشتراك سنوي مرتفع ومبني على محاكم أمريكية. لا يوجد منافس عربي جدير بالاسم. هذه أقوى فكرة في مجموعة المنزل من ناحية الفراغ في السوق، والخطر أن الجمهور الخليجي لا يبحث عنها بالاسم الإنجليزي.", "pkg": "com.roidnet.coparenting"}, {"id": "petrecords", "ar": "سجل الحيوان: الصحة والتكاليف", "en": "Pet Records: Health & Costs", "g": "home", "n": 8, "idea": "سجل صحة لكل حيوان: تطعيم بتاريخه القادم، ودواء بجرعته، والوزن عبر الوقت، وكل فاتورة بيطرية، فتصبح تكلفة السنة رقمًا لا مفاجأة.", "comp": "PetDesk وVitusVet يقودان لكنهما مرتبطان بعيادات بيطرية ويسجّلان صاحب الحيوان عند الطبيب. التطبيق المستقل بلا حساب نادر. الفرصة متوسطة، والسوق واسع لكن البحث موزّع بين أسماء تجارية.", "pkg": "com.roidnet.petrecords"}, {"id": "giftplanner", "ar": "مخطط الهدايا: المناسبات والميزانية", "en": "Gift Planner: Occasions & Budget", "g": "home", "n": 9, "idea": "قائمة هدايا لكل شخص ومناسبة: الفكرة، والميزانية، والتاريخ، وهل اشتريت وهل أُهديت، ومجموع السنة في رقم واحد.", "comp": "الفئة موسمية: Christmas Gift List Tracker يتصدّر بموسم واحد في السنة، والباقي تطبيقات صغيرة. الفرصة ضعيفة: ملاحظات الهاتف تؤدي الغرض، ولا شيء يميّزنا إلا المجموع السنوي. أقولها بصراحة: هذا أضعف تطبيق في مجموعة المنزل.", "pkg": "com.roidnet.giftplanner"}, {"id": "weddingledger", "ar": "دفتر الزفاف: الميزانية والمدعوون", "en": "Wedding Ledger: Budget & Guests", "g": "home", "n": 10, "idea": "ميزانية زفاف تبقى صادقة: كل تكلفة بتاريخ تأمينها وحالة دفعها، وما التزمت به، وتكلفة الضيف الواحد التي تتغير مع القائمة، وتصدير الدفتر عند آخر فاتورة.", "comp": "The Knot وZola وWeddingWire تقود عالميًا بمحتوى وموردين، وكلها لسوق أمريكي وعقود بالدولار. لا منافس خليجي جدير. الفرصة حقيقية لأن أسعار الأعراس في الخليج عالية والبحث عربي، لكن الطلب موسمي ويحتاج محتوى أسعار محليًا لن نضعه في التطبيق.", "pkg": "com.roidnet.weddingledger"}, {"id": "medicationreminder", "ar": "تذكير الدواء وسجل الجرعات", "en": "Med Reminder & Pill Log", "g": "health", "n": 11, "idea": "تذكير دواء وسجل جرعات: جدول لكل دواء، وقاعدة الجرعة الفائتة محفوظة لكل دواء على حدة وتظهر في اللحظة التي تتأخر فيها الجرعة، مع ملاحظات الأعراض وقائمة من يعتني بك.", "comp": "Medisafe وMyTherapy يقودان بفارق كبير، وكلاهما باشتراك وحساب. الفرصة ضيقة في الوظيفة: التذكير نفسه مجاني عندهم وأقوى. ما نملكه ولا يملكونه: قاعدة الجرعة الفائتة لكل دواء بالعربية وبلا حساب.", "pkg": "com.roidnet.medicationreminder"}, {"id": "ibsdiary", "ar": "سجل القولون العصبي والطعام", "en": "IBS Food & Symptom Diary", "g": "health", "n": 12, "idea": "سجل قولون عصبي: طعام وأعراض ومقياس بريستول، مع برنامج منخفض الفودماب على مراحل، وملخص أسبوعين بمتوسطات الأعراض وأسوأ الأيام تقرأه أخصائية التغذية.", "comp": "Cara Care وFast FODMAP Lookup وMonash تقود الفئة، وكلها إنجليزية أولًا وباشتراك. الملخص العربي الذي يقرأه طبيب أو أخصائي تغذية غير موجود. الفرصة جيدة، وهي الأوضح بين تطبيقات الصحة العشرة.", "pkg": "com.roidnet.ibsdiary"}, {"id": "tinnitus", "ar": "طنين الأذن: خطة الصوت والنوم", "en": "Tinnitus: Sound & Sleep Plan", "g": "health", "n": 13, "idea": "خطة إدارة طنين: إثراء صوتي بستة أنواع مولّدة داخل التطبيق، وتدريب انتباه، ونوم، وسجل محفزات، وفحوص السمع التي تهم.", "comp": "ReSound وBeltone يقودان، وكلاهما مجاني لأنه تسويق لمعينات السمع. الفرصة ضيقة في الصوت وأوسع في الخطة والسجل بالعربية، ولا أحد يقدّم برنامجًا مرحليًا مع تسجيل.", "pkg": "com.roidnet.tinnitus"}, {"id": "diabeticfootcare", "ar": "فحص قدم السكري", "en": "Diabetic Foot Check", "g": "health", "n": 14, "idea": "فحص قدم السكري اليومي: ماذا تنظر إليه وكيف، وقواعد الحذاء والأظافر، والعلامات التي تحتاج طبيبًا في اليوم نفسه، مع خريطة قدم بثماني مناطق للفحص.", "comp": "لا يوجد تطبيق مخصص لهذه الفئة: الموجود إدارة سكري عامة (Glucose Buddy ونحوه). الفرصة حقيقية بلا منافس، لكن الطلب منخفض جدًا؛ قيمته أنه مكمل لتطبيق سكري لا تطبيق قائم بذاته.", "pkg": "com.roidnet.diabeticfootcare"}, {"id": "bloodpressurelog", "ar": "سجل ضغط الدم", "en": "Blood Pressure Log", "g": "health", "n": 15, "idea": "سجل ضغط ببروتوكول البيت سبعة أيام: جلسة صباحية ومسائية، وقراءتان في كل جلسة بمتوسطهما، ومتوسط الأسبوع مقابل النطاقات، مع شرح طريقة القياس الصحيحة.", "comp": "SmartBP وBlood Pressure Log يقودان، وكلاهما يسجّل قراءة واحدة في المرة. الفرصة متوسطة: بروتوكول القراءتين والمتوسط الزوجي ميزة حقيقية لا يقدمها المنافس، لكن التطبيق الأقوى مجاني وشهير.", "pkg": "com.roidnet.bloodpressurelog"}, {"id": "kneerehab", "ar": "خطة تأهيل الركبة والورك", "en": "Knee & Hip Rehab Plan", "g": "health", "n": 16, "idea": "برنامج 12 أسبوعًا بعد استبدال الركبة أو الورك: تمرين كل يوم بمؤقت وإشارة، وأهداف مشي، وسجل تورم وألم، والعلامات التي تستدعي فريق الجراحة.", "comp": "Medbridge GO يقود لكنه مرتبط بعيادة تعطيك حسابًا. الباقي صغير جدًا. الفرصة متوسطة: المحتوى العربي لمرحلة ما بعد العملية شبه معدوم، والمنافس لا يبيع للأفراد.", "pkg": "com.roidnet.kneerehab"}, {"id": "postpartumrecovery", "ar": "خطة التعافي بعد الولادة", "en": "Postpartum Recovery Plan", "g": "health", "n": 17, "idea": "خطة 12 أسبوعًا للنفاس والقيصرية: خطوة كل أسبوع، وسجل نزيف وألم، وقاع حوض، وفحص مزاج، والعلامات التي تحتاج طبيبة.", "comp": "Birth Recovery Center وMamaZen صغيران نسبيًا في المتجرين، والمنافس الأكبر غير مباشر. لا يوجد شيء عربي يذكر. الفرصة جيدة: جمهور الأمهات كبير والبحث عربي، لكن الحساسية الطبية تفرض مصادر واضحة.", "pkg": "com.roidnet.postpartumrecovery"}, {"id": "quitsmoking", "ar": "خطة الإقلاع عن التدخين", "en": "Quit Smoking Plan", "g": "health", "n": 18, "idea": "خطة إقلاع عشرة أسابيع: تاريخ الإقلاع، وأدوات مواجهة الرغبة، وإرشاد بدائل النيكوتين، والمال الموفّر، وسجل يومي.", "comp": "الفئة مشبعة: Smoke Free وQuitNow وI Am Sober بأرقام كبيرة وسنوات من التقييمات. الفرصة ضعيفة، ولا أرى مدخلًا إلا المحتوى العربي، وهذا قرار محتوى لا قرار متجر.", "pkg": "com.roidnet.quitsmoking"}, {"id": "menopausetracker", "ar": "سجل أعراض سن اليأس", "en": "Menopause Symptom Tracker", "g": "health", "n": 19, "idea": "سجل أعراض سن اليأس والمرحلة الانتقالية مع شرح إرشادات NICE وأساسيات العلاج الهرموني، وسجل جاهز للطبيبة.", "comp": "Balance وCaria يقودان هذه الفئة النامية، وClue تخدم الدورة لا سن اليأس. لا منافس عربي. الفرصة جيدة: فئة تنمو عالميًا ومنافسها باشتراك، والسوق العربي فارغ.", "pkg": "com.roidnet.menopausetracker"}, {"id": "couchto5k", "ar": "خطة من الأريكة إلى خمسة كيلومترات", "en": "Couch to 5K Plan", "g": "health", "n": 20, "idea": "خطة تسعة أسابيع من الجري والمشي: ثلاث حصص أسبوعيًا، وإرشاد للسرعة والتنفس، وسجل بسيط.", "comp": "C25K و5K Runner وNike Run Club تقود، وكلها بسنوات من التقييمات وخطط صوتية. الفرصة ضعيفة جدًا: هذه أكثر فئة مشبعة في المجموعة.", "pkg": "com.roidnet.couchto5k"}, {"id": "gradebook", "ar": "دفتر الدرجات للمعلم", "en": "Gradebook: Teacher Grades", "g": "edu", "n": 21, "idea": "دفتر علامات للمعلم: طالب وواجب، ووزن لكل فئة، ومتوسط موزون لكل طالب ومتوسط للصف، وتصدير.", "comp": "Canvas Teacher للمؤسسات، وEasy Grade وA+ Teacher's Aide أدوات صغيرة. لا منافس عربي بسيط. الفرصة متوسطة: المعلم العربي يدير الدرجات بإكسل، لكن البحث قليل والتحويل إلى دفع صعب.", "pkg": "com.roidnet.gradebook"}, {"id": "studyplanner", "ar": "مخطط الدراسة: جدول الامتحانات", "en": "Study Planner: Exam Timetable", "g": "edu", "n": 22, "idea": "خطة مراجعة: مواضيع الامتحان وساعاتها وتاريخ الامتحان، فيوزّعها التطبيق حصصًا على الأيام المتبقية، ويعرض ما بقي، ويصدّرها ورقة تعلّقها فوق المكتب.", "comp": "My Study Life وPocket Schedule Planner يقودان، والمنافس الأقوى مجاني. الفرصة متوسطة إلى ضعيفة، والتمييز هو التوزيع التلقائي بالساعات لا الجدول الفارغ.", "pkg": "com.roidnet.studyplanner"}, {"id": "attendance", "ar": "سجل الحضور للمعلم", "en": "Attendance Tracker: Teacher", "g": "edu", "n": 23, "idea": "حضور يومي لكل صف: سطر لكل طالب في اليوم، ونسبة لكل طالب ولكل صف، وتصدير السجل بالشكل الذي يطلبه مكتب المدرسة.", "comp": "Alora يقود الفئة في المتجرين بأرقام صغيرة، وPowerSchool مؤسسي. الفرصة متوسطة: لا منافس عربي، لكن الطلب موسمي مع بداية العام.", "pkg": "com.roidnet.attendance"}, {"id": "lessonplanner", "ar": "مخطط الدروس للمعلم", "en": "Lesson Planner: Teacher", "g": "edu", "n": 24, "idea": "تخطيط وحدة كقائمة دروس، لكل درس هدف ومعيار وهومورك وموارد، وعرض أسبوعي لما تدرّسه تاليًا، وتصدير للإدارة.", "comp": "Planbook وPlanboard يقودان وكلاهما باشتراك سنوي ومعلم أمريكي. الفرصة متوسطة: المنافس راسخ، ومكسبنا اللغة والسعر، لا الوظيفة.", "pkg": "com.roidnet.lessonplanner"}, {"id": "readinglog", "ar": "سجل القراءة: كتب وصفحات", "en": "Reading Log: Books & Pages", "g": "edu", "n": 25, "idea": "كل كتاب وصفحاته وما قرأت منه، مع حساب الصفحات اليومية اللازمة لتنهيه بتاريخك، ورف كتب متقدّم.", "comp": "Goodreads عملاق لكنه شبكة اجتماعية لا سجل سرعة، وBookmory وReading List يقودان الفئة المتخصصة. الفرصة ضعيفة إلى متوسطة، وتحدي القراءة للصف هو المدخل الوحيد.", "pkg": "com.roidnet.readinglog"}, {"id": "vocabnotebook", "ar": "دفتر المفردات: كلمات", "en": "Vocabulary Notebook: Words", "g": "edu", "n": 26, "idea": "كل كلمة جديدة مع معناها والجملة التي رأيتها فيها، وبطاقة تعرض الكلمة الأضعف أولًا وتخفي المعنى حتى تطلبه وتحرّك قوتها بتقييمك.", "comp": "Quizlet وAnki وWordUp يهيمنون على فئة المفردات. الفرصة ضعيفة: دفتر المفردات موجود داخل كل تطبيق بطاقات مجاني.", "pkg": "com.roidnet.vocabnotebook"}, {"id": "rubricmaker", "ar": "صانع سلّم التقييم", "en": "Rubric Maker: Marking Grid", "g": "edu", "n": 27, "idea": "شبكة تقييم: معايير بأوزان، وأربع فئات، ومجموع موزون تدافع عنه أمام الطالب والإدارة، مع تصدير الشبكة.", "comp": "لا تطبيق مخصص يقودها؛ النتائج أدوات معلم عامة. الفرصة حقيقية بلا منافس مباشر، لكن البحث ضيق جدًا ومن يبحث عنها معلمون في الغرب بالإنجليزية.", "pkg": "com.roidnet.rubricmaker"}, {"id": "flashcardmaker", "ar": "صانع البطاقات: بناء المجموعات", "en": "Flashcard Maker: Deck Builder", "g": "edu", "n": 28, "idea": "أنشئ مجموعة بطاقات، وحدّد موعد المراجعة القادمة لكل بطاقة، وشاهد ما هو مستحق، وصدّر ورقة للطباعة أو ملفًا لجهاز آخر.", "comp": "Quizlet بمليون تقييم وAnki يقودان ويسدّان الفئة. الفرصة ضعيفة: لا مدخل منطقي أمام مجانيين بهذا الحجم.", "pkg": "com.roidnet.flashcardmaker"}, {"id": "citation", "ar": "منشئ المراجع: خمسة أنماط", "en": "Citation Builder: Five Styles", "g": "edu", "n": 29, "idea": "سجّل المصدر مرة واحدة (مؤلف، سنة، عنوان، نوع، ناشر، دورية، صفحات، رابط، تاريخ الوصول) واقرأه بخمسة أنماط، وانسخ القائمة كلها بلمسة، مع فصل يشرح كيف ترتّب كل نمط.", "comp": "الفئة فارغة تقريبًا في المتاجر: Scrib وأدوات صغيرة، بينما الطلب الحقيقي يذهب إلى مواقع الويب مثل Citation Machine. الفرصة حقيقية: تطبيق يعمل دون إنترنت وبخمسة أنماط لا يوجد، والجمهور طلاب جامعات.", "pkg": "com.roidnet.citation"}, {"id": "seatingplan", "ar": "خطة الجلوس: الفصل", "en": "Seating Plan: Classroom", "g": "edu", "n": 30, "idea": "ابنِ الغرفة مرة واحدة ثم اجلس الفصل: تحذير عندما يجلس ثنائي ممنوع متجاورين أو طالب يحتاج الصف الأول في الخلف، وتصدير CSV أو PDF.", "comp": "Classroom Seating Chart صغير جدًا، وPlanboard يغطيها ضمن خطة دروس. الفرصة حقيقية بلا منافس قوي، والتحذيرات الآلية ميزة لا يقدمها أحد، لكن الطلب موسمي مع بداية الفصل.", "pkg": "com.roidnet.seatingplan"}];
+const GROUP_AR={"home": "المال والمنزل", "health": "الصحة", "edu": "الأدوات والتعليم"};
+let pass=localStorage.getItem("roid.pass")||"";
+let state={},saveT=null,pending=0;
+const el=id=>document.getElementById(id);
+function toast(m){const t=el("toast");t.textContent=m;t.style.display="block";clearTimeout(t._h);t._h=setTimeout(()=>t.style.display="none",1500)}
+function sumLine(){
+ const c={approve:0,reject:0,note:0};
+ Object.values(state).forEach(v=>{if(v&&c[v.d]!==undefined)c[v.d]++});
+ el("sum").innerHTML=`<span>موافق <b>${c.approve}</b></span><span>رفض <b>${c.reject}</b></span><span>ملاحظة <b>${c.note}</b></span><span>بلا قرار <b>${APPS.length-c.approve-c.reject-c.note}</b></span>`;
+}
+function render(){
+ let out="",lastG="";
+ for(const a of APPS){
+  if(a.g!==lastG){out+=`<div class="ghead">${GROUP_AR[a.g]}</div>`;lastG=a.g}
+  const d=(state[a.id]||{}), note=(d.n||"");
+  out+=`<article class="card" data-id="${a.id}">
+   <div class="top"><span class="num">${a.n}</span><h2>${a.ar}</h2></div>
+   <div class="en">${a.en}</div>
+   <button class="pkg" data-copy="${a.pkg}" title="نسخ الباكج">${a.pkg} ⧉</button>
+   <div><div class="lbl">الفكرة</div><p>${a.idea}</p></div>
+   <div><div class="lbl2">المنافسة</div><p>${a.comp}</p></div>
+   <div class="dec">
+     <button class="dbtn ${d.d==="approve"?"on-ok":""}" data-d="approve" data-for="${a.id}">موافق</button>
+     <button class="dbtn ${d.d==="reject"?"on-no":""}" data-d="reject" data-for="${a.id}">رفض</button>
+     <button class="dbtn ${d.d==="note"?"on-nt":""}" data-d="note" data-for="${a.id}">ملاحظة</button>
+   </div>
+   <textarea data-note="${a.id}" placeholder="ملاحظتك على هذا التطبيق…">${note.replace(/</g,"&lt;")}</textarea>
+  </article>`;
+ }
+ el("main").innerHTML=out;sumLine();
+}
+function save(){
+ clearTimeout(saveT);
+ saveT=setTimeout(async()=>{
+  if(!pass){el("passDlg").showModal();return}
+  try{
+   const r=await fetch(API,{method:"PUT",headers:{"content-type":"application/json","x-passcode":pass},body:JSON.stringify({apps:state})});
+   if(r.status===401){localStorage.removeItem("roid.pass");pass="";el("passErr").textContent="كلمة المرور غير صحيحة";el("passDlg").showModal();return}
+   const j=await r.json();
+   if(j.ok){toast("تم الحفظ ✓");document.title="RoidNet — مراجعة الثلاثين ✓";setTimeout(()=>document.title="RoidNet — مراجعة الثلاثين",1200)}
+   else toast("تعذر الحفظ");
+  }catch(e){toast("تعذر الاتصال")}
+ },700);
+}
+async function load(){
+ if(!pass){el("passDlg").showModal();return}
+ try{
+  const r=await fetch(API,{headers:{"x-passcode":pass}});
+  if(r.status===401){localStorage.removeItem("roid.pass");pass="";el("passErr").textContent="كلمة المرور غير صحيحة";el("passDlg").showModal();return}
+  const j=await r.json();state=j.apps||{};render();
+ }catch(e){toast("تعذر التحميل");render()}
+}
+document.addEventListener("click",async e=>{
+ const cp=e.target.closest("[data-copy]");if(cp){try{await navigator.clipboard.writeText(cp.dataset.copy);toast("تم النسخ ✓")}catch(_){}return}
+ const db=e.target.closest("[data-d]");if(db){
+  const id=db.dataset.for,want=db.dataset.d;state[id]=state[id]||{};
+  state[id].d=(state[id].d===want)?"":want;render();save();return}
+});
+document.addEventListener("input",e=>{
+ const t=e.target.closest("[data-note]");if(!t)return;
+ const id=t.dataset.note;state[id]=state[id]||{};state[id].n=t.value;save();
+});
+el("passGo").onclick=async()=>{
+ const v=el("pass").value.trim();if(!v)return;
+ pass=v;localStorage.setItem("roid.pass",v);
+ try{const r=await fetch(API,{headers:{"x-passcode":v}});
+  if(r.status===401){localStorage.removeItem("roid.pass");pass="";el("passErr").textContent="كلمة المرور غير صحيحة";return}
+  const j=await r.json();state=j.apps||{};el("passDlg").close();render();
+ }catch(err){el("passErr").textContent="تعذر الاتصال"}
+};
+el("passBtn").onclick=()=>{el("pass").value="";el("passErr").textContent="";el("passDlg").showModal()};
+render();load();
+</script></body></html>
