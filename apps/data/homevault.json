@@ -7,13 +7,9 @@
  "version": "1.0.0+1",
  "icon": "",
  "current": true,
- "short": "جرد المنزل غرفة غرفة: ما هو الشيء وكم كلّف ومتى ينتهي ضمانه، مع صورة الفاتورة ومجموع قيمة الاستبدال.",
- "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
- "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
- "pending": {
-  "ar": "أسئلة المتجرين وملف سلامة البيانات جاهزان. نص المتجر غير مولَّد بعد: لا يوجد ملف نص في المستودع.",
-  "en": "store answers and the Data safety CSV are built; the store copy is not generated in the repo yet"
- },
+ "short": "What you own, what it is worth, and the proof you will need.",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
  "consoleAnswers": [
   {
    "q": "Privacy policy",
@@ -84,5 +80,27 @@
    "ar": "خصوصية Apple",
    "a": "معرّفات الجهاز والمشتريات، مرتبطة بك، والتتبع: لا"
   }
- ]
+ ],
+ "listing": {
+  "play": {
+   "title_en": "Home Vault: Inventory & Claims",
+   "short_en": "What you own, what it is worth, and the proof you will need.",
+   "full_en": "A record of what you own, room by room, with the proof an insurer asks for: a photo, the receipt, the serial number, the warranty date and what it would cost to replace.\n\nTotals are kept per room and for the home, so the number on the policy can be checked against the things actually in the house rather than against a guess made at renewal.\n\nAfter a fire, a flood or a theft, the app builds a claim pack you can export: the items in the affected rooms with their values, the photos and the receipts, in one file rather than in a shoebox.\n\nThree calculators cover what people get wrong: the total for a room, the depreciated value an insurer may offer against the replacement cost, and the claim figure for a set of items.\n\nOffline, no account, English and Arabic. It holds fifteen items as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
+   "title_ar": "خزنة المنزل: الجرد والمطالبات",
+   "short_ar": "ما تملكه وقيمته والدليل الذي ستحتاجه.",
+   "full_ar": "سجل لما تملكه، غرفة غرفة، مع الدليل الذي يطلبه المؤمِّن: صورة وإيصال ورقم تسلسلي وتاريخ ضمان وكم يكلف استبداله.\n\nتُحفظ المجاميع لكل غرفة وللمنزل كله، فيمكن مقارنة الرقم في الوثيقة بما في البيت فعلاً لا بما خُمِّن عند التجديد.\n\nبعد حريق أو فيضان أو سرقة، يبني التطبيق حزمة مطالبة قابلة للتصدير: أصناف الغرف المتأثرة بقيمها وصورها وإيصالاتها في ملف واحد بدل صندوق أحذية.\n\nثلاث حاسبات تغطي ما يُخطئ فيه الناس: مجموع الغرفة، والقيمة بعد الاستهلاك التي قد يعرضها المؤمِّن مقابل تكلفة الاستبدال، ورقم المطالبة لمجموعة أصناف.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ خمسة عشر صنفاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد."
+  },
+  "apple": {
+   "name_en": "Home Vault: Inventory & Claims",
+   "sub_en": "What you own, and the proof",
+   "kw_en": "home inventory,insurance claim,contents,receipts,warranty,serial numbers,valuables,offline",
+   "desc_en": "A record of what you own, room by room, with the proof an insurer asks for: a photo, the receipt, the serial number, the warranty date and what it would cost to replace.\n\nTotals are kept per room and for the home, so the number on the policy can be checked against the things actually in the house rather than against a guess made at renewal.\n\nAfter a fire, a flood or a theft, the app builds a claim pack you can export: the items in the affected rooms with their values, the photos and the receipts, in one file rather than in a shoebox.\n\nThree calculators cover what people get wrong: the total for a room, the depreciated value an insurer may offer against the replacement cost, and the claim figure for a set of items.\n\nOffline, no account, English and Arabic. It holds fifteen items as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
+   "name_ar": "خزنة المنزل: الجرد والمطالبات",
+   "sub_ar": "ما تملكه ودليله",
+   "kw_ar": "جرد المنزل,مطالبة تأمين,محتويات,إيصالات,ضمان,أرقام تسلسلية,مقتنيات,دون,إنترنت",
+   "desc_ar": "سجل لما تملكه، غرفة غرفة، مع الدليل الذي يطلبه المؤمِّن: صورة وإيصال ورقم تسلسلي وتاريخ ضمان وكم يكلف استبداله.\n\nتُحفظ المجاميع لكل غرفة وللمنزل كله، فيمكن مقارنة الرقم في الوثيقة بما في البيت فعلاً لا بما خُمِّن عند التجديد.\n\nبعد حريق أو فيضان أو سرقة، يبني التطبيق حزمة مطالبة قابلة للتصدير: أصناف الغرف المتأثرة بقيمها وصورها وإيصالاتها في ملف واحد بدل صندوق أحذية.\n\nثلاث حاسبات تغطي ما يُخطئ فيه الناس: مجموع الغرفة، والقيمة بعد الاستهلاك التي قد يعرضها المؤمِّن مقابل تكلفة الاستبدال، ورقم المطالبة لمجموعة أصناف.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ خمسة عشر صنفاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.",
+   "promo_en": "What you own, what it is worth, and the proof you will need.",
+   "promo_ar": "ما تملكه وقيمته والدليل الذي ستحتاجه."
+  }
+ }
 }

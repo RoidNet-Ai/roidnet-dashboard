@@ -8,12 +8,8 @@
  "icon": "",
  "current": true,
  "short": "تقويم تجديدات تدخله بنفسك: ما تدفعه وتاريخ التجديد والتكلفة السنوية، وتنبيه قبل أن يخرج المال.",
- "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
- "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
- "pending": {
-  "ar": "أسئلة المتجرين وملف سلامة البيانات جاهزان. نص المتجر غير مولَّد بعد: لا يوجد ملف نص في المستودع.",
-  "en": "store answers and the Data safety CSV are built; the store copy is not generated in the repo yet"
- },
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
  "consoleAnswers": [
   {
    "q": "Privacy policy",
@@ -84,5 +80,9 @@
    "ar": "خصوصية Apple",
    "a": "معرّفات الجهاز والمشتريات، مرتبطة بك، والتتبع: لا"
   }
- ]
+ ],
+ "pending": {
+  "ar": "نص المتجر مولَّد في المستودع لكنه يذكر كلمة ممنوعة وسعرين، فموقوف عن الصفحة حتى يُصحَّح هناك.",
+  "en": "repo copy holds a forbidden word and two prices; held off this page until it is corrected at source"
+ }
 }

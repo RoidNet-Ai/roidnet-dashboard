@@ -1,19 +1,15 @@
 {
  "id": "emergencybinder",
- "name": "Family Binder: Documents & Wishes",
- "ar": "ملف العائلة: الوثائق والرغبات",
- "storeTitle": "Family Binder: Documents & Wishes",
+ "name": "Family Binder",
+ "ar": "ملف العائلة",
+ "storeTitle": "Family Binder",
  "package": "com.roidnet.emergencybinder",
  "version": "1.0.0+1",
  "icon": "",
  "current": true,
- "short": "مكان واحد يسجّل أين كل وثيقة مهمة ومن غيرك يعرف مكانها ومتى راجعتها آخر مرة.",
- "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
- "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
- "pending": {
-  "ar": "أسئلة المتجرين وملف سلامة البيانات جاهزان. نص المتجر غير مولَّد بعد: لا يوجد ملف نص في المستودع.",
-  "en": "store answers and the Data safety CSV are built; the store copy is not generated in the repo yet"
- },
+ "short": "Where each document is, who holds it, and when it was last checked.",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
  "consoleAnswers": [
   {
    "q": "Privacy policy",
@@ -84,5 +80,27 @@
    "ar": "خصوصية Apple",
    "a": "معرّفات الجهاز والمشتريات، مرتبطة بك، والتتبع: لا"
   }
- ]
+ ],
+ "listing": {
+  "play": {
+   "title_en": "Family Binder",
+   "short_en": "Where each document is, who holds it, and when it was last checked.",
+   "full_en": "One place that records where each important document is, who holds it, and when it was last checked, so nobody has to guess at the worst possible moment.\n\nThe areas are the ones that matter: identity, insurance, money, property, medical, and the digital accounts that hold everything else. Each entry says the location, the holder and the review date, and the app shows what has gone longest without a check.\n\nThe first-48-hours page lists what to do and who to call in order, and the notify page keeps the people and companies that need telling, so the list exists before it is needed.\n\nA calculator covers the one number families are always short of: what is needed to keep the household running for a month, and for three.\n\nOffline, no account, English and Arabic. It holds twelve entries as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
+   "title_ar": "ملف العائلة",
+   "short_ar": "أين كل وثيقة ومن يحتفظ بها ومتى روجعت آخر مرة.",
+   "full_ar": "مكان واحد يسجّل أين كل وثيقة مهمة، ومن يحتفظ بها، ومتى روجعت آخر مرة، فلا يضطر أحد إلى التخمين في أسوأ لحظة.\n\nالمجالات هي التي تهم: الهوية والتأمين والمال والعقار والصحة والحسابات الرقمية التي تحمل الباقي. وكل سجل يذكر المكان والحائز وتاريخ المراجعة، ويعرض التطبيق ما طالت مراجعته.\n\nتعرض صفحة أول 48 ساعة ما يجب فعله ومن يُتصل به بالترتيب، وتحفظ صفحة الإبلاغ الأشخاص والجهات التي يجب إخبارها، فتكون القائمة موجودة قبل الحاجة إليها.\n\nحاسبة تغطي الرقم الذي تفتقده الأسر دائماً: ما يلزم لإدارة البيت شهراً، ولثلاثة أشهر.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ اثني عشر سجلاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد."
+  },
+  "apple": {
+   "name_en": "Family Binder",
+   "sub_en": "Where everything is",
+   "kw_en": "documents,family,emergency,will,insurance,records,estate,digital accounts,offline",
+   "desc_en": "One place that records where each important document is, who holds it, and when it was last checked, so nobody has to guess at the worst possible moment.\n\nThe areas are the ones that matter: identity, insurance, money, property, medical, and the digital accounts that hold everything else. Each entry says the location, the holder and the review date, and the app shows what has gone longest without a check.\n\nThe first-48-hours page lists what to do and who to call in order, and the notify page keeps the people and companies that need telling, so the list exists before it is needed.\n\nA calculator covers the one number families are always short of: what is needed to keep the household running for a month, and for three.\n\nOffline, no account, English and Arabic. It holds twelve entries as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
+   "name_ar": "ملف العائلة",
+   "sub_ar": "أين كل وثيقة",
+   "kw_ar": "وثائق,عائلة,طوارئ,وصية,تأمين,سجلات,حسابات رقمية,دون,إنترنت",
+   "desc_ar": "مكان واحد يسجّل أين كل وثيقة مهمة، ومن يحتفظ بها، ومتى روجعت آخر مرة، فلا يضطر أحد إلى التخمين في أسوأ لحظة.\n\nالمجالات هي التي تهم: الهوية والتأمين والمال والعقار والصحة والحسابات الرقمية التي تحمل الباقي. وكل سجل يذكر المكان والحائز وتاريخ المراجعة، ويعرض التطبيق ما طالت مراجعته.\n\nتعرض صفحة أول 48 ساعة ما يجب فعله ومن يُتصل به بالترتيب، وتحفظ صفحة الإبلاغ الأشخاص والجهات التي يجب إخبارها، فتكون القائمة موجودة قبل الحاجة إليها.\n\nحاسبة تغطي الرقم الذي تفتقده الأسر دائماً: ما يلزم لإدارة البيت شهراً، ولثلاثة أشهر.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ اثني عشر سجلاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.",
+   "promo_en": "Where each document is, who holds it, and when it was last checked.",
+   "promo_ar": "أين كل وثيقة ومن يحتفظ بها ومتى روجعت آخر مرة."
+  }
+ }
 }

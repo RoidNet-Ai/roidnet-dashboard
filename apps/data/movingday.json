@@ -7,13 +7,9 @@
  "version": "1.0.0+1",
  "icon": "",
  "current": true,
- "short": "قائمة انتقال بمواعيد على مراحل، مع جرد صناديق: ماذا في كل صندوق وإلى أي غرفة يذهب وكم قيمته.",
- "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
- "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
- "pending": {
-  "ar": "أسئلة المتجرين وملف سلامة البيانات جاهزان. نص المتجر غير مولَّد بعد: لا يوجد ملف نص في المستودع.",
-  "en": "store answers and the Data safety CSV are built; the store copy is not generated in the repo yet"
- },
+ "short": "Dated tasks and a box list that says what is inside each one.",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
  "consoleAnswers": [
   {
    "q": "Privacy policy",
@@ -84,5 +80,27 @@
    "ar": "خصوصية Apple",
    "a": "معرّفات الجهاز والمشتريات، مرتبطة بك، والتتبع: لا"
   }
- ]
+ ],
+ "listing": {
+  "play": {
+   "title_en": "Moving Day: Checklist & Boxes",
+   "short_en": "Dated tasks and a box list that says what is inside each one.",
+   "full_en": "A move is two jobs that fail separately: the tasks, which have dates, and the boxes, which have contents. This keeps both.\n\nThe checklist runs from the first call to the last key, each task with a date, so the week before the move is a list rather than a memory test.\n\nEvery box gets a label, a room, a status and a note on whether it is fragile or needed on the first night. The room is what the movers read, and the value is what a claim needs if a box does not arrive.\n\nThree calculators cover the money: the van size a home actually needs, the move budget with its parts, and the cost per box when a removal quote is priced that way.\n\nOffline, no account, English and Arabic. It holds twenty records as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
+   "title_ar": "يوم الانتقال: قائمة وصناديق",
+   "short_ar": "مهام بتاريخ وقائمة صناديق تقول ما في كل واحد.",
+   "full_ar": "الانتقال مهمتان تفشل كل منهما وحدها: المهام ولها تواريخ، والصناديق ولها محتويات. هذا التطبيق يحفظ الاثنتين.\n\nتمتد القائمة من أول اتصال إلى آخر مفتاح، ولكل مهمة تاريخ، فيكون الأسبوع قبل الانتقال قائمة لا اختبار ذاكرة.\n\nكل صندوق له ملصق وغرفة وحالة وملاحظة عن هشاشته أو حاجته في الليلة الأولى. والغرفة ما يقرأه العمال، والقيمة ما تحتاجه المطالبة إذا لم يصل صندوق.\n\nثلاث حاسبات تغطي المال: حجم الشاحنة الذي يحتاجه البيت فعلاً، وميزانية الانتقال بأجزائها، وتكلفة الصندوق إذا سُعِّر عرض النقل بهذه الطريقة.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ عشرين سجلاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد."
+  },
+  "apple": {
+   "name_en": "Moving Day: Checklist & Boxes",
+   "sub_en": "Dated tasks, labelled boxes",
+   "kw_en": "moving,checklist,boxes,packing,move day,inventory,removals,offline",
+   "desc_en": "A move is two jobs that fail separately: the tasks, which have dates, and the boxes, which have contents. This keeps both.\n\nThe checklist runs from the first call to the last key, each task with a date, so the week before the move is a list rather than a memory test.\n\nEvery box gets a label, a room, a status and a note on whether it is fragile or needed on the first night. The room is what the movers read, and the value is what a claim needs if a box does not arrive.\n\nThree calculators cover the money: the van size a home actually needs, the move budget with its parts, and the cost per box when a removal quote is priced that way.\n\nOffline, no account, English and Arabic. It holds twenty records as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
+   "name_ar": "يوم الانتقال: قائمة وصناديق",
+   "sub_ar": "مهام وصناديق بتاريخ",
+   "kw_ar": "انتقال,قائمة,صناديق,تغليف,يوم الانتقال,جرد,نقل,دون,إنترنت",
+   "desc_ar": "الانتقال مهمتان تفشل كل منهما وحدها: المهام ولها تواريخ، والصناديق ولها محتويات. هذا التطبيق يحفظ الاثنتين.\n\nتمتد القائمة من أول اتصال إلى آخر مفتاح، ولكل مهمة تاريخ، فيكون الأسبوع قبل الانتقال قائمة لا اختبار ذاكرة.\n\nكل صندوق له ملصق وغرفة وحالة وملاحظة عن هشاشته أو حاجته في الليلة الأولى. والغرفة ما يقرأه العمال، والقيمة ما تحتاجه المطالبة إذا لم يصل صندوق.\n\nثلاث حاسبات تغطي المال: حجم الشاحنة الذي يحتاجه البيت فعلاً، وميزانية الانتقال بأجزائها، وتكلفة الصندوق إذا سُعِّر عرض النقل بهذه الطريقة.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ عشرين سجلاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.",
+   "promo_en": "Dated tasks and a box list that says what is inside each one.",
+   "promo_ar": "مهام بتاريخ وقائمة صناديق تقول ما في كل واحد."
+  }
+ }
 }

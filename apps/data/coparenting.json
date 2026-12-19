@@ -7,13 +7,9 @@
  "version": "1.0.0+1",
  "icon": "",
  "current": true,
- "short": "سجل واحد بين بيتين: أيام الحضانة ومواعيد التسليم والتبديلات، وكل مصروف مشترك مع إيصاله.",
- "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
- "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
- "pending": {
-  "ar": "أسئلة المتجرين وملف سلامة البيانات جاهزان. نص المتجر غير مولَّد بعد: لا يوجد ملف نص في المستودع.",
-  "en": "store answers and the Data safety CSV are built; the store copy is not generated in the repo yet"
- },
+ "short": "The schedule, the swaps and what each parent owes, in one record.",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
  "consoleAnswers": [
   {
    "q": "Privacy policy",
@@ -84,5 +80,27 @@
    "ar": "خصوصية Apple",
    "a": "معرّفات الجهاز والمشتريات، مرتبطة بك، والتتبع: لا"
   }
- ]
+ ],
+ "listing": {
+  "play": {
+   "title_en": "Co-Parent Calendar & Costs",
+   "short_en": "The schedule, the swaps and what each parent owes, in one record.",
+   "full_en": "The two things that get disputed after a separation, kept in one timeline: the time each parent had, and the money each parent paid.\n\nParenting time and handovers are recorded with the date, so the schedule is a record rather than a recollection. Shared expenses are recorded with the receipt, whether it was agreed in advance and whether it was settled.\n\nThe timeline exports as a file, which is what a mediator or a lawyer asks for and what nobody can reconstruct from messages six months later.\n\nThree calculators cover the recurring arguments: the split of a shared cost, the monthly total each parent carried, and the days each parent had.\n\nOffline, no account, English and Arabic. It holds twenty records as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
+   "title_ar": "تقويم الحضانة والمصاريف",
+   "short_ar": "الجدول والتبديلات وما على كل والد، في سجل واحد.",
+   "full_ar": "أمران يُتنازع عليهما بعد الانفصال، محفوظان في خط زمني واحد: الوقت الذي قضاه كل والد، والمال الذي دفعه.\n\nيُسجَّل وقت الحضانة والتبديلات بالتاريخ، فيكون الجدول سجلاً لا ذكرى. وتُسجَّل المصاريف المشتركة مع الإيصال، وهل اتُّفق عليها مسبقاً وهل سُدِّدت.\n\nيُصدَّر الخط الزمني ملفاً، وهو ما يطلبه الوسيط أو المحامي، وما لا يستطيع أحد إعادة تركيبه من الرسائل بعد ستة أشهر.\n\nثلاث حاسبات تغطي الخلافات المتكررة: تقسيم تكلفة مشتركة، والمجموع الشهري الذي حمله كل والد، والأيام التي قضاها.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ عشرين سجلاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد."
+  },
+  "apple": {
+   "name_en": "Co-Parent Calendar & Costs",
+   "sub_en": "Schedule and what each owes",
+   "kw_en": "co-parenting,custody,calendar,handover,shared expenses,child support,divorce,offline",
+   "desc_en": "The two things that get disputed after a separation, kept in one timeline: the time each parent had, and the money each parent paid.\n\nParenting time and handovers are recorded with the date, so the schedule is a record rather than a recollection. Shared expenses are recorded with the receipt, whether it was agreed in advance and whether it was settled.\n\nThe timeline exports as a file, which is what a mediator or a lawyer asks for and what nobody can reconstruct from messages six months later.\n\nThree calculators cover the recurring arguments: the split of a shared cost, the monthly total each parent carried, and the days each parent had.\n\nOffline, no account, English and Arabic. It holds twenty records as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
+   "name_ar": "تقويم الحضانة والمصاريف",
+   "sub_ar": "الجدول وما على كل والد",
+   "kw_ar": "حضانة,تقويم,تبديل,مصاريف مشتركة,نفقة,طلاق,سجل,دون,إنترنت",
+   "desc_ar": "أمران يُتنازع عليهما بعد الانفصال، محفوظان في خط زمني واحد: الوقت الذي قضاه كل والد، والمال الذي دفعه.\n\nيُسجَّل وقت الحضانة والتبديلات بالتاريخ، فيكون الجدول سجلاً لا ذكرى. وتُسجَّل المصاريف المشتركة مع الإيصال، وهل اتُّفق عليها مسبقاً وهل سُدِّدت.\n\nيُصدَّر الخط الزمني ملفاً، وهو ما يطلبه الوسيط أو المحامي، وما لا يستطيع أحد إعادة تركيبه من الرسائل بعد ستة أشهر.\n\nثلاث حاسبات تغطي الخلافات المتكررة: تقسيم تكلفة مشتركة، والمجموع الشهري الذي حمله كل والد، والأيام التي قضاها.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ عشرين سجلاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.",
+   "promo_en": "The schedule, the swaps and what each parent owes, in one record.",
+   "promo_ar": "الجدول والتبديلات وما على كل والد، في سجل واحد."
+  }
+ }
 }

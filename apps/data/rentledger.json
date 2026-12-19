@@ -7,13 +7,9 @@
  "version": "1.0.0+1",
  "icon": "",
  "current": true,
- "short": "دفتر إيجار للمالك الذي يملك حتى عشر شقق: كل دفعة وتأمين وإصلاح بتاريخ استحقاق، ومجموع لكل وحدة، وكشف جاهز للمحاسب.",
- "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
- "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
- "pending": {
-  "ar": "أسئلة المتجرين وملف سلامة البيانات جاهزان. نص المتجر غير مولَّد بعد: لا يوجد ملف نص في المستودع.",
-  "en": "store answers and the Data safety CSV are built; the store copy is not generated in the repo yet"
- },
+ "short": "Rent, deposits and repairs, with a statement for every unit.",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
  "consoleAnswers": [
   {
    "q": "Privacy policy",
@@ -84,5 +80,27 @@
    "ar": "خصوصية Apple",
    "a": "معرّفات الجهاز والمشتريات، مرتبطة بك، والتتبع: لا"
   }
- ]
+ ],
+ "listing": {
+  "play": {
+   "title_en": "Rent Ledger: Landlord Records",
+   "short_en": "Rent, deposits and repairs, with a statement for every unit.",
+   "full_en": "A rent ledger for a landlord with one to ten units: the rent that came in, the deposit held, the repairs paid, and a statement per unit you can hand over when a tenant asks.\n\nRecord a payment once with its due date, the method and a photo of the receipt. A partial payment stays partial and the screen says what is still owed, so a month is never quietly marked paid because most of it arrived. Deposits are tracked in and out, with the deduction and its reason kept beside the return, which is the part that gets argued about a year later.\n\nRepairs are recorded by category and unit, so the year answers the only question that matters at tax time: what did this flat actually cost me.\n\nThree calculators cover the arithmetic landlords do by hand: the late fee at the rate the contract states, the deposit return after deductions, and the yield on a unit against what it cost.\n\nOffline, no account, English and Arabic. It holds ten records as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
+   "title_ar": "دفتر الإيجار: سجلات المالك",
+   "short_ar": "الإيجار والتأمينات والإصلاحات وكشف حساب لكل وحدة.",
+   "full_ar": "دفتر إيجار لمالك من وحدة إلى عشر وحدات: الإيجار الذي دخل، والتأمين المحتفظ به، والإصلاحات المدفوعة، وكشف حساب لكل وحدة تعرضه عندما يسأل المستأجر.\n\nسجّل الدفعة مرة واحدة بتاريخ استحقاقها وطريقة الدفع وصورة الإيصال. والدفعة الجزئية تبقى جزئية، وتعرض الشاشة ما بقي منها، فلا يُعلَّم شهر مدفوعاً لمجرد وصول معظمه. ويُتابَع التأمين دخولاً وخروجاً، مع الخصم وسببه بجانب المبلغ المعاد، وهي المسألة التي تُنازَع بعد سنة.\n\nتُسجَّل الإصلاحات بالفئة والوحدة، فيجيب العام عن السؤال الوحيد المهم عند الضريبة: كم كلّفتني هذه الشقة فعلاً.\n\nثلاث حاسبات تغطي ما يحسبه المالك بيده: غرامة التأخير بالنسبة التي ينص عليها العقد، وإعادة التأمين بعد الخصومات، والعائد على الوحدة مقابل ما كلّفته.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ عشرة سجلات كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد."
+  },
+  "apple": {
+   "name_en": "Rent Ledger: Landlord Records",
+   "sub_en": "Rent, deposits and statements",
+   "kw_en": "rent,landlord,tenant,deposit,lease,property,statement,receipts,repairs,offline",
+   "desc_en": "A rent ledger for a landlord with one to ten units: the rent that came in, the deposit held, the repairs paid, and a statement per unit you can hand over when a tenant asks.\n\nRecord a payment once with its due date, the method and a photo of the receipt. A partial payment stays partial and the screen says what is still owed, so a month is never quietly marked paid because most of it arrived. Deposits are tracked in and out, with the deduction and its reason kept beside the return, which is the part that gets argued about a year later.\n\nRepairs are recorded by category and unit, so the year answers the only question that matters at tax time: what did this flat actually cost me.\n\nThree calculators cover the arithmetic landlords do by hand: the late fee at the rate the contract states, the deposit return after deductions, and the yield on a unit against what it cost.\n\nOffline, no account, English and Arabic. It holds ten records as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
+   "name_ar": "دفتر الإيجار: سجلات المالك",
+   "sub_ar": "إيجار وتأمينات وكشوف",
+   "kw_ar": "إيجار,مالك,مستأجر,تأمين,عقار,كشف,إيصالات,صيانة,دون,إنترنت",
+   "desc_ar": "دفتر إيجار لمالك من وحدة إلى عشر وحدات: الإيجار الذي دخل، والتأمين المحتفظ به، والإصلاحات المدفوعة، وكشف حساب لكل وحدة تعرضه عندما يسأل المستأجر.\n\nسجّل الدفعة مرة واحدة بتاريخ استحقاقها وطريقة الدفع وصورة الإيصال. والدفعة الجزئية تبقى جزئية، وتعرض الشاشة ما بقي منها، فلا يُعلَّم شهر مدفوعاً لمجرد وصول معظمه. ويُتابَع التأمين دخولاً وخروجاً، مع الخصم وسببه بجانب المبلغ المعاد، وهي المسألة التي تُنازَع بعد سنة.\n\nتُسجَّل الإصلاحات بالفئة والوحدة، فيجيب العام عن السؤال الوحيد المهم عند الضريبة: كم كلّفتني هذه الشقة فعلاً.\n\nثلاث حاسبات تغطي ما يحسبه المالك بيده: غرامة التأخير بالنسبة التي ينص عليها العقد، وإعادة التأمين بعد الخصومات، والعائد على الوحدة مقابل ما كلّفته.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ عشرة سجلات كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.",
+   "promo_en": "Rent, deposits and repairs, with a statement for every unit.",
+   "promo_ar": "الإيجار والتأمينات والإصلاحات وكشف حساب لكل وحدة."
+  }
+ }
 }
