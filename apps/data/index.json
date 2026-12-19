@@ -532,14 +532,14 @@
  },
  {
   "id": "attendance",
-  "ar": "حزمة المعلم",
-  "name": "Teacher Kit",
+  "ar": "حقيبة المعلم: خطط ومقاعد",
+  "name": "Teacher Kit: Plan, Seat, Mark",
   "package": "com.roidnet.attendance",
   "version": "1.0.0+1",
   "icon": "",
   "current": false,
-  "short": "Daily attendance per class, with the rate and the record.",
-  "storeTitle": "Teacher Kit",
+  "short": "The week plan, the seating and the marking, in one app.",
+  "storeTitle": "Teacher Kit: Plan, Seat, Mark",
   "merge": {
    "host": "attendance",
    "from": [
@@ -548,7 +548,8 @@
     "seatingplan",
     "rubricmaker"
    ],
-   "note": "أربعة تطبيقات في واحد: الحضور وخطة الدرس وخطة الجلوس وشبكة التقييم. الباكج يبقى com.roidnet.attendance، والنص الكامل لـ Teacher Kit لم يصل بعد فوُضع نص الحضور مؤقتًا."
+   "note_ar": "أربعة تطبيقات في واحد: الحضور وخطة الدرس وخطة الجلوس وشبكة التقييم. النص على البطاقة هو نص حقيبة المعلم.",
+   "note_ltr": "com.roidnet.attendance | lessonplanner + seatingplan + rubricmaker"
   }
  },
  {
@@ -610,7 +611,8 @@
    "from": [
     "postpartumrecovery"
    ],
-   "note": "postpartumrecovery يصبح المرحلة الثانية لهذا التطبيق، بنفس الباكج، فيصل كتحديث للتطبيق الموجود على المتجر. لا ريبو لهذا الباكج في المنظمة، واسمه على المتجر غير مؤكد."
+   "note_ar": "المرحلة الثانية: تطبيق ما بعد الولادة يندمج هنا ويصل كتحديث للتطبيق الموجود على المتجر.",
+   "note_ltr": "com.roidnet.pregnancytrackerdaybydaycalculator | postpartumrecovery"
   }
  }
 ]
