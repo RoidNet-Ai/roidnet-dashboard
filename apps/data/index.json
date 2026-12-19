@@ -432,39 +432,6 @@
   "short": "Low-FODMAP stages, Bristol stool log and a two-week report for your dietitian."
  },
  {
-  "id": "tinnitus",
-  "ar": "طنين الأذن: خطة الصوت والنوم",
-  "name": "Tinnitus: Sound & Sleep Plan",
-  "package": "com.roidnet.tinnitus",
-  "version": "1.0.0+1",
-  "icon": "",
-  "current": false,
-  "storeTitle": "Tinnitus: Sound & Sleep Plan",
-  "short": "Sound enrichment, attention training, sleep and an audiology record."
- },
- {
-  "id": "diabeticfootcare",
-  "ar": "فحص قدم السكري",
-  "name": "Diabetic Foot Check",
-  "package": "com.roidnet.diabeticfootcare",
-  "version": "1.0.0+1",
-  "icon": "",
-  "current": false,
-  "storeTitle": "Diabetic Foot Check",
-  "short": "A daily two-minute foot check, shoe and nail rules, and signs that need care."
- },
- {
-  "id": "bloodpressurelog",
-  "ar": "سجل ضغط الدم",
-  "name": "Blood Pressure Log",
-  "package": "com.roidnet.bloodpressurelog",
-  "version": "1.0.0+1",
-  "icon": "",
-  "current": false,
-  "storeTitle": "Blood Pressure Log",
-  "short": "Seven-day protocol, correct technique and a clean average for the doctor."
- },
- {
   "id": "kneerehab",
   "ar": "خطة تأهيل الركبة والورك",
   "name": "Knee & Hip Rehab Plan",
@@ -476,17 +443,6 @@
   "short": "Twelve weeks of exercises, walking targets and signs after joint surgery."
  },
  {
-  "id": "quitsmoking",
-  "ar": "خطة الإقلاع عن التدخين",
-  "name": "Quit Smoking Plan",
-  "package": "com.roidnet.quitsmoking",
-  "version": "1.0.0+1",
-  "icon": "",
-  "current": false,
-  "storeTitle": "Quit Smoking Plan",
-  "short": "Ten weeks: quit date, craving tools, medicine timing, money saved and a log."
- },
- {
   "id": "menopausetracker",
   "ar": "سجل أعراض سن اليأس",
   "name": "Menopause Symptom Tracker",
@@ -496,39 +452,6 @@
   "current": false,
   "storeTitle": "Menopause Symptom Tracker",
   "short": "Record flushes, sleep and mood, and understand what the guidance says about HRT."
- },
- {
-  "id": "couchto5k",
-  "ar": "من الأريكة إلى خمسة كم",
-  "name": "Couch to 5K Plan",
-  "package": "com.roidnet.couchto5k",
-  "version": "1.0.0+1",
-  "icon": "",
-  "current": false,
-  "storeTitle": "Couch to 5K Plan",
-  "short": "Nine weeks, three runs a week, with pace, form and injury guidance."
- },
- {
-  "id": "gradebook",
-  "ar": "دفتر الدرجات للمعلم",
-  "name": "Gradebook: Teacher Grades",
-  "package": "com.roidnet.gradebook",
-  "version": "1.0.0+1",
-  "icon": "",
-  "current": false,
-  "short": "Students, assignments and weighted grades, offline.",
-  "storeTitle": "Gradebook: Teacher Grades"
- },
- {
-  "id": "studyplanner",
-  "ar": "مخطط الدراسة: جدول الامتحانات",
-  "name": "Study Planner: Exam Timetable",
-  "package": "com.roidnet.studyplanner",
-  "version": "1.0.0+1",
-  "icon": "",
-  "current": false,
-  "short": "One exam, your topics, the hours left and a plan for each day.",
-  "storeTitle": "Study Planner: Exam Timetable"
  },
  {
   "id": "attendance",
@@ -551,39 +474,6 @@
    "note_ar": "أربعة تطبيقات في واحد: الحضور وخطة الدرس وخطة الجلوس وشبكة التقييم. النص على البطاقة هو نص حقيبة المعلم.",
    "note_ltr": "com.roidnet.attendance | lessonplanner + seatingplan + rubricmaker"
   }
- },
- {
-  "id": "readinglog",
-  "ar": "سجل القراءة: كتب وصفحات",
-  "name": "Reading Log: Books & Pages",
-  "package": "com.roidnet.readinglog",
-  "version": "1.0.0+1",
-  "icon": "",
-  "current": false,
-  "short": "Every book, the pages read, and the pace to finish it.",
-  "storeTitle": "Reading Log: Books & Pages"
- },
- {
-  "id": "vocabnotebook",
-  "ar": "دفتر المفردات: كلمات",
-  "name": "Vocabulary Notebook: Words",
-  "package": "com.roidnet.vocabnotebook",
-  "version": "1.0.0+1",
-  "icon": "",
-  "current": false,
-  "short": "Every new word, its meaning, and one card at a time.",
-  "storeTitle": "Vocabulary Notebook: Words"
- },
- {
-  "id": "flashcardmaker",
-  "ar": "صانع البطاقات: بناء المجموعات",
-  "name": "Flashcard Maker: Deck Builder",
-  "package": "com.roidnet.flashcardmaker",
-  "version": "1.0.0+1",
-  "icon": "",
-  "current": false,
-  "short": "Build a deck, set the next review, study it offline.",
-  "storeTitle": "Flashcard Maker: Deck Builder"
  },
  {
   "id": "citation",
@@ -613,6 +503,125 @@
    ],
    "note_ar": "المرحلة الثانية: تطبيق ما بعد الولادة يندمج هنا ويصل كتحديث للتطبيق الموجود على المتجر.",
    "note_ltr": "com.roidnet.pregnancytrackerdaybydaycalculator | postpartumrecovery"
+  }
+ },
+ {
+  "id": "rentledger",
+  "name": "Rent Ledger: Landlord Records",
+  "ar": "دفتر الإيجار: سجلات المالك",
+  "storeTitle": "Rent Ledger: Landlord Records",
+  "package": "com.roidnet.rentledger",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true,
+  "short": "دفتر إيجار للمالك الذي يملك حتى عشر شقق: كل دفعة وتأمين وإصلاح بتاريخ استحقاق، ومجموع لكل وحدة، وكشف جاهز للمحاسب.",
+  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
+  "pending": {
+   "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+   "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+  }
+ },
+ {
+  "id": "renewalguard",
+  "name": "Renewal Guard: Subscriptions",
+  "ar": "حارس التجديد: الاشتراكات",
+  "storeTitle": "Renewal Guard: Subscriptions",
+  "package": "com.roidnet.renewalguard",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true,
+  "short": "تقويم تجديدات تدخله بنفسك: ما تدفعه وتاريخ التجديد والتكلفة السنوية، وتنبيه قبل أن يخرج المال.",
+  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
+  "pending": {
+   "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+   "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+  }
+ },
+ {
+  "id": "homevault",
+  "name": "Home Vault: Inventory & Claims",
+  "ar": "خزنة المنزل: الجرد والمطالبات",
+  "storeTitle": "Home Vault: Inventory & Claims",
+  "package": "com.roidnet.homevault",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true,
+  "short": "جرد المنزل غرفة غرفة: ما هو الشيء وكم كلّف ومتى ينتهي ضمانه، مع صورة الفاتورة ومجموع قيمة الاستبدال.",
+  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
+  "pending": {
+   "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+   "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+  }
+ },
+ {
+  "id": "movingday",
+  "name": "Moving Day: Checklist & Boxes",
+  "ar": "يوم الانتقال: قائمة وصناديق",
+  "storeTitle": "Moving Day: Checklist & Boxes",
+  "package": "com.roidnet.movingday",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true,
+  "short": "قائمة انتقال بمواعيد على مراحل، مع جرد صناديق: ماذا في كل صندوق وإلى أي غرفة يذهب وكم قيمته.",
+  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
+  "pending": {
+   "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+   "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+  }
+ },
+ {
+  "id": "emergencybinder",
+  "name": "Family Binder: Documents & Wishes",
+  "ar": "ملف العائلة: الوثائق والرغبات",
+  "storeTitle": "Family Binder: Documents & Wishes",
+  "package": "com.roidnet.emergencybinder",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true,
+  "short": "مكان واحد يسجّل أين كل وثيقة مهمة ومن غيرك يعرف مكانها ومتى راجعتها آخر مرة.",
+  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
+  "pending": {
+   "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+   "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+  }
+ },
+ {
+  "id": "coparenting",
+  "name": "Co-Parent Calendar & Costs",
+  "ar": "تقويم الحضانة والمصاريف",
+  "storeTitle": "Co-Parent Calendar & Costs",
+  "package": "com.roidnet.coparenting",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true,
+  "short": "سجل واحد بين بيتين: أيام الحضانة ومواعيد التسليم والتبديلات، وكل مصروف مشترك مع إيصاله.",
+  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
+  "pending": {
+   "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+   "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+  }
+ },
+ {
+  "id": "giftplanner",
+  "name": "Gift Planner: Occasions & Budget",
+  "ar": "مخطط الهدايا: المناسبات والميزانية",
+  "storeTitle": "Gift Planner: Occasions & Budget",
+  "package": "com.roidnet.giftplanner",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true,
+  "short": "قائمة هدايا لكل شخص ومناسبة: الفكرة والميزانية والتاريخ، وهل اشتريت وهل أُهديت، ومجموع السنة في رقم.",
+  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
+  "pending": {
+   "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+   "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
   }
  }
 ]

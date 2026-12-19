@@ -1,0 +1,17 @@
+{
+ "id": "rentledger",
+ "name": "Rent Ledger: Landlord Records",
+ "ar": "دفتر الإيجار: سجلات المالك",
+ "storeTitle": "Rent Ledger: Landlord Records",
+ "package": "com.roidnet.rentledger",
+ "version": "1.0.0+1",
+ "icon": "",
+ "current": true,
+ "short": "دفتر إيجار للمالك الذي يملك حتى عشر شقق: كل دفعة وتأمين وإصلاح بتاريخ استحقاق، ومجموع لكل وحدة، وكشف جاهز للمحاسب.",
+ "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+ "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
+ "pending": {
+  "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+  "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+ }
+}

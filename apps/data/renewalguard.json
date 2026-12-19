@@ -1,0 +1,17 @@
+{
+ "id": "renewalguard",
+ "name": "Renewal Guard: Subscriptions",
+ "ar": "حارس التجديد: الاشتراكات",
+ "storeTitle": "Renewal Guard: Subscriptions",
+ "package": "com.roidnet.renewalguard",
+ "version": "1.0.0+1",
+ "icon": "",
+ "current": true,
+ "short": "تقويم تجديدات تدخله بنفسك: ما تدفعه وتاريخ التجديد والتكلفة السنوية، وتنبيه قبل أن يخرج المال.",
+ "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+ "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
+ "pending": {
+  "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+  "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+ }
+}

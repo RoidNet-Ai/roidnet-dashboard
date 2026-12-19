@@ -1,0 +1,17 @@
+{
+ "id": "emergencybinder",
+ "name": "Family Binder: Documents & Wishes",
+ "ar": "ملف العائلة: الوثائق والرغبات",
+ "storeTitle": "Family Binder: Documents & Wishes",
+ "package": "com.roidnet.emergencybinder",
+ "version": "1.0.0+1",
+ "icon": "",
+ "current": true,
+ "short": "مكان واحد يسجّل أين كل وثيقة مهمة ومن غيرك يعرف مكانها ومتى راجعتها آخر مرة.",
+ "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+ "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
+ "pending": {
+  "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+  "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+ }
+}

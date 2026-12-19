@@ -1,0 +1,17 @@
+{
+ "id": "movingday",
+ "name": "Moving Day: Checklist & Boxes",
+ "ar": "يوم الانتقال: قائمة وصناديق",
+ "storeTitle": "Moving Day: Checklist & Boxes",
+ "package": "com.roidnet.movingday",
+ "version": "1.0.0+1",
+ "icon": "",
+ "current": true,
+ "short": "قائمة انتقال بمواعيد على مراحل، مع جرد صناديق: ماذا في كل صندوق وإلى أي غرفة يذهب وكم قيمته.",
+ "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+ "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
+ "pending": {
+  "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+  "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+ }
+}

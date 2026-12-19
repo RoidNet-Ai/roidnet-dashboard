@@ -1,0 +1,17 @@
+{
+ "id": "homevault",
+ "name": "Home Vault: Inventory & Claims",
+ "ar": "خزنة المنزل: الجرد والمطالبات",
+ "storeTitle": "Home Vault: Inventory & Claims",
+ "package": "com.roidnet.homevault",
+ "version": "1.0.0+1",
+ "icon": "",
+ "current": true,
+ "short": "جرد المنزل غرفة غرفة: ما هو الشيء وكم كلّف ومتى ينتهي ضمانه، مع صورة الفاتورة ومجموع قيمة الاستبدال.",
+ "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+ "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
+ "pending": {
+  "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+  "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+ }
+}

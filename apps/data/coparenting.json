@@ -1,0 +1,17 @@
+{
+ "id": "coparenting",
+ "name": "Co-Parent Calendar & Costs",
+ "ar": "تقويم الحضانة والمصاريف",
+ "storeTitle": "Co-Parent Calendar & Costs",
+ "package": "com.roidnet.coparenting",
+ "version": "1.0.0+1",
+ "icon": "",
+ "current": true,
+ "short": "سجل واحد بين بيتين: أيام الحضانة ومواعيد التسليم والتبديلات، وكل مصروف مشترك مع إيصاله.",
+ "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+ "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
+ "pending": {
+  "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+  "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+ }
+}

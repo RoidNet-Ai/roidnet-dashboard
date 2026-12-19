@@ -1,0 +1,17 @@
+{
+ "id": "giftplanner",
+ "name": "Gift Planner: Occasions & Budget",
+ "ar": "مخطط الهدايا: المناسبات والميزانية",
+ "storeTitle": "Gift Planner: Occasions & Budget",
+ "package": "com.roidnet.giftplanner",
+ "version": "1.0.0+1",
+ "icon": "",
+ "current": true,
+ "short": "قائمة هدايا لكل شخص ومناسبة: الفكرة والميزانية والتاريخ، وهل اشتريت وهل أُهديت، ومجموع السنة في رقم.",
+ "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
+ "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
+ "pending": {
+  "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+  "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+ }
+}
