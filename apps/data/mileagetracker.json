@@ -48,55 +48,45 @@
  "playAnswers": [
   {
    "key": "ads",
-   "value": "No",
-   "note": "No ad SDK in the build: google_mobile_ads is not a dependency and there is no AdMob code. Declare Yes only after an AdMob record exists and its units are wired in."
+   "value": "No"
   },
   {
    "key": "purchases",
-   "value": "No",
-   "note": "No in-app purchases and no subscription: purchases_flutter is not a dependency. Unlimited manual trip logging, the rate table and the CSV and PDF reports are free."
+   "value": "No"
   },
   {
    "key": "targetAudience",
-   "value": "18+",
-   "note": "A work and tax record for adults; no account, no social features, no user-generated content."
+   "value": "18+"
   },
   {
    "key": "contentRating",
-   "value": "Everyone / PEGI 3 expected",
-   "note": "No violence, gambling, user content or unrestricted web."
+   "value": "Everyone / PEGI 3 expected"
   },
   {
    "key": "dataSafety",
-   "value": "No data is collected or shared. Trips, vehicles, clients, the odometer photos and the rate table stay in the app's own storage on the phone; there is no analytics, no ad SDK, no crash reporter and no server.",
-   "note": "Read from the app's own code on 2026-12-18: no account or login, no network client, no analytics or crash SDK; the manifest asks for no location permission (trips are typed by hand) and the odometer photos are taken with the system picker and kept in the app's own storage; CSV and PDF leave only through the system share sheet. Matches apps/data-safety/mileagetracker.csv."
+   "value": "No data is collected or shared. Trips, vehicles, clients, the odometer photos and the rate table stay in the app's own storage on the phone; there is no analytics, no ad SDK, no crash reporter and no server."
   },
   {
    "key": "access",
-   "value": "All functionality available without an account or a login.",
-   "note": "Nothing is locked: unlimited trips, the six-country rate table and the reports are free."
+   "value": "All functionality available without an account or a login."
   },
   {
    "key": "notifications",
-   "value": "No",
-   "note": "No notification package and no notification permission in the build."
+   "value": "No"
   },
   {
    "key": "financialFeatures",
-   "value": "No — my app doesn't provide any financial features",
-   "note": "Google asks this of every app. It multiplies distance by the published rate and does not lend, bank, transfer money, trade or insure."
+   "value": "No — my app doesn't provide any financial features"
   }
  ],
  "appleAnswers": [
   {
    "key": "ageRating",
-   "value": "4+",
-   "note": "Advertising No; no health, medical or objectionable content; every item None/No. Apple computes 4+."
+   "value": "4+"
   },
   {
    "key": "encryption",
-   "value": "No",
-   "note": "No non-exempt encryption: the app makes no network calls of its own, and the rate sources open in the browser. Info.plist does not set ITSAppUsesNonExemptEncryption, so answer No at the export-compliance prompt."
+   "value": "No"
   }
  ],
  "appPrivacy": {
@@ -108,7 +98,6 @@
    "None. There is no account, no login and no identifier that names the user."
   ],
   "notLinked": [],
-  "confirm": "Read from the app's own code on 2026-12-18: no account or login anywhere in lib/, no analytics or crash SDK, no network client; trips, vehicles and the odometer photos are written to the app's own storage, and the CSV and PDF leave only through the system share sheet.",
   "paste": "App Store Connect > App Privacy\nDoes the app collect data? No\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone.\nDATA LINKED TO YOU (tick 0 boxes):\nNone.\nDATA NOT LINKED TO YOU (tick 0 boxes):\nNone.\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/mileagetracker.csv",

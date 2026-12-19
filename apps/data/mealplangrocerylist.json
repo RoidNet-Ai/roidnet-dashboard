@@ -49,18 +49,15 @@
  "appleAnswers": [
   {
    "key": "ageRating",
-   "value": "4+",
-   "note": "Resolved by the App Store Connect questionnaire written tonight: every content question NONE, no medical, no gambling, no user-generated content, no unrestricted web. Advertising is declared for the nine apps that carry AdMob and not for bedtimestories."
+   "value": "4+"
   },
   {
    "key": "encryption",
-   "value": "No",
-   "note": "ITSAppUsesNonExemptEncryption = false in ios/Runner/Info.plist."
+   "value": "No"
   },
   {
    "key": "review",
-   "value": "Filled",
-   "note": "appStoreReviewDetails set for all ten: contact Muhammad Ramadan, info@roidnet.com, +90 541 712 15 71, no demo account, with the paywall location, product names and prices, and the non-affiliation statement where it applies."
+   "value": "Filled"
   }
  ],
  "source": "https://github.com/RoidNet-Ai/mealplangrocerylist",
@@ -82,7 +79,6 @@
    "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Verified 2026-12-16 against code: iOS non-personalised ads on every request, no ATT; RevenueCat anonymous (no logIn/attributes); PrivacyInfo NSPrivacyTracking=false.",
   "sourceCommit": "verified 2026-12-16 (dashboard audit)",
   "paste": "App Store Connect > Apps > Meal Plan & Grocery List > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },

@@ -78,7 +78,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="139";
+const DATA_V="140";
 const LOAD_TIMEOUT=12000;
 async function getRes(url){const c=new AbortController();const t=setTimeout(()=>c.abort(),LOAD_TIMEOUT);try{return await fetch(url,{signal:c.signal,cache:"no-store"})}finally{clearTimeout(t)}}
 function shell(inner){return `<div class="top"><div class="trow"><a class="back" href="../">RoidNet — التطبيقات</a></div></div><section>${inner}</section>`}
@@ -89,13 +89,13 @@ function field(label,val,ltr){
   const i=vals.push(String(val))-1;
   return `<div class="f"><div class="l">${esc(label)}</div><div class="v ${ltr?"ltr":""}" data-i="${i}" title="اضغط للنسخ">${esc(val)}</div></div>`;
 }
-function ynField(label,val,note){
+function ynField(label,val){
   if(val==null||val==="")return "";
   const m=String(val).trim().match(/^(Yes|No)\b/i);
   const chip=m?`<span class="yn ${m[1].toLowerCase()==="yes"?"y":"no"}">${m[1]}</span>`:"";
   const rest=m?String(val).trim().slice(m[1].length).replace(/^\s*[—\-:]\s*/,""):"";
   const i=vals.push(String(val))-1;
-  return `<div class="ans"><div class="l">${esc(label)}</div><div class="v ltr" data-i="${i}" title="اضغط للنسخ">${chip} ${esc(rest||(!m?val:""))}</div>${note?`<div class="note" dir="ltr" style="text-align:left">${esc(note)}</div>`:""}</div>`;
+  return `<div class="ans"><div class="l">${esc(label)}</div><div class="v ltr" data-i="${i}" title="اضغط للنسخ">${chip} ${esc(rest||(!m?val:""))}</div></div>`;
 }
 /* Parse App Privacy items from structured arrays (preferred) or paste text. */
 function privacyItems(p){
@@ -128,21 +128,18 @@ function privacyItems(p){
 }
 function applePrivacy(a){
   const p=a.appPrivacy;
-  if(!p)return `<div class="note empty">لا توجد إجابات App Privacy موثقة لهذا التطبيق بعد.</div>`;
+  if(!p)return "";
   if(typeof p==="string")return field("أسئلة خصوصية Apple (App Privacy)",p,true);
   const g=privacyItems(p);
-  if(!g)return `<div class="note empty">إجابات App Privacy غير منظمة بعد.</div>`;
+  if(!g)return "";
   const total=g.t.length+g.l.length+g.u.length;
-  let h=`<div class="note" dir="ltr" style="text-align:left">App Store Connect &gt; Apps &gt; ${esc(a.name||a.id)} &gt; App Privacy</div>
-  <div class="compact"><b dir="ltr">Does the app collect data?</b><span class="yn ${total?"y":"no"}">${total?"Yes":"No"}</span></div>`;
-  if(!total){
-    h+=`<div class="note"><b>لا شيء يُجمع ولا يُشارك: أجب No على هذا السؤال، ثم Save ثم Publish. لا تفتح أي قسم من الأقسام الثلاثة.</b></div>`;
-  }else{
+  let h=`<div class="compact"><b dir="ltr">Does the app collect data?</b><span class="yn ${total?"y":"no"}">${total?"Yes":"No"}</span></div>`;
+  if(total){
   h+=`<div class="sum"><span class="st">Tracking: ${g.t.length}</span><span class="sl">Linked: ${g.l.length}</span><span class="su">Not linked: ${g.u.length}</span></div>`;
   const defs=[["t","تُستخدم للتتبع (Used to Track You)"],["l","مرتبطة بك (Linked to You)"],["u","غير مرتبطة بك (Not Linked to You)"]];
   for(const [k,label] of defs){
     h+=`<div class="gh ${k}">${label} — ${g[k].length}</div>`;
-    if(!g[k].length){h+=`<div class="note">لا شيء — اترك هذا القسم فارغًا.</div>`;continue}
+    if(!g[k].length)continue;
     h+=g[k].map((it,i)=>{
       const ch=it.purposes.map(x=>`<span class="p">${esc(x)}</span>`).join("")
         +`<span class="${it.linked==="Yes"?"lk":"nl"}">Linked: ${it.linked}</span>`
@@ -151,63 +148,45 @@ function applePrivacy(a){
     }).join("");
   }
   }
-  h+=`<div style="font-size:18px;font-weight:800;margin-top:12px">في النهاية: Save ثم Publish</div>`;
-  if(p.confirm)h+=`<div class="note" dir="ltr" style="text-align:left"><b>${esc(p.confirm)}</b></div>`;
+  h+=`<div style="font-size:18px;font-weight:800;margin-top:12px">Save ثم Publish</div>`;
   return h;
 }
-/* Apple items proven automatic via ASC API/CI (inventory 2026-12-19, skills
-   flutter/reference/ios-compliance.md STEP 9) are never shown as manual work:
-   privacy/support/marketing URLs + EULA footer, age rating + advertising,
-   encryption/export compliance, content rights, category, copyright, review
-   contact + notes, texts, images, Header/Search, products, prices,
-   availability, release type, submission/release, ratings.
-   Manual (no API) only: publish App Privacy, China SECURITY/AIGENERATE,
-   medical-device declaration when required, Resolution Center replies,
-   create the app record, DSA/agreements/taxes/banking, keys/certificates. */
+/* Muhammad 2026-12-19: the page shows only what he must copy/paste by hand.
+   No automatic-item lines, no on-me/on-you text, no explanatory notes.
+   Apple automatic via ASC API/CI (never shown): URLs + EULA footer, age
+   rating, encryption, content rights, category, copyright, review contact
+   + notes, texts, images, Header/Search, products, prices, availability,
+   release type, submission/release, ratings. Shown only: App Privacy
+   cards, China SECURITY/AIGENERATE, medical-device when required. */
 const APPLE_MANUAL_KEYS=["appPrivacyBlocker","chinaCompliance","medicalDevice","resolutionCenter"];
 const APPLE_LABELS={appPrivacyBlocker:"نشر خصوصية Apple (App Privacy publish)",chinaCompliance:"امتثال الصين (China compliance)",medicalDevice:"إعلان الجهاز الطبي (Medical device)",resolutionCenter:"رد مركز الحل (Resolution Center)"};
-const APPLE_AUTO_LINE="آلي عبر API — لا عمل عليك: رابط الخصوصية، تصنيف العمر، التشفير، حقوق المحتوى، الفئة، حقوق النشر، تواصل المراجعة وملاحظاتها، النصوص، الصور، المنتجات، الأسعار، التوفر، نوع الإطلاق، الإرسال والإطلاق.";
-const APPLE_MANUAL_LINE="يدوي بلا API فقط: نشر App Privacy بالبطاقات أدناه، امتثال الصين SECURITY/AIGENERATE، إعلان الجهاز الطبي عند الحاجة، ردود Resolution Center، إنشاء السجل، DSA والاتفاقات والضرائب والبنوك، المفاتيح والشهادات.";
 function appleAnswers(a){
   const ans=(Array.isArray(a.appleAnswers)?a.appleAnswers:[]).filter(x=>APPLE_MANUAL_KEYS.includes(x.key));
-  if(!ans.length)return "";
-  return `<div class="l" style="margin-top:14px">بنود يدوية بلا API — إجابة جاهزة</div>`+ans.map(x=>ynField(APPLE_LABELS[x.key]||x.key,x.value,x.note)).join("");
+  return ans.map(x=>ynField(APPLE_LABELS[x.key]||x.key,x.value)).join("");
 }
 function appleSec(a){
-  return `<div class="note" style="background:#e6f4ea;border-radius:12px;padding:10px 12px;margin:0 0 8px"><b>${APPLE_AUTO_LINE}</b></div><div class="note" style="background:#fff3cd;border-radius:12px;padding:10px 12px;margin:0 0 12px">${APPLE_MANUAL_LINE}</div>`+applePrivacy(a)+appleAnswers(a);
+  return applePrivacy(a)+appleAnswers(a);
 }
-/* Play items proven automatic via API (2026-12-19) are never shown as manual
-   work: Data Safety (POST dataSafety), contact details (edits.details),
-   listing texts, images, products, prices, upload, release, send-for-review.
-   Manual (no API) only: create the record, privacy policy URL, ads
-   declaration, advertising ID, app access, content rating, target audience,
-   health/financial declarations, category + tags, first-publish countries. */
+/* Play automatic via API (never shown): Data Safety, contact details,
+   texts, images, products, prices, upload, release, send-for-review.
+   Shown only: privacy URL (in basic), ads, advertising ID, access,
+   content rating, target audience, health/financial when required,
+   category + tags, first-publish countries. No notes (2026-12-19). */
 const PLAY_MANUAL_KEYS=["ads","access","contentRating","targetAudience","healthApps","financialFeatures"];
 const PLAY_LABELS={ads:"إقرار الإعلانات (Ads)",access:"الوصول للتطبيق (App access)",contentRating:"تصنيف المحتوى (Content rating)",targetAudience:"الفئة العمرية المستهدفة (Target audience)",healthApps:"إقرار التطبيقات الصحية (Health apps declaration)",financialFeatures:"إقرار الميزات المالية (Financial features declaration)"};
-const PLAY_AUTO_LINE="آلي عبر API — لا عمل عليك: سلامة البيانات، بيانات التواصل، النصوص، الصور، المنتجات، الأسعار، الرفع، الإصدار، الإرسال.";
-const PLAY_MANUAL_LINE="يدوي بلا API فقط: إنشاء السجل، رابط الخصوصية، إعلان الإعلانات، معرف الإعلان، الوصول، تصنيف المحتوى، الجمهور، الصحية/المالية عند الحاجة، الفئة والوسوم، دول أول نشر.";
 function playSec(a){
-  let h=`<div class="note" style="background:#e6f4ea;border-radius:12px;padding:10px 12px;margin:0 0 8px"><b>${PLAY_AUTO_LINE}</b></div><div class="note" style="background:#fff3cd;border-radius:12px;padding:10px 12px;margin:0 0 12px">${PLAY_MANUAL_LINE}</div>`;
+  let h="";
   const type=a.playType||"App",cat=a.playCat||a.playCategoryRecommendation||"";
   const ti=vals.push(String(type))-1,ci=vals.push(String(cat))-1;
   h+=`<div class="compact"><b>النوع (Type):</b><span class="val" data-i="${ti}" title="اضغط للنسخ">${esc(type)}</span><b>التصنيف (Category):</b><span class="val" data-i="${ci}" title="اضغط للنسخ">${esc(cat)}</span></div>`;
   const tags=Array.isArray(a.tags)&&a.tags.length?a.tags:(Array.isArray(a.playTags)?a.playTags.map(t=>t.label||t):[]);
   if(tags.length){
-    h+=`<div class="l" data-i="${vals.push(tags.join("\n"))-1}" title="اضغط لنسخ كل الوسوم" style="cursor:pointer">الوسوم (Tags) — اضغط أي وسم لنسخه، واضغط هنا لنسخ الكل</div><div class="tags">${tags.map(t=>`<button class="tag cp" data-i="${vals.push(t)-1}">${esc(t)}</button>`).join("")}</div>`;
+    h+=`<div class="l" data-i="${vals.push(tags.join("\n"))-1}" title="اضغط لنسخ كل الوسوم" style="cursor:pointer">الوسوم (Tags)</div><div class="tags">${tags.map(t=>`<button class="tag cp" data-i="${vals.push(t)-1}">${esc(t)}</button>`).join("")}</div>`;
   }
   if(/health/i.test(cat))h+=ynField("إقرار التطبيقات الصحية (Health apps declaration)",a.healthDeclaration||"No — ليس تطبيقًا صحيًا/طبيًا");
   if(/finance/i.test(cat))h+=ynField("إقرار الميزات المالية (Financial features declaration)",a.financeDeclaration||"No — لا بنك ولا قروض ولا دفع ولا استثمار");
   const ans=(Array.isArray(a.playAnswers)?a.playAnswers:[]).filter(x=>PLAY_MANUAL_KEYS.includes(x.key));
-  h+=ans.map(x=>ynField(PLAY_LABELS[x.key]||x.key,x.value,x.note)).join("");
-  if(!ans.length){
-    const have=[];
-    if(a.playCat)have.push("التصنيف: "+esc(a.playCat));
-    if(Array.isArray(a.tags)&&a.tags.length)have.push("الوسوم: "+esc(a.tags.join(", ")));
-    const missing=[];
-    if(!a.playCat)missing.push("التصنيف");
-    if(!(Array.isArray(a.tags)&&a.tags.length))missing.push("الوسوم");
-    h+=`<div class="note empty">إجابات أسئلة Play التفصيلية غير موثقة هنا بعد.${have.length?" · "+have.join(" · "):""}${missing.length?" · ناقص: "+missing.join("، "):""}</div>`;
-  }
+  h+=ans.map(x=>ynField(PLAY_LABELS[x.key]||x.key,x.value)).join("");
   return h;
 }
 async function copy(t){
@@ -230,7 +209,7 @@ document.addEventListener("input",e=>{
 });
 async function home(){
   const idx=await (await fetch("data/index.json?v="+DATA_V)).json();
-  $("#root").innerHTML=`<div class="top"><div class="trow"><h1>بيانات التطبيقات</h1><p class="sub" style="direction:rtl;text-align:right">انسخ أي حقل بضغطة واحدة</p></div></div>
+  $("#root").innerHTML=`<div class="top"><div class="trow"><h1>بيانات التطبيقات</h1></div></div>
   <input class="search" id="q" type="search" placeholder="ابحث عن تطبيق...">
   <section style="padding:4px 14px">${idx.map(a=>`<a class="appbtn" data-s="${esc(((a.ar||"")+" "+(a.name||"")+" "+(a.id||"")).toLowerCase())}" href="#${esc(a.id)}"><b>${esc(a.ar||a.name)}</b><span>${esc(String(a.package||"").replace(/^com\.roidnet\./,""))}</span></a>`).join("")}</section>`;
 }
@@ -253,27 +232,20 @@ async function app(id){
   try{rs=await getRes("data/"+id+".json?v="+DATA_V)}catch(e){loadFailed("لم تُحمَّل بيانات التطبيق من الخادم.");return}
   if(!rs.ok){notInBatch(id);return}
   const a=await rs.json();vals.length=0;
-  let prop="";
-  if(a.nameProposal){
-    prop=a.nameProposal.applied
-      ? `<div class="note" style="background:#e6f4ea;border-radius:12px;padding:10px 12px;margin:0 0 12px"><b>الاسم مطبَّق</b><div style="margin-top:4px">استُبدل الاسم القديم لأن متجر آبل يحمل السلسلة نفسها، وتحقّق الاسم الجديد في السعودية والولايات المتحدة قبل التطبيق.</div></div>`
-      : `<div class="note" style="background:#fff3cd;border-radius:12px;padding:12px;margin:0 0 12px"><b>اقتراح اسم بديل</b><div style="margin:6px 0 8px">هذا الاسم مستخدم بالفعل في ${esc(a.nameProposal.store)}، فالأقرب أن يُرفض عند الحفظ.</div><div class="l">الاسم المستخدم حاليًا في المتجر</div><div class="v ltr" style="cursor:default">${esc(a.nameProposal.taken)}</div><div class="l" style="margin-top:8px">الاسم المقترح (${a.nameProposal.proposed.length} حرفًا)</div><div class="v ltr" style="cursor:default">${esc(a.nameProposal.proposed)}</div><div style="margin-top:8px">لم يُطبَّق. الاسم في الحقول أدناه كما هو.</div></div>`;
-  }
   const pkg=a.package||a.bundle||"";
   const suffix=pkg.replace(/^com\.roidnet\./,"");
   $("#root").innerHTML=`<div class="top"><div class="trow"><a class="back" href="../">RoidNet — التطبيقات</a><h1>${esc(a.ar||a.name)}</h1><p class="sub">${esc(a.name||"")}</p></div>
   <nav class="nav"><a href="#${esc(id)}" data-go="basic">الأساسية</a><a href="#${esc(id)}" data-go="apple">Apple</a><a href="#${esc(id)}" data-go="play">Google Play</a></nav></div>
-  <section id="basic"><h2>البيانات الأساسية</h2>${prop}
+  <section id="basic"><h2>البيانات الأساسية</h2>
     ${field("اسم التطبيق بالإنجليزي (Store name)",a.storeTitle||a.name,true)}
     ${field("رابط سياسة الخصوصية (Privacy policy URL)",a.privacy||"https://roidnet.com/links/app-privacy.html",true)}
     ${field("رابط الشروط (Terms of Use URL)",a.terms||"https://roidnet.com/links/app-terms.html",true)}
     ${field("الباكج الكامل (Package)",pkg,true)}
     ${field("الباكج بدون com.roidnet",suffix,true)}
-    <div class="note" style="background:#e6f4ea;border-radius:12px;padding:10px 12px;margin-top:12px"><b>سلامة البيانات وبيانات التواصل: آلي عبر API — لا عمل عليك</b></div>
   </section>
-  <section id="apple"><h2>Apple — اليدوي فقط</h2>${appleSec(a)}</section>
-  <section id="play"><h2>أسئلة وتصنيفات Google Play</h2>${playSec(a)}</section>
-  ${a.listing?`<section id="copy"><h2>إجابات يدوية — جاهزة للنسخ</h2>${listingSec(a)}</section>
+  <section id="apple"><h2>Apple</h2>${appleSec(a)}</section>
+  <section id="play"><h2>Google Play</h2>${playSec(a)}</section>
+  ${a.listing?`<section id="copy"><h2>Google Play — النماذج</h2>${listingSec(a)}</section>
   <section id="dec"><h2>قرارك على هذا التطبيق</h2><div id="decbox" class="note">جارٍ التحميل…</div></section>`:""}`;
   document.querySelectorAll("[data-go]").forEach(x=>x.addEventListener("click",ev=>{ev.preventDefault();document.getElementById(x.dataset.go).scrollIntoView({behavior:"smooth"})}));
   scrollTo(0,0);
@@ -284,10 +256,8 @@ function listingSec(a){
   const blk=(t)=>`<div class="gh u" style="margin:14px 0 6px">${t}</div>`;
   /* Apple/Play listing texts are automatic via API (2026-12-19): no copy
      blocks. Only the manual Play declarations stay, ready to copy. */
-  return blk("النماذج اليدوية")
-   + field("الإعلانات",a.forms.ads) + field("الفئة العمرية",a.forms.audience)
-   + field("تصنيف المحتوى",a.forms.rating.join(" · "))
-   + (a.forms.note?`<div class="note" style="color:#7a4f00;background:var(--amber);border-radius:10px;padding:10px 12px;margin-top:10px">${esc(a.forms.note)}</div>`:"");
+  return field("الإعلانات",a.forms.ads) + field("الفئة العمرية",a.forms.audience)
+   + field("تصنيف المحتوى",a.forms.rating.join(" · "));
 }
 const REVIEW_API="https://roidnet-review.roidnet.workers.dev/api/review";
 async function decisionBox(id){

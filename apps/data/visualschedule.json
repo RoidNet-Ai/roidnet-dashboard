@@ -48,60 +48,49 @@
  "playAnswers": [
   {
    "key": "ads",
-   "value": "Yes",
-   "note": "Verified in shipped code 2026-12-18: google_mobile_ads, five formats (banner above bottom bar, interstitial, app-open, native labelled Ad with MediaView, rewarded). Adult 18+ audience: normal adult requests like the other apps, PG ceiling, no age-restricted treatment, personalised on Android, non-personalised on iOS; UMP at launch, missing form does not block ads; no parent gate; Pro blocks every format. AdMob privacy message still to publish in console."
+   "value": "Yes"
   },
   {
    "key": "purchases",
-   "value": "Yes",
-   "note": "purchases_flutter 11 through RevenueCat, entitlement pro, six product ids in lib/iap_config.dart (weekly $1.99, monthly $3.99, yearly $19.99, yearly_discount $12.99, lifetime $49.99, lifetime_discount $29.99 USD). Product state in Play, Apple and RevenueCat was not re-checked today."
+   "value": "Yes"
   },
   {
    "key": "targetAudience",
-   "value": "18+",
-   "note": "Adults only: parents/caregivers aged 18+ who build boards for their child. Not Designed for Families, not Apple Kids Category, no child-directed treatment."
+   "value": "18+"
   },
   {
    "key": "contentRating",
-   "value": "Everyone / PEGI 3 expected",
-   "note": "IARC: every content question No; digital purchases Yes; contains ads Yes. No violence, gambling, user content or unrestricted web."
+   "value": "Everyone / PEGI 3 expected"
   },
   {
    "key": "dataSafety",
-   "value": "Purchase collected for app functionality. Device ID and approximate location collected and shared for advertising (AdMob). No account. Encrypted in transit: yes.",
-   "note": "Adult 18+ audience, normal AdMob requests (personalised Android, non-personalised iOS), RevenueCat entitlement, no account. PrivacyInfo tracking No."
+   "value": "Purchase collected for app functionality. Device ID and approximate location collected and shared for advertising (AdMob). No account. Encrypted in transit: yes."
   },
   {
    "key": "access",
-   "value": "All functionality is available without restrictions",
-   "note": "No sign-in or account. Free: 35% of every section - 30 of 85 routines, 228 of 652 cards (35% in each of the 14 groups), 47 of 133 first-then pairs, today board; a rewarded ad opens the full library for 24 hours; Pro opens everything."
+   "value": "All functionality is available without restrictions"
   },
   {
    "key": "notifications",
-   "value": "Yes",
-   "note": "One daily reminder the parent sets at a chosen time, delivered on the device by flutter_local_notifications (POST_NOTIFICATIONS). Nothing is sent from a server."
+   "value": "Yes"
   },
   {
    "key": "healthApps",
-   "value": "No",
-   "note": "Picture routines for a child's day. No health content and no health data."
+   "value": "No"
   },
   {
    "key": "financialFeatures",
-   "value": "No — my app doesn't provide any financial features",
-   "note": "Google asks this of every app. This app does not lend, bank, transfer money, trade or insure."
+   "value": "No — my app doesn't provide any financial features"
   }
  ],
  "appleAnswers": [
   {
    "key": "ageRating",
-   "value": "4+",
-   "note": "4+ content, made for adult parents/caregivers 18+, not for children, not Kids Category. Advertising Yes; no parental controls (adult user); no medical content."
+   "value": "4+"
   },
   {
    "key": "encryption",
-   "value": "No",
-   "note": "Only standard HTTPS (store, RevenueCat, AdMob). ITSAppUsesNonExemptEncryption is not set in ios/Runner/Info.plist, so App Store Connect asks on every upload: answer No."
+   "value": "No"
   }
  ],
  "appPrivacy": {
@@ -116,7 +105,6 @@
    "Coarse Location | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No",
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Read from code 2026-12-18: AdMob adult requests non-personalised on iOS (no ATT, NSPrivacyTracking=false), RevenueCat anonymous entitlement, no account/login.",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 3 boxes):\nDevice ID | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/visualschedule.csv",
