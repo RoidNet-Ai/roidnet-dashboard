@@ -400,14 +400,14 @@
  },
  {
   "id": "weddingledger",
-  "ar": "دفتر الزفاف: الميزانية",
-  "name": "Wedding Ledger: Budget",
+  "ar": "دفتر ميزانية الزفاف",
+  "name": "Wedding Budget Ledger",
   "package": "com.roidnet.weddingledger",
   "version": "1.0.0+1",
   "icon": "",
   "current": false,
   "short": "Every cost, every deposit, and what is still unpaid",
-  "storeTitle": "Wedding Ledger: Budget"
+  "storeTitle": "Wedding Budget Ledger"
  },
  {
   "id": "medicationreminder",
