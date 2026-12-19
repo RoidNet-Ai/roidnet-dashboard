@@ -13,12 +13,17 @@ No redesign or extra sections without Muhammad's explicit order.
 - Compact sticky header: one title row (back link + app name) plus a slim
   nav (الأساسية / Apple / Google Play). No tall reserved/floating header space.
 - الأساسية (basic): the app's English store name first (copyable by tap,
-  like every field), then privacy policy URL, Terms URL, full package, and
-  package without `com.roidnet.`. No Data Safety section, button, or download
-  on the page (Muhammad, 2026-12-19 — see the Data Safety rule below).
+  like every field), then privacy policy URL, Terms URL, full package,
+  package without `com.roidnet.`, and one line: «سلامة البيانات وبيانات
+  التواصل: آلي عبر API — لا عمل عليك». No Data Safety CSV download on the
+  page (Muhammad, 2026-12-19): Data Safety is submitted via the Play
+  Developer API `POST applications/{packageName}/dataSafety`
+  (`safetyLabels`=CSV, write-only, HTTP 204 is the proof) and contact
+  details via `edits.details`; the CSVs in `apps/data-safety/` remain only
+  as the automation source, never a manual-upload task.
 - Write "Purchase" only, never "Purchase History", anywhere on a dashboard
-  page. (Muhammad, 2026-12-18; the internal Data Safety CSV keeps Google's
-  official machine-readable labels so the API upload still works.)
+  page. (Muhammad, 2026-12-18; the automation-source Data Safety CSV keeps
+  Google's official machine-readable labels so the API post still works.)
 - Home filters: «شغالين عليها حاليًا» first and default, then «تحضير»
   (Muhammad, 2026-12-18 — the seven taken over from Omar: anxietytoolkit,
   sleepresetcoach, smallbusinessdeductions, freelancecontracts,
@@ -28,12 +33,21 @@ No redesign or extra sections without Muhammad's explicit order.
 - Apple: App Privacy answers as numbered colored cards grouped
   Tracking / Linked / Not linked; purposes amber, Linked blue/gray,
   Tracking Yes green / No red; copy per item. Never an all-in-one text block.
-- Google Play: type + category on one compact line; tags verbatim from the
-  official tags list in `RoidNet-Ai/skills`
-  (`flutter-android-store-listing/SKILL.md`), as copyable chips plus copy-all;
-  declaration answers concise, separate, copyable, Yes green / No red.
-  Health/finance declarations appear only when the category requires them,
-  concise; any real exception is written explicitly and clearly.
+- Google Play (Muhammad, 2026-12-19): proven-automatic items are never shown
+  as manual work — Data Safety, contact details, listing texts, images,
+  products, prices, upload, release and send-for-review are done via API/CI;
+  the page carries one line «آلي عبر API — لا عمل عليك: …» instead of manual
+  instructions/copy blocks for them (no Play listing-text copy section, no
+  Data Safety / purchases / notifications answers). Manual (no API) only:
+  create the record, privacy policy URL, ads declaration, advertising ID,
+  app access, content rating, target audience, health/financial declarations
+  when required, category + tags, first-publish countries. Type + category on
+  one compact line; tags verbatim from the official tags list in
+  `RoidNet-Ai/skills` (`flutter-android-store-listing/SKILL.md`), as copyable
+  chips plus copy-all; the manual declaration answers concise, separate,
+  copyable, Yes green / No red. Health/finance declarations appear only when
+  the category requires them, concise; any real exception is written
+  explicitly and clearly.
 - Latin digits (0-9) everywhere. Bump `DATA_V` in `apps/index.html` with any
   data change, merge via token API branch/PR, and verify GitHub Pages live.
 
@@ -45,13 +59,4 @@ Two more things that bit us: the page heading comes from the app's own `ar` fiel
 
 ## Data Safety CSV rule (2026-12-19)
 
-Data Safety is uploaded by automation through the Google Play Developer API
-(`applications.dataSafety`, POST of the safetyLabels CSV; write-only, there is
-no GET), so it is not shown or offered for manual download/upload on the app
-pages (Muhammad, 2026-12-19). The files under `apps/data-safety/*.csv` stay in
-this repo as the internal automation source for that API upload — do not delete
-them, or the automation breaks. Verified 2026-12-19 16:14 Istanbul: asvabprep,
-ielts, nclexrn, realestateprep and satprep were accepted with POST 204 in run
-50491768054.
-
-For every selected data type, `PSL_DATA_USAGE_EPHEMERAL` must carry an explicit value (`false` for AdMob/RevenueCat-collected types: app interactions, device IDs, crash logs, purchase history). A blank value makes Play reject the upload with "Response missing for ...:PSL_DATA_USAGE_EPHEMERAL". Validate before publishing: no selected type may have a blank MAYBE_REQUIRED answer.
+For every selected data type, `PSL_DATA_USAGE_EPHEMERAL` must carry an explicit value (`false` for AdMob/RevenueCat-collected types: app interactions, device IDs, crash logs, purchase history). A blank value makes Play Console reject the import with "Response missing for ...:PSL_DATA_USAGE_EPHEMERAL". Validate before publishing: no selected type may have a blank MAYBE_REQUIRED answer.

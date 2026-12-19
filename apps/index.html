@@ -34,6 +34,7 @@ h2{font-size:20px;margin:0 0 10px}
 .v:active{background:#eef2ff}
 button.cp{flex:0 0 auto;min-width:78px;font:800 16px system-ui,sans-serif;border:0;border-radius:10px;background:var(--ink);color:#fff;cursor:pointer;padding:10px 14px}
 button.cp.ok{background:var(--green)}
+a.dl{display:block;margin-top:12px;padding:15px;text-align:center;font-weight:800;font-size:19px;border-radius:12px;background:var(--blue);color:#fff;text-decoration:none}
 .note{color:#444;font-size:15px;padding:9px 0;white-space:pre-wrap;word-break:break-word}
 .empty{color:#888}
 #copy .v{white-space:pre-wrap;line-height:1.6}
@@ -161,9 +162,18 @@ function appleAnswers(a){
   if(!ans.length)return "";
   return `<div class="l" style="margin-top:14px">أسئلة App Store Connect</div>`+ans.map(x=>ynField(APPLE_LABELS[x.key]||x.key,x.value,x.note)).join("");
 }
-const PLAY_LABELS={ads:"إقرار الإعلانات (Ads)",access:"الوصول للتطبيق (App access)",contentRating:"تصنيف المحتوى (Content rating)",targetAudience:"الفئة العمرية المستهدفة (Target audience)",notifications:"الإشعارات (Notifications)",purchases:"المشتريات داخل التطبيق (In-app purchases)",healthApps:"إقرار التطبيقات الصحية (Health apps declaration)",financialFeatures:"إقرار الميزات المالية (Financial features declaration)"};
+/* Play items proven automatic via API (2026-12-19) are never shown as manual
+   work: Data Safety (POST dataSafety), contact details (edits.details),
+   listing texts, images, products, prices, upload, release, send-for-review.
+   Manual (no API) only: create the record, privacy policy URL, ads
+   declaration, advertising ID, app access, content rating, target audience,
+   health/financial declarations, category + tags, first-publish countries. */
+const PLAY_MANUAL_KEYS=["ads","access","contentRating","targetAudience","healthApps","financialFeatures"];
+const PLAY_LABELS={ads:"إقرار الإعلانات (Ads)",access:"الوصول للتطبيق (App access)",contentRating:"تصنيف المحتوى (Content rating)",targetAudience:"الفئة العمرية المستهدفة (Target audience)",healthApps:"إقرار التطبيقات الصحية (Health apps declaration)",financialFeatures:"إقرار الميزات المالية (Financial features declaration)"};
+const PLAY_AUTO_LINE="آلي عبر API — لا عمل عليك: سلامة البيانات، بيانات التواصل، النصوص، الصور، المنتجات، الأسعار، الرفع، الإصدار، الإرسال.";
+const PLAY_MANUAL_LINE="يدوي بلا API فقط: إنشاء السجل، رابط الخصوصية، إعلان الإعلانات، معرف الإعلان، الوصول، تصنيف المحتوى، الجمهور، الصحية/المالية عند الحاجة، الفئة والوسوم، دول أول نشر.";
 function playSec(a){
-  let h="";
+  let h=`<div class="note" style="background:#e6f4ea;border-radius:12px;padding:10px 12px;margin:0 0 8px"><b>${PLAY_AUTO_LINE}</b></div><div class="note" style="background:#fff3cd;border-radius:12px;padding:10px 12px;margin:0 0 12px">${PLAY_MANUAL_LINE}</div>`;
   const type=a.playType||"App",cat=a.playCat||a.playCategoryRecommendation||"";
   const ti=vals.push(String(type))-1,ci=vals.push(String(cat))-1;
   h+=`<div class="compact"><b>النوع (Type):</b><span class="val" data-i="${ti}" title="اضغط للنسخ">${esc(type)}</span><b>التصنيف (Category):</b><span class="val" data-i="${ci}" title="اضغط للنسخ">${esc(cat)}</span></div>`;
@@ -173,7 +183,7 @@ function playSec(a){
   }
   if(/health/i.test(cat))h+=ynField("إقرار التطبيقات الصحية (Health apps declaration)",a.healthDeclaration||"No — ليس تطبيقًا صحيًا/طبيًا");
   if(/finance/i.test(cat))h+=ynField("إقرار الميزات المالية (Financial features declaration)",a.financeDeclaration||"No — لا بنك ولا قروض ولا دفع ولا استثمار");
-  const ans=(Array.isArray(a.playAnswers)?a.playAnswers:[]).filter(x=>x.key!=="dataSafety");
+  const ans=(Array.isArray(a.playAnswers)?a.playAnswers:[]).filter(x=>PLAY_MANUAL_KEYS.includes(x.key));
   h+=ans.map(x=>ynField(PLAY_LABELS[x.key]||x.key,x.value,x.note)).join("");
   if(!ans.length){
     const have=[];
@@ -245,6 +255,7 @@ async function app(id){
     ${field("رابط الشروط (Terms of Use URL)",a.terms||"https://roidnet.com/links/app-terms.html",true)}
     ${field("الباكج الكامل (Package)",pkg,true)}
     ${field("الباكج بدون com.roidnet",suffix,true)}
+    <div class="note" style="background:#e6f4ea;border-radius:12px;padding:10px 12px;margin-top:12px"><b>سلامة البيانات وبيانات التواصل: آلي عبر API — لا عمل عليك</b></div>
   </section>
   <section id="apple"><h2>أسئلة خصوصية Apple</h2>${applePrivacy(a)}${appleAnswers(a)}</section>
   <section id="play"><h2>أسئلة وتصنيفات Google Play</h2>${playSec(a)}</section>
@@ -257,14 +268,7 @@ async function app(id){
 function listingSec(a){
   const L=a.listing, p=L.play, ap=L.apple;
   const blk=(t)=>`<div class="gh u" style="margin:14px 0 6px">${t}</div>`;
-  return blk("Google Play — English")
-   + field("العنوان (30 حرفًا)",p.title_en,true) + field("الوصف القصير (80 حرفًا)",p.short_en,true)
-   + field("الوصف الكامل (4000 حرف)",p.full_en,true)
-   + blk("Google Play — العربية")
-   + field("العنوان (30 حرفًا)",p.title_ar) + field("الوصف القصير (80 حرفًا)",p.short_ar)
-   + field("الوصف الكامل (4000 حرف)",p.full_ar)
-   + field("الوسوم (Tags)",p.tags,true)
-   + blk("Apple — English")
+  return blk("Apple — English")
    + field("الاسم (30)",ap.name_en,true) + field("العنوان الفرعي (30)",ap.sub_en,true)
    + field("حقل الكلمات (100)",ap.kw_en,true) + field("النص الترويجي (170)",ap.promo_en||"",true) + field("الوصف",ap.desc_en,true)
    + blk("Apple — العربية")
