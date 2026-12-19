@@ -7,7 +7,7 @@
  "version": "1.0.0+1",
  "icon": "",
  "current": true,
- "short": "تقويم تجديدات تدخله بنفسك: ما تدفعه وتاريخ التجديد والتكلفة السنوية، وتنبيه قبل أن يخرج المال.",
+ "short": "Every subscription and free trial, with the date it charges.",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "consoleAnswers": [
@@ -81,8 +81,26 @@
    "a": "معرّفات الجهاز والمشتريات، مرتبطة بك، والتتبع: لا"
   }
  ],
- "pending": {
-  "ar": "نص المتجر مولَّد في المستودع لكنه يذكر كلمة ممنوعة وسعرين، فموقوف عن الصفحة حتى يُصحَّح هناك.",
-  "en": "repo copy holds a forbidden word and two prices; held off this page until it is corrected at source"
+ "listing": {
+  "play": {
+   "title_en": "Renewal Guard: Subscriptions",
+   "short_en": "Every subscription and free trial, with the date it charges.",
+   "full_en": "Every subscription and free trial in one list, each with the date it charges, so the money leaves after you decided it should rather than before you noticed.\n\nEach entry carries the amount, the cycle, the next charge and whether a trial is running. The screen shows what the year costs rather than what the month costs, because that is the number people underestimate: a monthly plan is twelve of them a year, and the app puts the yearly figure beside the monthly one so the difference is on the screen rather than in your head.\n\nA trial is flagged before it converts, with the date it turns into a charge and the day to cancel by if you want out.\n\nThree calculators cover the questions that come up: the yearly cost of a plan, the real increase after a price rise, and the date a trial ends.\n\nNo bank login, no account, nothing read from your statements: you type what you pay, and it stays on the phone. English and Arabic, offline. It holds eight subscriptions as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
+   "title_ar": "حارس التجديد: الاشتراكات",
+   "short_ar": "كل اشتراك وتجربة مجانية، مع تاريخ الخصم.",
+   "full_ar": "كل اشتراك وتجربة مجانية في قائمة واحدة، ولكل منها تاريخ الخصم، فيخرج المال بعد أن تقرر أنت لا قبل أن تنتبه.\n\nيحمل كل سجل المبلغ والدورة والخصم القادم وهل تجري تجربة مجانية. وتعرض الشاشة تكلفة السنة لا تكلفة الشهر، لأنها الرقم الذي يُقلَّل من شأنه: الخطة الشهرية اثنتا عشرة مرة في العام، ويعرض التطبيق الرقم السنوي بجانب الشهري ليكون الفرق على الشاشة لا في ذهنك.\n\nتُعلَّم التجربة المجانية قبل تحولها، بتاريخ تحولها إلى خصم وباليوم الذي تُلغى فيه إن أردت الخروج.\n\nثلاث حاسبات تغطي ما يطرأ: التكلفة السنوية لخطة، والزيادة الحقيقية بعد رفع السعر، وتاريخ انتهاء التجربة.\n\nبلا ربط بنكي وبلا حساب ولا قراءة لكشوفك: تكتب ما تدفعه، ويبقى على الهاتف. بالعربية والإنجليزية، دون إنترنت. يحفظ ثمانية اشتراكات كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد."
+  },
+  "apple": {
+   "name_en": "Renewal Guard: Subscriptions",
+   "sub_en": "Renewals before they charge",
+   "kw_en": "subscription,tracker,renewal,free trial,cancel,bills,annual cost,reminder,offline",
+   "desc_en": "Every subscription and free trial in one list, each with the date it charges, so the money leaves after you decided it should rather than before you noticed.\n\nEach entry carries the amount, the cycle, the next charge and whether a trial is running. The screen shows what the year costs rather than what the month costs, because that is the number people underestimate: a monthly plan is twelve of them a year, and the app puts the yearly figure beside the monthly one so the difference is on the screen rather than in your head.\n\nA trial is flagged before it converts, with the date it turns into a charge and the day to cancel by if you want out.\n\nThree calculators cover the questions that come up: the yearly cost of a plan, the real increase after a price rise, and the date a trial ends.\n\nNo bank login, no account, nothing read from your statements: you type what you pay, and it stays on the phone. English and Arabic, offline. It holds eight subscriptions as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
+   "name_ar": "حارس التجديد: الاشتراكات",
+   "sub_ar": "كل تجديد قبل خصمه",
+   "kw_ar": "اشتراكات,تجديد,تجربة مجانية,إلغاء,فواتير,تكلفة سنوية,تذكير,دون,إنترنت",
+   "desc_ar": "كل اشتراك وتجربة مجانية في قائمة واحدة، ولكل منها تاريخ الخصم، فيخرج المال بعد أن تقرر أنت لا قبل أن تنتبه.\n\nيحمل كل سجل المبلغ والدورة والخصم القادم وهل تجري تجربة مجانية. وتعرض الشاشة تكلفة السنة لا تكلفة الشهر، لأنها الرقم الذي يُقلَّل من شأنه: الخطة الشهرية اثنتا عشرة مرة في العام، ويعرض التطبيق الرقم السنوي بجانب الشهري ليكون الفرق على الشاشة لا في ذهنك.\n\nتُعلَّم التجربة المجانية قبل تحولها، بتاريخ تحولها إلى خصم وباليوم الذي تُلغى فيه إن أردت الخروج.\n\nثلاث حاسبات تغطي ما يطرأ: التكلفة السنوية لخطة، والزيادة الحقيقية بعد رفع السعر، وتاريخ انتهاء التجربة.\n\nبلا ربط بنكي وبلا حساب ولا قراءة لكشوفك: تكتب ما تدفعه، ويبقى على الهاتف. بالعربية والإنجليزية، دون إنترنت. يحفظ ثمانية اشتراكات كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.",
+   "promo_en": "Every subscription and free trial, with the date it charges.",
+   "promo_ar": "كل اشتراك وتجربة مجانية، مع تاريخ الخصم."
+  }
  }
 }
