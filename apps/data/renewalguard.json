@@ -1,0 +1,69 @@
+{
+ "id": "renewalguard",
+ "name": "Renewal Guard: Subscriptions",
+ "ar": "حارس التجديد: الاشتراكات",
+ "storeTitle": "Renewal Guard: Subscriptions",
+ "package": "com.roidnet.renewalguard",
+ "bundle": "com.roidnet.renewalguard",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Finance",
+ "appleCat": "Finance",
+ "tags": "Finance,Productivity,Utilities,Lifestyle",
+ "short": "Track what renews and when, and see the yearly cost before it leaves.",
+ "listing": {
+  "play": {
+   "title_en": "Renewal Guard: Subscriptions",
+   "short_en": "Track what renews and when, and see the yearly cost before it leaves.",
+   "full_en": "Renewal Guard is a renewal calendar you fill in yourself: what you pay, when it renews, and what it costs over a year.\n\n✅ Every subscription with its renewal date and its yearly total\n✅ Free trials get their own end date, so the first charge is never a surprise\n✅ A reminder before the money leaves\n✅ One yearly number for everything you subscribe to\n✅ Nothing linked to a bank, nothing read from your email, no card asked for\n\nBuilt for the person with a dozen small charges they lost track of. Everything stays on the device.\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "حارس التجديد: الاشتراكات",
+   "short_ar": "تابع ما يتجدد ومتى، واعرف التكلفة السنوية قبل أن يخرج المال.",
+   "full_ar": "حارس التجديد تقويم تجديدات تدخله بنفسك: ما تدفعه، ومتى يتجدد، وكم يكلّفك في السنة.\n\n✅ كل اشتراك بتاريخ تجديده ومجموعه السنوي\n✅ لكل تجربة مجانية تاريخ انتهاء، فلا يأتي أول خصم مفاجئًا\n✅ تنبيه قبل أن يخرج المال\n✅ رقم سنوي واحد لكل ما تشترك فيه\n✅ لا ربط بحساب بنكي، ولا قراءة ل بريدك، ولا طلب لبطاقة\n\nمصنوع لمن تراكمت عليه دفعات صغيرة. كل شيء يبقى على الجهاز.\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Finance,Productivity,Utilities,Lifestyle"
+  },
+  "apple": {
+   "name_en": "Renewal Guard: Subscriptions",
+   "sub_en": "Renewal dates and yearly cost",
+   "kw_en": "subscription,tracker,bills,renewal,trial,reminder,budget,spending,monthly",
+   "desc_en": "Renewal Guard is a renewal calendar you fill in yourself: what you pay, when it renews, and what it costs over a year.\n\n✅ Every subscription with its renewal date and its yearly total\n✅ Free trials get their own end date, so the first charge is never a surprise\n✅ A reminder before the money leaves\n✅ One yearly number for everything you subscribe to\n✅ Nothing linked to a bank, nothing read from your email, no card asked for\n\nBuilt for the person with a dozen small charges they lost track of. Everything stays on the device.\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "حارس التجديد: الاشتراكات",
+   "sub_ar": "مواعيد وتكلفة سنوية",
+   "kw_ar": "اشتراك,تجديد,فواتير,تذكير,ميزانية,مصروف,شهري,سنوي,تجربة",
+   "desc_ar": "حارس التجديد تقويم تجديدات تدخله بنفسك: ما تدفعه، ومتى يتجدد، وكم يكلّفك في السنة.\n\n✅ كل اشتراك بتاريخ تجديده ومجموعه السنوي\n✅ لكل تجربة مجانية تاريخ انتهاء، فلا يأتي أول خصم مفاجئًا\n✅ تنبيه قبل أن يخرج المال\n✅ رقم سنوي واحد لكل ما تشترك فيه\n✅ لا ربط بحساب بنكي، ولا قراءة ل بريدك، ولا طلب لبطاقة\n\nمصنوع لمن تراكمت عليه دفعات صغيرة. كل شيء يبقى على الجهاز.\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق تحذف كل شيء، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات غير المرتبطة بك: لا",
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ]
+ },
+ "fam": "A"
+}

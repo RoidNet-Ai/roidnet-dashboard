@@ -1,0 +1,69 @@
+{
+ "id": "emergencybinder",
+ "name": "Family Binder: Documents",
+ "ar": "ملف العائلة: الوثائق والرغبات",
+ "storeTitle": "Family Binder: Documents",
+ "package": "com.roidnet.emergencybinder",
+ "bundle": "com.roidnet.emergencybinder",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Productivity",
+ "appleCat": "Productivity",
+ "tags": "Productivity,Lifestyle,Utilities,Finance",
+ "short": "Where each important document is, who else knows, and when you last checked.",
+ "listing": {
+  "play": {
+   "title_en": "Family Binder: Documents",
+   "short_en": "Where each important document is, who else knows, and when you last checked.",
+   "full_en": "Family Binder is the map to everything else: where each important document is, who else knows where it is, and when you last confirmed it.\n\n✅ Identity, insurance, money, property, medical and digital accounts in one index\n✅ For each document: the place, the holder, the last check date\n✅ Written for the week a family is searching a house for a policy number\n✅ Not a will and not legal advice; a record of where things are\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "ملف العائلة: الوثائق والرغبات",
+   "short_ar": "أين كل وثيقة مهمة، ومن غيرك يعرف، ومتى راجعتها آخر مرة.",
+   "full_ar": "ملف العائلة خريطة إلى كل شيء آخر: أين كل وثيقة مهمة، ومن غيرك يعرف مكانها، ومتى تأكدت منها آخر مرة.\n\n✅ الهوية والتأمين والمال والعقار والطبي والحسابات الرقمية في فهرس واحد\n✅ لكل وثيقة: المكان، وحاملها، وتاريخ آخر مراجعة\n✅ مكتوب للأسبوع الذي تبحث فيه عائلة عن رقم بوليصة في بيت\n✅ ليس وصية ولا استشارة قانونية، بل سجل لأماكن الأشياء\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Productivity,Lifestyle,Utilities,Finance"
+  },
+  "apple": {
+   "name_en": "Family Binder: Documents",
+   "sub_en": "Where each document lives",
+   "kw_en": "documents,organizer,family,insurance,identity,records,estate,paperwork,vault",
+   "desc_en": "Family Binder is the map to everything else: where each important document is, who else knows where it is, and when you last confirmed it.\n\n✅ Identity, insurance, money, property, medical and digital accounts in one index\n✅ For each document: the place, the holder, the last check date\n✅ Written for the week a family is searching a house for a policy number\n✅ Not a will and not legal advice; a record of where things are\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "ملف العائلة: الوثائق والرغبات",
+   "sub_ar": "أين كل وثيقة ومن يعرفها",
+   "kw_ar": "وثائق,تنظيم,عائلة,تأمين,هوية,سجلات,أوراق,ملف,مستندات",
+   "desc_ar": "ملف العائلة خريطة إلى كل شيء آخر: أين كل وثيقة مهمة، ومن غيرك يعرف مكانها، ومتى تأكدت منها آخر مرة.\n\n✅ الهوية والتأمين والمال والعقار والطبي والحسابات الرقمية في فهرس واحد\n✅ لكل وثيقة: المكان، وحاملها، وتاريخ آخر مراجعة\n✅ مكتوب للأسبوع الذي تبحث فيه عائلة عن رقم بوليصة في بيت\n✅ ليس وصية ولا استشارة قانونية، بل سجل لأماكن الأشياء\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق تحذف كل شيء، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات غير المرتبطة بك: لا",
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ]
+ },
+ "fam": "A"
+}

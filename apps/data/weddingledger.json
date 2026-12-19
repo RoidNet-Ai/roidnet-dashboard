@@ -1,0 +1,69 @@
+{
+ "id": "weddingledger",
+ "name": "Wedding Ledger: Budget",
+ "ar": "دفتر الزفاف: الميزانية",
+ "storeTitle": "Wedding Ledger: Budget",
+ "package": "com.roidnet.weddingledger",
+ "bundle": "com.roidnet.weddingledger",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Lifestyle",
+ "appleCat": "Lifestyle",
+ "tags": "Lifestyle,Shopping,Finance,Productivity",
+ "short": "Every wedding cost with its deposit date, plus a cost per guest that updates.",
+ "listing": {
+  "play": {
+   "title_en": "Wedding Ledger: Budget",
+   "short_en": "Every wedding cost with its deposit date, plus a cost per guest that updates.",
+   "full_en": "Weddings overspend in deposits, not in flowers. Wedding Ledger keeps every cost with its due date and its payment state.\n\n✅ Each cost with the deposit date and what is still owed\n✅ A guest list, and a cost per guest that updates as the list changes\n✅ Committed total against your budget, so the number is never a surprise\n✅ Export the ledger when the last invoice arrives\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "دفتر الزفاف: الميزانية",
+   "short_ar": "كل تكلفة زفاف بتاريخ تأمينها، وتكلفة للضيف تتحدث مع القائمة.",
+   "full_ar": "الزفاف يتجاوز الميزانية في التأمينات لا في الورد. دفتر الزفاف يحفظ كل تكلفة بتاريخها وحالة دفعها.\n\n✅ كل تكلفة بتاريخ تأمينها وما بقي منها\n✅ قائمة مدعوين وتكلفة للضيف تتحدث مع تغير القائمة\n✅ مجموع الملتزم به مقابل ميزانيتك، فلا يفاجئك الرقم\n✅ تصدير الدفتر عند وصول آخر فاتورة\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Lifestyle,Shopping,Finance,Productivity"
+  },
+  "apple": {
+   "name_en": "Wedding Ledger: Budget",
+   "sub_en": "Deposits and cost per guest",
+   "kw_en": "wedding,budget,guests,deposit,vendor,planner,bride,cost,list",
+   "desc_en": "Weddings overspend in deposits, not in flowers. Wedding Ledger keeps every cost with its due date and its payment state.\n\n✅ Each cost with the deposit date and what is still owed\n✅ A guest list, and a cost per guest that updates as the list changes\n✅ Committed total against your budget, so the number is never a surprise\n✅ Export the ledger when the last invoice arrives\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "دفتر الزفاف: الميزانية",
+   "sub_ar": "تأمينات ومدعوون وتكلفة الضيف",
+   "kw_ar": "زفاف,ميزانية,مدعوون,تأمين,مورد,تخطيط,عروس,تكلفة,قائمة",
+   "desc_ar": "الزفاف يتجاوز الميزانية في التأمينات لا في الورد. دفتر الزفاف يحفظ كل تكلفة بتاريخها وحالة دفعها.\n\n✅ كل تكلفة بتاريخ تأمينها وما بقي منها\n✅ قائمة مدعوين وتكلفة للضيف تتحدث مع تغير القائمة\n✅ مجموع الملتزم به مقابل ميزانيتك، فلا يفاجئك الرقم\n✅ تصدير الدفتر عند وصول آخر فاتورة\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق تحذف كل شيء، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات غير المرتبطة بك: لا",
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ]
+ },
+ "fam": "A"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "petrecords",
+ "name": "Pet Records: Health & Costs",
+ "ar": "سجل الحيوان: الصحة والتكاليف",
+ "storeTitle": "Pet Records: Health & Costs",
+ "package": "com.roidnet.petrecords",
+ "bundle": "com.roidnet.petrecords",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Lifestyle",
+ "appleCat": "Lifestyle",
+ "tags": "Lifestyle,Medical,Productivity,Health & Fitness",
+ "short": "One health record per pet: next vaccine, medicines, weight and every vet bill.",
+ "listing": {
+  "play": {
+   "title_en": "Pet Records: Health & Costs",
+   "short_en": "One health record per pet: next vaccine, medicines, weight and every vet bill.",
+   "full_en": "The vet asks when the last vaccine was and you are not sure. Pet Records keeps it.\n\n✅ Each vaccine with its date and the next one due\n✅ Medicines with dose and schedule\n✅ Weight over time, so a change is visible\n✅ Every vet visit and bill, so the yearly cost is a number\n✅ One record per pet, offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "سجل الحيوان: الصحة والتكاليف",
+   "short_ar": "سجل صحي لكل حيوان: التطعيم القادم والأدوية والوزن وكل فاتورة بيطرية.",
+   "full_ar": "يسألك الطبيب البيطري عن آخر تطعيم ولا تتذكر. سجل الحيوان يحفظه.\n\n✅ كل تطعيم بتاريخه وبالموعد القادم\n✅ أدوية بجرعتها ومواعيدها\n✅ الوزن عبر الوقت، فيظهر التغير\n✅ كل زيارة بيطرية وكل فاتورة، فتصبح تكلفة السنة رقمًا\n✅ سجل لكل حيوان، دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Lifestyle,Medical,Productivity,Health & Fitness"
+  },
+  "apple": {
+   "name_en": "Pet Records: Health & Costs",
+   "sub_en": "Vaccines, meds, weight, bills",
+   "kw_en": "pet,dog,cat,vaccine,vet,health,records,weight,medicine,care",
+   "desc_en": "The vet asks when the last vaccine was and you are not sure. Pet Records keeps it.\n\n✅ Each vaccine with its date and the next one due\n✅ Medicines with dose and schedule\n✅ Weight over time, so a change is visible\n✅ Every vet visit and bill, so the yearly cost is a number\n✅ One record per pet, offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "سجل الحيوان: الصحة والتكاليف",
+   "sub_ar": "تطعيمات وأدوية ووزن وفواتير",
+   "kw_ar": "حيوان,قطة,كلب,تطعيم,بيطري,صحة,سجل,وزن,دواء,رعاية",
+   "desc_ar": "يسألك الطبيب البيطري عن آخر تطعيم ولا تتذكر. سجل الحيوان يحفظه.\n\n✅ كل تطعيم بتاريخه وبالموعد القادم\n✅ أدوية بجرعتها ومواعيدها\n✅ الوزن عبر الوقت، فيظهر التغير\n✅ كل زيارة بيطرية وكل فاتورة، فتصبح تكلفة السنة رقمًا\n✅ سجل لكل حيوان، دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق تحذف كل شيء، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات غير المرتبطة بك: لا",
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ]
+ },
+ "fam": "A"
+}

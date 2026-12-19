@@ -13,7 +13,7 @@
   "ar": "تمارين كيجل: قاع الحوض",
   "name": "Pelvic Floor Trainer: Kegel",
   "package": "com.roidnet.pelvicfloortrainer",
-  "version": "1.1.0+2",
+  "version": "1.0.0+1",
   "icon": "",
   "current": true
  },
@@ -375,5 +375,95 @@
   "package": "com.roidnet.awscloudpractitioner",
   "version": "1.0.4+6",
   "current": true
+ },
+ {
+  "id": "rentledger",
+  "ar": "دفتر الإيجار: سجلات المالك",
+  "name": "Rent Ledger: Landlord Records",
+  "package": "com.roidnet.rentledger",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "renewalguard",
+  "ar": "حارس التجديد: الاشتراكات",
+  "name": "Renewal Guard: Subscriptions",
+  "package": "com.roidnet.renewalguard",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "homevault",
+  "ar": "خزنة المنزل: الجرد والمطالبات",
+  "name": "Home Vault: Inventory & Claims",
+  "package": "com.roidnet.homevault",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "movingday",
+  "ar": "يوم الانتقال: قائمة وصناديق",
+  "name": "Moving Day: Checklist & Boxes",
+  "package": "com.roidnet.movingday",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "renovationledger",
+  "ar": "دفتر الترميم: الميزانية",
+  "name": "Renovation Ledger: Budget",
+  "package": "com.roidnet.renovationledger",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "emergencybinder",
+  "ar": "ملف العائلة: الوثائق والرغبات",
+  "name": "Family Binder: Documents",
+  "package": "com.roidnet.emergencybinder",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "coparenting",
+  "ar": "تقويم الحضانة والمصاريف",
+  "name": "Co-Parent Calendar & Costs",
+  "package": "com.roidnet.coparenting",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "petrecords",
+  "ar": "سجل الحيوان: الصحة والتكاليف",
+  "name": "Pet Records: Health & Costs",
+  "package": "com.roidnet.petrecords",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "giftplanner",
+  "ar": "مخطط الهدايا: المناسبات",
+  "name": "Gift Planner: Budget",
+  "package": "com.roidnet.giftplanner",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "weddingledger",
+  "ar": "دفتر الزفاف: الميزانية",
+  "name": "Wedding Ledger: Budget",
+  "package": "com.roidnet.weddingledger",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
  }
 ]

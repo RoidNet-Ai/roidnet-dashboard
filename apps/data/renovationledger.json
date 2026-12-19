@@ -1,0 +1,69 @@
+{
+ "id": "renovationledger",
+ "name": "Renovation Ledger: Budget",
+ "ar": "دفتر الترميم: الميزانية",
+ "storeTitle": "Renovation Ledger: Budget",
+ "package": "com.roidnet.renovationledger",
+ "bundle": "com.roidnet.renovationledger",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "House & Home",
+ "appleCat": "Finance",
+ "tags": "House & Home,Finance,Productivity,Business",
+ "short": "Budget, stage payments and what is still owed to each contractor.",
+ "listing": {
+  "play": {
+   "title_en": "Renovation Ledger: Budget",
+   "short_en": "Budget, stage payments and what is still owed to each contractor.",
+   "full_en": "Renovations go wrong in the money, not the tiles. Renovation Ledger keeps the budget, every payment by stage, every change order and every invoice in one ledger.\n\n✅ A budget you can compare against what you have actually spent\n✅ Payments recorded by stage, with what is still owed to each contractor\n✅ Change orders kept next to the invoice that followed them\n✅ Totals that answer \"how much is left\" before the next trade arrives\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "دفتر الترميم: الميزانية",
+   "short_ar": "الميزانية ودفعات المراحل وما بقي مستحقًا لكل مقاول.",
+   "full_ar": "الترميم يفسد في المال لا في البلاط. دفتر الترميم يحفظ الميزانية وكل دفعة بمرحلتها وكل أمر تغيير وكل فاتورة في دفتر واحد.\n\n✅ ميزانية تقارنها بما صرفته فعلًا\n✅ دفعات مسجلة بالمرحلة، وما بقي مستحقًا لكل مقاول\n✅ أوامر التغيير محفوظة بجانب الفاتورة التي تبعتها\n✅ مجاميع تجيب عن سؤال «كم بقي» قبل أن يصل العامل التالي\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "House & Home,Finance,Productivity,Business"
+  },
+  "apple": {
+   "name_en": "Renovation Ledger: Budget",
+   "sub_en": "Stage payments, change orders",
+   "kw_en": "renovation,budget,contractor,payments,invoice,home,build,stage,quote",
+   "desc_en": "Renovations go wrong in the money, not the tiles. Renovation Ledger keeps the budget, every payment by stage, every change order and every invoice in one ledger.\n\n✅ A budget you can compare against what you have actually spent\n✅ Payments recorded by stage, with what is still owed to each contractor\n✅ Change orders kept next to the invoice that followed them\n✅ Totals that answer \"how much is left\" before the next trade arrives\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "دفتر الترميم: الميزانية",
+   "sub_ar": "دفعات المراحل وأوامر التغيير",
+   "kw_ar": "ترميم,ميزانية,مقاول,دفعات,فاتورة,بيت,بناء,مرحلة,عرض سعر",
+   "desc_ar": "الترميم يفسد في المال لا في البلاط. دفتر الترميم يحفظ الميزانية وكل دفعة بمرحلتها وكل أمر تغيير وكل فاتورة في دفتر واحد.\n\n✅ ميزانية تقارنها بما صرفته فعلًا\n✅ دفعات مسجلة بالمرحلة، وما بقي مستحقًا لكل مقاول\n✅ أوامر التغيير محفوظة بجانب الفاتورة التي تبعتها\n✅ مجاميع تجيب عن سؤال «كم بقي» قبل أن يصل العامل التالي\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق تحذف كل شيء، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات غير المرتبطة بك: لا",
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ]
+ },
+ "fam": "A"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "homevault",
+ "name": "Home Vault: Inventory & Claims",
+ "ar": "خزنة المنزل: الجرد والمطالبات",
+ "storeTitle": "Home Vault: Inventory & Claims",
+ "package": "com.roidnet.homevault",
+ "bundle": "com.roidnet.homevault",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "House & Home",
+ "appleCat": "Utilities",
+ "tags": "House & Home,Productivity,Utilities,Lifestyle",
+ "short": "Home inventory with photos, warranties and a claim pack for insurance.",
+ "listing": {
+  "play": {
+   "title_en": "Home Vault: Inventory & Claims",
+   "short_en": "Home inventory with photos, warranties and a claim pack for insurance.",
+   "full_en": "Home Vault records what is in your home, room by room: the item, what it cost, when the warranty ends, and a photo of the receipt.\n\n✅ Rooms, then items, each with value, serial number and purchase date\n✅ Warranty end dates that tell you what is still covered\n✅ A running total of the replacement value of the home\n✅ Export a claim pack as a document for an insurance conversation\n✅ Photos stay on your device; nothing is uploaded\n\nBuilt for the moment after a fire, a flood or a theft, when the list matters more than the memory.\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "خزنة المنزل: الجرد والمطالبات",
+   "short_ar": "جرد المنزل بالصور والضمانات وملف مطالبة لشركة التأمين.",
+   "full_ar": "خزنة المنزل تسجّل ما في بيتك غرفة غرفة: الشيء، وكم كلّف، ومتى ينتهي ضمانه، وصورة الفاتورة.\n\n✅ غرف ثم أشياء، ولكل شيء قيمته ورقمه التسلسلي وتاريخ شرائه\n✅ تواريخ انتهاء الضمان تخبرك بما لا يزال مشمولًا\n✅ مجموع متجدد لقيمة استبدال المنزل\n✅ تصدير ملف مطالبة مستندًا لحديث مع شركة التأمين\n✅ الصور تبقى على جهازك، ولا يُرفع شيء\n\nمصنوع للحظة ما بعد حريق أو سيل أو سرقة، حين تكون القائمة أهم من الذاكرة.\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "House & Home,Productivity,Utilities,Lifestyle"
+  },
+  "apple": {
+   "name_en": "Home Vault: Inventory & Claims",
+   "sub_en": "Room by room, with receipts",
+   "kw_en": "home,inventory,insurance,claim,warranty,receipt,property,contents,belongings",
+   "desc_en": "Home Vault records what is in your home, room by room: the item, what it cost, when the warranty ends, and a photo of the receipt.\n\n✅ Rooms, then items, each with value, serial number and purchase date\n✅ Warranty end dates that tell you what is still covered\n✅ A running total of the replacement value of the home\n✅ Export a claim pack as a document for an insurance conversation\n✅ Photos stay on your device; nothing is uploaded\n\nBuilt for the moment after a fire, a flood or a theft, when the list matters more than the memory.\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "خزنة المنزل: الجرد والمطالبات",
+   "sub_ar": "غرفة غرفة مع الفواتير",
+   "kw_ar": "جرد,منزل,تأمين,مطالبة,ضمان,فاتورة,أثاث,مقتنيات,قيمة",
+   "desc_ar": "خزنة المنزل تسجّل ما في بيتك غرفة غرفة: الشيء، وكم كلّف، ومتى ينتهي ضمانه، وصورة الفاتورة.\n\n✅ غرف ثم أشياء، ولكل شيء قيمته ورقمه التسلسلي وتاريخ شرائه\n✅ تواريخ انتهاء الضمان تخبرك بما لا يزال مشمولًا\n✅ مجموع متجدد لقيمة استبدال المنزل\n✅ تصدير ملف مطالبة مستندًا لحديث مع شركة التأمين\n✅ الصور تبقى على جهازك، ولا يُرفع شيء\n\nمصنوع للحظة ما بعد حريق أو سيل أو سرقة، حين تكون القائمة أهم من الذاكرة.\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق تحذف كل شيء، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات غير المرتبطة بك: لا",
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ]
+ },
+ "fam": "A"
+}
