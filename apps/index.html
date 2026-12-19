@@ -78,7 +78,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="138";
+const DATA_V="139";
 const LOAD_TIMEOUT=12000;
 async function getRes(url){const c=new AbortController();const t=setTimeout(()=>c.abort(),LOAD_TIMEOUT);try{return await fetch(url,{signal:c.signal,cache:"no-store"})}finally{clearTimeout(t)}}
 function shell(inner){return `<div class="top"><div class="trow"><a class="back" href="../">RoidNet — التطبيقات</a></div></div><section>${inner}</section>`}
@@ -155,11 +155,26 @@ function applePrivacy(a){
   if(p.confirm)h+=`<div class="note" dir="ltr" style="text-align:left"><b>${esc(p.confirm)}</b></div>`;
   return h;
 }
-const APPLE_LABELS={ageRating:"تصنيف العمر (Age rating)",encryption:"التشفير (Export compliance)"};
+/* Apple items proven automatic via ASC API/CI (inventory 2026-12-19, skills
+   flutter/reference/ios-compliance.md STEP 9) are never shown as manual work:
+   privacy/support/marketing URLs + EULA footer, age rating + advertising,
+   encryption/export compliance, content rights, category, copyright, review
+   contact + notes, texts, images, Header/Search, products, prices,
+   availability, release type, submission/release, ratings.
+   Manual (no API) only: publish App Privacy, China SECURITY/AIGENERATE,
+   medical-device declaration when required, Resolution Center replies,
+   create the app record, DSA/agreements/taxes/banking, keys/certificates. */
+const APPLE_MANUAL_KEYS=["appPrivacyBlocker","chinaCompliance","medicalDevice","resolutionCenter"];
+const APPLE_LABELS={appPrivacyBlocker:"نشر خصوصية Apple (App Privacy publish)",chinaCompliance:"امتثال الصين (China compliance)",medicalDevice:"إعلان الجهاز الطبي (Medical device)",resolutionCenter:"رد مركز الحل (Resolution Center)"};
+const APPLE_AUTO_LINE="آلي عبر API — لا عمل عليك: رابط الخصوصية، تصنيف العمر، التشفير، حقوق المحتوى، الفئة، حقوق النشر، تواصل المراجعة وملاحظاتها، النصوص، الصور، المنتجات، الأسعار، التوفر، نوع الإطلاق، الإرسال والإطلاق.";
+const APPLE_MANUAL_LINE="يدوي بلا API فقط: نشر App Privacy بالبطاقات أدناه، امتثال الصين SECURITY/AIGENERATE، إعلان الجهاز الطبي عند الحاجة، ردود Resolution Center، إنشاء السجل، DSA والاتفاقات والضرائب والبنوك، المفاتيح والشهادات.";
 function appleAnswers(a){
-  const ans=Array.isArray(a.appleAnswers)?a.appleAnswers:[];
+  const ans=(Array.isArray(a.appleAnswers)?a.appleAnswers:[]).filter(x=>APPLE_MANUAL_KEYS.includes(x.key));
   if(!ans.length)return "";
-  return `<div class="l" style="margin-top:14px">أسئلة App Store Connect</div>`+ans.map(x=>ynField(APPLE_LABELS[x.key]||x.key,x.value,x.note)).join("");
+  return `<div class="l" style="margin-top:14px">بنود يدوية بلا API — إجابة جاهزة</div>`+ans.map(x=>ynField(APPLE_LABELS[x.key]||x.key,x.value,x.note)).join("");
+}
+function appleSec(a){
+  return `<div class="note" style="background:#e6f4ea;border-radius:12px;padding:10px 12px;margin:0 0 8px"><b>${APPLE_AUTO_LINE}</b></div><div class="note" style="background:#fff3cd;border-radius:12px;padding:10px 12px;margin:0 0 12px">${APPLE_MANUAL_LINE}</div>`+applePrivacy(a)+appleAnswers(a);
 }
 /* Play items proven automatic via API (2026-12-19) are never shown as manual
    work: Data Safety (POST dataSafety), contact details (edits.details),
@@ -256,9 +271,9 @@ async function app(id){
     ${field("الباكج بدون com.roidnet",suffix,true)}
     <div class="note" style="background:#e6f4ea;border-radius:12px;padding:10px 12px;margin-top:12px"><b>سلامة البيانات وبيانات التواصل: آلي عبر API — لا عمل عليك</b></div>
   </section>
-  <section id="apple"><h2>أسئلة خصوصية Apple</h2>${applePrivacy(a)}${appleAnswers(a)}</section>
+  <section id="apple"><h2>Apple — اليدوي فقط</h2>${appleSec(a)}</section>
   <section id="play"><h2>أسئلة وتصنيفات Google Play</h2>${playSec(a)}</section>
-  ${a.listing?`<section id="copy"><h2>نصوص المتجر — جاهزة للنسخ</h2>${listingSec(a)}</section>
+  ${a.listing?`<section id="copy"><h2>إجابات يدوية — جاهزة للنسخ</h2>${listingSec(a)}</section>
   <section id="dec"><h2>قرارك على هذا التطبيق</h2><div id="decbox" class="note">جارٍ التحميل…</div></section>`:""}`;
   document.querySelectorAll("[data-go]").forEach(x=>x.addEventListener("click",ev=>{ev.preventDefault();document.getElementById(x.dataset.go).scrollIntoView({behavior:"smooth"})}));
   scrollTo(0,0);
@@ -267,16 +282,11 @@ async function app(id){
 function listingSec(a){
   const L=a.listing, p=L.play, ap=L.apple;
   const blk=(t)=>`<div class="gh u" style="margin:14px 0 6px">${t}</div>`;
-  return blk("Apple — English")
-   + field("الاسم (30)",ap.name_en,true) + field("العنوان الفرعي (30)",ap.sub_en,true)
-   + field("حقل الكلمات (100)",ap.kw_en,true) + field("النص الترويجي (170)",ap.promo_en||"",true) + field("الوصف",ap.desc_en,true)
-   + blk("Apple — العربية")
-   + field("الاسم (30)",ap.name_ar) + field("العنوان الفرعي (30)",ap.sub_ar)
-   + field("حقل الكلمات (100)",ap.kw_ar) + field("النص الترويجي (170)",ap.promo_ar||"") + field("الوصف",ap.desc_ar)
-   + blk("النماذج")
+  /* Apple/Play listing texts are automatic via API (2026-12-19): no copy
+     blocks. Only the manual Play declarations stay, ready to copy. */
+  return blk("النماذج اليدوية")
    + field("الإعلانات",a.forms.ads) + field("الفئة العمرية",a.forms.audience)
    + field("تصنيف المحتوى",a.forms.rating.join(" · "))
-   + field("خصوصية Apple",a.forms.apple.join("\n"))
    + (a.forms.note?`<div class="note" style="color:#7a4f00;background:var(--amber);border-radius:10px;padding:10px 12px;margin-top:10px">${esc(a.forms.note)}</div>`:"");
 }
 const REVIEW_API="https://roidnet-review.roidnet.workers.dev/api/review";
