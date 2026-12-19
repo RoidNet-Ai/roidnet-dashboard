@@ -80,6 +80,11 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
 const DATA_V="132";
+const LOAD_TIMEOUT=12000;
+async function getRes(url){const c=new AbortController();const t=setTimeout(()=>c.abort(),LOAD_TIMEOUT);try{return await fetch(url,{signal:c.signal,cache:"no-store"})}finally{clearTimeout(t)}}
+function shell(inner){return `<div class="top"><div class="trow"><a class="back" href="../">RoidNet — التطبيقات</a></div></div><section>${inner}</section>`}
+function notInBatch(id){$("#root").innerHTML=shell(`<div class="note"><b>هذا التطبيق ليس ضمن الدفعة</b><div style="margin-top:8px">لا توجد صفحة للتطبيق <span style="display:inline-block;direction:ltr;background:#f1f5f9;border:1px solid var(--line);border-radius:8px;padding:2px 8px;font-weight:800">${esc(id)}</span> في هذه الدفعة. قد يكون أُزيل من القائمة، أو أن الرابط قديم.</div><div style="margin-top:12px"><a class="back" href="../" style="display:inline-block;font-weight:800;text-decoration:none;background:#eef2ff;border:1.5px solid #b9c6f5;border-radius:10px;padding:9px 16px">عرض كل التطبيقات</a></div></div>`)}
+function loadFailed(msg){$("#root").innerHTML=shell(`<div class="note"><b>تعذّر تحميل الصفحة</b><div style="margin-top:8px">${esc(msg)}</div><div style="margin-top:12px"><a class="back" href="javascript:location.reload()" style="display:inline-block;font-weight:800;text-decoration:none;background:#eef2ff;border:1.5px solid #b9c6f5;border-radius:10px;padding:9px 16px">إعادة المحاولة</a></div></div>`)}
 function field(label,val,ltr){
   if(val==null||val==="")return "";
   const i=vals.push(String(val))-1;
@@ -210,16 +215,22 @@ async function home(){
 }
 let IDX=null;
 const normId=s=>String(s).toLowerCase().replace(/[^a-z0-9]/g,"");
-async function canonicalId(id){
-  if(!IDX){const r=await fetch("data/index.json?v="+DATA_V);IDX=r.ok?await r.json():[]}
-  const hit=IDX.find(a=>normId(a.id)===normId(id));
-  return hit?hit.id:id;
+async function loadIdx(){
+  if(IDX)return IDX;
+  const r=await getRes("data/index.json?v="+DATA_V);
+  if(!r.ok)throw new Error("HTTP "+r.status);
+  IDX=await r.json();
+  return IDX;
 }
 async function app(id){
-  const real=await canonicalId(id);
-  if(real!==id){id=real;try{history.replaceState(null,"","#"+id)}catch(e){}}
-  const rs=await fetch("data/"+id+".json?v="+DATA_V);
-  if(!rs.ok){$("#root").innerHTML=`<div class="top"><a class="back" href="../">RoidNet — التطبيقات</a></div><section><div class="note">لا بيانات لهذا التطبيق بعد.</div></section>`;return}
+  let idx;
+  try{idx=await loadIdx()}catch(e){loadFailed("لم تُحمَّل قائمة التطبيقات من الخادم.");return}
+  const hit=idx.find(a=>normId(a.id)===normId(id));
+  if(!hit){notInBatch(id);return}
+  if(hit.id!==id){id=hit.id;try{history.replaceState(null,"","#"+id)}catch(e){}}
+  let rs;
+  try{rs=await getRes("data/"+id+".json?v="+DATA_V)}catch(e){loadFailed("لم تُحمَّل بيانات التطبيق من الخادم.");return}
+  if(!rs.ok){notInBatch(id);return}
   const a=await rs.json();vals.length=0;
   const prop=a.nameProposal?(a.nameProposal.applied?`<div class="note" style="background:#e6f4ea;border-radius:12px;padding:10px 12px;margin:0 0 12px"><b>الاسم مطبَّق</b><div style="margin-top:4px">استُبدل الاسم القديم لأن متجر آبل يحمل السلسلة نفسها، وتحقّق الاسم الجديد في السعودية والولايات المتحدة قبل التطبيق.</div></div>`:`<div class="note" style="background:#fff3cd;border-radius:12px;padding:12px;margin:0 0 12px"><b>اقتراح اسم بديل</b><div style="margin:6px 0 8px">هذا الاسم مستخدم بالفعل في ${esc(a.nameProposal.store)}، فالأقرب أن يُرفض عند الحفظ.</div><div class="l">الاسم المستخدم حاليًا في المتجر</div><div class="v ltr" style="cursor:default">${esc(a.nameProposal.taken)}</div><div class="l" style="margin-top:8px">الاسم المقترح (${a.nameProposal.proposed.length} حرفًا)</div><div class="v ltr" style="cursor:default">${esc(a.nameProposal.proposed)}</div><div style="margin-top:8px">لم يُطبَّق. الاسم في الحقول أدناه كما هو.</div></div>`:"";
   const pkg=a.package||a.bundle||"";
@@ -297,7 +308,7 @@ async function decisionBox(id){
   const ta=box.querySelector("#decnote");
   if(ta)ta.onchange=()=>save({n:ta.value});
 }
-function route(){const h=location.hash.slice(1);if(!h){location.replace("../");return}app(h).catch(e=>{$("#root").textContent="تعذّر التحميل: "+e.message})}
+function route(){const h=location.hash.slice(1);if(!h){location.replace("../");return}app(h).catch(e=>{loadFailed("تعذّر عرض الصفحة: "+(e&&e.message||e))})}
 addEventListener("hashchange",route);route();
 </script>
 </body>
