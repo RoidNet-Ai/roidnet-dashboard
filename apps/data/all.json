@@ -1526,13 +1526,6 @@
   "rest": true
  },
  {
-  "id": "coparenting",
-  "ar": "تقويم الحضانة والمصاريف",
-  "name": "Co-Parent Calendar & Costs",
-  "package": "com.roidnet.coparenting",
-  "rest": true
- },
- {
   "id": "copdbasics",
   "ar": "",
   "name": "copdbasics",
@@ -2209,13 +2202,6 @@
   "ar": "",
   "name": "emeklilikhesap",
   "package": "com.roidnet.emeklilikhesap",
-  "rest": true
- },
- {
-  "id": "emergencybinder",
-  "ar": "ملف العائلة: الوثائق والرغبات",
-  "name": "Family Binder: Documents & Wishes",
-  "package": "com.roidnet.emergencybinder",
   "rest": true
  },
  {
@@ -2954,13 +2940,6 @@
   "rest": true
  },
  {
-  "id": "giftplanner",
-  "ar": "مخطط الهدايا: المناسبات والميزانية",
-  "name": "Gift Planner: Occasions & Budget",
-  "package": "com.roidnet.giftplanner",
-  "rest": true
- },
- {
   "id": "gitskills",
   "ar": "Version control command finder and quiz, EN+AR",
   "name": "gitskills",
@@ -3483,13 +3462,6 @@
   "ar": "Home Upkeep: Monthly Care - a 48-job, twelve-month home maintenance calendar filtered to your home. Flutter, EN+AR.",
   "name": "homeupkeep",
   "package": "com.roidnet.homeupkeep",
-  "rest": true
- },
- {
-  "id": "homevault",
-  "ar": "خزنة المنزل: الجرد والمطالبات",
-  "name": "Home Vault: Inventory & Claims",
-  "package": "com.roidnet.homevault",
   "rest": true
  },
  {
@@ -4589,13 +4561,6 @@
   "ar": "",
   "name": "moving.boxes",
   "package": "com.roidnet.moving.boxes",
-  "rest": true
- },
- {
-  "id": "movingday",
-  "ar": "يوم الانتقال: قائمة وصناديق",
-  "name": "Moving Day: Checklist & Boxes",
-  "package": "com.roidnet.movingday",
   "rest": true
  },
  {
@@ -5915,24 +5880,10 @@
   "rest": true
  },
  {
-  "id": "renewalguard",
-  "ar": "حارس التجديد: الاشتراكات",
-  "name": "Renewal Guard: Subscriptions",
-  "package": "com.roidnet.renewalguard",
-  "rest": true
- },
- {
   "id": "renovationledger",
   "ar": "دفتر الترميم: الميزانية والدفعات",
   "name": "Renovation Ledger: Budget & Payments",
   "package": "com.roidnet.renovationledger",
-  "rest": true
- },
- {
-  "id": "rentledger",
-  "ar": "دفتر الإيجار: سجلات المالك",
-  "name": "Rent Ledger: Landlord Records",
-  "package": "com.roidnet.rentledger",
   "rest": true
  },
  {

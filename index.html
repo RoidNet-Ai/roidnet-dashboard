@@ -46,13 +46,13 @@ dialog::backdrop{background:#0008}.rulesbar{display:flex;align-items:center;gap:
 const PREP=["anxietytoolkit","sleepresetcoach","smallbusinessdeductions","freelancecontracts","toddlerspeech","visualschedule","collage.arabic","pelvicfloortrainer","migrainediary","mileagetracker"];
 const CUR=["securityplusprep","budgetplanner","awscloudpractitioner","travel.packinglist","mealplangrocerylist","islamicquiz","walkingplan","home.cleaning.rotation","photo.pdf.scan","bedtimestories","asvabprep","nclexrn","pmpprep","realestateprep","ielts","satprep"];
 const NEW30=["rentledger","renewalguard","homevault","movingday","renovationledger","emergencybinder","coparenting","petrecords","giftplanner","weddingledger","medicationreminder","ibsdiary","tinnitus","diabeticfootcare","bloodpressurelog","kneerehab","postpartumrecovery","quitsmoking","menopausetracker","couchto5k","gradebook","studyplanner","attendance","lessonplanner","readinglog","vocabnotebook","rubricmaker","flashcardmaker","citation","seatingplan"];
-const G={new:{t:"الثلاثون الجدد",c:"b-new"},done:{t:"منتهي نهائيًا",c:"b-done"},cur:{t:"شغالين عليها حاليًا",c:"b-cur"},prep:{t:"تحضير",c:"b-prep"},rest:{t:"باقي التطبيقات",c:"b-rest"}};
+const G={new:{t:"الجدد",c:"b-new"},done:{t:"منتهي نهائيًا",c:"b-done"},cur:{t:"شغالين عليها حاليًا",c:"b-cur"},prep:{t:"تحضير",c:"b-prep"},rest:{t:"باقي التطبيقات",c:"b-rest"}};
 let apps=[],filter="cur",q="",shown=240;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function grp(a){return NEW30.includes(a.id)?"new":a.rest?"rest":PREP.includes(a.id)?"prep":CUR.includes(a.id)?"cur":"done"}
 function render(){
  const counts={all:apps.length,new:0,done:0,cur:0,prep:0,rest:0};apps.forEach(a=>counts[grp(a)]++);
- document.getElementById("filters").innerHTML=[["new","الثلاثون الجدد"],["cur","شغالين عليها حاليًا"],["prep","تحضير"],["all","الكل"],["done","منتهي نهائيًا"],["rest","باقي التطبيقات"]]
+ document.getElementById("filters").innerHTML=[["new","الجدد"],["cur","شغالين عليها حاليًا"],["prep","تحضير"],["all","الكل"],["done","منتهي نهائيًا"],["rest","باقي التطبيقات"]]
   .map(([k,t])=>`<button class="fbtn ${filter===k?"on":""}" data-f="${k}">${t} <span class="n">${counts[k]}</span></button>`).join("");
  const list=apps.filter(a=>(filter==="all"||grp(a)===filter)&&(!q||(a.ar+" "+a.name+" "+a.package+" "+a.id).toLowerCase().includes(q)));
  document.getElementById("grid").innerHTML=list.map(a=>{const g=G[grp(a)],suf=a.package.replace(/^com\.roidnet\./,"");
@@ -87,5 +87,5 @@ document.getElementById("rulesBtn").onclick=()=>{document.getElementById("rulesD
 document.getElementById("rulesClose").onclick=()=>document.getElementById("rulesDlg").close();
 document.getElementById("rulesEditBtn").onclick=()=>{if(!rulesLoaded)return;const e=document.getElementById("rulesEdit");e.value=document.getElementById("rulesText").textContent;e.hidden=false;document.getElementById("rulesText").hidden=true;document.getElementById("rulesSave").hidden=false};
 document.getElementById("rulesSave").onclick=async()=>{try{await rulesFetch("/api/rules",{method:"PUT",body:JSON.stringify({project:"general",text:document.getElementById("rulesEdit").value})});document.getElementById("rulesText").textContent=document.getElementById("rulesEdit").value;document.getElementById("rulesText").hidden=false;document.getElementById("rulesEdit").hidden=true;document.getElementById("rulesSave").hidden=true}catch(e){alert("تعذر حفظ القواعد")}};
-Promise.all(["apps/data/index.json","apps/data/all.json"].map(u=>fetch(u+"?t="+Date.now()).then(r=>r.json()))).then(([a,b])=>{apps=a.concat(b);render()});
+Promise.all(["apps/data/index.json","apps/data/all.json"].map(u=>fetch(u+"?t="+Date.now()).then(r=>r.json()))).then(([a,b])=>{const seen=new Set();apps=a.concat(b).filter(x=>{const k=x.id||x.package||x.name;if(seen.has(k))return false;seen.add(k);return true});render()});
 </script></body></html>
