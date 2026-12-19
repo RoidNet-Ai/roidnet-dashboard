@@ -1,0 +1,68 @@
+{
+ "id": "lessonplanner",
+ "name": "Lesson Planner: Teacher",
+ "ar": "مخطط الدروس للمعلم",
+ "storeTitle": "Lesson Planner: Teacher",
+ "package": "com.roidnet.lessonplanner",
+ "bundle": "com.roidnet.lessonplanner",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Education",
+ "appleCat": "Education",
+ "tags": "Education,Productivity,Teaching,Utilities",
+ "short": "Plan a unit as lessons with objectives, standards and resources, then export it.",
+ "listing": {
+  "play": {
+   "title_en": "Lesson Planner: Teacher",
+   "short_en": "Plan a unit as lessons with objectives, standards and resources, then export it.",
+   "full_en": "Lesson Planner keeps a unit as a list of lessons, each with what it is for.\n\n✅ A unit as lessons, each with an objective\n✅ The standard it covers, the homework and the resources with the lesson\n✅ A week view that shows what you teach next\n✅ An export an administrator can read\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "مخطط الدروس للمعلم",
+   "short_ar": "خطط وحدة كدروس بأهداف ومعايير وموارد، ثم صدّرها.",
+   "full_ar": "مخطط الدروس يحفظ الوحدة قائمة دروس، ولكل درس هدفه.\n\n✅ وحدة كقائمة دروس، لكل درس هدف\n✅ المعيار الذي يغطيه، والواجب، والموارد مع الدرس\n✅ عرض أسبوعي يريك ما تدرّسه تاليًا\n✅ تصدير يقرأه المسؤول الإداري\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Education,Productivity,Teaching,Utilities"
+  },
+  "apple": {
+   "name_en": "Lesson Planner: Teacher",
+   "sub_en": "Units, lessons, objectives",
+   "kw_en": "lesson,planner,teacher,unit,curriculum,objectives,standards,class,school",
+   "desc_en": "Lesson Planner keeps a unit as a list of lessons, each with what it is for.\n\n✅ A unit as lessons, each with an objective\n✅ The standard it covers, the homework and the resources with the lesson\n✅ A week view that shows what you teach next\n✅ An export an administrator can read\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "مخطط الدروس للمعلم",
+   "sub_ar": "وحدات ودروس وأهداف",
+   "kw_ar": "درس,تخطيط,معلم,وحدة,منهج,أهداف,معايير,صف,مدرسة",
+   "desc_ar": "مخطط الدروس يحفظ الوحدة قائمة دروس، ولكل درس هدفه.\n\n✅ وحدة كقائمة دروس، لكل درس هدف\n✅ المعيار الذي يغطيه، والواجب، والموارد مع الدرس\n✅ عرض أسبوعي يريك ما تدرّسه تاليًا\n✅ تصدير يقرأه المسؤول الإداري\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلان الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "الـ SDK موجود في التطبيق والوحدات تُحقن وقت البناء؛ لا وحدة اليوم فلا يطلب إعلانًا في هذه النسخة."
+ }
+}

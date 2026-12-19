@@ -1,0 +1,68 @@
+{
+ "id": "vocabnotebook",
+ "name": "Vocabulary Notebook: Words",
+ "ar": "دفتر المفردات: كلمات",
+ "storeTitle": "Vocabulary Notebook: Words",
+ "package": "com.roidnet.vocabnotebook",
+ "bundle": "com.roidnet.vocabnotebook",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Education",
+ "appleCat": "Education",
+ "tags": "Education,Productivity,Study,Books",
+ "short": "Each word with its meaning and sentence, weakest word first.",
+ "listing": {
+  "play": {
+   "title_en": "Vocabulary Notebook: Words",
+   "short_en": "Each word with its meaning and sentence, weakest word first.",
+   "full_en": "Vocabulary Notebook holds the words you meet, with enough context to remember them.\n\n✅ A word, its meaning, and the sentence you found it in\n✅ A card screen that shows the weakest word first\n✅ The meaning stays hidden until you ask for it\n✅ Rating a word moves its strength\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "دفتر المفردات: كلمات",
+   "short_ar": "كل كلمة جديدة بمعناها وجملتها، ثم بطاقات تعرض الأضعف أولًا.",
+   "full_ar": "دفتر المفردات يحفظ الكلمات التي تصادفها، مع سياق يكفي لتذكرها.\n\n✅ كلمة ومعناها والجملة التي رأيتها فيها\n✅ شاشة بطاقة تعرض الكلمة الأضعف أولًا\n✅ المعنى مخفي حتى تطلبه\n✅ تقييمك للكلمة يحرك قوتها\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Education,Productivity,Study,Books"
+  },
+  "apple": {
+   "name_en": "Vocabulary Notebook: Words",
+   "sub_en": "Meaning and sentence cards",
+   "kw_en": "vocabulary,words,notebook,learn,language,flashcards,meaning,study,english",
+   "desc_en": "Vocabulary Notebook holds the words you meet, with enough context to remember them.\n\n✅ A word, its meaning, and the sentence you found it in\n✅ A card screen that shows the weakest word first\n✅ The meaning stays hidden until you ask for it\n✅ Rating a word moves its strength\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "دفتر المفردات: كلمات",
+   "sub_ar": "معنى وجملة وبطاقة للأضعف",
+   "kw_ar": "مفردات,كلمات,دفتر,تعلم,لغة,بطاقات,معنى,دراسة,انجليزي",
+   "desc_ar": "دفتر المفردات يحفظ الكلمات التي تصادفها، مع سياق يكفي لتذكرها.\n\n✅ كلمة ومعناها والجملة التي رأيتها فيها\n✅ شاشة بطاقة تعرض الكلمة الأضعف أولًا\n✅ المعنى مخفي حتى تطلبه\n✅ تقييمك للكلمة يحرك قوتها\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "13+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلان الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "الـ SDK موجود في التطبيق والوحدات تُحقن وقت البناء؛ لا وحدة اليوم فلا يطلب إعلانًا في هذه النسخة."
+ }
+}

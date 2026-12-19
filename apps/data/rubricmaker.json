@@ -1,0 +1,68 @@
+{
+ "id": "rubricmaker",
+ "name": "Rubric Maker: Marking Grid",
+ "ar": "صانع سلّم التقييم",
+ "storeTitle": "Rubric Maker: Marking Grid",
+ "package": "com.roidnet.rubricmaker",
+ "bundle": "com.roidnet.rubricmaker",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Education",
+ "appleCat": "Education",
+ "tags": "Education,Productivity,Teaching,Business",
+ "short": "Criteria with weights, four bands, and a weighted total you can defend.",
+ "listing": {
+  "play": {
+   "title_en": "Rubric Maker: Marking Grid",
+   "short_en": "Criteria with weights, four bands, and a weighted total you can defend.",
+   "full_en": "Rubric Maker writes the grid once and marks on it.\n\n✅ Criteria, each with a weight\n✅ Four bands with the descriptions you write\n✅ A weighted total, so a mark is explained rather than announced\n✅ An export for students and for the file\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "صانع سلّم التقييم",
+   "short_ar": "معايير بأوزان وأربع فئات ومجموع موزون تدافع عنه.",
+   "full_ar": "صانع سلّم التقييم يكتب الشبكة مرة ويصحح عليها.\n\n✅ معايير، ولكل معيار وزنه\n✅ أربع فئات بأوصاف تكتبها أنت\n✅ مجموع موزون، فتُشرح العلامة لا تُعلن\n✅ تصدير للطلاب وللملف\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Education,Productivity,Teaching,Business"
+  },
+  "apple": {
+   "name_en": "Rubric Maker: Marking Grid",
+   "sub_en": "Criteria, bands, total",
+   "kw_en": "rubric,marking,grading,teacher,criteria,assessment,grid,students,school",
+   "desc_en": "Rubric Maker writes the grid once and marks on it.\n\n✅ Criteria, each with a weight\n✅ Four bands with the descriptions you write\n✅ A weighted total, so a mark is explained rather than announced\n✅ An export for students and for the file\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "صانع سلّم التقييم",
+   "sub_ar": "معايير وفئات ومجموع موزون",
+   "kw_ar": "تقييم,معايير,تصحيح,معلم,فئات,شبكة,طلاب,مدرسة,درجات",
+   "desc_ar": "صانع سلّم التقييم يكتب الشبكة مرة ويصحح عليها.\n\n✅ معايير، ولكل معيار وزنه\n✅ أربع فئات بأوصاف تكتبها أنت\n✅ مجموع موزون، فتُشرح العلامة لا تُعلن\n✅ تصدير للطلاب وللملف\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلان الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "الـ SDK موجود في التطبيق والوحدات تُحقن وقت البناء؛ لا وحدة اليوم فلا يطلب إعلانًا في هذه النسخة."
+ }
+}

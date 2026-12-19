@@ -1,0 +1,68 @@
+{
+ "id": "readinglog",
+ "name": "Reading Log: Books & Pages",
+ "ar": "سجل القراءة: كتب وصفحات",
+ "storeTitle": "Reading Log: Books & Pages",
+ "package": "com.roidnet.readinglog",
+ "bundle": "com.roidnet.readinglog",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Education",
+ "appleCat": "Books",
+ "tags": "Education,Books,Productivity,Lifestyle",
+ "short": "Every book, the pages read, and the daily pace needed to finish on your date.",
+ "listing": {
+  "play": {
+   "title_en": "Reading Log: Books & Pages",
+   "short_en": "Every book, the pages read, and the daily pace needed to finish on your date.",
+   "full_en": "Reading Log keeps each book with its page count and how far you have read.\n\n✅ Every book, its pages, and where you are in it\n✅ The pages a day needed to finish by your date\n✅ A shelf of progress, for you or for a class challenge\n✅ No social network, no account, no server\n✅ Offline, English and Arabic\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "سجل القراءة: كتب وصفحات",
+   "short_ar": "كل كتاب وما قرأت منه، والسرعة اليومية اللازمة لتنهيه في تاريخك.",
+   "full_ar": "سجل القراءة يحفظ كل كتاب بعدد صفحاته وما قرأت منه.\n\n✅ كل كتاب وصفحاته وموضعك فيه\n✅ الصفحات اليومية اللازمة لتنهيه بتاريخك\n✅ رف تقدم، لك أو لتحدي صف\n✅ دون شبكة اجتماعية، ودون حساب، ودون خادم\n✅ دون إنترنت، بالعربية والإنجليزية\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Education,Books,Productivity,Lifestyle"
+  },
+  "apple": {
+   "name_en": "Reading Log: Books & Pages",
+   "sub_en": "Pages read and pace to finish",
+   "kw_en": "reading,book,log,tracker,pages,reader,challenge,library,progress",
+   "desc_en": "Reading Log keeps each book with its page count and how far you have read.\n\n✅ Every book, its pages, and where you are in it\n✅ The pages a day needed to finish by your date\n✅ A shelf of progress, for you or for a class challenge\n✅ No social network, no account, no server\n✅ Offline, English and Arabic\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "سجل القراءة: كتب وصفحات",
+   "sub_ar": "صفحات مقروءة وسرعة إتمام",
+   "kw_ar": "قراءة,كتاب,سجل,صفحات,قارئ,تحدي,مكتبة,تقدم,متابعة",
+   "desc_ar": "سجل القراءة يحفظ كل كتاب بعدد صفحاته وما قرأت منه.\n\n✅ كل كتاب وصفحاته وموضعك فيه\n✅ الصفحات اليومية اللازمة لتنهيه بتاريخك\n✅ رف تقدم، لك أو لتحدي صف\n✅ دون شبكة اجتماعية، ودون حساب، ودون خادم\n✅ دون إنترنت، بالعربية والإنجليزية\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "13+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلان الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "الـ SDK موجود في التطبيق والوحدات تُحقن وقت البناء؛ لا وحدة اليوم فلا يطلب إعلانًا في هذه النسخة."
+ }
+}

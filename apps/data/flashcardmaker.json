@@ -1,0 +1,68 @@
+{
+ "id": "flashcardmaker",
+ "name": "Flashcard Maker: Deck Builder",
+ "ar": "صانع البطاقات: بناء المجموعات",
+ "storeTitle": "Flashcard Maker: Deck Builder",
+ "package": "com.roidnet.flashcardmaker",
+ "bundle": "com.roidnet.flashcardmaker",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Education",
+ "appleCat": "Education",
+ "tags": "Education,Productivity,Study,Utilities",
+ "short": "Build a deck, set when each card comes back, and export it to study offline.",
+ "listing": {
+  "play": {
+   "title_en": "Flashcard Maker: Deck Builder",
+   "short_en": "Build a deck, set when each card comes back, and export it to study offline.",
+   "full_en": "Flashcard Maker is for the student who makes their own cards.\n\n✅ A card's front and back, in a deck\n✅ A next review date on each card, and a stack that shows what is due\n✅ An export as a printable sheet or a file for another device\n✅ No account, no server, no analytics\n✅ Offline, English and Arabic\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "صانع البطاقات: بناء المجموعات",
+   "short_ar": "ابنِ مجموعة، وحدد متى تعود كل بطاقة، وصدّرها للمراجعة دون إنترنت.",
+   "full_ar": "صانع البطاقات للطالب الذي يصنع بطاقاته بنفسه.\n\n✅ وجه البطاقة وظهرها داخل مجموعة\n✅ موعد مراجعة قادم لكل بطاقة، ورصة تعرض المستحق\n✅ تصدير ورقة للطباعة أو ملفًا لجهاز آخر\n✅ دون حساب، ودون خادم، ودون تحليلات\n✅ دون إنترنت، بالعربية والإنجليزية\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Education,Productivity,Study,Utilities"
+  },
+  "apple": {
+   "name_en": "Flashcard Maker: Deck Builder",
+   "sub_en": "Cards, next review, export",
+   "kw_en": "flashcards,deck,study,cards,review,memory,learn,exam,notes",
+   "desc_en": "Flashcard Maker is for the student who makes their own cards.\n\n✅ A card's front and back, in a deck\n✅ A next review date on each card, and a stack that shows what is due\n✅ An export as a printable sheet or a file for another device\n✅ No account, no server, no analytics\n✅ Offline, English and Arabic\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "صانع البطاقات: بناء المجموعات",
+   "sub_ar": "بطاقات ومراجعة وتصدير",
+   "kw_ar": "بطاقات,مجموعة,دراسة,مراجعة,حفظ,تعلم,امتحان,ملاحظات,ذاكرة",
+   "desc_ar": "صانع البطاقات للطالب الذي يصنع بطاقاته بنفسه.\n\n✅ وجه البطاقة وظهرها داخل مجموعة\n✅ موعد مراجعة قادم لكل بطاقة، ورصة تعرض المستحق\n✅ تصدير ورقة للطباعة أو ملفًا لجهاز آخر\n✅ دون حساب، ودون خادم، ودون تحليلات\n✅ دون إنترنت، بالعربية والإنجليزية\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "13+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلان الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "الـ SDK موجود في التطبيق والوحدات تُحقن وقت البناء؛ لا وحدة اليوم فلا يطلب إعلانًا في هذه النسخة."
+ }
+}

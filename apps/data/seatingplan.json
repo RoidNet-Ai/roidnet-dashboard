@@ -1,0 +1,68 @@
+{
+ "id": "seatingplan",
+ "name": "Seating Plan: Classroom",
+ "ar": "خطة الجلوس: الفصل",
+ "storeTitle": "Seating Plan: Classroom",
+ "package": "com.roidnet.seatingplan",
+ "bundle": "com.roidnet.seatingplan",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Education",
+ "appleCat": "Education",
+ "tags": "Education,Productivity,Teaching,Utilities",
+ "short": "Seat the class on a grid and get warned before a keep-apart pair sits together.",
+ "listing": {
+  "play": {
+   "title_en": "Seating Plan: Classroom",
+   "short_en": "Seat the class on a grid and get warned before a keep-apart pair sits together.",
+   "full_en": "Seating Plan builds the room once, then seats the class.\n\n✅ A grid for the room, with desks you place\n✅ Warnings when a keep-apart pair ends up side by side\n✅ Warnings when a student who needs the front is put at the back\n✅ Export the plan as a sheet or a document\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "خطة الجلوس: الفصل",
+   "short_ar": "اجلس الفصل على شبكة، ونبّهك قبل أن يجلس ثنائي ممنوع متجاورين.",
+   "full_ar": "خطة الجلوس تبني الغرفة مرة ثم تجلس الفصل.\n\n✅ شبكة للغرفة بمقاعد تضعها\n✅ تنبيه عندما يجلس ثنائي ممنوع متجاورين\n✅ تنبيه عندما يوضع طالب يحتاج الصف الأول في الخلف\n✅ تصدير الخطة ورقة أو مستندًا\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Education,Productivity,Teaching,Utilities"
+  },
+  "apple": {
+   "name_en": "Seating Plan: Classroom",
+   "sub_en": "Desks, keep-apart warnings",
+   "kw_en": "seating,classroom,plan,teacher,desks,students,chart,school,layout",
+   "desc_en": "Seating Plan builds the room once, then seats the class.\n\n✅ A grid for the room, with desks you place\n✅ Warnings when a keep-apart pair ends up side by side\n✅ Warnings when a student who needs the front is put at the back\n✅ Export the plan as a sheet or a document\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "خطة الجلوس: الفصل",
+   "sub_ar": "مقاعد وثنائيات ممنوعة وتنبيهات",
+   "kw_ar": "جلوس,فصل,مقاعد,معلم,طلاب,مخطط,مدرسة,ترتيب,تنبيه",
+   "desc_ar": "خطة الجلوس تبني الغرفة مرة ثم تجلس الفصل.\n\n✅ شبكة للغرفة بمقاعد تضعها\n✅ تنبيه عندما يجلس ثنائي ممنوع متجاورين\n✅ تنبيه عندما يوضع طالب يحتاج الصف الأول في الخلف\n✅ تصدير الخطة ورقة أو مستندًا\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلان الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "الـ SDK موجود في التطبيق والوحدات تُحقن وقت البناء؛ لا وحدة اليوم فلا يطلب إعلانًا في هذه النسخة."
+ }
+}

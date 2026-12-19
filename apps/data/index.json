@@ -555,5 +555,95 @@
   "version": "1.0.0+1",
   "icon": "",
   "current": false
+ },
+ {
+  "id": "gradebook",
+  "ar": "دفتر الدرجات للمعلم",
+  "name": "Gradebook: Teacher Grades",
+  "package": "com.roidnet.gradebook",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "studyplanner",
+  "ar": "مخطط الدراسة: جدول الامتحانات",
+  "name": "Study Planner: Exam Timetable",
+  "package": "com.roidnet.studyplanner",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "attendance",
+  "ar": "سجل الحضور للمعلم",
+  "name": "Attendance Tracker: Teacher",
+  "package": "com.roidnet.attendance",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "lessonplanner",
+  "ar": "مخطط الدروس للمعلم",
+  "name": "Lesson Planner: Teacher",
+  "package": "com.roidnet.lessonplanner",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "readinglog",
+  "ar": "سجل القراءة: كتب وصفحات",
+  "name": "Reading Log: Books & Pages",
+  "package": "com.roidnet.readinglog",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "vocabnotebook",
+  "ar": "دفتر المفردات: كلمات",
+  "name": "Vocabulary Notebook: Words",
+  "package": "com.roidnet.vocabnotebook",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "rubricmaker",
+  "ar": "صانع سلّم التقييم",
+  "name": "Rubric Maker: Marking Grid",
+  "package": "com.roidnet.rubricmaker",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "flashcardmaker",
+  "ar": "صانع البطاقات: بناء المجموعات",
+  "name": "Flashcard Maker: Deck Builder",
+  "package": "com.roidnet.flashcardmaker",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "citation",
+  "ar": "منشئ المراجع: خمسة أنماط",
+  "name": "Citation Builder: Five Styles",
+  "package": "com.roidnet.citation",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "seatingplan",
+  "ar": "خطة الجلوس: الفصل",
+  "name": "Seating Plan: Classroom",
+  "package": "com.roidnet.seatingplan",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false
  }
 ]

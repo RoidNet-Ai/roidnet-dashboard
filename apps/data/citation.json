@@ -1,0 +1,68 @@
+{
+ "id": "citation",
+ "name": "Citation Builder: Five Styles",
+ "ar": "منشئ المراجع: خمسة أنماط",
+ "storeTitle": "Citation Builder: Five Styles",
+ "package": "com.roidnet.citation",
+ "bundle": "com.roidnet.citation",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Education",
+ "appleCat": "Productivity",
+ "tags": "Education,Productivity,Writing,Books",
+ "short": "Type the source once, read it in five styles, and copy the whole list in a tap.",
+ "listing": {
+  "play": {
+   "title_en": "Citation Builder: Five Styles",
+   "short_en": "Type the source once, read it in five styles, and copy the whole list in a tap.",
+   "full_en": "Citation Builder holds the sources of a paper as records: author, year, title, type, publisher, journal, pages, URL and the date you accessed it.\n\n✅ One record per source, entered once\n✅ The same record shown in five styles\n✅ The whole list copies in one tap\n✅ A short guide to how each style orders a reference\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "منشئ المراجع: خمسة أنماط",
+   "short_ar": "اكتب المصدر مرة، واقرأه بخمسة أنماط، وانسخ القائمة كلها بلمسة.",
+   "full_ar": "منشئ المراجع يحفظ مصادر البحث سجلات: المؤلف والسنة والعنوان والنوع والناشر والدورية والصفحات والرابط وتاريخ الوصول.\n\n✅ سجل لكل مصدر يُدخل مرة واحدة\n✅ السجل نفسه معروضًا بخمسة أنماط\n✅ القائمة كلها تُنسخ بلمسة\n✅ دليل قصير لترتيب كل نمط\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Education,Productivity,Writing,Books"
+  },
+  "apple": {
+   "name_en": "Citation Builder: Five Styles",
+   "sub_en": "One source, five styles",
+   "kw_en": "citation,bibliography,reference,apa,mla,chicago,harvard,student,paper",
+   "desc_en": "Citation Builder holds the sources of a paper as records: author, year, title, type, publisher, journal, pages, URL and the date you accessed it.\n\n✅ One record per source, entered once\n✅ The same record shown in five styles\n✅ The whole list copies in one tap\n✅ A short guide to how each style orders a reference\n✅ Offline, English and Arabic, no account\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "منشئ المراجع: خمسة أنماط",
+   "sub_ar": "مصدر واحد بخمسة أنماط",
+   "kw_ar": "مراجع,توثيق,مصادر,بحث,جامعة,طالب,قائمة,نمط,ورقة",
+   "desc_ar": "منشئ المراجع يحفظ مصادر البحث سجلات: المؤلف والسنة والعنوان والنوع والناشر والدورية والصفحات والرابط وتاريخ الوصول.\n\n✅ سجل لكل مصدر يُدخل مرة واحدة\n✅ السجل نفسه معروضًا بخمسة أنماط\n✅ القائمة كلها تُنسخ بلمسة\n✅ دليل قصير لترتيب كل نمط\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "13+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلان الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "الـ SDK موجود في التطبيق والوحدات تُحقن وقت البناء؛ لا وحدة اليوم فلا يطلب إعلانًا في هذه النسخة."
+ }
+}

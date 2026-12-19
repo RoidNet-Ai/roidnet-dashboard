@@ -1,0 +1,68 @@
+{
+ "id": "gradebook",
+ "name": "Gradebook: Teacher Grades",
+ "ar": "دفتر الدرجات للمعلم",
+ "storeTitle": "Gradebook: Teacher Grades",
+ "package": "com.roidnet.gradebook",
+ "bundle": "com.roidnet.gradebook",
+ "version": "1.0.0+1",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "playType": "App",
+ "playCat": "Education",
+ "appleCat": "Education",
+ "tags": "Education,Productivity,Teaching,Business",
+ "short": "Students, assignments and weighted grades, with a class average and an export.",
+ "listing": {
+  "play": {
+   "title_en": "Gradebook: Teacher Grades",
+   "short_en": "Students, assignments and weighted grades, with a class average and an export.",
+   "full_en": "Gradebook records a score against a student and an assignment, weights each assignment by category, and turns the records into numbers you can defend.\n\n✅ Students and assignments, with a weight per category\n✅ A weighted average per student and a class average\n✅ An export for the school office\n✅ Built for the teacher with five classes and a spreadsheet\n✅ Offline, English and Arabic, no account, no student logins\n\nFor support and inquiries: info@roidnet.com",
+   "title_ar": "دفتر الدرجات للمعلم",
+   "short_ar": "طلاب وواجبات ودرجات موزونة، مع متوسط للصف وتصدير.",
+   "full_ar": "دفتر الدرجات يسجّل علامة لكل طالب وواجب، ويوزن كل واجب بفئته، ويحوّل السجلات إلى أرقام تدافع عنها.\n\n✅ طلاب وواجبات، ووزن لكل فئة\n✅ متوسط موزون لكل طالب ومتوسط للصف\n✅ تصدير لمكتب المدرسة\n✅ مصنوع للمعلم الذي عنده خمسة صفوف وجدول بيانات\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب أو دخول للطلاب\n\nللدعم والاستفسارات: info@roidnet.com",
+   "tags": "Education,Productivity,Teaching,Business"
+  },
+  "apple": {
+   "name_en": "Gradebook: Teacher Grades",
+   "sub_en": "Students, weights, averages",
+   "kw_en": "gradebook,teacher,grades,students,class,weighted,average,marks,school",
+   "desc_en": "Gradebook records a score against a student and an assignment, weights each assignment by category, and turns the records into numbers you can defend.\n\n✅ Students and assignments, with a weight per category\n✅ A weighted average per student and a class average\n✅ An export for the school office\n✅ Built for the teacher with five classes and a spreadsheet\n✅ Offline, English and Arabic, no account, no student logins\n\nFor support and inquiries: info@roidnet.com",
+   "name_ar": "دفتر الدرجات للمعلم",
+   "sub_ar": "طلاب وأوزان ومتوسطات",
+   "kw_ar": "درجات,معلم,طلاب,صف,أوزان,متوسط,علامات,مدرسة,دفتر",
+   "desc_ar": "دفتر الدرجات يسجّل علامة لكل طالب وواجب، ويوزن كل واجب بفئته، ويحوّل السجلات إلى أرقام تدافع عنها.\n\n✅ طلاب وواجبات، ووزن لكل فئة\n✅ متوسط موزون لكل طالب ومتوسط للصف\n✅ تصدير لمكتب المدرسة\n✅ مصنوع للمعلم الذي عنده خمسة صفوف وجدول بيانات\n✅ دون إنترنت، بالعربية والإنجليزية، ودون حساب أو دخول للطلاب\n\nللدعم والاستفسارات: info@roidnet.com"
+  }
+ },
+ "forms": {
+  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob). ملاحظة: الوحدات تُحقن وقت البناء؛ النسخة الحالية بلا وحدة فلا تطلب إعلانًا.",
+  "audience": "18+",
+  "rating": [
+   "العنف: لا",
+   "المحتوى الجنسي: لا",
+   "اللغة: لا",
+   "المواد الخاضعة للرقابة: لا",
+   "المقامرة: لا",
+   "محتوى المستخدمين: لا",
+   "تفاعل اجتماعي: لا",
+   "مشاركة الموقع: لا",
+   "إعلانات: نعم",
+   "مشتريات داخل التطبيق: نعم"
+  ],
+  "data": [
+   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
+   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
+   "التشفير أثناء النقل: نعم",
+   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "الإفصاح البارز: غير مطلوب",
+   "مراجعة أمنية مستقلة: لا",
+   "موجّه للأطفال: لا"
+  ],
+  "apple": [
+   "البيانات المرتبطة بك: معرّفات الجهاز (إعلان الطرف الثالث)، المشتريات",
+   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
+  ],
+  "note": "الـ SDK موجود في التطبيق والوحدات تُحقن وقت البناء؛ لا وحدة اليوم فلا يطلب إعلانًا في هذه النسخة."
+ }
+}
