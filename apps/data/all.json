@@ -1,5 +1,12 @@
 [
  {
+  "id": "RoidNet-Agent-Rule",
+  "ar": "Builder status and standing rules (agent-maintained)",
+  "name": "RoidNet-Agent-Rule",
+  "package": "com.roidnet.RoidNet-Agent-Rule",
+  "rest": true
+ },
+ {
   "id": "a1ccalc",
   "ar": "",
   "name": "a1ccalc",
@@ -343,6 +350,13 @@
   "rest": true
  },
  {
+  "id": "attendance",
+  "ar": "سجل الحضور للمعلم",
+  "name": "Attendance Tracker: Teacher",
+  "package": "com.roidnet.attendance",
+  "rest": true
+ },
+ {
   "id": "attic.vent",
   "ar": "",
   "name": "attic.vent",
@@ -634,6 +648,13 @@
   "ar": "",
   "name": "bloodpressurebasics",
   "package": "com.roidnet.bloodpressurebasics",
+  "rest": true
+ },
+ {
+  "id": "bloodpressurelog",
+  "ar": "سجل ضغط الدم",
+  "name": "Blood Pressure Log",
+  "package": "com.roidnet.bloodpressurelog",
   "rest": true
  },
  {
@@ -1183,6 +1204,13 @@
   "rest": true
  },
  {
+  "id": "citation",
+  "ar": "منشئ المراجع: خمسة أنماط",
+  "name": "Citation Builder: Five Styles",
+  "package": "com.roidnet.citation",
+  "rest": true
+ },
+ {
   "id": "ckadprep",
   "ar": "CKAD exam prep: 50 original questions from the official CNCF curriculum v1.37, pod-fit estimator, offline, EN+AR.",
   "name": "ckadprep",
@@ -1498,6 +1526,13 @@
   "rest": true
  },
  {
+  "id": "coparenting",
+  "ar": "تقويم الحضانة والمصاريف",
+  "name": "Co-Parent Calendar & Costs",
+  "package": "com.roidnet.coparenting",
+  "rest": true
+ },
+ {
   "id": "copdbasics",
   "ar": "",
   "name": "copdbasics",
@@ -1523,6 +1558,13 @@
   "ar": "",
   "name": "cosmetologyprep",
   "package": "com.roidnet.cosmetologyprep",
+  "rest": true
+ },
+ {
+  "id": "couchto5k",
+  "ar": "خطة من الأريكة إلى خمسة كيلومترات",
+  "name": "Couch to 5K Plan",
+  "package": "com.roidnet.couchto5k",
   "rest": true
  },
  {
@@ -1855,6 +1897,13 @@
   "rest": true
  },
  {
+  "id": "diabeticfootcare",
+  "ar": "فحص قدم السكري",
+  "name": "Diabetic Foot Check",
+  "package": "com.roidnet.diabeticfootcare",
+  "rest": true
+ },
+ {
   "id": "dieselcourse",
   "ar": "Auto and Engine Skills - bilingual quiz app",
   "name": "dieselcourse",
@@ -2160,6 +2209,13 @@
   "ar": "",
   "name": "emeklilikhesap",
   "package": "com.roidnet.emeklilikhesap",
+  "rest": true
+ },
+ {
+  "id": "emergencybinder",
+  "ar": "ملف العائلة: الوثائق والرغبات",
+  "name": "Family Binder: Documents & Wishes",
+  "package": "com.roidnet.emergencybinder",
   "rest": true
  },
  {
@@ -2576,6 +2632,13 @@
   "rest": true
  },
  {
+  "id": "flashcardmaker",
+  "ar": "صانع البطاقات: بناء المجموعات",
+  "name": "Flashcard Maker: Deck Builder",
+  "package": "com.roidnet.flashcardmaker",
+  "rest": true
+ },
+ {
   "id": "floodzone",
   "ar": "Flood Zone Guide (FEMA zones explained, static)",
   "name": "floodzone",
@@ -2891,6 +2954,13 @@
   "rest": true
  },
  {
+  "id": "giftplanner",
+  "ar": "مخطط الهدايا: المناسبات والميزانية",
+  "name": "Gift Planner: Occasions & Budget",
+  "package": "com.roidnet.giftplanner",
+  "rest": true
+ },
+ {
   "id": "gitskills",
   "ar": "Version control command finder and quiz, EN+AR",
   "name": "gitskills",
@@ -2958,6 +3028,13 @@
   "ar": "GPA and grade calculator with semester planner and target-GPA tool (EN/AR/TR)",
   "name": "gpa.calculator",
   "package": "com.roidnet.gpa.calculator",
+  "rest": true
+ },
+ {
+  "id": "gradebook",
+  "ar": "دفتر الدرجات للمعلم",
+  "name": "Gradebook: Teacher Grades",
+  "package": "com.roidnet.gradebook",
   "rest": true
  },
  {
@@ -3409,6 +3486,13 @@
   "rest": true
  },
  {
+  "id": "homevault",
+  "ar": "خزنة المنزل: الجرد والمطالبات",
+  "name": "Home Vault: Inventory & Claims",
+  "package": "com.roidnet.homevault",
+  "rest": true
+ },
+ {
   "id": "homewiring",
   "ar": "",
   "name": "homewiring",
@@ -3511,6 +3595,13 @@
   "ar": "",
   "name": "ibpsprep",
   "package": "com.roidnet.ibpsprep",
+  "rest": true
+ },
+ {
+  "id": "ibsdiary",
+  "ar": "سجل القولون العصبي والطعام",
+  "name": "IBS Food & Symptom Diary",
+  "package": "com.roidnet.ibsdiary",
   "rest": true
  },
  {
@@ -3857,6 +3948,13 @@
   "rest": true
  },
  {
+  "id": "kneerehab",
+  "ar": "خطة تأهيل الركبة والورك",
+  "name": "Knee & Hip Rehab Plan",
+  "package": "com.roidnet.kneerehab",
+  "rest": true
+ },
+ {
   "id": "knitting",
   "ar": "",
   "name": "knitting",
@@ -4022,6 +4120,13 @@
   "ar": "Thin lens image distance calculator with EN+AR lessons",
   "name": "lenscalc",
   "package": "com.roidnet.lenscalc",
+  "rest": true
+ },
+ {
+  "id": "lessonplanner",
+  "ar": "مخطط الدروس للمعلم",
+  "name": "Lesson Planner: Teacher",
+  "package": "com.roidnet.lessonplanner",
   "rest": true
  },
  {
@@ -4263,6 +4368,13 @@
   "rest": true
  },
  {
+  "id": "medicationreminder",
+  "ar": "تذكير الدواء وسجل الجرعات",
+  "name": "Med Reminder & Pill Log",
+  "package": "com.roidnet.medicationreminder",
+  "rest": true
+ },
+ {
   "id": "medinterpreter",
   "ar": "Healthcare Interpreter Ethics Basics: EN/AR education app",
   "name": "medinterpreter",
@@ -4323,6 +4435,13 @@
   "ar": "",
   "name": "meningococcalbasics",
   "package": "com.roidnet.meningococcalbasics",
+  "rest": true
+ },
+ {
+  "id": "menopausetracker",
+  "ar": "سجل أعراض سن اليأس",
+  "name": "Menopause Symptom Tracker",
+  "package": "com.roidnet.menopausetracker",
   "rest": true
  },
  {
@@ -4470,6 +4589,13 @@
   "ar": "",
   "name": "moving.boxes",
   "package": "com.roidnet.moving.boxes",
+  "rest": true
+ },
+ {
+  "id": "movingday",
+  "ar": "يوم الانتقال: قائمة وصناديق",
+  "name": "Moving Day: Checklist & Boxes",
+  "package": "com.roidnet.movingday",
   "rest": true
  },
  {
@@ -5047,6 +5173,13 @@
   "rest": true
  },
  {
+  "id": "petrecords",
+  "ar": "سجل الحيوان: الصحة والتكاليف",
+  "name": "Pet Records: Health & Costs",
+  "package": "com.roidnet.petrecords",
+  "rest": true
+ },
+ {
   "id": "pettravel",
   "ar": "",
   "name": "pettravel",
@@ -5296,6 +5429,13 @@
   "ar": "USPS Postal Exam 474 (VEA) prep (Flutter, EN+AR)",
   "name": "postalexam474",
   "package": "com.roidnet.postalexam474",
+  "rest": true
+ },
+ {
+  "id": "postpartumrecovery",
+  "ar": "خطة التعافي بعد الولادة",
+  "name": "Postpartum Recovery Plan",
+  "package": "com.roidnet.postpartumrecovery",
   "rest": true
  },
  {
@@ -5593,6 +5733,13 @@
   "rest": true
  },
  {
+  "id": "quitsmoking",
+  "ar": "خطة الإقلاع عن التدخين",
+  "name": "Quit Smoking Plan",
+  "package": "com.roidnet.quitsmoking",
+  "rest": true
+ },
+ {
   "id": "rabiesbasics",
   "ar": "",
   "name": "rabiesbasics",
@@ -5705,6 +5852,13 @@
   "rest": true
  },
  {
+  "id": "readinglog",
+  "ar": "سجل القراءة: كتب وصفحات",
+  "name": "Reading Log: Books & Pages",
+  "package": "com.roidnet.readinglog",
+  "rest": true
+ },
+ {
   "id": "readingtimeplanner",
   "ar": "Minutes, pages and sessions from a word count, EN+AR course",
   "name": "readingtimeplanner",
@@ -5758,6 +5912,27 @@
   "ar": "Regex tester and practice quiz, EN+AR",
   "name": "regexlab",
   "package": "com.roidnet.regexlab",
+  "rest": true
+ },
+ {
+  "id": "renewalguard",
+  "ar": "حارس التجديد: الاشتراكات",
+  "name": "Renewal Guard: Subscriptions",
+  "package": "com.roidnet.renewalguard",
+  "rest": true
+ },
+ {
+  "id": "renovationledger",
+  "ar": "دفتر الترميم: الميزانية والدفعات",
+  "name": "Renovation Ledger: Budget & Payments",
+  "package": "com.roidnet.renovationledger",
+  "rest": true
+ },
+ {
+  "id": "rentledger",
+  "ar": "دفتر الإيجار: سجلات المالك",
+  "name": "Rent Ledger: Landlord Records",
+  "package": "com.roidnet.rentledger",
   "rest": true
  },
  {
@@ -5852,13 +6027,6 @@
   "rest": true
  },
  {
-  "id": "RoidNet-Agent-Rule",
-  "ar": "Builder status and standing rules (agent-maintained)",
-  "name": "RoidNet-Agent-Rule",
-  "package": "com.roidnet.RoidNet-Agent-Rule",
-  "rest": true
- },
- {
   "id": "romannumerals",
   "ar": "Whole numbers 1 to 3999 to Roman numerals and back, EN+AR course",
   "name": "romannumerals",
@@ -5933,6 +6101,13 @@
   "ar": "",
   "name": "rto",
   "package": "com.roidnet.rto",
+  "rest": true
+ },
+ {
+  "id": "rubricmaker",
+  "ar": "صانع سلّم التقييم",
+  "name": "Rubric Maker: Marking Grid",
+  "package": "com.roidnet.rubricmaker",
   "rest": true
  },
  {
@@ -6045,6 +6220,13 @@
   "ar": "Sciatica relief: gentle exercise library, guided routines with timers, red-flag guide. Flutter, offline.",
   "name": "sciaticarelief",
   "package": "com.roidnet.sciaticarelief",
+  "rest": true
+ },
+ {
+  "id": "seatingplan",
+  "ar": "خطة الجلوس: الفصل",
+  "name": "Seating Plan: Classroom",
+  "package": "com.roidnet.seatingplan",
   "rest": true
  },
  {
@@ -6601,6 +6783,13 @@
   "rest": true
  },
  {
+  "id": "studyplanner",
+  "ar": "مخطط الدراسة: جدول الامتحانات",
+  "name": "Study Planner: Exam Timetable",
+  "package": "com.roidnet.studyplanner",
+  "rest": true
+ },
+ {
   "id": "subnetskills",
   "ar": "Subnetting practice quiz and IPv4 subnet calculator (EN+AR), answers computed from RFCs, offline",
   "name": "subnetskills",
@@ -6885,6 +7074,13 @@
   "ar": "",
   "name": "timestables",
   "package": "com.roidnet.timestables",
+  "rest": true
+ },
+ {
+  "id": "tinnitus",
+  "ar": "طنين الأذن: خطة الصوت والنوم",
+  "name": "Tinnitus: Sound & Sleep Plan",
+  "package": "com.roidnet.tinnitus",
   "rest": true
  },
  {
@@ -7273,6 +7469,13 @@
   "rest": true
  },
  {
+  "id": "vocabnotebook",
+  "ar": "دفتر المفردات: كلمات",
+  "name": "Vocabulary Notebook: Words",
+  "package": "com.roidnet.vocabnotebook",
+  "rest": true
+ },
+ {
   "id": "voiceoverguide",
   "ar": "Voice-over Starter (EN+AR) with timing and quote calculator",
   "name": "voiceoverguide",
@@ -7382,6 +7585,13 @@
   "ar": "",
   "name": "wedding.bar",
   "package": "com.roidnet.wedding.bar",
+  "rest": true
+ },
+ {
+  "id": "weddingledger",
+  "ar": "دفتر الزفاف: الميزانية والمدعوون",
+  "name": "Wedding Ledger: Budget & Guests",
+  "package": "com.roidnet.weddingledger",
   "rest": true
  },
  {
