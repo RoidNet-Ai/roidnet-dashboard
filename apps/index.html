@@ -79,7 +79,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="130";
+const DATA_V="131";
 function field(label,val,ltr){
   if(val==null||val==="")return "";
   const i=vals.push(String(val))-1;
@@ -254,10 +254,10 @@ function listingSec(a){
    + field("الوسوم (Tags)",p.tags,true)
    + blk("Apple — English")
    + field("الاسم (30)",ap.name_en,true) + field("العنوان الفرعي (30)",ap.sub_en,true)
-   + field("حقل الكلمات (100)",ap.kw_en,true) + field("الوصف",ap.desc_en,true)
+   + field("حقل الكلمات (100)",ap.kw_en,true) + field("النص الترويجي (170)",ap.promo_en||"",true) + field("الوصف",ap.desc_en,true)
    + blk("Apple — العربية")
    + field("الاسم (30)",ap.name_ar) + field("العنوان الفرعي (30)",ap.sub_ar)
-   + field("حقل الكلمات (100)",ap.kw_ar) + field("الوصف",ap.desc_ar)
+   + field("حقل الكلمات (100)",ap.kw_ar) + field("النص الترويجي (170)",ap.promo_ar||"") + field("الوصف",ap.desc_ar)
    + blk("النماذج")
    + field("الإعلانات",a.forms.ads) + field("الفئة العمرية",a.forms.audience)
    + field("تصنيف المحتوى",a.forms.rating.join(" · "))
