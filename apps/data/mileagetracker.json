@@ -48,11 +48,11 @@
  "playAnswers": [
   {
    "key": "ads",
-   "value": "No"
+   "value": "Yes"
   },
   {
    "key": "purchases",
-   "value": "No"
+   "value": "Yes"
   },
   {
    "key": "targetAudience",
@@ -64,11 +64,11 @@
   },
   {
    "key": "dataSafety",
-   "value": "No data is collected or shared. Trips, vehicles, clients, the odometer photos and the rate table stay in the app's own storage on the phone; there is no analytics, no ad SDK, no crash reporter and no server."
+   "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs and App activity (ad interactions) collected and shared with Google for advertising (AdMob). Trips, vehicles, clients and odometer photos stay on the device. Encrypted in transit: Yes. No account."
   },
   {
    "key": "access",
-   "value": "All functionality available without an account or a login."
+   "value": "Some functionality is restricted"
   },
   {
    "key": "notifications",
@@ -77,6 +77,10 @@
   {
    "key": "financialFeatures",
    "value": "No — my app doesn't provide any financial features"
+  },
+  {
+   "key": "advertisingId",
+   "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
   }
  ],
  "appleAnswers": [
