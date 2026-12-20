@@ -76,6 +76,10 @@
   {
    "key": "financialFeatures",
    "value": "No — my app doesn't provide any financial features"
+  },
+  {
+   "key": "advertisingId",
+   "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
   }
  ],
  "appleAnswers": [

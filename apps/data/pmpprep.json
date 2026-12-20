@@ -74,6 +74,18 @@
   {
    "key": "dataSafety",
    "value": "Device or other IDs + App interactions collected and shared for advertising; Purchase collected for app functionality. Encrypted in transit, no account, no data deletion request (nothing stored server-side under a user identity)."
+  },
+  {
+   "key": "advertisingId",
+   "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
+  },
+  {
+   "key": "access",
+   "value": "Some functionality is restricted"
+  },
+  {
+   "key": "financialFeatures",
+   "value": "No — my app doesn't provide any financial features"
   }
  ],
  "appleAnswers": [

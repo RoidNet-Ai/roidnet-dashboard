@@ -252,5 +252,16 @@
  "priceTable": true,
  "buildLabel": "1.1.1+16",
  "terms": "https://roidnet.com/links/app-terms.html",
- "phone": "+905510185488"
+ "phone": "+905510185488",
+ "playType": "App",
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "No"
+  },
+  {
+   "key": "advertisingId",
+   "value": "Yes — App functionality, Analytics"
+  }
+ ]
 }
