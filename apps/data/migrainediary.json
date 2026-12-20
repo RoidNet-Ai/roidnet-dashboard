@@ -49,11 +49,11 @@
  "playAnswers": [
   {
    "key": "ads",
-   "value": "No"
+   "value": "Yes"
   },
   {
    "key": "purchases",
-   "value": "No"
+   "value": "Yes"
   },
   {
    "key": "targetAudience",
@@ -65,11 +65,19 @@
   },
   {
    "key": "dataSafety",
-   "value": "No data is collected or shared. Every entry stays in one JSON file in the app's own storage on the phone; the app has no network permission use at all."
+   "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs and App activity (ad interactions) collected and shared with Google for advertising (AdMob). Diary entries stay on the device. Encrypted in transit: Yes. No account."
   },
   {
    "key": "access",
-   "value": "All functionality available without an account or a login."
+   "value": "Some functionality is restricted"
+  },
+  {
+   "key": "advertisingId",
+   "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
+  },
+  {
+   "key": "financialFeatures",
+   "value": "No — my app doesn't provide any financial features"
   }
  ],
  "appleAnswers": [
@@ -104,5 +112,5 @@
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "dataSafetyCsv": "data-safety/migrainediary.csv",
- "healthDeclaration": "Yes - health app: a headache and migraine diary. It records what the person enters, quotes NICE CG150, and does not diagnose, treat, or act as a medical device."
+ "healthDeclaration": "Diseases and conditions management"
 }
