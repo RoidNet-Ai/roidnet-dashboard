@@ -78,7 +78,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="147";
+const DATA_V="148";
 const LOAD_TIMEOUT=12000;
 async function getRes(url){const c=new AbortController();const t=setTimeout(()=>c.abort(),LOAD_TIMEOUT);try{return await fetch(url,{signal:c.signal,cache:"no-store"})}finally{clearTimeout(t)}}
 function shell(inner){return `<div class="top"><div class="trow"><a class="back" href="../">RoidNet — التطبيقات</a></div></div><section>${inner}</section>`}
@@ -172,8 +172,8 @@ function appleSec(a){
    Shown only: privacy URL (in basic), ads, advertising ID, access,
    content rating, target audience, health/financial when required,
    category + tags, first-publish countries. No notes (2026-12-19). */
-const PLAY_MANUAL_KEYS=["ads","access","contentRating","targetAudience","healthApps","financialFeatures"];
-const PLAY_LABELS={ads:"إقرار الإعلانات (Ads)",access:"الوصول للتطبيق (App access)",contentRating:"تصنيف المحتوى (Content rating)",targetAudience:"الفئة العمرية المستهدفة (Target audience)",healthApps:"إقرار التطبيقات الصحية (Health apps declaration)",financialFeatures:"إقرار الميزات المالية (Financial features declaration)"};
+const PLAY_MANUAL_KEYS=["ads","advertisingId","access","contentRating","targetAudience","healthApps","financialFeatures"];
+const PLAY_LABELS={ads:"إقرار الإعلانات (Ads)",advertisingId:"معرف الإعلانات (Advertising ID)",access:"الوصول للتطبيق (App access)",contentRating:"تصنيف المحتوى (Content rating)",targetAudience:"الفئة العمرية المستهدفة (Target audience)",healthApps:"إقرار التطبيقات الصحية (Health apps declaration)",financialFeatures:"إقرار الميزات المالية (Financial features declaration)"};
 function answersSec(a){
   const items=a.consoleAnswers; if(!items||!items.length) return "";
   return items.map(it=>`<div style="border-top:1px solid var(--line);padding:9px 0">
