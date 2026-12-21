@@ -2,9 +2,9 @@
  {
   "id": "migrainediary",
   "ar": "مذكرة الصداع النصفي والنوبات",
-  "name": "Migraine Diary & Headache Log",
+  "name": "Migraine Log: Daily Tracker",
   "package": "com.roidnet.migrainediary",
-  "version": "1.0.0+1",
+  "version": "1.0.0+2",
   "icon": "",
   "current": true
  },

@@ -1,15 +1,15 @@
 {
  "id": "migrainediary",
- "name": "Migraine Diary & Headache Log",
+ "name": "Migraine Log: Daily Tracker",
  "ar": "مذكرة الصداع النصفي والنوبات",
- "storeTitle": "Migraine Diary & Headache Log",
+ "storeTitle": "Migraine Log: Daily Tracker",
  "deviceName": {
   "android": "Migraine Diary",
   "ios": "Migraine Diary & Headache Log"
  },
  "package": "com.roidnet.migrainediary",
  "bundle": "com.roidnet.migrainediary",
- "version": "1.0.0+1",
+ "version": "1.0.0+2",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -28,7 +28,7 @@
  "ios": [
   {
    "loc": "en-US",
-   "name": "Migraine Diary & Headache Log"
+   "name": "Migraine Log: Daily Tracker"
   },
   {
    "loc": "ar-SA",
