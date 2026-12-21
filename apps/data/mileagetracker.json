@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.mileagetracker",
  "bundle": "com.roidnet.mileagetracker",
- "version": "1.0.0+1",
+ "version": "1.0.0+3",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -19,7 +19,15 @@
   },
   {
    "loc": "ar",
-   "title": "مسجل المسافات: سجل الرحلات"
+   "title": "مسافة: سجل الرحلات"
+  },
+  {
+   "loc": "tr-TR",
+   "title": "Mesafe: Yol Defteri"
+  },
+  {
+   "loc": "de-DE",
+   "title": "Kilometerbuch: Fahrten"
   }
  ],
  "playType": "App",
@@ -32,16 +40,26 @@
   },
   {
    "loc": "ar-SA",
-   "name": "مسجل المسافات: سجل الرحلات"
+   "name": "مسافة: سجل الرحلات"
+  },
+  {
+   "loc": "tr",
+   "name": "Mesafe: Yol Defteri"
+  },
+  {
+   "loc": "de-DE",
+   "name": "Kilometerbuch: Fahrten"
   }
  ],
  "playCat": "Business",
  "tags": [
   "Business",
+  "Auto & vehicles",
   "Finance",
   "Personal finance",
   "Productivity",
-  "Calculator"
+  "Calculator",
+  "Tools"
  ],
  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, ordered by relevance",
  "short": "Log every trip, price it with the official mileage rate, export a clean PDF.",
