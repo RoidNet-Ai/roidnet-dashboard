@@ -1,8 +1,8 @@
 {
  "id": "mileagetracker",
- "name": "Mileage Tracker: Trip Log",
+ "name": "Mileage Log & Trip Tracker",
  "ar": "مسجل المسافات: سجل الرحلات",
- "storeTitle": "Mileage Tracker: Trip Log",
+ "storeTitle": "Mileage Log & Trip Tracker",
  "deviceName": {
   "android": "Mileage Tracker",
   "ios": "Mileage Tracker"
@@ -36,7 +36,7 @@
  "ios": [
   {
    "loc": "en-US",
-   "name": "Mileage Tracker: Trip Log"
+   "name": "Mileage Log & Trip Tracker"
   },
   {
    "loc": "ar-SA",
