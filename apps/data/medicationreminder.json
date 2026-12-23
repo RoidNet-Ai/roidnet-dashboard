@@ -1,8 +1,8 @@
 {
  "id": "medicationreminder",
- "name": "Med Reminder & Pill Log",
- "ar": "تذكير الدواء وسجل الجرعات",
- "storeTitle": "Med Reminder & Pill Log",
+ "name": "Pill Schedule & Dose Log",
+ "ar": "جدول الحبوب وسجل الجرعات",
+ "storeTitle": "Pill Schedule & Dose Log",
  "package": "com.roidnet.medicationreminder",
  "bundle": "com.roidnet.medicationreminder",
  "version": "1.0.0+1",
@@ -20,23 +20,23 @@
  "short": "Dose schedule, missed-dose rules and a log you can hand to your doctor.",
  "listing": {
   "play": {
-   "title_en": "Med Reminder & Pill Log",
+   "title_en": "Pill Schedule & Dose Log",
    "short_en": "Dose schedule, missed-dose rules and a log you can hand to your doctor.",
    "full_en": "Med Reminder and Pill Log keeps your medicines in one place and keeps the record honest.\n\nAdd each medicine once: name, strength, times, and whether it is taken with food. The app shows what is due today and what you have already taken, and it records every dose, including the missed ones, because a log that only shows perfect days is useless to a doctor.\n\nFor every medicine you store the missed-dose rule your pharmacist gave you, so a late night is not a guess. The guide covers the practical questions: what to do about a double dose, which side effects are worth writing down, how to handle fasting, travel across time zones, surgery and pregnancy, and what a caregiver should watch.\n\nEverything stays on your phone. There is no account and no cloud: everything you log stays on the phone, and the app works with no connection. The app carries one non-personalised banner ad, and the lifetime purchase removes it.\n\nEnglish and Arabic, with full right-to-left layout.\n\nThis app is a reminder and a record. It is not a medical device, it does not set doses, and it does not replace your prescriber or pharmacist.\n\nFor support and inquiries: info@roidnet.com",
-   "title_ar": "تذكير الدواء وسجل الجرعات",
+   "title_ar": "جدول الحبوب وسجل الجرعات",
    "short_ar": "جدول الجرعات وقواعد الجرعة الفائتة وسجل تعرضه على طبيبك.",
-   "full_ar": "تذكير الدواء وسجل الجرعات يجمع أدويتك في مكان واحد ويحفظ سجلاً صادقاً.\n\nأضف كل دواء مرة واحدة: الاسم والتركيز والمواعيد وهل يُؤخذ مع الطعام. يعرض التطبيق ما هو مستحق اليوم وما أخذته فعلاً، ويسجّل كل جرعة بما فيها الفائتة، لأن سجلاً يُظهر الأيام المثالية فقط لا يفيد الطبيب.\n\nلكل دواء تحفظ القاعدة التي أعطاك إياها الصيدلي عن الجرعة الفائتة، حتى لا يتحول تأخر المساء إلى تخمين. ويشرح الدليل المسائل العملية: ماذا تفعل عند الجرعة المزدوجة، وأي الأعراض الجانبية يستحق التدوين، وكيف تتعامل مع الصيام والسفر بين المناطق الزمنية والجراحة والحمل، وما يجب أن يراقبه من يساعدك.\n\nكل شيء يبقى على هاتفك. لا حساب ولا سحابة ولا تحليلات، ويعمل دون اتصال. يحمل التطبيق إعلاناً واحداً غير مخصص، والشراء لمرة واحدة يزيله.\n\nبالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.\n\nهذا التطبيق تذكير وسجل، وليس جهازاً طبياً، ولا يحدد الجرعات ولا يستبدل طبيبك أو الصيدلي.\n\nللدعم والاستفسارات: info@roidnet.com",
+   "full_ar": "جدول الحبوب وسجل الجرعات يجمع أدويتك في مكان واحد ويحفظ سجلاً صادقاً.\n\nأضف كل دواء مرة واحدة: الاسم والتركيز والمواعيد وهل يُؤخذ مع الطعام. يعرض التطبيق ما هو مستحق اليوم وما أخذته فعلاً، ويسجّل كل جرعة بما فيها الفائتة، لأن سجلاً يُظهر الأيام المثالية فقط لا يفيد الطبيب.\n\nلكل دواء تحفظ القاعدة التي أعطاك إياها الصيدلي عن الجرعة الفائتة، حتى لا يتحول تأخر المساء إلى تخمين. ويشرح الدليل المسائل العملية: ماذا تفعل عند الجرعة المزدوجة، وأي الأعراض الجانبية يستحق التدوين، وكيف تتعامل مع الصيام والسفر بين المناطق الزمنية والجراحة والحمل، وما يجب أن يراقبه من يساعدك.\n\nكل شيء يبقى على هاتفك. لا حساب ولا سحابة ولا تحليلات، ويعمل دون اتصال. يحمل التطبيق إعلاناً واحداً غير مخصص، والشراء لمرة واحدة يزيله.\n\nبالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.\n\nهذا التطبيق تذكير وسجل، وليس جهازاً طبياً، ولا يحدد الجرعات ولا يستبدل طبيبك أو الصيدلي.\n\nللدعم والاستفسارات: info@roidnet.com",
    "tags": "Medical,Health & Fitness,Productivity,Lifestyle"
   },
   "apple": {
-   "name_en": "Med Reminder & Pill Log",
+   "name_en": "Pill Schedule & Dose Log",
    "sub_en": "Doses, rules and a log",
    "kw_en": "medication reminder, pill reminder, medication tracker, dose log, pill alarm, medicine reminder",
    "desc_en": "Med Reminder and Pill Log keeps your medicines in one place and keeps the record honest.\n\nAdd each medicine once: name, strength, times, and whether it is taken with food. The app shows what is due today and what you have already taken, and it records every dose, including the missed ones, because a log that only shows perfect days is useless to a doctor.\n\nFor every medicine you store the missed-dose rule your pharmacist gave you, so a late night is not a guess. The guide covers the practical questions: what to do about a double dose, which side effects are worth writing down, how to handle fasting, travel across time zones, surgery and pregnancy, and what a caregiver should watch.\n\nEverything stays on your phone. There is no account and no cloud: everything you log stays on the phone, and the app works with no connection. The app carries one non-personalised banner ad, and the lifetime purchase removes it.\n\nEnglish and Arabic, with full right-to-left layout.\n\nThis app is a reminder and a record. It is not a medical device, it does not set doses, and it does not replace your prescriber or pharmacist.\n\nFor support and inquiries: info@roidnet.com",
-   "name_ar": "تذكير الدواء وسجل الجرعات",
+   "name_ar": "جدول الحبوب وسجل الجرعات",
    "sub_ar": "جرعات وقواعد وسجل",
    "kw_ar": "تذكير الدواء, تذكير الحبوب, سجل الأدوية, منبه الدواء, جدول الجرعات",
-   "desc_ar": "تذكير الدواء وسجل الجرعات يجمع أدويتك في مكان واحد ويحفظ سجلاً صادقاً.\n\nأضف كل دواء مرة واحدة: الاسم والتركيز والمواعيد وهل يُؤخذ مع الطعام. يعرض التطبيق ما هو مستحق اليوم وما أخذته فعلاً، ويسجّل كل جرعة بما فيها الفائتة، لأن سجلاً يُظهر الأيام المثالية فقط لا يفيد الطبيب.\n\nلكل دواء تحفظ القاعدة التي أعطاك إياها الصيدلي عن الجرعة الفائتة، حتى لا يتحول تأخر المساء إلى تخمين. ويشرح الدليل المسائل العملية: ماذا تفعل عند الجرعة المزدوجة، وأي الأعراض الجانبية يستحق التدوين، وكيف تتعامل مع الصيام والسفر بين المناطق الزمنية والجراحة والحمل، وما يجب أن يراقبه من يساعدك.\n\nكل شيء يبقى على هاتفك. لا حساب ولا سحابة ولا تحليلات، ويعمل دون اتصال. يحمل التطبيق إعلاناً واحداً غير مخصص، والشراء لمرة واحدة يزيله.\n\nبالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.\n\nهذا التطبيق تذكير وسجل، وليس جهازاً طبياً، ولا يحدد الجرعات ولا يستبدل طبيبك أو الصيدلي.\n\nللدعم والاستفسارات: info@roidnet.com",
+   "desc_ar": "جدول الحبوب وسجل الجرعات يجمع أدويتك في مكان واحد ويحفظ سجلاً صادقاً.\n\nأضف كل دواء مرة واحدة: الاسم والتركيز والمواعيد وهل يُؤخذ مع الطعام. يعرض التطبيق ما هو مستحق اليوم وما أخذته فعلاً، ويسجّل كل جرعة بما فيها الفائتة، لأن سجلاً يُظهر الأيام المثالية فقط لا يفيد الطبيب.\n\nلكل دواء تحفظ القاعدة التي أعطاك إياها الصيدلي عن الجرعة الفائتة، حتى لا يتحول تأخر المساء إلى تخمين. ويشرح الدليل المسائل العملية: ماذا تفعل عند الجرعة المزدوجة، وأي الأعراض الجانبية يستحق التدوين، وكيف تتعامل مع الصيام والسفر بين المناطق الزمنية والجراحة والحمل، وما يجب أن يراقبه من يساعدك.\n\nكل شيء يبقى على هاتفك. لا حساب ولا سحابة ولا تحليلات، ويعمل دون اتصال. يحمل التطبيق إعلاناً واحداً غير مخصص، والشراء لمرة واحدة يزيله.\n\nبالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.\n\nهذا التطبيق تذكير وسجل، وليس جهازاً طبياً، ولا يحدد الجرعات ولا يستبدل طبيبك أو الصيدلي.\n\nللدعم والاستفسارات: info@roidnet.com",
    "promo_en": "Your own missed-dose rule for each medicine, shown at the moment a dose is late, not buried in a guide.",
    "promo_ar": "قاعدة الجرعة الفائتة لكل دواء، تظهر لحظة تأخر الجرعة ولا تبقى في دليل."
   }
@@ -58,10 +58,10 @@
   ],
   "data": [
    "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
-   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق (RevenueCat)",
+   "سجل المشتريات: يُجمع ويُشارك مع طرف ثالث (RevenueCat)، لغرض وظائف التطبيق",
    "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
    "التشفير أثناء النقل: نعم",
-   "حذف البيانات: إزالة التطبيق، وطلب على info@roidnet.com",
+   "حذف البيانات: لا - لا حساب ولا خادم، والبيانات على الجهاز ويحذفها حذف التطبيق (هذا جواب النموذج)",
    "الإفصاح البارز: غير مطلوب",
    "مراجعة أمنية مستقلة: لا",
    "موجّه للأطفال: لا"
