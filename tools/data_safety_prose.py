@@ -33,6 +33,12 @@ PURPOSES = {
     'PSL_ACCOUNT_MANAGEMENT': 'إدارة الحساب',
     'PSL_DEVELOPER_COMMUNICATIONS': 'التواصل مع المطوّر',
 }
+# The deletion question carries three rows in the CSV: DATA_DELETION_YES,
+# DATA_DELETION_NO and DATA_DELETION_NO_AUTO_DELETED ("no, but the data is
+# deleted automatically within a set period"). Only the ticked row is the
+# answer - the other two sit there with an empty value. A parser that reads the
+# last deletion row instead of the true one concludes NO_AUTO_DELETED, which is
+# a different promise to Play, so read_answers() below requires val == 'true'.
 DELETION_NO = ('حذف البيانات',
                'حذف البيانات: لا - لا حساب ولا خادم، والبيانات على الجهاز ويحذفها حذف التطبيق (هذا جواب النموذج)')
 ENCRYPTED = ('التشفير أثناء النقل', 'التشفير أثناء النقل: نعم')
