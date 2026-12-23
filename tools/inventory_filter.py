@@ -21,6 +21,14 @@ the ones that answer like an app:
    then it is the same app under a second name (`pregnancytracker` and
    `pregnancytrackerdaybydaycalculator`), not a library borrowing it.
 
+Do not simplify rule 3 into "the first entry wins" or "the shorter name wins".
+The first version of this filter dropped every sharer, which took `pregnancytracker`
+out of the inventory - a real app, sharing a package id with
+`pregnancytrackerdaybydaycalculator`. The test that keeps it is whether the entry's
+own name appears inside the package id it claims: it does, so the pair stays, while
+`engine`, whose name appears nowhere in rentledger's package id, goes. That is the
+whole difference between dropping a library and dropping an app.
+
 The rule is derived rather than a list of names on purpose: the next tooling
 repository is not in anybody's list, and a list of eleven names would have to
 become a list of twelve by hand.
