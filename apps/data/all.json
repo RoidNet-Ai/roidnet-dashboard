@@ -5632,6 +5632,12 @@
   "rest": true
  },
  {
+  "id": "pregnancytracker",
+  "ar": "",
+  "name": "pregnancytracker",
+  "package": "com.roidnet.pregnancytrackerdaybydaycalculator"
+ },
+ {
   "id": "pregnancytrackerdaybydaycalculator",
   "ar": "",
   "name": "pregnancytrackerdaybydaycalculator",
