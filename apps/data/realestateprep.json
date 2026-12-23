@@ -1,106 +1,106 @@
 {
- "id": "realestateprep",
- "name": "House Tour: Real Estate Exam",
- "storeTitle": "House Tour: Real Estate Exam",
- "deviceName": {
-  "android": "Real Estate Prep",
-  "ios": "Real Estate Prep"
- },
- "package": "com.roidnet.realestateprep",
- "bundle": "com.roidnet.realestateprep",
- "version": "1.3.0+5",
- "privacy": "https://roidnet.com/links/app-privacy.html",
- "terms": "https://roidnet.com/links/app-terms.html",
- "android": [
-  {
-   "loc": "en-US",
-   "title": "House Tour: Real Estate Exam"
-  }
- ],
- "playType": "App",
- "source": "https://github.com/RoidNet-Ai/realestateprep",
- "repoUrl": "https://github.com/RoidNet-Ai/realestateprep",
- "ios": [
-  {
-   "loc": "en-US",
-   "name": "House Tour: Real Estate Exam"
-  }
- ],
- "playCat": "Education",
- "tags": [
-  "Test preparation",
-  "Study guide",
-  "Education",
-  "Business",
-  "Finance",
-  "House & home"
- ],
- "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, 6-8 tags, most relevant first",
- "short": "588 original questions in 7 rooms, 211 free. English only, like the license exam.",
- "playAnswers": [
-  {
-   "key": "ads",
-   "value": "Yes"
-  },
-  {
-   "key": "purchases",
-   "value": "Yes"
-  },
-  {
-   "key": "targetAudience",
-   "value": "18+"
-  },
-  {
-   "key": "contentRating",
-   "value": "Everyone / PEGI 3 expected"
-  },
-  {
-   "key": "dataSafety",
-   "value": "Device or other IDs + App interactions collected and shared for advertising; Purchase collected for app functionality. Encrypted in transit, no account, no data deletion request (nothing stored server-side under a user identity)."
-  },
-  {
-   "key": "advertisingId",
-   "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
-  },
-  {
-   "key": "access",
-   "value": "Some functionality is restricted"
-  },
-  {
-   "key": "financialFeatures",
-   "value": "No — my app doesn't provide any financial features"
-  }
- ],
- "appleAnswers": [
-  {
-   "key": "ageRating",
-   "value": "4+"
-  },
-  {
-   "key": "encryption",
-   "value": "No"
-  }
- ],
- "appPrivacy": {
-  "tracking": [
-   "None. Nothing the app collects is used to track across apps or websites."
-  ],
-  "linked": [
-   "None. The app has no account, no login and no identifier that names the user."
-  ],
-  "notLinked": [
-   "Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-   "Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-   "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-   "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
-   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
-   "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
-   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
-  ],
-  "confirm": "Checked 2026-12-19: Tracking 0, Linked 0, Not Linked 9. Mobile Ads SDK collects Device ID, Advertising Data, Product Interaction, Coarse Location, Performance Data, Crash Data and Other Diagnostic Data; RevenueCat adds User ID and Purchase. No ATT request, no NSUserTrackingUsageDescription, ads nonPersonalizedAds:true, purchases anonymous/no account. App PrivacyInfo.xcprivacy updated to the same 9 types, NSPrivacyTracking=false, every type Linked=false Tracking=false.",
-  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
- },
- "dataSafetyCsv": "data-safety/realestateprep.csv"
+"id": "realestateprep",
+"name": "House Tour: Real Estate Exam",
+"storeTitle": "House Tour: Real Estate Exam",
+"deviceName": {
+"android": "Real Estate Prep",
+"ios": "Real Estate Prep"
+},
+"package": "com.roidnet.realestateprep",
+"bundle": "com.roidnet.realestateprep",
+"version": "1.3.0+5",
+"privacy": "https://roidnet.com/links/app-privacy.html",
+"terms": "https://roidnet.com/links/app-terms.html",
+"android": [
+{
+"loc": "en-US",
+"title": "House Tour: Real Estate Exam"
+}
+],
+"playType": "App",
+"source": "https://github.com/RoidNet-Ai/realestateprep",
+"repoUrl": "https://github.com/RoidNet-Ai/realestateprep",
+"ios": [
+{
+"loc": "en-US",
+"name": "House Tour: Real Estate Exam"
+}
+],
+"playCat": "Education",
+"tags": [
+"Test preparation",
+"Study guide",
+"Education",
+"Business",
+"Finance",
+"House & home"
+],
+"tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, 6-8 tags, most relevant first",
+"short": "588 original questions in 7 rooms. English only, like the license exam.",
+"playAnswers": [
+{
+"key": "ads",
+"value": "Yes"
+},
+{
+"key": "purchases",
+"value": "Yes"
+},
+{
+"key": "targetAudience",
+"value": "18+"
+},
+{
+"key": "contentRating",
+"value": "Everyone / PEGI 3 expected"
+},
+{
+"key": "dataSafety",
+"value": "Device or other IDs + App interactions collected and shared for advertising; Purchase collected for app functionality. Encrypted in transit, no account, no data deletion request (nothing stored server-side under a user identity)."
+},
+{
+"key": "advertisingId",
+"value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
+},
+{
+"key": "access",
+"value": "Some functionality is restricted"
+},
+{
+"key": "financialFeatures",
+"value": "No — my app doesn't provide any financial features"
+}
+],
+"appleAnswers": [
+{
+"key": "ageRating",
+"value": "4+"
+},
+{
+"key": "encryption",
+"value": "No"
+}
+],
+"appPrivacy": {
+"tracking": [
+"None. Nothing the app collects is used to track across apps or websites."
+],
+"linked": [
+"None. The app has no account, no login and no identifier that names the user."
+],
+"notLinked": [
+"Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+"Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+"Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+"Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+"Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+"Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+"Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+"User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
+"Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
+],
+"confirm": "Checked 2026-12-19: Tracking 0, Linked 0, Not Linked 9. Mobile Ads SDK collects Device ID, Advertising Data, Product Interaction, Coarse Location, Performance Data, Crash Data and Other Diagnostic Data; RevenueCat adds User ID and Purchase. No ATT request, no NSUserTrackingUsageDescription, ads nonPersonalizedAds:true, purchases anonymous/no account. App PrivacyInfo.xcprivacy updated to the same 9 types, NSPrivacyTracking=false, every type Linked=false Tracking=false.",
+"paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+},
+"dataSafetyCsv": "data-safety/realestateprep.csv"
 }
