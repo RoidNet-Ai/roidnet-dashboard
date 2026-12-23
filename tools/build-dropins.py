@@ -11,8 +11,9 @@ Each file is self-contained: Arabic first (dir="rtl"), then English, one <style>
 no fonts link, no images, no scripts. The only hrefs are mailto:, the provider pages
 (Google, RevenueCat, Firebase) and links between the two files.
 
-It reads the fleet pages straight from the repository, so the drop-ins can never say
-something the published pages do not say. Rebuild and re-upload after any change to
+It reads the fleet pages straight from the repository - the checkout when run inside
+one, the raw branch otherwise - so the drop-ins can never say something the published
+pages do not say, and a rebuild straight after an edit carries that edit. Rebuild and re-upload after any change to
 legal/apps/privacy/{en,ar}/index.html or legal/apps/terms/{en,ar}/index.html.
 
 No token needed: roidnet-dashboard is a public repository.
@@ -30,7 +31,18 @@ PRIVACY_FILE = 'app-privacy.html'
 TERMS_FILE = 'app-terms.html'
 
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
 def fetch(path):
+    # Read the checkout when the script runs inside the repository. Fetching from
+    # raw.githubusercontent goes through a CDN that serves the previous version for
+    # a few minutes after a push, so a rebuild straight after editing a page would
+    # quietly produce the drop-in from before the edit - the one failure this tool
+    # exists to prevent. The network is the fallback for running it outside a clone.
+    local = os.path.join(ROOT, path)
+    if os.path.isfile(local):
+        return open(local, encoding='utf-8').read()
     with urllib.request.urlopen(BASE + path, timeout=45) as r:
         return r.read().decode('utf-8')
 
