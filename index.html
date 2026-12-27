@@ -50,12 +50,12 @@ const IMGNOTE={"petrecords": "الصور جاهزة عند الوكيل ومرا
 const MERGED={"lessonplanner":"attendance","seatingplan":"attendance","rubricmaker":"attendance","postpartumrecovery":"pregnancytrackerdaybydaycalculator"};
 const VERDICT={"renovationledger": "ملاحظة", "petrecords": "موافق", "weddingledger": "موافق", "medicationreminder": "موافق", "ibsdiary": "موافق", "kneerehab": "موافق", "menopausetracker": "موافق", "attendance": "موافق", "pregnancytrackerdaybydaycalculator": "إضافة"};
 const G={new:{t:"الجدد",c:"b-new"},done:{t:"منتهي نهائيًا",c:"b-done"},cur:{t:"شغالين عليها حاليًا",c:"b-cur"},prep:{t:"تحضير",c:"b-prep"},rest:{t:"باقي التطبيقات",c:"b-rest"}};
-let apps=[],filter="cur",q="",shown=240;
+let apps=[],filter="done",q="",shown=240;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function grp(a){return NEW30.includes(a.id)?"new":a.rest?"rest":PREP.includes(a.id)?"prep":CUR.includes(a.id)?"cur":"done"}
+function grp(a){return NEW30.includes(a.id)?"new":a.rest?"rest":"done"}
 function render(){
  const counts={all:apps.length,new:0,done:0,cur:0,prep:0,rest:0};apps.forEach(a=>counts[grp(a)]++);
- document.getElementById("filters").innerHTML=[["new","الجدد"],["cur","شغالين عليها حاليًا"],["prep","تحضير"],["all","الكل"],["done","منتهي نهائيًا"],["rest","باقي التطبيقات"]]
+ document.getElementById("filters").innerHTML=[["done","منتهي نهائيًا"],["new","الجدد"],["all","الكل"],["rest","باقي التطبيقات"]]
   .map(([k,t])=>`<button class="fbtn ${filter===k?"on":""}" data-f="${k}">${t} <span class="n">${counts[k]}</span></button>`).join("");
  const list=apps.filter(a=>(filter==="all"||grp(a)===filter)&&(!q||(a.ar+" "+a.name+" "+a.package+" "+a.id).toLowerCase().includes(q)));
  document.getElementById("grid").innerHTML=list.map(a=>{const g=G[grp(a)],suf=a.package.replace(/^com\.roidnet\./,"");
