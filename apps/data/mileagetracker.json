@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.mileagetracker",
  "bundle": "com.roidnet.mileagetracker",
- "version": "1.0.0+3",
+ "version": "1.0.0+7",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -81,16 +81,8 @@
    "value": "Everyone / PEGI 3 expected"
   },
   {
-   "key": "dataSafety",
-   "value": "Purchase collected for app functionality (RevenueCat). Device or other IDs and App activity (ad interactions) collected and shared with Google for advertising (AdMob). Trips, vehicles, clients and odometer photos stay on the device. Encrypted in transit: Yes. No account."
-  },
-  {
    "key": "access",
    "value": "Some functionality is restricted"
-  },
-  {
-   "key": "notifications",
-   "value": "No"
   },
   {
    "key": "financialFeatures",
@@ -99,6 +91,22 @@
   {
    "key": "advertisingId",
    "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
+  },
+  {
+   "key": "notifications",
+   "value": "Yes"
+  },
+  {
+   "key": "sensitiveLocation",
+   "value": "Yes — Location in the background (ACCESS_BACKGROUND_LOCATION): opt-in automatic drive recording. The user turns it on in Settings; activity recognition detects a drive starting and the app records that drive's distance for the trip log, even when the app is closed or not in use. Location stays on the device and is never shared."
+  },
+  {
+   "key": "foregroundService",
+   "value": "Yes — Foreground Service type: Location (FOREGROUND_SERVICE_LOCATION). Use case: journey/trip tracking initiated by the user — recording an opt-in automatic drive with a visible notification the user can stop."
+  },
+  {
+   "key": "healthApps",
+   "value": "My app doesn't provide any health features"
   }
  ],
  "appleAnswers": [
