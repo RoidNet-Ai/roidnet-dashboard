@@ -1,0 +1,96 @@
+{
+ "id": "airesumebuilder.atscv",
+ "name": "AI Resume Builder: ATS CV",
+ "ar": "منشئ السيرة الذاتية: ATS",
+ "storeTitle": "AI Resume Builder: ATS CV",
+ "deviceName": {
+  "android": "AI Resume Builder: ATS CV",
+  "ios": "AI Resume Builder: ATS CV"
+ },
+ "package": "com.roidnet.airesumebuilder.atscv",
+ "bundle": "com.roidnet.airesumebuilder.atscv",
+ "version": "1.2.0+6",
+ "privacy": "https://roidnet.com/links/app-privacy.html",
+ "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "AI Resume Builder: ATS CV"
+  },
+  {
+   "loc": "ar",
+   "title": "منشئ السيرة الذاتية: ATS"
+  }
+ ],
+ "playType": "App",
+ "source": "https://github.com/RoidNet-Projects/airesumebuilder.atscv",
+ "repoUrl": "https://github.com/RoidNet-Projects/airesumebuilder.atscv",
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "AI Resume Builder: ATS CV"
+  },
+  {
+   "loc": "ar-SA",
+   "name": "منشئ السيرة الذاتية: ATS"
+  }
+ ],
+ "playCat": "Productivity",
+ "tags": [
+  "Resume",
+  "Job seeking",
+  "Job interview",
+  "Business",
+  "Productivity"
+ ],
+ "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
+ "short": "Build an ATS-ready resume step by step: 60 templates, AI writing help, PDF export.",
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "Yes"
+  },
+  {
+   "key": "advertisingId",
+   "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
+  },
+  {
+   "key": "access",
+   "value": "All functionality is available without restrictions"
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected"
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+"
+  },
+  {
+   "key": "countries",
+   "value": "All countries"
+  }
+ ],
+ "appleAnswers": [],
+ "appPrivacy": {
+  "tracking": [
+   "None. Nothing the app collects is used to track across apps or websites."
+  ],
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [
+   "Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
+   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No",
+   "Other User Content | Purposes: App Functionality | Linked to you: No | Tracking: No"
+  ],
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 10 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nOther User Content | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+ }
+}

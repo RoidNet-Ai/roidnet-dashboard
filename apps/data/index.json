@@ -631,5 +631,14 @@
    "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
   },
   "approvedOn": "19 ديسمبر 2026"
+ },
+ {
+  "id": "airesumebuilder.atscv",
+  "ar": "منشئ السيرة الذاتية: ATS",
+  "name": "AI Resume Builder: ATS CV",
+  "package": "com.roidnet.airesumebuilder.atscv",
+  "version": "1.2.0+6",
+  "icon": "",
+  "current": true
  }
 ]
