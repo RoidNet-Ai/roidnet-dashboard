@@ -343,5 +343,9 @@
   "credentials": "Play service account configured=true, ASC API key=true, subscription key=true, vendor 91129713 (runs 49555102463, 49556566157)"
  },
  "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)",
- "storeTitle": "Arabic Bedtime Stories to Read"
+ "storeTitle": "Arabic Bedtime Stories to Read",
+ "ageRatingYes": [
+  "digitalGoods",
+  "educational"
+ ]
 }

@@ -115,5 +115,8 @@
  },
  "dataSafetyCsv": "data-safety/anxietytoolkit.csv",
  "healthDeclaration": "Stress management, relaxation, mental acuity",
- "version": "1.1.1+6"
+ "version": "1.1.1+6",
+ "ageRatingYes": [
+  "digitalGoods"
+ ]
 }
