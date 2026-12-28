@@ -189,5 +189,8 @@
  "repoUrl": "https://github.com/RoidNet-Ai/budgetplanner",
  "playName": "Budget Planner 50/30/20",
  "phone": "+905510185488",
- "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
+ "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)",
+ "ageRatingYes": [
+  "digitalGoods"
+ ]
 }

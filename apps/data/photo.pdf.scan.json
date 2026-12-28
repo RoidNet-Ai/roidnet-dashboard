@@ -365,5 +365,8 @@
   "legacyProducts": "photo_pdf_scan_lifetime detached — do not submit",
   "updatedAt": "2026-12-15"
  },
- "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
+ "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)",
+ "ageRatingYes": [
+  "digitalGoods"
+ ]
 }

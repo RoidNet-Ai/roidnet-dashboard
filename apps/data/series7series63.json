@@ -246,5 +246,9 @@
   }
  ],
  "storeTitle": "Series 7 63 SIE Exam Prep 2027",
- "version": "1.0.1+18"
+ "version": "1.0.1+18",
+ "ageRatingYes": [
+  "digitalGoods",
+  "educational"
+ ]
 }

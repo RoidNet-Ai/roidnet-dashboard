@@ -273,5 +273,9 @@
   "updatedAt": "2026-12-15"
  },
  "phone": "+905510185488",
- "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)"
+ "tagsSource": "RoidNet-Ai/skills flutter-android-store-listing/SKILL.md — Official Tags List (Apps)",
+ "ageRatingYes": [
+  "digitalGoods",
+  "educational"
+ ]
 }

@@ -172,5 +172,9 @@
    "label": "RevenueCat",
    "value": "proj07d65781: مفتاح ASC ومفتاح الاشتراكات ورقم البائع وحساب Play كلها مهيأة ومُتحقق منها حيًّا."
   }
+ ],
+ "ageRatingYes": [
+  "digitalGoods",
+  "educational"
  ]
 }

@@ -158,5 +158,9 @@
   }
  ],
  "terms": "https://roidnet.com/links/app-terms.html",
- "phone": "+905510185488"
+ "phone": "+905510185488",
+ "ageRatingYes": [
+  "digitalGoods",
+  "educational"
+ ]
 }
