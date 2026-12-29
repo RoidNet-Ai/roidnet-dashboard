@@ -444,13 +444,13 @@
  },
  {
   "id": "menopausetracker",
-  "ar": "سجل أعراض سن اليأس",
-  "name": "Menopause Symptom Tracker",
+  "ar": "سجل سن اليأس وانقطاع الطمث",
+  "name": "Menopause & Perimenopause Log",
   "package": "com.roidnet.menopausetracker",
-  "version": "1.0.0+1",
+  "version": "1.1.2+4",
   "icon": "",
   "current": false,
-  "storeTitle": "Menopause Symptom Tracker",
+  "storeTitle": "Menopause & Perimenopause Log",
   "short": "Record flushes, sleep and mood, and understand what the guidance says about HRT."
  },
  {
