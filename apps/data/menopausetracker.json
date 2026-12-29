@@ -5,7 +5,7 @@
  "storeTitle": "Menopause & Perimenopause Log",
  "deviceName": {
   "android": "Menopause & Perimenopause Log",
-  "ios": "Menopause & Perimenopause Log"
+  "ios": "Perimenopause & Menopause Log"
  },
  "package": "com.roidnet.menopausetracker",
  "bundle": "com.roidnet.menopausetracker",
@@ -28,7 +28,7 @@
  "ios": [
   {
    "loc": "en-US",
-   "name": "Menopause & Perimenopause Log"
+   "name": "Perimenopause & Menopause Log"
   },
   {
    "loc": "ar-SA",
