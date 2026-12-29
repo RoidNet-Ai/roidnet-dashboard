@@ -489,14 +489,14 @@
  },
  {
   "id": "pregnancytrackerdaybydaycalculator",
-  "ar": "تطبيق الحمل على المتجر",
-  "name": "Pregnancy app - store name not confirmed",
+  "ar": "متابعة الحمل يوم بيوم | حملي",
+  "name": "Pregnancy Tracker & Bump Baby",
   "package": "com.roidnet.pregnancytrackerdaybydaycalculator",
-  "version": "-",
+  "version": "2.0.1+1037",
   "icon": "",
   "current": true,
-  "short": "المرحلة الثانية من postpartumrecovery تندمج هنا",
-  "storeTitle": "",
+  "short": "Week by week in pregnancy and the twelve weeks after the birth, with a log.",
+  "storeTitle": "Pregnancy Tracker & Bump Baby",
   "merge": {
    "host": "pregnancytrackerdaybydaycalculator",
    "from": [
