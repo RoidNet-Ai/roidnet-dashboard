@@ -78,7 +78,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="162";
+const DATA_V="163";
 const LOAD_TIMEOUT=12000;
 async function getRes(url){const c=new AbortController();const t=setTimeout(()=>c.abort(),LOAD_TIMEOUT);try{return await fetch(url,{signal:c.signal,cache:"no-store"})}finally{clearTimeout(t)}}
 function shell(inner){return `<div class="top"><div class="trow"><a class="back" href="../">RoidNet — التطبيقات</a></div></div><section>${inner}</section>`}
@@ -159,7 +159,7 @@ function applePrivacy(a){
    release type, submission/release, ratings. Shown only: App Privacy
    cards, China SECURITY/AIGENERATE, medical-device when required. */
 const APPLE_MANUAL_KEYS=["appPrivacyBlocker","chinaCompliance","medicalDevice","resolutionCenter"];
-const APPLE_LABELS={appPrivacyBlocker:"نشر خصوصية Apple (App Privacy publish)",chinaCompliance:"امتثال الصين (China compliance)",medicalDevice:"إعلان الجهاز الطبي (Medical device)",resolutionCenter:"رد مركز الحل (Resolution Center)"};
+const APPLE_LABELS={appPrivacyBlocker:"نشر خصوصية Apple (App Privacy publish)",chinaCompliance:"امتثال الصين (China compliance)",medicalDevice:"الأجهزة الطبية المنظمة (Regulated Medical Devices — Declare, choose No, Save)",resolutionCenter:"رد مركز الحل (Resolution Center)"};
 function appleAnswers(a){
   const ans=(Array.isArray(a.appleAnswers)?a.appleAnswers:[]).filter(x=>APPLE_MANUAL_KEYS.includes(x.key));
   return ans.map(x=>ynField(APPLE_LABELS[x.key]||x.key,x.value)).join("");
