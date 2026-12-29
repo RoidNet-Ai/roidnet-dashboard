@@ -3,74 +3,85 @@
  "name": "Menopause & Perimenopause Log",
  "ar": "سجل سن اليأس وانقطاع الطمث",
  "storeTitle": "Menopause & Perimenopause Log",
+ "deviceName": {
+  "android": "Menopause & Perimenopause Log",
+  "ios": "Menopause & Perimenopause Log"
+ },
  "package": "com.roidnet.menopausetracker",
  "bundle": "com.roidnet.menopausetracker",
- "version": "1.0.0+1",
+ "version": "1.1.2+4",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
+ "android": [
+  {
+   "loc": "en-US",
+   "title": "Menopause & Perimenopause Log"
+  },
+  {
+   "loc": "ar",
+   "title": "سجل سن اليأس وانقطاع الطمث"
+  }
+ ],
  "playType": "App",
- "playCat": "Medical",
- "appleCat": "Health & Fitness",
+ "source": "https://github.com/RoidNet-Ai/menopausetracker",
+ "repoUrl": "https://github.com/RoidNet-Ai/menopausetracker",
+ "ios": [
+  {
+   "loc": "en-US",
+   "name": "Menopause & Perimenopause Log"
+  },
+  {
+   "loc": "ar-SA",
+   "name": "سجل سن اليأس وانقطاع الطمث"
+  }
+ ],
+ "playCat": "Health & Fitness",
  "tags": [
+  "Health & fitness",
   "Medical",
-  "Health & Fitness",
-  "Lifestyle",
+  "Sleep",
+  "Self-help",
   "Education"
  ],
+ "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
  "short": "Record flushes, sleep and mood, and understand what the guidance says about HRT.",
- "listing": {
-  "play": {
-   "title_en": "Menopause & Perimenopause Log",
-   "short_en": "Record flushes, sleep and mood, and understand what the guidance says about HRT.",
-   "full_en": "Menopause & Perimenopause Log is a record and a plain-language guide to what the guidance actually says.\n\nIt starts with what is happening: perimenopause is the years of change before the last period, menopause is twelve months after it, and over 45 the diagnosis is clinical rather than a hormone blood test.\n\nThe symptoms section covers the six that cause most distress, each with the first-line answer: hot flushes and night sweats, the sleep that is usually a flush, mood and anxiety, vaginal dryness and bladder symptoms, brain fog and joint pain.\n\nThe HRT section is plain and specific: oestrogen with a progestogen if you have a womb, transdermal often first choice, the absolute size of the breast cancer numbers, the yearly review, and why stopping suddenly on a scare story is a bad plan. The non-hormonal section covers CBT, non-hormonal medicines, local oestrogen, bone health and the weak evidence behind supplements.\n\nLog flushes, sleep, mood and joint pain. The summary is one page for the appointment, and it changes the conversation from opinion to evidence.\n\nWorks offline. No account and no cloud: your entries stay on the phone. The app carries one non-personalised banner ad, and the lifetime purchase removes it. English and Arabic with full right-to-left layout.\n\nThis app records symptoms and explains published guidance. It is not a medical device and it does not prescribe.\n\nFor support and inquiries: info@roidnet.com",
-   "title_ar": "سجل سن اليأس وانقطاع الطمث",
-   "short_ar": "سجلي الهبات والنوم والمزاج وافهمي ما تقوله الإرشادات عن الهرمونات البديلة.",
-   "full_ar": "سجل سن اليأس وانقطاع الطمث سجل ودليل بلغة واضحة لما تقوله الإرشادات فعلاً.\n\nيبدأ بما يحدث: سن اليأس المبكر هو سنوات التغير قبل آخر دورة وسن اليأس بعد اثني عشر شهراً منها، وبعد 45 يكون التشخيص سريرياً لا بتحليل هرمونات.\n\nقسم الأعراض يغطي الستة الأكثر إزعاجاً ومع كل واحد جوابه الأول: الهبات الساخنة والتعرق الليلي والنوم الذي هو غالباً هبة والمزاج والقلق وجفاف المهبل وأعراض المثانة وضباب الدماغ وألم المفاصل.\n\nقسم الهرمونات صريح ومحدد: إستروجين مع بروجستين إن كان الرحم موجوداً والطريق الجلدي غالباً الخيار الأول وحجم أرقام سرطان الثدي المطلق والمراجعة السنوية ولماذا التوقف المفاجئ بسبب خبر مخيف خطة سيئة. والقسم غير الهرموني يغطي العلاج المعرفي والأدوية غير الهرمونية والإستروجين الموضعي وصحة العظام وضعف دليل المكملات.\n\nسجلي الهبات والنوم والمزاج وألم المفاصل. والملخص صفحة واحدة للموعد ويحوّل الحوار من رأي إلى دليل.\n\nيعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. يحمل التطبيق إعلاناً واحداً غير مخصص، والشراء لمرة واحدة يزيله. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.\n\nيسجّل هذا التطبيق الأعراض ويشرح إرشادات منشورة وليس جهازاً طبياً ولا يوصف دواءً.\n\nللدعم والاستفسارات: info@roidnet.com",
-   "tags": "Medical,Health & Fitness,Lifestyle,Education"
+ "healthDeclaration": "Period tracking; Sleep management; Medical reference and education; Reproductive and sexual health",
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "Yes"
   },
-  "apple": {
-   "name_en": "Menopause & Perimenopause Log",
-   "sub_en": "Flushes, sleep and mood",
-   "kw_en": "menopause symptoms, perimenopause, menopause tracker, hot flushes, hrt, menopause app",
-   "desc_en": "Menopause & Perimenopause Log is a record and a plain-language guide to what the guidance actually says.\n\nIt starts with what is happening: perimenopause is the years of change before the last period, menopause is twelve months after it, and over 45 the diagnosis is clinical rather than a hormone blood test.\n\nThe symptoms section covers the six that cause most distress, each with the first-line answer: hot flushes and night sweats, the sleep that is usually a flush, mood and anxiety, vaginal dryness and bladder symptoms, brain fog and joint pain.\n\nThe HRT section is plain and specific: oestrogen with a progestogen if you have a womb, transdermal often first choice, the absolute size of the breast cancer numbers, the yearly review, and why stopping suddenly on a scare story is a bad plan. The non-hormonal section covers CBT, non-hormonal medicines, local oestrogen, bone health and the weak evidence behind supplements.\n\nLog flushes, sleep, mood and joint pain. The summary is one page for the appointment, and it changes the conversation from opinion to evidence.\n\nWorks offline. No account and no cloud: your entries stay on the phone. The app carries one non-personalised banner ad, and the lifetime purchase removes it. English and Arabic with full right-to-left layout.\n\nThis app records symptoms and explains published guidance. It is not a medical device and it does not prescribe.\n\nFor support and inquiries: info@roidnet.com",
-   "name_ar": "سجل سن اليأس وانقطاع الطمث",
-   "sub_ar": "هبات ونوم ومزاج",
-   "kw_ar": "سن اليأس, أعراض سن اليأس, الهبات الساخنة, الهرمونات البديلة, سن الأمان",
-   "desc_ar": "سجل سن اليأس وانقطاع الطمث سجل ودليل بلغة واضحة لما تقوله الإرشادات فعلاً.\n\nيبدأ بما يحدث: سن اليأس المبكر هو سنوات التغير قبل آخر دورة وسن اليأس بعد اثني عشر شهراً منها، وبعد 45 يكون التشخيص سريرياً لا بتحليل هرمونات.\n\nقسم الأعراض يغطي الستة الأكثر إزعاجاً ومع كل واحد جوابه الأول: الهبات الساخنة والتعرق الليلي والنوم الذي هو غالباً هبة والمزاج والقلق وجفاف المهبل وأعراض المثانة وضباب الدماغ وألم المفاصل.\n\nقسم الهرمونات صريح ومحدد: إستروجين مع بروجستين إن كان الرحم موجوداً والطريق الجلدي غالباً الخيار الأول وحجم أرقام سرطان الثدي المطلق والمراجعة السنوية ولماذا التوقف المفاجئ بسبب خبر مخيف خطة سيئة. والقسم غير الهرموني يغطي العلاج المعرفي والأدوية غير الهرمونية والإستروجين الموضعي وصحة العظام وضعف دليل المكملات.\n\nسجلي الهبات والنوم والمزاج وألم المفاصل. والملخص صفحة واحدة للموعد ويحوّل الحوار من رأي إلى دليل.\n\nيعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. يحمل التطبيق إعلاناً واحداً غير مخصص، والشراء لمرة واحدة يزيله. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.\n\nيسجّل هذا التطبيق الأعراض ويشرح إرشادات منشورة وليس جهازاً طبياً ولا يوصف دواءً.\n\nللدعم والاستفسارات: info@roidnet.com",
-   "promo_en": "Symptom entries with intensity and timing, and a record your doctor can read in a short appointment.",
-   "promo_ar": "قيود أعراض بشدتها وتوقيتها، وسجل يقرأه طبيبك في موعد قصير."
+  {
+   "key": "advertisingId",
+   "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
+  },
+  {
+   "key": "access",
+   "value": "All functionality is available without restrictions"
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected"
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+"
+  },
+  {
+   "key": "countries",
+   "value": "All countries"
   }
- },
- "forms": {
-  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob).",
-  "audience": "18+",
-  "rating": [
-   "العنف: لا",
-   "المحتوى الجنسي: لا",
-   "اللغة: لا",
-   "المواد الخاضعة للرقابة: لا",
-   "المقامرة: لا",
-   "محتوى المستخدمين: لا",
-   "تفاعل اجتماعي: لا",
-   "مشاركة الموقع: لا",
-   "إعلانات: نعم",
-   "مشتريات داخل التطبيق: نعم"
-  ],
-  "data": [
-   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
-   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق",
-   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
-   "التشفير أثناء النقل: نعم",
-   "حذف البيانات: لا - لا حساب ولا خادم، والبيانات على الجهاز ويحذفها حذف التطبيق (هذا جواب النموذج)",
-   "الإفصاح البارز: غير مطلوب",
-   "مراجعة أمنية مستقلة: لا",
-   "موجّه للأطفال: لا"
-  ],
-  "apple": [
-   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
-   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
-  ]
- },
+ ],
+ "appleAnswers": [
+  {
+   "key": "chinaCompliance",
+   "value": "No / No — SECURITYASF395E: No, AIGENERATEFD1DE: No"
+  },
+  {
+   "key": "medicalDevice",
+   "value": "No"
+  }
+ ],
  "appPrivacy": {
   "tracking": [
    "None. Nothing the app collects is used to track across apps or websites."
@@ -89,80 +100,9 @@
    "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Checked 2026-12-19: Tracking 0, Linked 0, Not Linked 9 by SDK total (Mobile Ads SDK 7 types + RevenueCat User ID/Purchase); no ATT request, no NSUserTrackingUsageDescription, ads nonPersonalizedAds:true, purchases anonymous/no account. Remaining repo gap: no PrivacyInfo.xcprivacy in repo; add one declaring the 9 types Linked=false Tracking=false, NSPrivacyTracking=false.",
+  "confirm": "Checked 2026-12-29 against repo: PrivacyInfo.xcprivacy declares the 9 types Not Linked / Tracking No, NSPrivacyTracking=false, empty tracking domains; nonPersonalizedAds:true; no ATT prompt and no NSUserTrackingUsageDescription; anonymous RevenueCat, no account.",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
- "consoleAnswers": [
-  {
-   "q": "Privacy policy",
-   "ar": "سياسة الخصوصية",
-   "a": "نعم",
-   "links": [
-    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
-    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/ar/"
-   ]
-  },
-  {
-   "q": "App access",
-   "ar": "الوصول للتطبيق",
-   "a": "كل الوظائف متاحة بلا تسجيل دخول"
-  },
-  {
-   "q": "Ads",
-   "ar": "الإعلانات",
-   "a": "نعم، يحتوي إعلانات"
-  },
-  {
-   "q": "Content rating",
-   "ar": "تصنيف المحتوى",
-   "a": "كل البنود: لا، إلا الإعلانات: نعم، والمشتريات داخل التطبيق: نعم"
-  },
-  {
-   "q": "Target audience and content",
-   "ar": "الجمهور المستهدف",
-   "a": "18+"
-  },
-  {
-   "q": "News app",
-   "ar": "تطبيق أخبار",
-   "a": "لا"
-  },
-  {
-   "q": "Government app",
-   "ar": "تطبيق حكومي",
-   "a": "لا"
-  },
-  {
-   "q": "Financial features",
-   "ar": "ميزات مالية",
-   "a": "لا"
-  },
-  {
-   "q": "Health apps",
-   "ar": "تطبيقات الصحة",
-   "a": "نعم"
-  },
-  {
-   "q": "Advertising ID",
-   "ar": "معرّف الإعلان",
-   "a": "نعم"
-  },
-  {
-   "q": "Photo and video permissions",
-   "ar": "أذونات الصور والفيديو",
-   "a": "لا أذونات مطلوبة"
-  },
-  {
-   "q": "Data safety",
-   "ar": "سلامة البيانات",
-   "a": "يُرفع عبر الـ API، ولا خطوة يدوية"
-  },
-  {
-   "q": "App Privacy (Apple)",
-   "ar": "خصوصية Apple",
-   "a": "9 أنواع بيانات من الإعلانات والاشتراكات، غير مرتبطة بك، والتتبع: لا"
-  }
- ],
  "ageRatingYes": [
   "digitalGoods"
  ]
