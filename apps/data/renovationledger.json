@@ -12,67 +12,13 @@
  "playCat": "House & Home",
  "appleCat": "Finance",
  "tags": [
-  "House & Home",
-  "Finance",
-  "Productivity",
-  "Business"
+  "House & home",
+  "Personal finance",
+  "Interior design",
+  "Calculator",
+  "Productivity"
  ],
  "short": "Every quote, payment and change order in one place",
- "listing": {
-  "play": {
-   "title_en": "Renovation Budget Ledger",
-   "short_en": "Every quote, payment and change order in one place",
-   "full_en": "The money side of a renovation, kept where you can check it: the original scope, every approved change order, each stage payment, what is committed, what is still pending, and what is still owed to each contractor. Works offline, in Arabic and English. The change order is the point: an unapproved price never enters the total.\n\nFor support and inquiries: info@roidnet.com",
-   "title_ar": "دفتر ميزانية الترميم",
-   "short_ar": "كل عرض ودفعة وأمر تغيير في مكان واحد",
-   "full_ar": "الجانب المالي من الترميم، محفوظ حيث تستطيع التحقق منه: النطاق الأصلي، وكل أمر تغيير معتمد، ودفعة كل مرحلة، وما التزمت به، وما لا يزال معلقاً، وما بقي لكل مقاول. يعمل دون إنترنت، بالعربية والإنجليزية. أمر التغيير هو المقصد: السعر غير المعتمد لا يدخل في الإجمالي أبداً.\n\nللدعم والاستفسارات: info@roidnet.com",
-   "tags": "House & Home,Finance,Productivity,Business"
-  },
-  "apple": {
-   "name_en": "Renovation Budget Ledger",
-   "sub_en": "Stage payments, change orders",
-   "kw_en": "contractor,invoice,home,build,quote,finance,productivity,business,what,still,owed,house,renovations",
-   "desc_en": "The money side of a renovation, kept where you can check it: the original scope, every approved change order, each stage payment, what is committed, what is still pending, and what is still owed to each contractor. Works offline, in Arabic and English. The change order is the point: an unapproved price never enters the total.\n\nFor support and inquiries: info@roidnet.com",
-   "name_ar": "دفتر ميزانية الترميم",
-   "sub_ar": "دفعات المراحل وأوامر التغيير",
-   "kw_ar": "ترميم,ميزانية,مقاول,فاتورة,بيت,بناء,مرحلة,ودفعات,وما,بقي,مستحقًا,لكل,يفسد,المال,البلاط,يحفظ,وكل,دفعة",
-   "desc_ar": "الجانب المالي من الترميم، محفوظ حيث تستطيع التحقق منه: النطاق الأصلي، وكل أمر تغيير معتمد، ودفعة كل مرحلة، وما التزمت به، وما لا يزال معلقاً، وما بقي لكل مقاول. يعمل دون إنترنت، بالعربية والإنجليزية. أمر التغيير هو المقصد: السعر غير المعتمد لا يدخل في الإجمالي أبداً.\n\nللدعم والاستفسارات: info@roidnet.com",
-   "promo_en": "Every stage payment and change order in one ledger, so you know what is left before the next trade arrives.",
-   "promo_ar": "كل دفعة مرحلة وأمر تغيير في دفتر واحد، فتعرف ما بقي قبل أن يصل العامل التالي."
-  }
- },
- "forms": {
-  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob).",
-  "audience": "18+",
-  "rating": [
-   "العنف: لا",
-   "المحتوى الجنسي: لا",
-   "اللغة: لا",
-   "المواد الخاضعة للرقابة: لا",
-   "المقامرة: لا",
-   "محتوى المستخدمين: لا",
-   "تفاعل اجتماعي: لا",
-   "مشاركة الموقع: لا",
-   "إعلانات: نعم",
-   "مشتريات داخل التطبيق: نعم"
-  ],
-  "data": [
-   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
-   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق",
-   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
-   "التشفير أثناء النقل: نعم",
-   "حذف البيانات: لا - لا حساب ولا خادم، والبيانات على الجهاز ويحذفها حذف التطبيق (هذا جواب النموذج)",
-   "الإفصاح البارز: غير مطلوب",
-   "مراجعة أمنية مستقلة: لا",
-   "موجّه للأطفال: لا"
-  ],
-  "apple": [
-   "البيانات غير المرتبطة بك: لا",
-   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
-   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
-  ]
- },
- "fam": "A",
  "appPrivacy": {
   "tracking": [
    "None. Nothing the app collects is used to track across apps or websites."
@@ -91,81 +37,48 @@
    "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Checked 2026-12-19: Tracking 0, Linked 0, Not Linked 9 by SDK total (Mobile Ads SDK 7 types + RevenueCat User ID/Purchase); no ATT request, no NSUserTrackingUsageDescription, ads non-personalised, purchases anonymous/no account. App PrivacyInfo.xcprivacy currently lists 0 type(s) and must be completed to the 9 SDK types; the SDK manifests declare the rest, so answers are not shrunk to the app manifest alone.",
+  "confirm": "Assumed per Muhammad 2026-12-30: ads + purchase in every app. 9 types Not Linked, Tracking No, non-personalized ads, no ATT.",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
- "consoleAnswers": [
-  {
-   "q": "Privacy policy",
-   "ar": "سياسة الخصوصية",
-   "a": "نعم",
-   "links": [
-    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
-    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/ar/"
-   ]
-  },
-  {
-   "q": "App access",
-   "ar": "الوصول للتطبيق",
-   "a": "كل الوظائف متاحة بلا تسجيل دخول"
-  },
-  {
-   "q": "Ads",
-   "ar": "الإعلانات",
-   "a": "نعم، يحتوي إعلانات"
-  },
-  {
-   "q": "Content rating",
-   "ar": "تصنيف المحتوى",
-   "a": "كل البنود: لا، إلا الإعلانات: نعم، والمشتريات داخل التطبيق: نعم"
-  },
-  {
-   "q": "Target audience and content",
-   "ar": "الجمهور المستهدف",
-   "a": "18+"
-  },
-  {
-   "q": "News app",
-   "ar": "تطبيق أخبار",
-   "a": "لا"
-  },
-  {
-   "q": "Government app",
-   "ar": "تطبيق حكومي",
-   "a": "لا"
-  },
-  {
-   "q": "Financial features",
-   "ar": "ميزات مالية",
-   "a": "لا"
-  },
-  {
-   "q": "Health apps",
-   "ar": "تطبيقات الصحة",
-   "a": "لا"
-  },
-  {
-   "q": "Advertising ID",
-   "ar": "معرّف الإعلان",
-   "a": "نعم"
-  },
-  {
-   "q": "Photo and video permissions",
-   "ar": "أذونات الصور والفيديو",
-   "a": "لا أذونات مطلوبة"
-  },
-  {
-   "q": "Data safety",
-   "ar": "سلامة البيانات",
-   "a": "يُرفع عبر الـ API، ولا خطوة يدوية"
-  },
-  {
-   "q": "App Privacy (Apple)",
-   "ar": "خصوصية Apple",
-   "a": "9 أنواع بيانات من الإعلانات والاشتراكات، غير مرتبطة بك، والتتبع: لا"
-  }
- ],
  "ageRatingYes": [
   "digitalGoods"
- ]
+ ],
+ "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "Yes"
+  },
+  {
+   "key": "advertisingId",
+   "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
+  },
+  {
+   "key": "financialFeatures",
+   "value": "No — my app doesn't provide any financial features"
+  },
+  {
+   "key": "access",
+   "value": "All functionality is available without restrictions"
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected"
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+"
+  },
+  {
+   "key": "countries",
+   "value": "All countries"
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "chinaCompliance",
+   "value": "No / No — SECURITYASF395E: No, AIGENERATEFD1DE: No"
+  }
+ ],
+ "financeDeclaration": "No — my app doesn't provide any financial features"
 }

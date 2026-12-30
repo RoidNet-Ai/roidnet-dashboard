@@ -385,7 +385,9 @@
   "icon": "",
   "current": false,
   "short": "Every quote, payment and change order in one place",
-  "storeTitle": "Renovation Budget Ledger"
+  "storeTitle": "Renovation Budget Ledger",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html"
  },
  {
   "id": "petrecords",
@@ -411,14 +413,16 @@
  },
  {
   "id": "medicationreminder",
-  "ar": "تذكير الدواء وسجل الجرعات",
-  "name": "Med Reminder & Pill Log",
+  "ar": "جدول الحبوب وسجل الجرعات",
+  "name": "Pill Schedule & Dose Log",
   "package": "com.roidnet.medicationreminder",
   "version": "1.0.0+1",
   "icon": "",
   "current": false,
-  "storeTitle": "Med Reminder & Pill Log",
-  "short": "Dose schedule, missed-dose rules and a log you can hand to your doctor."
+  "storeTitle": "Pill Schedule & Dose Log",
+  "short": "Dose schedule, missed-dose rules and a log you can hand to your doctor.",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html"
  },
  {
   "id": "ibsdiary",
@@ -429,7 +433,9 @@
   "icon": "",
   "current": false,
   "storeTitle": "IBS Food & Symptom Diary",
-  "short": "Low-FODMAP stages, Bristol stool log and a two-week report for your dietitian."
+  "short": "Low-FODMAP stages, Bristol stool log and a two-week report for your dietitian.",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html"
  },
  {
   "id": "kneerehab",
@@ -455,7 +461,7 @@
  },
  {
   "id": "attendance",
-  "ar": "حقيبة المعلم: خطط ومقاعد",
+  "ar": "حقيبة معلم: خطط ومقاعد وتقييم",
   "name": "Teacher Kit: Plan, Seat, Mark",
   "package": "com.roidnet.attendance",
   "version": "1.0.0+1",
@@ -473,7 +479,9 @@
    ],
    "note_ar": "أربعة تطبيقات في واحد: الحضور وخطة الدرس وخطة الجلوس وشبكة التقييم. النص على البطاقة هو نص حقيبة المعلم.",
    "note_ltr": "com.roidnet.attendance | lessonplanner + seatingplan + rubricmaker"
-  }
+  },
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html"
  },
  {
   "id": "citation",
@@ -515,14 +523,9 @@
   "version": "1.0.0+1",
   "icon": "",
   "current": true,
-  "short": "دفتر إيجار للمالك الذي يملك حتى عشر شقق: كل دفعة وتأمين وإصلاح بتاريخ استحقاق، ومجموع لكل وحدة، وكشف جاهز للمحاسب.",
-  "privacy": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
-  "terms": "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/terms/en/",
-  "pending": {
-   "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
-   "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
-  },
-  "approvedOn": "19 ديسمبر 2026"
+  "short": "Rent, deposits and repairs, with a statement for every unit.",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html"
  },
  {
   "id": "renewalguard",
