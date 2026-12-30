@@ -5,103 +5,80 @@
  "storeTitle": "Rent Ledger: Landlord Records",
  "package": "com.roidnet.rentledger",
  "version": "1.0.0+1",
- "icon": "",
- "current": true,
  "short": "Rent, deposits and repairs, with a statement for every unit.",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
- "consoleAnswers": [
+ "ageRatingYes": [
+  "digitalGoods"
+ ],
+ "bundle": "com.roidnet.rentledger",
+ "playType": "App",
+ "playCat": "Finance",
+ "appleCat": "Finance",
+ "tags": [
+  "Personal finance",
+  "Finance",
+  "Business",
+  "Calculator",
+  "Notebook"
+ ],
+ "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
+ "appPrivacy": {
+  "tracking": [
+   "None. Nothing the app collects is used to track across apps or websites."
+  ],
+  "linked": [
+   "None. The app has no account, no login and no identifier that names the user."
+  ],
+  "notLinked": [
+   "Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+   "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
+   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
+  ],
+  "confirm": "Assumed per Muhammad 2026-12-30: ads + purchase in every app. 9 types Not Linked, Tracking No, non-personalized ads, no ATT.",
+  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+ },
+ "playAnswers": [
   {
-   "q": "Privacy policy",
-   "ar": "سياسة الخصوصية",
-   "a": "نعم",
-   "links": [
-    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
-    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/ar/"
-   ]
+   "key": "ads",
+   "value": "Yes"
   },
   {
-   "q": "App access",
-   "ar": "الوصول للتطبيق",
-   "a": "كل الوظائف متاحة بلا تسجيل دخول"
+   "key": "advertisingId",
+   "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
   },
   {
-   "q": "Ads",
-   "ar": "الإعلانات",
-   "a": "نعم، يحتوي إعلانات"
+   "key": "financialFeatures",
+   "value": "No — my app doesn't provide any financial features"
   },
   {
-   "q": "Content rating",
-   "ar": "تصنيف المحتوى",
-   "a": "كل البنود: لا، إلا الإعلانات: نعم، والمشتريات داخل التطبيق: نعم"
+   "key": "access",
+   "value": "All functionality is available without restrictions"
   },
   {
-   "q": "Target audience and content",
-   "ar": "الجمهور المستهدف",
-   "a": "18+"
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected"
   },
   {
-   "q": "News app",
-   "ar": "تطبيق أخبار",
-   "a": "لا"
+   "key": "targetAudience",
+   "value": "18+"
   },
   {
-   "q": "Government app",
-   "ar": "تطبيق حكومي",
-   "a": "لا"
-  },
-  {
-   "q": "Financial features",
-   "ar": "ميزات مالية",
-   "a": "لا"
-  },
-  {
-   "q": "Health apps",
-   "ar": "تطبيقات الصحة",
-   "a": "لا"
-  },
-  {
-   "q": "Advertising ID",
-   "ar": "معرّف الإعلان",
-   "a": "نعم"
-  },
-  {
-   "q": "Photo and video permissions",
-   "ar": "أذونات الصور والفيديو",
-   "a": "لا أذونات مطلوبة"
-  },
-  {
-   "q": "Data safety",
-   "ar": "سلامة البيانات",
-   "a": "يُرفع عبر الـ API، ولا خطوة يدوية"
-  },
-  {
-   "q": "App Privacy (Apple)",
-   "ar": "خصوصية Apple",
-   "a": "معرّفات الجهاز والمشتريات، مرتبطة بك، والتتبع: لا"
+   "key": "countries",
+   "value": "All countries"
   }
  ],
- "listing": {
-  "play": {
-   "title_en": "Rent Ledger: Landlord Records",
-   "short_en": "Rent, deposits and repairs, with a statement for every unit.",
-   "full_en": "A rent ledger for a landlord with one to ten units: the rent that came in, the deposit held, the repairs paid, and a statement per unit you can hand over when a tenant asks.\n\nRecord a payment once with its due date, the method and a photo of the receipt. A partial payment stays partial and the screen says what is still owed, so a month is never quietly marked paid because most of it arrived. Deposits are tracked in and out, with the deduction and its reason kept beside the return, which is the part that gets argued about a year later.\n\nRepairs are recorded by category and unit, so the year answers the only question that matters at tax time: what did this flat actually cost me.\n\nThree calculators cover the arithmetic landlords do by hand: the late fee at the rate the contract states, the deposit return after deductions, and the yield on a unit against what it cost.\n\nOffline, no account, English and Arabic. It holds ten records as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
-   "title_ar": "دفتر الإيجار: سجلات المالك",
-   "short_ar": "الإيجار والتأمينات والإصلاحات وكشف حساب لكل وحدة.",
-   "full_ar": "دفتر إيجار لمالك من وحدة إلى عشر وحدات: الإيجار الذي دخل، والتأمين المحتفظ به، والإصلاحات المدفوعة، وكشف حساب لكل وحدة تعرضه عندما يسأل المستأجر.\n\nسجّل الدفعة مرة واحدة بتاريخ استحقاقها وطريقة الدفع وصورة الإيصال. والدفعة الجزئية تبقى جزئية، وتعرض الشاشة ما بقي منها، فلا يُعلَّم شهر مدفوعاً لمجرد وصول معظمه. ويُتابَع التأمين دخولاً وخروجاً، مع الخصم وسببه بجانب المبلغ المعاد، وهي المسألة التي تُنازَع بعد سنة.\n\nتُسجَّل الإصلاحات بالفئة والوحدة، فيجيب العام عن السؤال الوحيد المهم عند الضريبة: كم كلّفتني هذه الشقة فعلاً.\n\nثلاث حاسبات تغطي ما يحسبه المالك بيده: غرامة التأخير بالنسبة التي ينص عليها العقد، وإعادة التأمين بعد الخصومات، والعائد على الوحدة مقابل ما كلّفته.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ عشرة سجلات كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد."
-  },
-  "apple": {
-   "name_en": "Rent Ledger: Landlord Records",
-   "sub_en": "Rent, deposits and statements",
-   "kw_en": "rent,landlord,tenant,deposit,lease,property,statement,receipts,repairs,offline",
-   "desc_en": "A rent ledger for a landlord with one to ten units: the rent that came in, the deposit held, the repairs paid, and a statement per unit you can hand over when a tenant asks.\n\nRecord a payment once with its due date, the method and a photo of the receipt. A partial payment stays partial and the screen says what is still owed, so a month is never quietly marked paid because most of it arrived. Deposits are tracked in and out, with the deduction and its reason kept beside the return, which is the part that gets argued about a year later.\n\nRepairs are recorded by category and unit, so the year answers the only question that matters at tax time: what did this flat actually cost me.\n\nThree calculators cover the arithmetic landlords do by hand: the late fee at the rate the contract states, the deposit return after deductions, and the yield on a unit against what it cost.\n\nOffline, no account, English and Arabic. It holds ten records as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
-   "name_ar": "دفتر الإيجار: سجلات المالك",
-   "sub_ar": "إيجار وتأمينات وكشوف",
-   "kw_ar": "إيجار,مالك,مستأجر,تأمين,عقار,كشف,إيصالات,صيانة,دون,إنترنت",
-   "desc_ar": "دفتر إيجار لمالك من وحدة إلى عشر وحدات: الإيجار الذي دخل، والتأمين المحتفظ به، والإصلاحات المدفوعة، وكشف حساب لكل وحدة تعرضه عندما يسأل المستأجر.\n\nسجّل الدفعة مرة واحدة بتاريخ استحقاقها وطريقة الدفع وصورة الإيصال. والدفعة الجزئية تبقى جزئية، وتعرض الشاشة ما بقي منها، فلا يُعلَّم شهر مدفوعاً لمجرد وصول معظمه. ويُتابَع التأمين دخولاً وخروجاً، مع الخصم وسببه بجانب المبلغ المعاد، وهي المسألة التي تُنازَع بعد سنة.\n\nتُسجَّل الإصلاحات بالفئة والوحدة، فيجيب العام عن السؤال الوحيد المهم عند الضريبة: كم كلّفتني هذه الشقة فعلاً.\n\nثلاث حاسبات تغطي ما يحسبه المالك بيده: غرامة التأخير بالنسبة التي ينص عليها العقد، وإعادة التأمين بعد الخصومات، والعائد على الوحدة مقابل ما كلّفته.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ عشرة سجلات كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.",
-   "promo_en": "Rent, deposits and repairs, with a statement for every unit.",
-   "promo_ar": "الإيجار والتأمينات والإصلاحات وكشف حساب لكل وحدة."
+ "appleAnswers": [
+  {
+   "key": "chinaCompliance",
+   "value": "No / No — SECURITYASF395E: No, AIGENERATEFD1DE: No"
   }
- },
- "ageRatingYes": []
+ ],
+ "financeDeclaration": "No — my app doesn't provide any financial features"
 }
