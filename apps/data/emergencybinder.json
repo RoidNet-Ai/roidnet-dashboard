@@ -1,107 +1,79 @@
 {
- "id": "emergencybinder",
- "name": "Family Binder",
- "ar": "ملف العائلة",
- "storeTitle": "Family Binder",
- "package": "com.roidnet.emergencybinder",
- "version": "1.0.0+1",
- "icon": "",
- "current": true,
- "short": "Where each document is, who holds it, and when it was last checked.",
- "privacy": "https://roidnet.com/links/app-privacy.html",
- "terms": "https://roidnet.com/links/app-terms.html",
- "consoleAnswers": [
-  {
-   "q": "Privacy policy",
-   "ar": "سياسة الخصوصية",
-   "a": "نعم",
-   "links": [
-    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
-    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/ar/"
-   ]
+  "id": "emergencybinder",
+  "name": "Family Binder",
+  "ar": "ملف العائلة",
+  "storeTitle": "Family Binder",
+  "package": "com.roidnet.emergencybinder",
+  "bundle": "com.roidnet.emergencybinder",
+  "version": "1.0.0+1",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html",
+  "playType": "App",
+  "playCat": "Productivity",
+  "appleCat": "Productivity",
+  "tags": [
+    "Productivity",
+    "Notebook",
+    "Personal assistant",
+    "Privacy & security",
+    "Lifestyle"
+  ],
+  "short": "Where each document is, who holds it, and when it was last checked.",
+  "appPrivacy": {
+    "tracking": [
+      "None. Nothing the app collects is used to track across apps or websites."
+    ],
+    "linked": [
+      "None. The app has no account, no login and no identifier that names the user."
+    ],
+    "notLinked": [
+      "Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+      "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+      "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
+      "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
+    ],
+    "confirm": "Assumed per Muhammad 2026-12-30: ads + purchase in every app. 9 types Not Linked, Tracking No, non-personalized ads, no ATT.",
+    "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
   },
-  {
-   "q": "App access",
-   "ar": "الوصول للتطبيق",
-   "a": "كل الوظائف متاحة بلا تسجيل دخول"
-  },
-  {
-   "q": "Ads",
-   "ar": "الإعلانات",
-   "a": "نعم، يحتوي إعلانات"
-  },
-  {
-   "q": "Content rating",
-   "ar": "تصنيف المحتوى",
-   "a": "كل البنود: لا، إلا الإعلانات: نعم، والمشتريات داخل التطبيق: نعم"
-  },
-  {
-   "q": "Target audience and content",
-   "ar": "الجمهور المستهدف",
-   "a": "18+"
-  },
-  {
-   "q": "News app",
-   "ar": "تطبيق أخبار",
-   "a": "لا"
-  },
-  {
-   "q": "Government app",
-   "ar": "تطبيق حكومي",
-   "a": "لا"
-  },
-  {
-   "q": "Financial features",
-   "ar": "ميزات مالية",
-   "a": "لا"
-  },
-  {
-   "q": "Health apps",
-   "ar": "تطبيقات الصحة",
-   "a": "لا"
-  },
-  {
-   "q": "Advertising ID",
-   "ar": "معرّف الإعلان",
-   "a": "نعم"
-  },
-  {
-   "q": "Photo and video permissions",
-   "ar": "أذونات الصور والفيديو",
-   "a": "لا أذونات مطلوبة"
-  },
-  {
-   "q": "Data safety",
-   "ar": "سلامة البيانات",
-   "a": "يُرفع عبر الـ API، ولا خطوة يدوية"
-  },
-  {
-   "q": "App Privacy (Apple)",
-   "ar": "خصوصية Apple",
-   "a": "معرّفات الجهاز والمشتريات، مرتبطة بك، والتتبع: لا"
-  }
- ],
- "listing": {
-  "play": {
-   "title_en": "Family Binder",
-   "short_en": "Where each document is, who holds it, and when it was last checked.",
-   "full_en": "One place that records where each important document is, who holds it, and when it was last checked, so nobody has to guess at the worst possible moment.\n\nThe areas are the ones that matter: identity, insurance, money, property, medical, and the digital accounts that hold everything else. Each entry says the location, the holder and the review date, and the app shows what has gone longest without a check.\n\nThe first-48-hours page lists what to do and who to call in order, and the notify page keeps the people and companies that need telling, so the list exists before it is needed.\n\nA calculator covers the one number families are always short of: what is needed to keep the household running for a month, and for three.\n\nOffline, no account, English and Arabic. It holds twelve entries as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
-   "title_ar": "ملف العائلة",
-   "short_ar": "أين كل وثيقة ومن يحتفظ بها ومتى روجعت آخر مرة.",
-   "full_ar": "مكان واحد يسجّل أين كل وثيقة مهمة، ومن يحتفظ بها، ومتى روجعت آخر مرة، فلا يضطر أحد إلى التخمين في أسوأ لحظة.\n\nالمجالات هي التي تهم: الهوية والتأمين والمال والعقار والصحة والحسابات الرقمية التي تحمل الباقي. وكل سجل يذكر المكان والحائز وتاريخ المراجعة، ويعرض التطبيق ما طالت مراجعته.\n\nتعرض صفحة أول 48 ساعة ما يجب فعله ومن يُتصل به بالترتيب، وتحفظ صفحة الإبلاغ الأشخاص والجهات التي يجب إخبارها، فتكون القائمة موجودة قبل الحاجة إليها.\n\nحاسبة تغطي الرقم الذي تفتقده الأسر دائماً: ما يلزم لإدارة البيت شهراً، ولثلاثة أشهر.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ اثني عشر سجلاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد."
-  },
-  "apple": {
-   "name_en": "Family Binder",
-   "sub_en": "Where everything is",
-   "kw_en": "documents,family,emergency,will,insurance,records,estate,digital accounts,offline",
-   "desc_en": "One place that records where each important document is, who holds it, and when it was last checked, so nobody has to guess at the worst possible moment.\n\nThe areas are the ones that matter: identity, insurance, money, property, medical, and the digital accounts that hold everything else. Each entry says the location, the holder and the review date, and the app shows what has gone longest without a check.\n\nThe first-48-hours page lists what to do and who to call in order, and the notify page keeps the people and companies that need telling, so the list exists before it is needed.\n\nA calculator covers the one number families are always short of: what is needed to keep the household running for a month, and for three.\n\nOffline, no account, English and Arabic. It holds twelve entries as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
-   "name_ar": "ملف العائلة",
-   "sub_ar": "أين كل وثيقة",
-   "kw_ar": "وثائق,عائلة,طوارئ,وصية,تأمين,سجلات,حسابات رقمية,دون,إنترنت",
-   "desc_ar": "مكان واحد يسجّل أين كل وثيقة مهمة، ومن يحتفظ بها، ومتى روجعت آخر مرة، فلا يضطر أحد إلى التخمين في أسوأ لحظة.\n\nالمجالات هي التي تهم: الهوية والتأمين والمال والعقار والصحة والحسابات الرقمية التي تحمل الباقي. وكل سجل يذكر المكان والحائز وتاريخ المراجعة، ويعرض التطبيق ما طالت مراجعته.\n\nتعرض صفحة أول 48 ساعة ما يجب فعله ومن يُتصل به بالترتيب، وتحفظ صفحة الإبلاغ الأشخاص والجهات التي يجب إخبارها، فتكون القائمة موجودة قبل الحاجة إليها.\n\nحاسبة تغطي الرقم الذي تفتقده الأسر دائماً: ما يلزم لإدارة البيت شهراً، ولثلاثة أشهر.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ اثني عشر سجلاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.",
-   "promo_en": "Where each document is, who holds it, and when it was last checked.",
-   "promo_ar": "أين كل وثيقة ومن يحتفظ بها ومتى روجعت آخر مرة."
-  }
- },
- "ageRatingYes": []
+  "ageRatingYes": [
+    "digitalGoods"
+  ],
+  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
+  "playAnswers": [
+    {
+      "key": "ads",
+      "value": "Yes"
+    },
+    {
+      "key": "advertisingId",
+      "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
+    },
+    {
+      "key": "access",
+      "value": "All functionality is available without restrictions"
+    },
+    {
+      "key": "contentRating",
+      "value": "Everyone / PEGI 3 expected"
+    },
+    {
+      "key": "targetAudience",
+      "value": "18+"
+    },
+    {
+      "key": "countries",
+      "value": "All countries"
+    }
+  ],
+  "appleAnswers": [
+    {
+      "key": "chinaCompliance",
+      "value": "No / No — SECURITYASF395E: No, AIGENERATEFD1DE: No"
+    }
+  ]
 }
