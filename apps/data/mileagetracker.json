@@ -9,7 +9,7 @@
  },
  "package": "com.roidnet.mileagetracker",
  "bundle": "com.roidnet.mileagetracker",
- "version": "1.0.0+7",
+ "version": "1.0.0+8",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "android": [
@@ -94,19 +94,19 @@
   },
   {
    "key": "notifications",
-   "value": "Yes"
+   "value": "Yes — POST_NOTIFICATIONS. A persistent notification is shown while an opt-in automatic drive is being recorded, with a Stop action."
   },
   {
    "key": "sensitiveLocation",
-   "value": "Yes — Location in the background (ACCESS_BACKGROUND_LOCATION): opt-in automatic drive recording. The user turns it on in Settings; activity recognition detects a drive starting and the app records that drive's distance for the trip log, even when the app is closed or not in use. Location stays on the device and is never shared."
+   "value": "Yes — Location in the background (ACCESS_COARSE_LOCATION, ACCESS_FINE_LOCATION, ACCESS_BACKGROUND_LOCATION) with ACTIVITY_RECOGNITION: automatic drive recording is off until the user turns it on in Settings after the prominent disclosure. Activity recognition detects a vehicle drive starting and the app records that drive's distance for the mileage log, even when the app is closed or not in use, with a persistent notification the user can stop. Location stays on the device and is never shared."
   },
   {
    "key": "foregroundService",
-   "value": "Yes — Foreground Service type: Location (FOREGROUND_SERVICE_LOCATION). Use case: journey/trip tracking initiated by the user — recording an opt-in automatic drive with a visible notification the user can stop."
+   "value": "Yes — Foreground Service type: Location (FOREGROUND_SERVICE_LOCATION). Use cases: Background location updates + User-initiated location sharing. The user opts in to automatic drive recording in Settings; the service records that drive with a persistent notification the user can stop at any time."
   },
   {
    "key": "healthApps",
-   "value": "My app doesn't provide any health features"
+   "value": "Other — No health features. Activity recognition and location are used only to detect and record vehicle drives for the mileage log; nothing measures or records health or fitness."
   }
  ],
  "appleAnswers": [
@@ -137,10 +137,9 @@
    "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Checked 2026-12-19: Tracking 0, Linked 0, Not Linked 9 by SDK total (Mobile Ads SDK 7 types + RevenueCat User ID/Purchase); ads nonPersonalizedAds:true, no ATT request, no NSUserTrackingUsageDescription. Remaining repo gap: PrivacyInfo.xcprivacy lists no collected types and must be completed to the 9 SDK types before publishing.",
+  "confirm": "Checked 2026-12-30 against shipped 1.0.0+8 code and ios/Runner/PrivacyInfo.xcprivacy: Tracking 0, Linked 0, Not Linked 9 (Mobile Ads SDK 7 types + RevenueCat User ID/Purchase), matching PrivacyInfo.xcprivacy exactly (NSPrivacyTracking=false, empty tracking domains, every type Linked=false Tracking=false); ads nonPersonalizedAds:true, no ATT request, no NSUserTrackingUsageDescription. Precise/background location is Android drive recording on the device only and is not collected by the iOS build.",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
- "dataSafetyCsv": "data-safety/mileagetracker.csv",
  "financeDeclaration": "No — it only multiplies distance by the published rate; it does not lend, bank, transfer money, trade or insure.",
  "ageRatingYes": [
   "digitalGoods"
