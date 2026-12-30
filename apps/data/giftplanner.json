@@ -1,107 +1,84 @@
 {
- "id": "giftplanner",
- "name": "Gift Budget Planner",
- "ar": "مخطط ميزانية الهدايا",
- "storeTitle": "Gift Budget Planner",
- "package": "com.roidnet.giftplanner",
- "version": "1.0.0+1",
- "icon": "",
- "current": true,
- "short": "Who, what, when, and what the whole year of gifts costs.",
- "privacy": "https://roidnet.com/links/app-privacy.html",
- "terms": "https://roidnet.com/links/app-terms.html",
- "consoleAnswers": [
-  {
-   "q": "Privacy policy",
-   "ar": "سياسة الخصوصية",
-   "a": "نعم",
-   "links": [
-    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
-    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/ar/"
-   ]
+  "id": "giftplanner",
+  "name": "Gift Budget Planner",
+  "ar": "مخطط ميزانية الهدايا",
+  "storeTitle": "Gift Budget Planner",
+  "package": "com.roidnet.giftplanner",
+  "bundle": "com.roidnet.giftplanner",
+  "version": "1.0.0+1",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html",
+  "playType": "App",
+  "playCat": "Lifestyle",
+  "appleCat": "Lifestyle",
+  "tags": [
+    "Lifestyle",
+    "Shopping",
+    "Calendar",
+    "Personal finance",
+    "Events"
+  ],
+  "short": "Who, what, when, and what the whole year of gifts costs.",
+  "appPrivacy": {
+    "tracking": [
+      "None. Nothing the app collects is used to track across apps or websites."
+    ],
+    "linked": [
+      "None. The app has no account, no login and no identifier that names the user."
+    ],
+    "notLinked": [
+      "Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+      "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+      "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
+      "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
+    ],
+    "confirm": "Assumed per Muhammad 2026-12-30: ads + purchase in every app. 9 types Not Linked, Tracking No, non-personalized ads, no ATT.",
+    "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
   },
-  {
-   "q": "App access",
-   "ar": "الوصول للتطبيق",
-   "a": "كل الوظائف متاحة بلا تسجيل دخول"
-  },
-  {
-   "q": "Ads",
-   "ar": "الإعلانات",
-   "a": "نعم، يحتوي إعلانات"
-  },
-  {
-   "q": "Content rating",
-   "ar": "تصنيف المحتوى",
-   "a": "كل البنود: لا، إلا الإعلانات: نعم، والمشتريات داخل التطبيق: نعم"
-  },
-  {
-   "q": "Target audience and content",
-   "ar": "الجمهور المستهدف",
-   "a": "18+"
-  },
-  {
-   "q": "News app",
-   "ar": "تطبيق أخبار",
-   "a": "لا"
-  },
-  {
-   "q": "Government app",
-   "ar": "تطبيق حكومي",
-   "a": "لا"
-  },
-  {
-   "q": "Financial features",
-   "ar": "ميزات مالية",
-   "a": "لا"
-  },
-  {
-   "q": "Health apps",
-   "ar": "تطبيقات الصحة",
-   "a": "لا"
-  },
-  {
-   "q": "Advertising ID",
-   "ar": "معرّف الإعلان",
-   "a": "نعم"
-  },
-  {
-   "q": "Photo and video permissions",
-   "ar": "أذونات الصور والفيديو",
-   "a": "لا أذونات مطلوبة"
-  },
-  {
-   "q": "Data safety",
-   "ar": "سلامة البيانات",
-   "a": "يُرفع عبر الـ API، ولا خطوة يدوية"
-  },
-  {
-   "q": "App Privacy (Apple)",
-   "ar": "خصوصية Apple",
-   "a": "معرّفات الجهاز والمشتريات، مرتبطة بك، والتتبع: لا"
-  }
- ],
- "listing": {
-  "play": {
-   "title_en": "Gift Budget Planner",
-   "short_en": "Who, what, when, and what the whole year of gifts costs.",
-   "full_en": "Every gift in one list, by person and occasion: the idea, the budget, the date, whether it was bought and whether it was given, so December is not a surprise and nobody gets the same present twice.\n\nThe year totals as one figure, which is the number people avoid looking at and the reason a gift budget usually fails quietly.\n\nEach person carries their own line, so the question \"what did I spend on them\" has an answer rather than a guess, and next year starts from what actually happened.\n\nThree calculators cover the arithmetic: the year's total, what is left of a budget, and the cost per person when a list has to fit a number.\n\nOffline, no account, English and Arabic. It holds fifteen records as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
-   "title_ar": "مخطط ميزانية الهدايا",
-   "short_ar": "لمن وماذا ومتى وكم تكلف هدايا العام كله.",
-   "full_ar": "كل هدية في قائمة واحدة، بالشخص والمناسبة: الفكرة والميزانية والتاريخ وهل اشتُريت وهل أُهديت، فلا يكون ديسمبر مفاجأة ولا يستلم أحد الهدية نفسها مرتين.\n\nيُجمع العام في رقم واحد، وهو الرقم الذي يتجنب الناس النظر إليه، وسبب فشل ميزانية الهدايا بهدوء.\n\nلكل شخص سطره، فيكون لسؤال «كم أنفقت عليه» جواب لا تخمين، ويبدأ العام القادم مما حدث فعلاً.\n\nثلاث حاسبات تغطي الحساب: مجموع العام، وما بقي من ميزانية، وتكلفة الشخص عندما يجب أن تناسب القائمة رقماً.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ خمسة عشر سجلاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد."
-  },
-  "apple": {
-   "name_en": "Gift Budget Planner",
-   "sub_en": "Who, what, when, and cost",
-   "kw_en": "gifts,budget,occasions,birthdays,christmas,wedding,present ideas,spending,offline",
-   "desc_en": "Every gift in one list, by person and occasion: the idea, the budget, the date, whether it was bought and whether it was given, so December is not a surprise and nobody gets the same present twice.\n\nThe year totals as one figure, which is the number people avoid looking at and the reason a gift budget usually fails quietly.\n\nEach person carries their own line, so the question \"what did I spend on them\" has an answer rather than a guess, and next year starts from what actually happened.\n\nThree calculators cover the arithmetic: the year's total, what is left of a budget, and the cost per person when a list has to fit a number.\n\nOffline, no account, English and Arabic. It holds fifteen records as it stands; the one-time Pro unlock removes the ads and lifts that limit.",
-   "name_ar": "مخطط ميزانية الهدايا",
-   "sub_ar": "لمن وماذا ومتى وكم",
-   "kw_ar": "هدايا,ميزانية,مناسبات,أعياد ميلاد,زواج,أفكار هدايا,مصروف,دون,إنترنت",
-   "desc_ar": "كل هدية في قائمة واحدة، بالشخص والمناسبة: الفكرة والميزانية والتاريخ وهل اشتُريت وهل أُهديت، فلا يكون ديسمبر مفاجأة ولا يستلم أحد الهدية نفسها مرتين.\n\nيُجمع العام في رقم واحد، وهو الرقم الذي يتجنب الناس النظر إليه، وسبب فشل ميزانية الهدايا بهدوء.\n\nلكل شخص سطره، فيكون لسؤال «كم أنفقت عليه» جواب لا تخمين، ويبدأ العام القادم مما حدث فعلاً.\n\nثلاث حاسبات تغطي الحساب: مجموع العام، وما بقي من ميزانية، وتكلفة الشخص عندما يجب أن تناسب القائمة رقماً.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ خمسة عشر سجلاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.",
-   "promo_en": "Who, what, when, and what the whole year of gifts costs.",
-   "promo_ar": "لمن وماذا ومتى وكم تكلف هدايا العام كله."
-  }
- },
- "ageRatingYes": []
+  "ageRatingYes": [
+    "digitalGoods"
+  ],
+  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
+  "playAnswers": [
+    {
+      "key": "ads",
+      "value": "Yes"
+    },
+    {
+      "key": "advertisingId",
+      "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
+    },
+    {
+      "key": "financialFeatures",
+      "value": "No — my app doesn't provide any financial features"
+    },
+    {
+      "key": "access",
+      "value": "All functionality is available without restrictions"
+    },
+    {
+      "key": "contentRating",
+      "value": "Everyone / PEGI 3 expected"
+    },
+    {
+      "key": "targetAudience",
+      "value": "18+"
+    },
+    {
+      "key": "countries",
+      "value": "All countries"
+    }
+  ],
+  "appleAnswers": [
+    {
+      "key": "chinaCompliance",
+      "value": "No / No — SECURITYASF395E: No, AIGENERATEFD1DE: No"
+    }
+  ],
+  "financeDeclaration": "No — my app doesn't provide any financial features"
 }

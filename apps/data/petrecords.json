@@ -1,171 +1,84 @@
 {
- "id": "petrecords",
- "name": "Pet Records: Health & Costs",
- "ar": "سجل الحيوان: الصحة والتكاليف",
- "storeTitle": "Pet Records: Health & Costs",
- "package": "com.roidnet.petrecords",
- "bundle": "com.roidnet.petrecords",
- "version": "1.0.0+1",
- "privacy": "https://roidnet.com/links/app-privacy.html",
- "terms": "https://roidnet.com/links/app-terms.html",
- "playType": "App",
- "playCat": "Lifestyle",
- "appleCat": "Lifestyle",
- "tags": [
-  "Lifestyle",
-  "Medical",
-  "Productivity",
-  "Health & Fitness"
- ],
- "short": "Vaccines, medicine, weight and every vet bill",
- "listing": {
-  "play": {
-   "title_en": "Pet Records: Health & Costs",
-   "short_en": "Vaccines, medicine, weight and every vet bill",
-   "full_en": "The record your vet clinic cannot hand you: one page per pet with the last vaccine and the next due date, the medicine in use, weight and the date it was taken, every visit, and what the year actually cost. Works offline, in Arabic and English. Booking and refills stay with your clinic's app; this is the copy you keep.\n\nFor support and inquiries: info@roidnet.com",
-   "title_ar": "سجل الحيوان: الصحة والتكاليف",
-   "short_ar": "التطعيمات والأدوية والوزن وكل فاتورة بيطرية",
-   "full_ar": "السجل الذي لا تستطيع عيادة بيطرية أن تسلمه لك: صفحة لكل حيوان فيها آخر تطعيم وموعد الجرعة القادمة، والدواء المستخدم الآن، والوزن وتاريخ قياسه، وكل زيارة، وكم كلّف العام فعلاً. يعمل دون إنترنت، بالعربية والإنجليزية. الحجز وطلب الوصفات يبقيان في تطبيق عيادتك؛ هذه هي النسخة التي تبقى معك.\n\nللدعم والاستفسارات: info@roidnet.com",
-   "tags": "Lifestyle,Medical,Productivity,Health & Fitness"
-  },
-  "apple": {
-   "name_en": "Pet Records: Health & Costs",
-   "sub_en": "Vaccines, meds, weight, bills",
-   "kw_en": "dog,cat,vaccine,vet,medicine,care,lifestyle,medical,productivity,record,medicines,fitness,bill,asks",
-   "desc_en": "The record your vet clinic cannot hand you: one page per pet with the last vaccine and the next due date, the medicine in use, weight and the date it was taken, every visit, and what the year actually cost. Works offline, in Arabic and English. Booking and refills stay with your clinic's app; this is the copy you keep.\n\nFor support and inquiries: info@roidnet.com",
-   "name_ar": "سجل الحيوان: الصحة والتكاليف",
-   "sub_ar": "تطعيمات وأدوية ووزن وفواتير",
-   "kw_ar": "حيوان,قطة,كلب,تطعيم,بيطري,صحة,وزن,دواء,رعاية,صحي,لكل,التطعيم,القادم,والأدوية,والوزن,وكل,فاتورة",
-   "desc_ar": "السجل الذي لا تستطيع عيادة بيطرية أن تسلمه لك: صفحة لكل حيوان فيها آخر تطعيم وموعد الجرعة القادمة، والدواء المستخدم الآن، والوزن وتاريخ قياسه، وكل زيارة، وكم كلّف العام فعلاً. يعمل دون إنترنت، بالعربية والإنجليزية. الحجز وطلب الوصفات يبقيان في تطبيق عيادتك؛ هذه هي النسخة التي تبقى معك.\n\nللدعم والاستفسارات: info@roidnet.com",
-   "promo_en": "The next vaccine date, the weight history and every bill, so the yearly cost of a pet stops being a surprise.",
-   "promo_ar": "تاريخ التطعيم القادم وسجل الوزن وكل فاتورة، فتصبح تكلفة السنة معروفة لا مفاجأة."
-  }
- },
- "forms": {
-  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob).",
-  "audience": "18+",
-  "rating": [
-   "العنف: لا",
-   "المحتوى الجنسي: لا",
-   "اللغة: لا",
-   "المواد الخاضعة للرقابة: لا",
-   "المقامرة: لا",
-   "محتوى المستخدمين: لا",
-   "تفاعل اجتماعي: لا",
-   "مشاركة الموقع: لا",
-   "إعلانات: نعم",
-   "مشتريات داخل التطبيق: نعم"
+  "id": "petrecords",
+  "name": "Pet Records: Health & Costs",
+  "ar": "سجل الحيوان: الصحة والتكاليف",
+  "storeTitle": "Pet Records: Health & Costs",
+  "package": "com.roidnet.petrecords",
+  "bundle": "com.roidnet.petrecords",
+  "version": "1.0.0+1",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html",
+  "playType": "App",
+  "playCat": "Lifestyle",
+  "appleCat": "Lifestyle",
+  "tags": [
+    "Lifestyle",
+    "Medical",
+    "Productivity",
+    "Health & fitness",
+    "Calendar"
   ],
-  "data": [
-   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
-   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق",
-   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
-   "التشفير أثناء النقل: نعم",
-   "حذف البيانات: لا - لا حساب ولا خادم، والبيانات على الجهاز ويحذفها حذف التطبيق (هذا جواب النموذج)",
-   "الإفصاح البارز: غير مطلوب",
-   "مراجعة أمنية مستقلة: لا",
-   "موجّه للأطفال: لا"
+  "short": "Vaccines, medicine, weight and every vet bill",
+  "appPrivacy": {
+    "tracking": [
+      "None. Nothing the app collects is used to track across apps or websites."
+    ],
+    "linked": [
+      "None. The app has no account, no login and no identifier that names the user."
+    ],
+    "notLinked": [
+      "Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
+      "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
+      "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
+      "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
+      "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
+    ],
+    "confirm": "Checked 2026-12-19: Tracking 0, Linked 0, Not Linked 9 by SDK total (Mobile Ads SDK 7 types + RevenueCat User ID/Purchase); no ATT request, no NSUserTrackingUsageDescription, ads non-personalised, purchases anonymous/no account. App PrivacyInfo.xcprivacy currently lists 0 type(s) and must be completed to the 9 SDK types; the SDK manifests declare the rest, so answers are not shrunk to the app manifest alone.",
+    "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
+  },
+  "ageRatingYes": [
+    "digitalGoods"
   ],
-  "apple": [
-   "البيانات غير المرتبطة بك: لا",
-   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
-   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
-  ]
- },
- "fam": "A",
- "appPrivacy": {
-  "tracking": [
-   "None. Nothing the app collects is used to track across apps or websites."
+  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
+  "playAnswers": [
+    {
+      "key": "ads",
+      "value": "Yes"
+    },
+    {
+      "key": "advertisingId",
+      "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
+    },
+    {
+      "key": "financialFeatures",
+      "value": "No — my app doesn't provide any financial features"
+    },
+    {
+      "key": "access",
+      "value": "All functionality is available without restrictions"
+    },
+    {
+      "key": "contentRating",
+      "value": "Everyone / PEGI 3 expected"
+    },
+    {
+      "key": "targetAudience",
+      "value": "18+"
+    },
+    {
+      "key": "countries",
+      "value": "All countries"
+    }
   ],
-  "linked": [
-   "None. The app has no account, no login and no identifier that names the user."
+  "appleAnswers": [
+    {
+      "key": "chinaCompliance",
+      "value": "No / No — SECURITYASF395E: No, AIGENERATEFD1DE: No"
+    }
   ],
-  "notLinked": [
-   "Device ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-   "Advertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-   "Product Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-   "Coarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-   "Performance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No",
-   "Crash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No",
-   "Other Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No",
-   "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
-   "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
-  ],
-  "confirm": "Checked 2026-12-19: Tracking 0, Linked 0, Not Linked 9 by SDK total (Mobile Ads SDK 7 types + RevenueCat User ID/Purchase); no ATT request, no NSUserTrackingUsageDescription, ads non-personalised, purchases anonymous/no account. App PrivacyInfo.xcprivacy currently lists 0 type(s) and must be completed to the 9 SDK types; the SDK manifests declare the rest, so answers are not shrunk to the app manifest alone.",
-  "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
- },
- "consoleAnswers": [
-  {
-   "q": "Privacy policy",
-   "ar": "سياسة الخصوصية",
-   "a": "نعم",
-   "links": [
-    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
-    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/ar/"
-   ]
-  },
-  {
-   "q": "App access",
-   "ar": "الوصول للتطبيق",
-   "a": "كل الوظائف متاحة بلا تسجيل دخول"
-  },
-  {
-   "q": "Ads",
-   "ar": "الإعلانات",
-   "a": "نعم، يحتوي إعلانات"
-  },
-  {
-   "q": "Content rating",
-   "ar": "تصنيف المحتوى",
-   "a": "كل البنود: لا، إلا الإعلانات: نعم، والمشتريات داخل التطبيق: نعم"
-  },
-  {
-   "q": "Target audience and content",
-   "ar": "الجمهور المستهدف",
-   "a": "18+"
-  },
-  {
-   "q": "News app",
-   "ar": "تطبيق أخبار",
-   "a": "لا"
-  },
-  {
-   "q": "Government app",
-   "ar": "تطبيق حكومي",
-   "a": "لا"
-  },
-  {
-   "q": "Financial features",
-   "ar": "ميزات مالية",
-   "a": "لا"
-  },
-  {
-   "q": "Health apps",
-   "ar": "تطبيقات الصحة",
-   "a": "لا"
-  },
-  {
-   "q": "Advertising ID",
-   "ar": "معرّف الإعلان",
-   "a": "نعم"
-  },
-  {
-   "q": "Photo and video permissions",
-   "ar": "أذونات الصور والفيديو",
-   "a": "لا أذونات مطلوبة"
-  },
-  {
-   "q": "Data safety",
-   "ar": "سلامة البيانات",
-   "a": "يُرفع عبر الـ API، ولا خطوة يدوية"
-  },
-  {
-   "q": "App Privacy (Apple)",
-   "ar": "خصوصية Apple",
-   "a": "9 أنواع بيانات من الإعلانات والاشتراكات، غير مرتبطة بك، والتتبع: لا"
-  }
- ],
- "ageRatingYes": [
-  "digitalGoods"
- ]
+  "financeDeclaration": "No — my app doesn't provide any financial features"
 }
