@@ -13,64 +13,12 @@
  "appleCat": "Medical",
  "tags": [
   "Medical",
-  "Health & Fitness",
-  "Lifestyle",
-  "Food & Drink"
+  "Health & fitness",
+  "Food & drink",
+  "Dieting",
+  "Self-help"
  ],
  "short": "Low-FODMAP stages, Bristol stool log and a two-week report for your dietitian.",
- "listing": {
-  "play": {
-   "title_en": "IBS Food & Symptom Diary",
-   "short_en": "Low-FODMAP stages, Bristol stool log and a two-week report for your dietitian.",
-   "full_en": "IBS Food and Symptom Diary is built around the staged low-FODMAP approach that dietitians actually use, not around a list of forbidden food.\n\nStart with two weeks of ordinary eating, logged daily: pain, bloating, stool type on the Bristol scale, stress and the food you suspect. The app keeps that baseline and compares every later week to it.\n\nThe programme then walks the three stages: a short restriction of two to six weeks, reintroduction of one FODMAP group at a time, and personalisation, where you bring back everything your gut tolerates and keep out only what it does not. Most people end up reacting to two or three groups, not all of them, and the app is built to find out which.\n\nThe guide covers the groups that cause most trouble, the four names that hide on ingredient lists, how to eat out without stacking three moderate foods into one bad meal, and the habits that help whatever the trigger is.\n\nA two-week summary, ready to copy, condenses the diary into one page for a ten-minute appointment.\n\nWorks offline. No account and no cloud: your entries stay on the phone. The app carries one non-personalised banner ad, and the lifetime purchase removes it. English and Arabic with full right-to-left layout.\n\nThis is a diary and general dietary information, not a medical device, and it does not replace a dietitian or doctor.\n\nFor support and inquiries: info@roidnet.com",
-   "title_ar": "سجل القولون العصبي والطعام",
-   "short_ar": "مراحل الفودماب وسجل بريستول وملخص أسبوعين لاختصاصي التغذية.",
-   "full_ar": "سجل القولون العصبي والطعام مبني على منهج الفودماب التدريجي الذي يستخدمه اختصاصيو التغذية فعلاً، لا على قائمة طعام محرّم.\n\nابدأ بأسبوعين من الأكل المعتاد مع تسجيل يومي: الألم والانتفاخ وشكل البراز على مقياس بريستول والتوتر والطعام المشتبه به. يحفظ التطبيق هذا الأساس ويقارن به كل أسبوع لاحق.\n\nثم يمشي البرنامج في المراحل الثلاث: تقييد قصير من أسبوعين إلى ستة، وإعادة إدخال مجموعة فودماب واحدة في كل مرة، وتخصيص تعيد فيه كل ما يتحمله قولونك وتبقي فقط ما لا يتحمله. معظم الناس يتفاعلون مع مجموعتين أو ثلاث لا مع كلها، والتطبيق مبني لمعرفة أيها.\n\nيشرح الدليل المجموعات الأكثر إزعاجاً، والأسماء الأربعة التي تختبئ في قوائم المكونات، وكيف تأكل خارج البيت دون أن تجمع ثلاثة أطعمة متوسطة في وجبة سيئة، والعادات التي تساعد أيّاً كان المسبب.\n\nوملخص أسبوعين جاهز للنسخ يجمع السجل في صفحة واحدة لموعد عشر دقائق.\n\nيعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. يحمل التطبيق إعلاناً واحداً غير مخصص، والشراء لمرة واحدة يزيله. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.\n\nهذا سجل ومعلومات غذائية عامة وليس جهازاً طبياً ولا يستبدل اختصاصي التغذية أو الطبيب.\n\nللدعم والاستفسارات: info@roidnet.com",
-   "tags": "Medical,Health & Fitness,Lifestyle,Food & Drink"
-  },
-  "apple": {
-   "name_en": "IBS Food & Symptom Diary",
-   "sub_en": "Low-FODMAP stages and a diary",
-   "kw_en": "ibs diet, low fodmap, fodmap diet, ibs tracker, ibs symptom tracker, gut diary",
-   "desc_en": "IBS Food and Symptom Diary is built around the staged low-FODMAP approach that dietitians actually use, not around a list of forbidden food.\n\nStart with two weeks of ordinary eating, logged daily: pain, bloating, stool type on the Bristol scale, stress and the food you suspect. The app keeps that baseline and compares every later week to it.\n\nThe programme then walks the three stages: a short restriction of two to six weeks, reintroduction of one FODMAP group at a time, and personalisation, where you bring back everything your gut tolerates and keep out only what it does not. Most people end up reacting to two or three groups, not all of them, and the app is built to find out which.\n\nThe guide covers the groups that cause most trouble, the four names that hide on ingredient lists, how to eat out without stacking three moderate foods into one bad meal, and the habits that help whatever the trigger is.\n\nA two-week summary, ready to copy, condenses the diary into one page for a ten-minute appointment.\n\nWorks offline. No account and no cloud: your entries stay on the phone. The app carries one non-personalised banner ad, and the lifetime purchase removes it. English and Arabic with full right-to-left layout.\n\nThis is a diary and general dietary information, not a medical device, and it does not replace a dietitian or doctor.\n\nFor support and inquiries: info@roidnet.com",
-   "name_ar": "سجل القولون العصبي والطعام",
-   "sub_ar": "مراحل الفودماب وسجل",
-   "kw_ar": "القولون العصبي, حمية فودماب, سجل الطعام, انتفاخ, ألم البطن, سجل الأعراض",
-   "desc_ar": "سجل القولون العصبي والطعام مبني على منهج الفودماب التدريجي الذي يستخدمه اختصاصيو التغذية فعلاً، لا على قائمة طعام محرّم.\n\nابدأ بأسبوعين من الأكل المعتاد مع تسجيل يومي: الألم والانتفاخ وشكل البراز على مقياس بريستول والتوتر والطعام المشتبه به. يحفظ التطبيق هذا الأساس ويقارن به كل أسبوع لاحق.\n\nثم يمشي البرنامج في المراحل الثلاث: تقييد قصير من أسبوعين إلى ستة، وإعادة إدخال مجموعة فودماب واحدة في كل مرة، وتخصيص تعيد فيه كل ما يتحمله قولونك وتبقي فقط ما لا يتحمله. معظم الناس يتفاعلون مع مجموعتين أو ثلاث لا مع كلها، والتطبيق مبني لمعرفة أيها.\n\nيشرح الدليل المجموعات الأكثر إزعاجاً، والأسماء الأربعة التي تختبئ في قوائم المكونات، وكيف تأكل خارج البيت دون أن تجمع ثلاثة أطعمة متوسطة في وجبة سيئة، والعادات التي تساعد أيّاً كان المسبب.\n\nوملخص أسبوعين جاهز للنسخ يجمع السجل في صفحة واحدة لموعد عشر دقائق.\n\nيعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. يحمل التطبيق إعلاناً واحداً غير مخصص، والشراء لمرة واحدة يزيله. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.\n\nهذا سجل ومعلومات غذائية عامة وليس جهازاً طبياً ولا يستبدل اختصاصي التغذية أو الطبيب.\n\nللدعم والاستفسارات: info@roidnet.com",
-   "promo_en": "A two-week summary of symptoms and worst days, written to be read by a dietitian rather than by you alone.",
-   "promo_ar": "ملخص أسبوعين للأعراض وأسوأ الأيام، مكتوب ليقرأه أخصائي التغذية لا أنت وحدك."
-  }
- },
- "forms": {
-  "ads": "نعم، التطبيق يحتوي إعلانات (AdMob).",
-  "audience": "18+",
-  "rating": [
-   "العنف: لا",
-   "المحتوى الجنسي: لا",
-   "اللغة: لا",
-   "المواد الخاضعة للرقابة: لا",
-   "المقامرة: لا",
-   "محتوى المستخدمين: لا",
-   "تفاعل اجتماعي: لا",
-   "مشاركة الموقع: لا",
-   "إعلانات: نعم",
-   "مشتريات داخل التطبيق: نعم"
-  ],
-  "data": [
-   "معرّفات الجهاز أو غيرها: تُجمع وتُشارك مع أطراف ثالثة (Google AdMob)، لغرض الإعلان",
-   "سجل المشتريات: يُجمع ولا يُشارك، لغرض وظائف التطبيق",
-   "باقي الأنواع: لا تُجمع (الاسم، البريد، الهاتف، العنوان، الموقع، الصور، الملفات، جهات الاتصال، التقويم، الصحة، الرسائل، الصوت، النشاط، سجل البحث، سجل التصفح، التشخيصات)",
-   "التشفير أثناء النقل: نعم",
-   "حذف البيانات: لا - لا حساب ولا خادم، والبيانات على الجهاز ويحذفها حذف التطبيق (هذا جواب النموذج)",
-   "الإفصاح البارز: غير مطلوب",
-   "مراجعة أمنية مستقلة: لا",
-   "موجّه للأطفال: لا"
-  ],
-  "apple": [
-   "البيانات المرتبطة بك: معرّفات الجهاز (إعلانات الطرف الثالث)، المشتريات",
-   "التتبع: لا، ولا يُعرض طلب ATT، فالإعلانات غير مخصصة"
-  ]
- },
  "appPrivacy": {
   "tracking": [
    "None. Nothing the app collects is used to track across apps or websites."
@@ -89,81 +37,52 @@
    "User ID | Purposes: App Functionality | Linked to you: No | Tracking: No",
    "Purchase | Purposes: App Functionality | Linked to you: No | Tracking: No"
   ],
-  "confirm": "Checked 2026-12-19: Tracking 0, Linked 0, Not Linked 9 by SDK total (Mobile Ads SDK 7 types + RevenueCat User ID/Purchase); no ATT request, no NSUserTrackingUsageDescription, ads nonPersonalizedAds:true, purchases anonymous/no account. Remaining repo gap: no PrivacyInfo.xcprivacy in repo; add one declaring the 9 types Linked=false Tracking=false, NSPrivacyTracking=false.",
+  "confirm": "Assumed per Muhammad 2026-12-30: ads + purchase in every app. 9 types Not Linked, Tracking No, non-personalized ads, no ATT.",
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
- "consoleAnswers": [
-  {
-   "q": "Privacy policy",
-   "ar": "سياسة الخصوصية",
-   "a": "نعم",
-   "links": [
-    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/en/",
-    "https://roidnet-ai.github.io/roidnet-dashboard/legal/apps/privacy/ar/"
-   ]
-  },
-  {
-   "q": "App access",
-   "ar": "الوصول للتطبيق",
-   "a": "كل الوظائف متاحة بلا تسجيل دخول"
-  },
-  {
-   "q": "Ads",
-   "ar": "الإعلانات",
-   "a": "نعم، يحتوي إعلانات"
-  },
-  {
-   "q": "Content rating",
-   "ar": "تصنيف المحتوى",
-   "a": "كل البنود: لا، إلا الإعلانات: نعم، والمشتريات داخل التطبيق: نعم"
-  },
-  {
-   "q": "Target audience and content",
-   "ar": "الجمهور المستهدف",
-   "a": "18+"
-  },
-  {
-   "q": "News app",
-   "ar": "تطبيق أخبار",
-   "a": "لا"
-  },
-  {
-   "q": "Government app",
-   "ar": "تطبيق حكومي",
-   "a": "لا"
-  },
-  {
-   "q": "Financial features",
-   "ar": "ميزات مالية",
-   "a": "لا"
-  },
-  {
-   "q": "Health apps",
-   "ar": "تطبيقات الصحة",
-   "a": "نعم"
-  },
-  {
-   "q": "Advertising ID",
-   "ar": "معرّف الإعلان",
-   "a": "نعم"
-  },
-  {
-   "q": "Photo and video permissions",
-   "ar": "أذونات الصور والفيديو",
-   "a": "لا أذونات مطلوبة"
-  },
-  {
-   "q": "Data safety",
-   "ar": "سلامة البيانات",
-   "a": "يُرفع عبر الـ API، ولا خطوة يدوية"
-  },
-  {
-   "q": "App Privacy (Apple)",
-   "ar": "خصوصية Apple",
-   "a": "9 أنواع بيانات من الإعلانات والاشتراكات، غير مرتبطة بك، والتتبع: لا"
-  }
- ],
  "ageRatingYes": [
   "digitalGoods"
- ]
+ ],
+ "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
+ "playAnswers": [
+  {
+   "key": "ads",
+   "value": "Yes"
+  },
+  {
+   "key": "advertisingId",
+   "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
+  },
+  {
+   "key": "healthApps",
+   "value": "Diseases and conditions management; Nutrition and weight management"
+  },
+  {
+   "key": "access",
+   "value": "All functionality is available without restrictions"
+  },
+  {
+   "key": "contentRating",
+   "value": "Everyone / PEGI 3 expected"
+  },
+  {
+   "key": "targetAudience",
+   "value": "18+"
+  },
+  {
+   "key": "countries",
+   "value": "All countries"
+  }
+ ],
+ "appleAnswers": [
+  {
+   "key": "chinaCompliance",
+   "value": "No / No — SECURITYASF395E: No, AIGENERATEFD1DE: No"
+  },
+  {
+   "key": "medicalDevice",
+   "value": "No"
+  }
+ ],
+ "healthDeclaration": "Diseases and conditions management; Nutrition and weight management"
 }
