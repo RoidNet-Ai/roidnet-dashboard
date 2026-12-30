@@ -5,7 +5,7 @@
  "storeTitle": "IBS Food & Symptom Diary",
  "package": "com.roidnet.ibsdiary",
  "bundle": "com.roidnet.ibsdiary",
- "version": "1.0.0+1",
+ "version": "1.1.0+2",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "playType": "App",
@@ -18,7 +18,7 @@
   "Dieting",
   "Self-help"
  ],
- "short": "Low-FODMAP stages, Bristol stool log and a two-week report for your dietitian.",
+ "short": "One-question food and symptom diary with FODMAP stages, Bristol log and a two-week summary.",
  "appPrivacy": {
   "tracking": [
    "None. Nothing the app collects is used to track across apps or websites."
@@ -41,7 +41,8 @@
   "paste": "App Store Connect > App Privacy\nDATA USED TO TRACK YOU (tick 0 boxes):\nNone. Nothing the app collects is used to track across apps or websites.\nDATA LINKED TO YOU (tick 0 boxes):\nNone. The app has no account, no login and no identifier that names the user.\nDATA NOT LINKED TO YOU (tick 9 boxes):\nDevice ID | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nAdvertising Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nProduct Interaction | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCoarse Location | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nPerformance Data | Purposes: Third-Party Advertising + Analytics | Linked to you: No | Tracking: No\nCrash Data | Purposes: Analytics + App Functionality | Linked to you: No | Tracking: No\nOther Diagnostic Data | Purposes: Third-Party Advertising + Analytics + App Functionality | Linked to you: No | Tracking: No\nUser ID | Purposes: App Functionality | Linked to you: No | Tracking: No\nPurchase | Purposes: App Functionality | Linked to you: No | Tracking: No\nIn the end: Save then Publish"
  },
  "ageRatingYes": [
-  "digitalGoods"
+  "digitalGoods",
+  "educational"
  ],
  "tagsSource": "chosen from the official Google Play tags list in RoidNet-Ai/skills flutter-android-store-listing/SKILL.md, five tags, which is the maximum Play Console accepts",
  "playAnswers": [
