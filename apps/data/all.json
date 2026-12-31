@@ -4444,8 +4444,8 @@
  },
  {
   "id": "medicationreminder",
-  "ar": "تذكير الدواء وسجل الجرعات",
-  "name": "Med Reminder & Pill Log",
+  "ar": "منبه الدواء: سجل الجرعات",
+  "name": "Medication Reminder: Pill Log",
   "package": "com.roidnet.medicationreminder",
   "rest": true
  },
@@ -6055,8 +6055,8 @@
  },
  {
   "id": "renovationledger",
-  "ar": "دفتر الترميم: الميزانية والدفعات",
-  "name": "Renovation Ledger: Budget & Payments",
+  "ar": "دفتر ميزانية الترميم",
+  "name": "Renovation Budget Ledger",
   "package": "com.roidnet.renovationledger",
   "rest": true
  },
@@ -7761,8 +7761,8 @@
  },
  {
   "id": "weddingledger",
-  "ar": "دفتر الزفاف: الميزانية والمدعوون",
-  "name": "Wedding Ledger: Budget & Guests",
+  "ar": "دفتر ميزانية الزفاف",
+  "name": "Wedding Budget Ledger",
   "package": "com.roidnet.weddingledger",
   "rest": true
  },
