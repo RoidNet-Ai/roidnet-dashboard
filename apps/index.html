@@ -78,7 +78,7 @@ button.tag.ok{background:var(--green);color:#fff;border-color:var(--green)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vals=[];
-const DATA_V="170";
+const DATA_V="171";
 const LOAD_TIMEOUT=12000;
 async function getRes(url){const c=new AbortController();const t=setTimeout(()=>c.abort(),LOAD_TIMEOUT);try{return await fetch(url,{signal:c.signal,cache:"no-store"})}finally{clearTimeout(t)}}
 function shell(inner){return `<div class="top"><div class="trow"><a class="back" href="../">RoidNet — التطبيقات</a></div></div><section>${inner}</section>`}
@@ -167,16 +167,16 @@ function appleAnswers(a){
 const AGE_YES_LABELS={downloadedContent:"Downloaded App — ratings-relevant content",userContentSharing:"User Content Sharing",onlineContent:"Online Content",ageRestricted:"Promotion or Sale of Age-Restricted Products or Activities",preciseLocationSharing:"Shares precise location with other users",digitalGoods:"Purchase digital goods",cashRewards:"Cash rewards / crypto / NFTs",webBrowser:"Web browser or search engine",educational:"News or educational product"};
 function ageYesField(label){
   const i=vals.push(String(label))-1;
-  return `<div class="ans" data-i="${i}" title="اضغط لنسخ اسم البند" style="cursor:pointer"><div class="l" dir="ltr" style="text-align:left">${esc(label)}</div><span class="yn y">Yes</span></div>`;
+  return `<div class="ans" data-i="${i}" title="اضغط لنسخ اسم البند" style="cursor:pointer"><div class="l" dir="ltr" style="text-align:left">Miscellaneous — ${esc(label)}</div><span class="yn y">Yes</span></div>`;
 }
 function ageRatingSec(a){
   const yes=Array.isArray(a.ageRatingYes)?a.ageRatingYes:[];
-  let h=`<div class="gh u">تصنيف العمر (Age Rating) — Yes فقط، والباقي No</div>`;
+  let h=`<div class="gh u">تصنيف المحتوى (Content ratings) — حط Yes هنا فقط، والباقي No</div>`;
   if(!yes.length)return h+`<div class="compact"><b dir="ltr">All answers</b><span class="yn no">No</span></div>`;
   return h+yes.map(k=>ageYesField(AGE_YES_LABELS[k]||k)).join("");
 }
 function appleSec(a){
-  return ageRatingSec(a)+applePrivacy(a)+appleAnswers(a);
+  return applePrivacy(a)+appleAnswers(a);
 }
 /* Play automatic via API (never shown): Data Safety, contact details,
    texts, images, products, prices, upload, release, send-for-review.
@@ -205,7 +205,8 @@ function playSec(a){
   }
   if(/health/i.test(cat))h+=ynField("إقرار التطبيقات الصحية (Health apps declaration)",a.healthDeclaration||"No — ليس تطبيقًا صحيًا/طبيًا");
   if(/finance/i.test(cat))h+=ynField("إقرار الميزات المالية (Financial features declaration)",a.financeDeclaration||"No — لا بنك ولا قروض ولا دفع ولا استثمار");
-  const ans=(Array.isArray(a.playAnswers)?a.playAnswers:[]).filter(x=>PLAY_MANUAL_KEYS.includes(x.key));
+  h+=ageRatingSec(a);
+  const ans=(Array.isArray(a.playAnswers)?a.playAnswers:[]).filter(x=>PLAY_MANUAL_KEYS.includes(x.key)&&x.key!=="contentRating");
   h+=ans.map(x=>ynField(PLAY_LABELS[x.key]||x.key,x.value)).join("");
   return h;
 }
