@@ -1,647 +1,647 @@
 [
-  {
-    "id": "migrainediary",
-    "ar": "مذكرة الصداع النصفي والنوبات",
-    "name": "Migraine Log: Daily Tracker",
-    "package": "com.roidnet.migrainediary",
-    "version": "1.0.0+3",
-    "icon": "",
-    "current": true
+ {
+  "id": "migrainediary",
+  "ar": "مذكرة الصداع النصفي والنوبات",
+  "name": "Migraine Log: Daily Tracker",
+  "package": "com.roidnet.migrainediary",
+  "version": "1.0.0+3",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "pelvicfloortrainer",
+  "ar": "تمارين كيجل: قاع الحوض",
+  "name": "Pelvic Floor Trainer: Kegel",
+  "package": "com.roidnet.pelvicfloortrainer",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "mileagetracker",
+  "ar": "مسجل المسافات: سجل الرحلات",
+  "name": "Mileage Tracker: Trip Log",
+  "package": "com.roidnet.mileagetracker",
+  "version": "1.0.0+8",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "asvabprep",
+  "ar": "ASVAB Prep 2027 طريق التجنيد",
+  "name": "ASVAB Prep Enlist Path 2027",
+  "package": "com.roidnet.asvabprep",
+  "version": "1.3.0+4",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "nclexrn",
+  "ar": "تحضير NCLEX-RN",
+  "name": "NCLEX RN Rounds: 728 Qs",
+  "package": "com.roidnet.nclexrn",
+  "version": "1.4.1+7",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "pmpprep",
+  "ar": "لوحة PMP لاختبار 2027",
+  "name": "PMP Board: Exam Prep 2027",
+  "package": "com.roidnet.pmpprep",
+  "version": "1.3.0+4",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "realestateprep",
+  "name": "House Tour: Real Estate Exam",
+  "package": "com.roidnet.realestateprep",
+  "version": "1.3.0+5",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "ielts",
+  "ar": "رحلة IELTS: شرح بالعربية",
+  "name": "IELTS Band Journey: Arabic",
+  "package": "com.roidnet.ielts",
+  "version": "1.3.0+4",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "satprep",
+  "ar": "تحضير SAT: مهمة النتيجة",
+  "name": "SAT Prep: Score Quest",
+  "package": "com.roidnet.satprep",
+  "version": "1.2.0+3",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "collage.arabic",
+  "ar": "استوديو الكولاج",
+  "name": "Photo Collage Studio Grid",
+  "package": "com.roidnet.collage.arabic",
+  "version": "1.1.0+4",
+  "icon": "img/collage.arabic/icon.png",
+  "current": true
+ },
+ {
+  "id": "anxietytoolkit",
+  "ar": "عدة القلق: الهلع والخوف",
+  "name": "Anxiety Toolkit: Panic & Worry",
+  "package": "com.roidnet.anxietytoolkit",
+  "version": "1.1.1+6",
+  "icon": "img/anxietytoolkit/icon.png",
+  "current": true
+ },
+ {
+  "id": "sleepresetcoach",
+  "ar": "إعادة النوم: مدرب الأرق",
+  "name": "Sleep Reset: Insomnia Coach",
+  "package": "com.roidnet.sleepresetcoach",
+  "version": "1.0.0+7",
+  "icon": "img/sleepresetcoach/icon.png",
+  "current": true
+ },
+ {
+  "id": "toddlerspeech",
+  "ar": "كلام طفلي: أول الكلمات",
+  "name": "Toddler Speech: First Words",
+  "package": "com.roidnet.toddlerspeech",
+  "version": "1.1.0+4",
+  "icon": "img/toddlerspeech/icon.png",
+  "current": true
+ },
+ {
+  "id": "visualschedule",
+  "ar": "جدول طفلي المصور",
+  "name": "Visual Schedule for Kids",
+  "package": "com.roidnet.visualschedule",
+  "version": "1.0.0+7",
+  "icon": "img/visualschedule/icon.png",
+  "current": true
+ },
+ {
+  "id": "smallbusinessdeductions",
+  "ar": "خصومات المشاريع الصغيرة",
+  "name": "Small Business Tax Deductions",
+  "package": "com.roidnet.smallbusinessdeductions",
+  "version": "1.0.1+3",
+  "icon": "img/smallbusinessdeductions/icon.png",
+  "current": true
+ },
+ {
+  "id": "freelancecontracts",
+  "ar": "عقود العمل الحر",
+  "name": "Freelance Contract Kit",
+  "package": "com.roidnet.freelancecontracts",
+  "version": "1.1.0+4",
+  "icon": "img/freelancecontracts/icon.png",
+  "current": true
+ },
+ {
+  "id": "ykstytdeneme",
+  "ar": "YKS TYT: اختبارات وبنك أسئلة",
+  "name": "YKS TYT Quiz & Mock Exams",
+  "package": "com.roidnet.ykstytdeneme",
+  "version": "1.0.0+2",
+  "icon": "img/ykstytdeneme/icon.png",
+  "current": true
+ },
+ {
+  "id": "kpssales",
+  "ar": "KPSS وALES: اختبارات تدريبية",
+  "name": "KPSS & ALES Practice Tests",
+  "package": "com.roidnet.kpssales",
+  "version": "1.0.0+1",
+  "icon": "img/kpssales/icon.png",
+  "current": true
+ },
+ {
+  "id": "ekpssprep",
+  "ar": "EKPSS: أسئلة واختبارات تجريبية",
+  "name": "EKPSS Prep: Questions & Mock",
+  "package": "com.roidnet.ekpssprep",
+  "version": "1.0.0+1",
+  "icon": "img/ekpssprep/icon.png",
+  "current": true
+ },
+ {
+  "id": "learnarabic",
+  "ar": "تعلم العربية للناطقين بغيرها",
+  "name": "Learn Arabic: Alphabet to Talk",
+  "package": "com.roidnet.learnarabic",
+  "version": "1.1.1+21",
+  "icon": "img/learnarabic/icon.png",
+  "current": true
+ },
+ {
+  "id": "nooraniqaida.learnquran",
+  "ar": "القاعدة النورانية: تعلم القرآن",
+  "name": "Learn Quran: Noorani Qaida",
+  "package": "com.roidnet.nooraniqaida.learnquran",
+  "version": "1.1.1+16",
+  "icon": "img/nooraniqaida.learnquran/icon.png",
+  "current": true
+ },
+ {
+  "id": "ehliyetsinav",
+  "ar": "امتحان رخصة القيادة في تركيا",
+  "name": "Turkey Driving Test 2027",
+  "package": "com.roidnet.ehliyetsinav",
+  "version": "1.0.6+22",
+  "icon": "img/ehliyetsinav/icon.png",
+  "current": true
+ },
+ {
+  "id": "series7series63",
+  "ar": "تحضير Series 7 وSeries 63 وSIE",
+  "name": "Series 7 63 SIE Exam Prep 2027",
+  "package": "com.roidnet.series7series63",
+  "version": "1.0.1+18",
+  "icon": "img/series7series63/icon.png",
+  "current": true
+ },
+ {
+  "id": "dgsprep",
+  "ar": "تحضير DGS: الانتقال العمودي",
+  "name": "DGS Prep: Dikey Geçiş",
+  "package": "com.roidnet.dgsprep",
+  "version": "1.0.4+8",
+  "icon": "img/dgsprep/icon.png",
+  "current": true
+ },
+ {
+  "id": "yds",
+  "ar": "YDS: مفردات وقواعد",
+  "name": "YDS & YÖKDİL Vocab Prep",
+  "package": "com.roidnet.yds",
+  "version": "1.0.0+1",
+  "icon": "img/yds/icon.png",
+  "current": true
+ },
+ {
+  "id": "turkishforarabic",
+  "ar": "تعلم التركية للعرب من الصفر",
+  "name": "Turkish for Arabic Speakers",
+  "package": "com.roidnet.turkishforarabic",
+  "version": "1.3.5+28",
+  "icon": "img/turkishforarabic/icon.png",
+  "current": true
+ },
+ {
+  "id": "sleep",
+  "ar": "أصوات النوم",
+  "name": "Sleep Sounds: White Noise",
+  "package": "com.roidnet.sleepsounds.whitenoise",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "invoice",
+  "ar": "الفواتير",
+  "name": "Invoice Generator & Receipt",
+  "package": "com.roidnet.invoice",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "cdl",
+  "ar": "CDL Prep",
+  "name": "CDL Practice Test Prep 2027",
+  "package": "com.roidnet.cdlprep",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "citizen",
+  "ar": "الجنسية الأمريكية",
+  "name": "US Citizenship Test Prep 2027",
+  "package": "com.roidnet.citizenshiptest",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "jamiya",
+  "ar": "جمعية (Jamiya)",
+  "name": "Jamiya - Savings Circle & Susu",
+  "package": "com.roidnet.savingscircle.organizer",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "zakat",
+  "ar": "حاسبة الزكاة",
+  "name": "Zakat Calculator: Nisab & Gold",
+  "package": "com.roidnet.zakatcalculator",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "hijri",
+  "ar": "العمر الهجري",
+  "name": "Age Calculator Hijri Gregorian",
+  "package": "com.roidnet.agecalculator.hijri",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "vape",
+  "ar": "Vape Free",
+  "name": "Quit Vaping Tracker: VapeFree",
+  "package": "com.roidnet.quitvaping.vapefree",
+  "icon": "",
+  "current": false
+ },
+ {
+  "id": "mealplangrocerylist",
+  "ar": "خطة الوجبات وقائمة التسوق",
+  "name": "Meal Plan & Grocery List",
+  "package": "com.roidnet.mealplan.grocerylist",
+  "version": "1.0.0+5",
+  "current": true
+ },
+ {
+  "id": "budgetplanner",
+  "ar": "مخطط الميزانية: فواتير وأهداف",
+  "name": "Budget Planner: Bills & Goals",
+  "package": "com.roidnet.budgetplanner",
+  "version": "1.0.3+7",
+  "current": true
+ },
+ {
+  "id": "travel.packinglist",
+  "ar": "قائمة التجهيز لكل رحلة",
+  "name": "Packing List & Trip Templates",
+  "package": "com.roidnet.travel.packinglist",
+  "version": "1.0.3+6",
+  "current": true
+ },
+ {
+  "id": "photo.pdf.scan",
+  "ar": "تحويل الصور إلى بي دي إف مضغوط",
+  "name": "Photo to PDF: Scan & Compress",
+  "package": "com.roidnet.photo.pdf.scan",
+  "version": "1.0.3+6",
+  "current": true
+ },
+ {
+  "id": "home.cleaning.rotation",
+  "ar": "جدول تنظيف البيت غرفة بغرفة",
+  "name": "Cleaning Schedule: Room Tasks",
+  "package": "com.roidnet.home.cleaning.rotation",
+  "version": "1.1.1+5",
+  "current": true
+ },
+ {
+  "id": "walkingplan",
+  "ar": "خطة المشي: ابدأ من الصفر",
+  "name": "Walking Plan: Start From Zero",
+  "package": "com.roidnet.walkingplan",
+  "version": "1.0.3+12",
+  "current": true
+ },
+ {
+  "id": "bedtimestories",
+  "ar": "حكايات قبل النوم بصوت هادئ",
+  "name": "Arabic Bedtime Stories to Read",
+  "package": "com.roidnet.bedtimestories",
+  "version": "1.0.0+3",
+  "current": true
+ },
+ {
+  "id": "islamicquiz",
+  "ar": "أسئلة دينية يومية",
+  "name": "Islamic Quiz: Daily Challenge",
+  "package": "com.roidnet.islamicquiz",
+  "version": "1.0.0+4",
+  "current": true
+ },
+ {
+  "id": "securityplusprep",
+  "ar": "تحضير أمن المعلومات SY0-801",
+  "name": "CompTIA Security+ Prep SY0-801",
+  "package": "com.roidnet.securityplusprep",
+  "version": "1.0.1+5",
+  "current": true
+ },
+ {
+  "id": "awscloudpractitioner",
+  "ar": "اختبار أساسيات سحابة أمازون",
+  "name": "AWS Cloud Practitioner CLF-C02",
+  "package": "com.roidnet.awscloudpractitioner",
+  "version": "1.0.4+6",
+  "current": true
+ },
+ {
+  "id": "renovationledger",
+  "ar": "دفتر ميزانية الترميم",
+  "name": "Renovation Budget Ledger",
+  "package": "com.roidnet.renovationledger",
+  "version": "1.1.2+4",
+  "icon": "",
+  "current": false,
+  "short": "Every quote, payment and change order in one place",
+  "storeTitle": "Renovation Budget Ledger",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html"
+ },
+ {
+  "id": "petrecords",
+  "ar": "سجل الحيوان: الصحة والتكاليف",
+  "name": "Pet Records: Health & Costs",
+  "package": "com.roidnet.petrecords",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false,
+  "short": "Vaccines, medicine, weight and every vet bill",
+  "storeTitle": "Pet Records: Health & Costs"
+ },
+ {
+  "id": "weddingledger",
+  "ar": "دفتر ميزانية الزفاف",
+  "name": "Wedding Budget Ledger",
+  "package": "com.roidnet.weddingledger",
+  "version": "1.0.1+2",
+  "icon": "",
+  "current": false,
+  "short": "Every cost, every deposit, and what is still unpaid",
+  "storeTitle": "Wedding Budget Ledger"
+ },
+ {
+  "id": "medicationreminder",
+  "ar": "منبه الدواء: سجل الجرعات",
+  "name": "Medication Reminder: Pill Log",
+  "package": "com.roidnet.medicationreminder",
+  "version": "1.1.0+2",
+  "icon": "",
+  "current": false,
+  "storeTitle": "Medication Reminder: Pill Log",
+  "short": "Dose reminders, stock alerts and a clear record. English and Arabic.",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html"
+ },
+ {
+  "id": "ibsdiary",
+  "ar": "سجل القولون العصبي والطعام",
+  "name": "IBS Food & Symptom Diary",
+  "package": "com.roidnet.ibsdiary",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false,
+  "storeTitle": "IBS Food & Symptom Diary",
+  "short": "Low-FODMAP stages, Bristol stool log and a two-week report for your dietitian.",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html"
+ },
+ {
+  "id": "kneerehab",
+  "ar": "خطة تأهيل الركبة والورك",
+  "name": "Knee & Hip Rehab Plan",
+  "package": "com.roidnet.kneerehab",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false,
+  "storeTitle": "Knee & Hip Rehab Plan",
+  "short": "Twelve weeks of exercises, walking targets and signs after joint surgery."
+ },
+ {
+  "id": "menopausetracker",
+  "ar": "سجل سن اليأس وانقطاع الطمث",
+  "name": "Menopause & Perimenopause Log",
+  "package": "com.roidnet.menopausetracker",
+  "version": "1.1.2+4",
+  "icon": "",
+  "current": false,
+  "storeTitle": "Menopause & Perimenopause Log",
+  "short": "Record flushes, sleep and mood, and understand what the guidance says about HRT."
+ },
+ {
+  "id": "attendance",
+  "ar": "حقيبة معلم: خطط ومقاعد وتقييم",
+  "name": "Teacher Kit: Plan, Seat, Mark",
+  "package": "com.roidnet.attendance",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false,
+  "short": "The week plan, the seating and the marking, in one app.",
+  "storeTitle": "Teacher Kit: Plan, Seat, Mark",
+  "merge": {
+   "host": "attendance",
+   "from": [
+    "attendance",
+    "lessonplanner",
+    "seatingplan",
+    "rubricmaker"
+   ],
+   "note_ar": "أربعة تطبيقات في واحد: الحضور وخطة الدرس وخطة الجلوس وشبكة التقييم. النص على البطاقة هو نص حقيبة المعلم.",
+   "note_ltr": "com.roidnet.attendance | lessonplanner + seatingplan + rubricmaker"
   },
-  {
-    "id": "pelvicfloortrainer",
-    "ar": "تمارين كيجل: قاع الحوض",
-    "name": "Pelvic Floor Trainer: Kegel",
-    "package": "com.roidnet.pelvicfloortrainer",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": true
-  },
-  {
-    "id": "mileagetracker",
-    "ar": "مسجل المسافات: سجل الرحلات",
-    "name": "Mileage Tracker: Trip Log",
-    "package": "com.roidnet.mileagetracker",
-    "version": "1.0.0+8",
-    "icon": "",
-    "current": true
-  },
-  {
-    "id": "asvabprep",
-    "ar": "ASVAB Prep 2027 طريق التجنيد",
-    "name": "ASVAB Prep Enlist Path 2027",
-    "package": "com.roidnet.asvabprep",
-    "version": "1.3.0+4",
-    "icon": "",
-    "current": true
-  },
-  {
-    "id": "nclexrn",
-    "ar": "تحضير NCLEX-RN",
-    "name": "NCLEX RN Rounds: 728 Qs",
-    "package": "com.roidnet.nclexrn",
-    "version": "1.4.1+7",
-    "icon": "",
-    "current": true
-  },
-  {
-    "id": "pmpprep",
-    "ar": "لوحة PMP لاختبار 2027",
-    "name": "PMP Board: Exam Prep 2027",
-    "package": "com.roidnet.pmpprep",
-    "version": "1.3.0+4",
-    "icon": "",
-    "current": true
-  },
-  {
-    "id": "realestateprep",
-    "name": "House Tour: Real Estate Exam",
-    "package": "com.roidnet.realestateprep",
-    "version": "1.3.0+5",
-    "icon": "",
-    "current": true
-  },
-  {
-    "id": "ielts",
-    "ar": "رحلة IELTS: شرح بالعربية",
-    "name": "IELTS Band Journey: Arabic",
-    "package": "com.roidnet.ielts",
-    "version": "1.3.0+4",
-    "icon": "",
-    "current": true
-  },
-  {
-    "id": "satprep",
-    "ar": "تحضير SAT: مهمة النتيجة",
-    "name": "SAT Prep: Score Quest",
-    "package": "com.roidnet.satprep",
-    "version": "1.2.0+3",
-    "icon": "",
-    "current": true
-  },
-  {
-    "id": "collage.arabic",
-    "ar": "استوديو الكولاج",
-    "name": "Photo Collage Studio Grid",
-    "package": "com.roidnet.collage.arabic",
-    "version": "1.1.0+4",
-    "icon": "img/collage.arabic/icon.png",
-    "current": true
-  },
-  {
-    "id": "anxietytoolkit",
-    "ar": "عدة القلق: الهلع والخوف",
-    "name": "Anxiety Toolkit: Panic & Worry",
-    "package": "com.roidnet.anxietytoolkit",
-    "version": "1.1.1+6",
-    "icon": "img/anxietytoolkit/icon.png",
-    "current": true
-  },
-  {
-    "id": "sleepresetcoach",
-    "ar": "إعادة النوم: مدرب الأرق",
-    "name": "Sleep Reset: Insomnia Coach",
-    "package": "com.roidnet.sleepresetcoach",
-    "version": "1.0.0+7",
-    "icon": "img/sleepresetcoach/icon.png",
-    "current": true
-  },
-  {
-    "id": "toddlerspeech",
-    "ar": "كلام طفلي: أول الكلمات",
-    "name": "Toddler Speech: First Words",
-    "package": "com.roidnet.toddlerspeech",
-    "version": "1.1.0+4",
-    "icon": "img/toddlerspeech/icon.png",
-    "current": true
-  },
-  {
-    "id": "visualschedule",
-    "ar": "جدول طفلي المصور",
-    "name": "Visual Schedule for Kids",
-    "package": "com.roidnet.visualschedule",
-    "version": "1.0.0+7",
-    "icon": "img/visualschedule/icon.png",
-    "current": true
-  },
-  {
-    "id": "smallbusinessdeductions",
-    "ar": "خصومات المشاريع الصغيرة",
-    "name": "Small Business Tax Deductions",
-    "package": "com.roidnet.smallbusinessdeductions",
-    "version": "1.0.1+3",
-    "icon": "img/smallbusinessdeductions/icon.png",
-    "current": true
-  },
-  {
-    "id": "freelancecontracts",
-    "ar": "عقود العمل الحر",
-    "name": "Freelance Contract Kit",
-    "package": "com.roidnet.freelancecontracts",
-    "version": "1.1.0+4",
-    "icon": "img/freelancecontracts/icon.png",
-    "current": true
-  },
-  {
-    "id": "ykstytdeneme",
-    "ar": "YKS TYT: اختبارات وبنك أسئلة",
-    "name": "YKS TYT Quiz & Mock Exams",
-    "package": "com.roidnet.ykstytdeneme",
-    "version": "1.0.0+2",
-    "icon": "img/ykstytdeneme/icon.png",
-    "current": true
-  },
-  {
-    "id": "kpssales",
-    "ar": "KPSS وALES: اختبارات تدريبية",
-    "name": "KPSS & ALES Practice Tests",
-    "package": "com.roidnet.kpssales",
-    "version": "1.0.0+1",
-    "icon": "img/kpssales/icon.png",
-    "current": true
-  },
-  {
-    "id": "ekpssprep",
-    "ar": "EKPSS: أسئلة واختبارات تجريبية",
-    "name": "EKPSS Prep: Questions & Mock",
-    "package": "com.roidnet.ekpssprep",
-    "version": "1.0.0+1",
-    "icon": "img/ekpssprep/icon.png",
-    "current": true
-  },
-  {
-    "id": "learnarabic",
-    "ar": "تعلم العربية للناطقين بغيرها",
-    "name": "Learn Arabic: Alphabet to Talk",
-    "package": "com.roidnet.learnarabic",
-    "version": "1.1.1+21",
-    "icon": "img/learnarabic/icon.png",
-    "current": true
-  },
-  {
-    "id": "nooraniqaida.learnquran",
-    "ar": "القاعدة النورانية: تعلم القرآن",
-    "name": "Learn Quran: Noorani Qaida",
-    "package": "com.roidnet.nooraniqaida.learnquran",
-    "version": "1.1.1+16",
-    "icon": "img/nooraniqaida.learnquran/icon.png",
-    "current": true
-  },
-  {
-    "id": "ehliyetsinav",
-    "ar": "امتحان رخصة القيادة في تركيا",
-    "name": "Turkey Driving Test 2027",
-    "package": "com.roidnet.ehliyetsinav",
-    "version": "1.0.6+22",
-    "icon": "img/ehliyetsinav/icon.png",
-    "current": true
-  },
-  {
-    "id": "series7series63",
-    "ar": "تحضير Series 7 وSeries 63 وSIE",
-    "name": "Series 7 63 SIE Exam Prep 2027",
-    "package": "com.roidnet.series7series63",
-    "version": "1.0.1+18",
-    "icon": "img/series7series63/icon.png",
-    "current": true
-  },
-  {
-    "id": "dgsprep",
-    "ar": "تحضير DGS: الانتقال العمودي",
-    "name": "DGS Prep: Dikey Geçiş",
-    "package": "com.roidnet.dgsprep",
-    "version": "1.0.4+8",
-    "icon": "img/dgsprep/icon.png",
-    "current": true
-  },
-  {
-    "id": "yds",
-    "ar": "YDS: مفردات وقواعد",
-    "name": "YDS & YÖKDİL Vocab Prep",
-    "package": "com.roidnet.yds",
-    "version": "1.0.0+1",
-    "icon": "img/yds/icon.png",
-    "current": true
-  },
-  {
-    "id": "turkishforarabic",
-    "ar": "تعلم التركية للعرب من الصفر",
-    "name": "Turkish for Arabic Speakers",
-    "package": "com.roidnet.turkishforarabic",
-    "version": "1.3.5+28",
-    "icon": "img/turkishforarabic/icon.png",
-    "current": true
-  },
-  {
-    "id": "sleep",
-    "ar": "أصوات النوم",
-    "name": "Sleep Sounds: White Noise",
-    "package": "com.roidnet.sleepsounds.whitenoise",
-    "icon": "",
-    "current": false
-  },
-  {
-    "id": "invoice",
-    "ar": "الفواتير",
-    "name": "Invoice Generator & Receipt",
-    "package": "com.roidnet.invoice",
-    "icon": "",
-    "current": false
-  },
-  {
-    "id": "cdl",
-    "ar": "CDL Prep",
-    "name": "CDL Practice Test Prep 2027",
-    "package": "com.roidnet.cdlprep",
-    "icon": "",
-    "current": false
-  },
-  {
-    "id": "citizen",
-    "ar": "الجنسية الأمريكية",
-    "name": "US Citizenship Test Prep 2027",
-    "package": "com.roidnet.citizenshiptest",
-    "icon": "",
-    "current": false
-  },
-  {
-    "id": "jamiya",
-    "ar": "جمعية (Jamiya)",
-    "name": "Jamiya - Savings Circle & Susu",
-    "package": "com.roidnet.savingscircle.organizer",
-    "icon": "",
-    "current": false
-  },
-  {
-    "id": "zakat",
-    "ar": "حاسبة الزكاة",
-    "name": "Zakat Calculator: Nisab & Gold",
-    "package": "com.roidnet.zakatcalculator",
-    "icon": "",
-    "current": false
-  },
-  {
-    "id": "hijri",
-    "ar": "العمر الهجري",
-    "name": "Age Calculator Hijri Gregorian",
-    "package": "com.roidnet.agecalculator.hijri",
-    "icon": "",
-    "current": false
-  },
-  {
-    "id": "vape",
-    "ar": "Vape Free",
-    "name": "Quit Vaping Tracker: VapeFree",
-    "package": "com.roidnet.quitvaping.vapefree",
-    "icon": "",
-    "current": false
-  },
-  {
-    "id": "mealplangrocerylist",
-    "ar": "خطة الوجبات وقائمة التسوق",
-    "name": "Meal Plan & Grocery List",
-    "package": "com.roidnet.mealplan.grocerylist",
-    "version": "1.0.0+5",
-    "current": true
-  },
-  {
-    "id": "budgetplanner",
-    "ar": "مخطط الميزانية: فواتير وأهداف",
-    "name": "Budget Planner: Bills & Goals",
-    "package": "com.roidnet.budgetplanner",
-    "version": "1.0.3+7",
-    "current": true
-  },
-  {
-    "id": "travel.packinglist",
-    "ar": "قائمة التجهيز لكل رحلة",
-    "name": "Packing List & Trip Templates",
-    "package": "com.roidnet.travel.packinglist",
-    "version": "1.0.3+6",
-    "current": true
-  },
-  {
-    "id": "photo.pdf.scan",
-    "ar": "تحويل الصور إلى بي دي إف مضغوط",
-    "name": "Photo to PDF: Scan & Compress",
-    "package": "com.roidnet.photo.pdf.scan",
-    "version": "1.0.3+6",
-    "current": true
-  },
-  {
-    "id": "home.cleaning.rotation",
-    "ar": "جدول تنظيف البيت غرفة بغرفة",
-    "name": "Cleaning Schedule: Room Tasks",
-    "package": "com.roidnet.home.cleaning.rotation",
-    "version": "1.1.1+5",
-    "current": true
-  },
-  {
-    "id": "walkingplan",
-    "ar": "خطة المشي: ابدأ من الصفر",
-    "name": "Walking Plan: Start From Zero",
-    "package": "com.roidnet.walkingplan",
-    "version": "1.0.3+12",
-    "current": true
-  },
-  {
-    "id": "bedtimestories",
-    "ar": "حكايات قبل النوم بصوت هادئ",
-    "name": "Arabic Bedtime Stories to Read",
-    "package": "com.roidnet.bedtimestories",
-    "version": "1.0.0+3",
-    "current": true
-  },
-  {
-    "id": "islamicquiz",
-    "ar": "أسئلة دينية يومية",
-    "name": "Islamic Quiz: Daily Challenge",
-    "package": "com.roidnet.islamicquiz",
-    "version": "1.0.0+4",
-    "current": true
-  },
-  {
-    "id": "securityplusprep",
-    "ar": "تحضير أمن المعلومات SY0-801",
-    "name": "CompTIA Security+ Prep SY0-801",
-    "package": "com.roidnet.securityplusprep",
-    "version": "1.0.1+5",
-    "current": true
-  },
-  {
-    "id": "awscloudpractitioner",
-    "ar": "اختبار أساسيات سحابة أمازون",
-    "name": "AWS Cloud Practitioner CLF-C02",
-    "package": "com.roidnet.awscloudpractitioner",
-    "version": "1.0.4+6",
-    "current": true
-  },
-  {
-    "id": "renovationledger",
-    "ar": "دفتر ميزانية الترميم",
-    "name": "Renovation Budget Ledger",
-    "package": "com.roidnet.renovationledger",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": false,
-    "short": "Every quote, payment and change order in one place",
-    "storeTitle": "Renovation Budget Ledger",
-    "privacy": "https://roidnet.com/links/app-privacy.html",
-    "terms": "https://roidnet.com/links/app-terms.html"
-  },
-  {
-    "id": "petrecords",
-    "ar": "سجل الحيوان: الصحة والتكاليف",
-    "name": "Pet Records: Health & Costs",
-    "package": "com.roidnet.petrecords",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": false,
-    "short": "Vaccines, medicine, weight and every vet bill",
-    "storeTitle": "Pet Records: Health & Costs"
-  },
-  {
-    "id": "weddingledger",
-    "ar": "دفتر ميزانية الزفاف",
-    "name": "Wedding Budget Ledger",
-    "package": "com.roidnet.weddingledger",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": false,
-    "short": "Every cost, every deposit, and what is still unpaid",
-    "storeTitle": "Wedding Budget Ledger"
-  },
-  {
-    "id": "medicationreminder",
-    "ar": "جدول الحبوب وسجل الجرعات",
-    "name": "Pill Schedule & Dose Log",
-    "package": "com.roidnet.medicationreminder",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": false,
-    "storeTitle": "Pill Schedule & Dose Log",
-    "short": "Dose schedule, missed-dose rules and a log you can hand to your doctor.",
-    "privacy": "https://roidnet.com/links/app-privacy.html",
-    "terms": "https://roidnet.com/links/app-terms.html"
-  },
-  {
-    "id": "ibsdiary",
-    "ar": "سجل القولون العصبي والطعام",
-    "name": "IBS Food & Symptom Diary",
-    "package": "com.roidnet.ibsdiary",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": false,
-    "storeTitle": "IBS Food & Symptom Diary",
-    "short": "Low-FODMAP stages, Bristol stool log and a two-week report for your dietitian.",
-    "privacy": "https://roidnet.com/links/app-privacy.html",
-    "terms": "https://roidnet.com/links/app-terms.html"
-  },
-  {
-    "id": "kneerehab",
-    "ar": "خطة تأهيل الركبة والورك",
-    "name": "Knee & Hip Rehab Plan",
-    "package": "com.roidnet.kneerehab",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": false,
-    "storeTitle": "Knee & Hip Rehab Plan",
-    "short": "Twelve weeks of exercises, walking targets and signs after joint surgery."
-  },
-  {
-    "id": "menopausetracker",
-    "ar": "سجل سن اليأس وانقطاع الطمث",
-    "name": "Menopause & Perimenopause Log",
-    "package": "com.roidnet.menopausetracker",
-    "version": "1.1.2+4",
-    "icon": "",
-    "current": false,
-    "storeTitle": "Menopause & Perimenopause Log",
-    "short": "Record flushes, sleep and mood, and understand what the guidance says about HRT."
-  },
-  {
-    "id": "attendance",
-    "ar": "حقيبة معلم: خطط ومقاعد وتقييم",
-    "name": "Teacher Kit: Plan, Seat, Mark",
-    "package": "com.roidnet.attendance",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": false,
-    "short": "The week plan, the seating and the marking, in one app.",
-    "storeTitle": "Teacher Kit: Plan, Seat, Mark",
-    "merge": {
-      "host": "attendance",
-      "from": [
-        "attendance",
-        "lessonplanner",
-        "seatingplan",
-        "rubricmaker"
-      ],
-      "note_ar": "أربعة تطبيقات في واحد: الحضور وخطة الدرس وخطة الجلوس وشبكة التقييم. النص على البطاقة هو نص حقيبة المعلم.",
-      "note_ltr": "com.roidnet.attendance | lessonplanner + seatingplan + rubricmaker"
-    },
-    "privacy": "https://roidnet.com/links/app-privacy.html",
-    "terms": "https://roidnet.com/links/app-terms.html"
-  },
-  {
-    "id": "citation",
-    "ar": "منشئ المراجع: خمسة أنماط",
-    "name": "Citation Builder: Five Styles",
-    "package": "com.roidnet.citation",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": false,
-    "short": "Type a source once, paste it in five citation styles.",
-    "storeTitle": "Citation Builder: Five Styles",
-    "verdictNote": "لكن يجب ان يقدم قيمة حقيقة ويكون ui قوي كالعادة وروسمات وبساطة"
-  },
-  {
-    "id": "pregnancytrackerdaybydaycalculator",
-    "ar": "متابعة الحمل يوم بيوم | حملي",
-    "name": "Pregnancy Tracker & Bump Baby",
-    "package": "com.roidnet.pregnancytrackerdaybydaycalculator",
-    "version": "2.0.1+1037",
-    "icon": "",
-    "current": true,
-    "short": "Week by week in pregnancy and the twelve weeks after the birth, with a log.",
-    "storeTitle": "Pregnancy Tracker & Bump Baby",
-    "merge": {
-      "host": "pregnancytrackerdaybydaycalculator",
-      "from": [
-        "postpartumrecovery"
-      ],
-      "note_ar": "المرحلة الثانية: تطبيق ما بعد الولادة يندمج هنا ويصل كتحديث للتطبيق الموجود على المتجر.",
-      "note_ltr": "com.roidnet.pregnancytrackerdaybydaycalculator | postpartumrecovery"
-    }
-  },
-  {
-    "id": "rentledger",
-    "name": "Rent Ledger: Landlord Records",
-    "ar": "دفتر الإيجار: سجلات المالك",
-    "storeTitle": "Rent Ledger: Landlord Records",
-    "package": "com.roidnet.rentledger",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": true,
-    "short": "Rent, deposits and repairs, with a statement for every unit.",
-    "privacy": "https://roidnet.com/links/app-privacy.html",
-    "terms": "https://roidnet.com/links/app-terms.html"
-  },
-  {
-    "id": "renewalguard",
-    "name": "Renewal Guard: Subscriptions",
-    "ar": "حارس التجديد: الاشتراكات",
-    "storeTitle": "Renewal Guard: Subscriptions",
-    "package": "com.roidnet.renewalguard",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": true,
-    "short": "تقويم تجديدات تدخله بنفسك: ما تدفعه وتاريخ التجديد والتكلفة السنوية، وتنبيه قبل أن يخرج المال.",
-    "privacy": "https://roidnet.com/links/app-privacy.html",
-    "terms": "https://roidnet.com/links/app-terms.html",
-    "pending": {
-      "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
-      "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
-    },
-    "approvedOn": "19 ديسمبر 2026"
-  },
-  {
-    "id": "homevault",
-    "name": "Home Vault: Inventory & Claims",
-    "ar": "خزنة المنزل: الجرد والمطالبات",
-    "storeTitle": "Home Vault: Inventory & Claims",
-    "package": "com.roidnet.homevault",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": true,
-    "short": "جرد المنزل غرفة غرفة: ما هو الشيء وكم كلّف ومتى ينتهي ضمانه، مع صورة الفاتورة ومجموع قيمة الاستبدال.",
-    "privacy": "https://roidnet.com/links/app-privacy.html",
-    "terms": "https://roidnet.com/links/app-terms.html",
-    "pending": {
-      "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
-      "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
-    },
-    "approvedOn": "19 ديسمبر 2026"
-  },
-  {
-    "id": "movingday",
-    "name": "Moving Day: Checklist & Boxes",
-    "ar": "يوم الانتقال: قائمة وصناديق",
-    "storeTitle": "Moving Day: Checklist & Boxes",
-    "package": "com.roidnet.movingday",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": true,
-    "short": "قائمة انتقال بمواعيد على مراحل، مع جرد صناديق: ماذا في كل صندوق وإلى أي غرفة يذهب وكم قيمته.",
-    "privacy": "https://roidnet.com/links/app-privacy.html",
-    "terms": "https://roidnet.com/links/app-terms.html",
-    "pending": {
-      "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
-      "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
-    },
-    "approvedOn": "19 ديسمبر 2026"
-  },
-  {
-    "id": "emergencybinder",
-    "name": "Family Binder: Documents & Wishes",
-    "ar": "ملف العائلة: الوثائق والرغبات",
-    "storeTitle": "Family Binder: Documents & Wishes",
-    "package": "com.roidnet.emergencybinder",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": true,
-    "short": "مكان واحد يسجّل أين كل وثيقة مهمة ومن غيرك يعرف مكانها ومتى راجعتها آخر مرة.",
-    "privacy": "https://roidnet.com/links/app-privacy.html",
-    "terms": "https://roidnet.com/links/app-terms.html",
-    "pending": {
-      "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
-      "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
-    },
-    "approvedOn": "19 ديسمبر 2026"
-  },
-  {
-    "id": "coparenting",
-    "name": "Co-Parent Calendar & Costs",
-    "ar": "تقويم الحضانة والمصاريف",
-    "storeTitle": "Co-Parent Calendar & Costs",
-    "package": "com.roidnet.coparenting",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": true,
-    "short": "سجل واحد بين بيتين: أيام الحضانة ومواعيد التسليم والتبديلات، وكل مصروف مشترك مع إيصاله.",
-    "privacy": "https://roidnet.com/links/app-privacy.html",
-    "terms": "https://roidnet.com/links/app-terms.html",
-    "pending": {
-      "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
-      "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
-    },
-    "approvedOn": "19 ديسمبر 2026"
-  },
-  {
-    "id": "giftplanner",
-    "name": "Gift Planner: Occasions & Budget",
-    "ar": "مخطط الهدايا: المناسبات والميزانية",
-    "storeTitle": "Gift Planner: Occasions & Budget",
-    "package": "com.roidnet.giftplanner",
-    "version": "1.0.0+1",
-    "icon": "",
-    "current": true,
-    "short": "قائمة هدايا لكل شخص ومناسبة: الفكرة والميزانية والتاريخ، وهل اشتريت وهل أُهديت، ومجموع السنة في رقم.",
-    "privacy": "https://roidnet.com/links/app-privacy.html",
-    "terms": "https://roidnet.com/links/app-terms.html",
-    "pending": {
-      "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
-      "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
-    },
-    "approvedOn": "19 ديسمبر 2026"
-  },
-  {
-    "id": "airesumebuilder.atscv",
-    "ar": "منشئ السيرة الذاتية: ATS",
-    "name": "AI Resume Builder: ATS CV",
-    "package": "com.roidnet.airesumebuilder.atscv",
-    "version": "1.2.0+7",
-    "icon": "",
-    "current": true
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html"
+ },
+ {
+  "id": "citation",
+  "ar": "منشئ المراجع: خمسة أنماط",
+  "name": "Citation Builder: Five Styles",
+  "package": "com.roidnet.citation",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": false,
+  "short": "Type a source once, paste it in five citation styles.",
+  "storeTitle": "Citation Builder: Five Styles",
+  "verdictNote": "لكن يجب ان يقدم قيمة حقيقة ويكون ui قوي كالعادة وروسمات وبساطة"
+ },
+ {
+  "id": "pregnancytrackerdaybydaycalculator",
+  "ar": "متابعة الحمل يوم بيوم | حملي",
+  "name": "Pregnancy Tracker & Bump Baby",
+  "package": "com.roidnet.pregnancytrackerdaybydaycalculator",
+  "version": "2.0.1+1037",
+  "icon": "",
+  "current": true,
+  "short": "Week by week in pregnancy and the twelve weeks after the birth, with a log.",
+  "storeTitle": "Pregnancy Tracker & Bump Baby",
+  "merge": {
+   "host": "pregnancytrackerdaybydaycalculator",
+   "from": [
+    "postpartumrecovery"
+   ],
+   "note_ar": "المرحلة الثانية: تطبيق ما بعد الولادة يندمج هنا ويصل كتحديث للتطبيق الموجود على المتجر.",
+   "note_ltr": "com.roidnet.pregnancytrackerdaybydaycalculator | postpartumrecovery"
   }
+ },
+ {
+  "id": "rentledger",
+  "name": "Rent Ledger: Landlord Records",
+  "ar": "دفتر الإيجار: سجلات المالك",
+  "storeTitle": "Rent Ledger: Landlord Records",
+  "package": "com.roidnet.rentledger",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true,
+  "short": "Rent, deposits and repairs, with a statement for every unit.",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html"
+ },
+ {
+  "id": "renewalguard",
+  "name": "Renewal Guard: Subscriptions",
+  "ar": "حارس التجديد: الاشتراكات",
+  "storeTitle": "Renewal Guard: Subscriptions",
+  "package": "com.roidnet.renewalguard",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true,
+  "short": "تقويم تجديدات تدخله بنفسك: ما تدفعه وتاريخ التجديد والتكلفة السنوية، وتنبيه قبل أن يخرج المال.",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html",
+  "pending": {
+   "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+   "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+  },
+  "approvedOn": "19 ديسمبر 2026"
+ },
+ {
+  "id": "homevault",
+  "name": "Home Vault: Inventory & Claims",
+  "ar": "خزنة المنزل: الجرد والمطالبات",
+  "storeTitle": "Home Vault: Inventory & Claims",
+  "package": "com.roidnet.homevault",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true,
+  "short": "جرد المنزل غرفة غرفة: ما هو الشيء وكم كلّف ومتى ينتهي ضمانه، مع صورة الفاتورة ومجموع قيمة الاستبدال.",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html",
+  "pending": {
+   "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+   "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+  },
+  "approvedOn": "19 ديسمبر 2026"
+ },
+ {
+  "id": "movingday",
+  "name": "Moving Day: Checklist & Boxes",
+  "ar": "يوم الانتقال: قائمة وصناديق",
+  "storeTitle": "Moving Day: Checklist & Boxes",
+  "package": "com.roidnet.movingday",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true,
+  "short": "قائمة انتقال بمواعيد على مراحل، مع جرد صناديق: ماذا في كل صندوق وإلى أي غرفة يذهب وكم قيمته.",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html",
+  "pending": {
+   "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+   "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+  },
+  "approvedOn": "19 ديسمبر 2026"
+ },
+ {
+  "id": "emergencybinder",
+  "name": "Family Binder: Documents & Wishes",
+  "ar": "ملف العائلة: الوثائق والرغبات",
+  "storeTitle": "Family Binder: Documents & Wishes",
+  "package": "com.roidnet.emergencybinder",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true,
+  "short": "مكان واحد يسجّل أين كل وثيقة مهمة ومن غيرك يعرف مكانها ومتى راجعتها آخر مرة.",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html",
+  "pending": {
+   "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+   "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+  },
+  "approvedOn": "19 ديسمبر 2026"
+ },
+ {
+  "id": "coparenting",
+  "name": "Co-Parent Calendar & Costs",
+  "ar": "تقويم الحضانة والمصاريف",
+  "storeTitle": "Co-Parent Calendar & Costs",
+  "package": "com.roidnet.coparenting",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true,
+  "short": "سجل واحد بين بيتين: أيام الحضانة ومواعيد التسليم والتبديلات، وكل مصروف مشترك مع إيصاله.",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html",
+  "pending": {
+   "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+   "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+  },
+  "approvedOn": "19 ديسمبر 2026"
+ },
+ {
+  "id": "giftplanner",
+  "name": "Gift Planner: Occasions & Budget",
+  "ar": "مخطط الهدايا: المناسبات والميزانية",
+  "storeTitle": "Gift Planner: Occasions & Budget",
+  "package": "com.roidnet.giftplanner",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true,
+  "short": "قائمة هدايا لكل شخص ومناسبة: الفكرة والميزانية والتاريخ، وهل اشتريت وهل أُهديت، ومجموع السنة في رقم.",
+  "privacy": "https://roidnet.com/links/app-privacy.html",
+  "terms": "https://roidnet.com/links/app-terms.html",
+  "pending": {
+   "ar": "معتمد وغير موسوم. النص الكامل وأسئلة المتجرين وملف سلامة البيانات لم تُبنَ له بعد.",
+   "en": "approved and unmarked; copy, store answers and the Data safety CSV are not built yet"
+  },
+  "approvedOn": "19 ديسمبر 2026"
+ },
+ {
+  "id": "airesumebuilder.atscv",
+  "ar": "منشئ السيرة الذاتية: ATS",
+  "name": "AI Resume Builder: ATS CV",
+  "package": "com.roidnet.airesumebuilder.atscv",
+  "version": "1.2.0+7",
+  "icon": "",
+  "current": true
+ }
 ]
