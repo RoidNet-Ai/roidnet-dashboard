@@ -1,11 +1,11 @@
 {
  "id": "medicationreminder",
- "name": "Pill Schedule & Dose Log",
- "ar": "جدول الحبوب وسجل الجرعات",
- "storeTitle": "Pill Schedule & Dose Log",
+ "name": "Medication Reminder: Pill Log",
+ "ar": "منبه الدواء: سجل الجرعات",
+ "storeTitle": "Medication Reminder: Pill Log",
  "package": "com.roidnet.medicationreminder",
  "bundle": "com.roidnet.medicationreminder",
- "version": "1.0.0+1",
+ "version": "1.1.0+2",
  "privacy": "https://roidnet.com/links/app-privacy.html",
  "terms": "https://roidnet.com/links/app-terms.html",
  "playType": "App",
@@ -18,7 +18,7 @@
   "Productivity",
   "Self-help"
  ],
- "short": "Dose schedule, missed-dose rules and a log you can hand to your doctor.",
+ "short": "Dose reminders, stock alerts and a clear record. English and Arabic.",
  "appPrivacy": {
   "tracking": [
    "None. Nothing the app collects is used to track across apps or websites."
