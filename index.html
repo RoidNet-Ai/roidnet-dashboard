@@ -46,17 +46,18 @@ dialog::backdrop{background:#0008}.rulesbar{display:flex;align-items:center;gap:
 <script>
 const PREP=["anxietytoolkit","sleepresetcoach","smallbusinessdeductions","freelancecontracts","toddlerspeech","visualschedule","collage.arabic","pelvicfloortrainer","migrainediary","mileagetracker"];
 const CUR=["securityplusprep","budgetplanner","awscloudpractitioner","travel.packinglist","mealplangrocerylist","islamicquiz","walkingplan","home.cleaning.rotation","photo.pdf.scan","bedtimestories","asvabprep","nclexrn","pmpprep","realestateprep","ielts","satprep"];
-const NEW30=["airesumebuilder.atscv","rentledger", "renewalguard", "homevault", "movingday", "renovationledger", "emergencybinder", "coparenting", "petrecords", "giftplanner", "weddingledger", "medicationreminder", "ibsdiary", "kneerehab", "menopausetracker", "attendance", "citation", "pregnancytrackerdaybydaycalculator"];
+const OLD18=["airesumebuilder.atscv", "rentledger", "renewalguard", "homevault", "movingday", "renovationledger", "emergencybinder", "coparenting", "petrecords", "giftplanner", "weddingledger", "medicationreminder", "ibsdiary", "kneerehab", "menopausetracker", "attendance", "citation", "pregnancytrackerdaybydaycalculator"];
+const NEW20=["electricianexam", "az104prep", "ccnaprep", "insuranceexamprep", "aseprep", "aclsprep", "arrtprep", "plumberexam", "englishforarabic", "germanforarabic", "spokenenglish", "frenchforarabic", "medicalenglish", "spanishforarabic", "fastingtimer", "airfryerrecipes", "bloodpressurelog", "prediabetesdiet", "debtpayoffplanner", "acidrefluxdiet"];
 const IMGNOTE={"ibsdiary": "الصور جاهزة عند الوكيل ومراجعة، ولم تُرفع للمستودع بعد", "kneerehab": "الصور جاهزة عند الوكيل ومراجعة، ولم تُرفع للمستودع بعد", "menopausetracker": "الصور جاهزة عند الوكيل ومراجعة، ولم تُرفع للمستودع بعد", "attendance": "الصور جاهزة عند الوكيل ومراجعة، ولم تُرفع للمستودع بعد"};
 const MERGED={"lessonplanner":"attendance","seatingplan":"attendance","rubricmaker":"attendance","postpartumrecovery":"pregnancytrackerdaybydaycalculator"};
 const VERDICT={"renovationledger": "ملاحظة", "petrecords": "موافق", "weddingledger": "موافق", "medicationreminder": "موافق", "ibsdiary": "موافق", "kneerehab": "موافق", "menopausetracker": "موافق", "attendance": "موافق", "pregnancytrackerdaybydaycalculator": "إضافة"};
-const G={new:{t:"الجدد",c:"b-new"},done:{t:"منتهي نهائيًا",c:"b-done"},cur:{t:"شغالين عليها حاليًا",c:"b-cur"},prep:{t:"تحضير",c:"b-prep"},rest:{t:"باقي التطبيقات",c:"b-rest"}};
+const G={new:{t:"الجدد 20",c:"b-new"},old18:{t:"الـ18 السابقين",c:"b-cur"},done:{t:"منتهي نهائيًا",c:"b-done"},cur:{t:"شغالين عليها حاليًا",c:"b-cur"},prep:{t:"تحضير",c:"b-prep"},rest:{t:"باقي التطبيقات",c:"b-rest"}};
 let apps=[],filter="new",q="",shown=240;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function grp(a){return NEW30.includes(a.id)?"new":a.rest?"rest":"done"}
+function grp(a){return NEW20.includes(a.id)?"new":OLD18.includes(a.id)?"old18":a.rest?"rest":"done"}
 function render(){
- const counts={all:apps.length,new:0,done:0,cur:0,prep:0,rest:0};apps.forEach(a=>counts[grp(a)]++);
- document.getElementById("filters").innerHTML=[["new","الجدد"],["done","منتهي نهائيًا"],["all","الكل"],["rest","باقي التطبيقات"]]
+ const counts={all:apps.length,new:0,old18:0,done:0,cur:0,prep:0,rest:0};apps.forEach(a=>counts[grp(a)]++);
+ document.getElementById("filters").innerHTML=[["new","الجدد 20"],["old18","الـ18 السابقين"],["done","منتهي نهائيًا"],["all","الكل"],["rest","باقي التطبيقات"]]
   .map(([k,t])=>`<button class="fbtn ${filter===k?"on":""}" data-f="${k}">${t} <span class="n">${counts[k]}</span></button>`).join("");
  const list=apps.filter(a=>(filter==="all"||grp(a)===filter)&&(!q||(a.ar+" "+a.name+" "+a.package+" "+a.id).toLowerCase().includes(q)));
  document.getElementById("grid").innerHTML=list.map(a=>{const g=G[grp(a)],suf=a.package.replace(/^com\.roidnet\./,"");
