@@ -1,5 +1,185 @@
 [
  {
+  "id": "electricianexam",
+  "ar": "تحضير امتحان الكهربائي",
+  "name": "Electrician Exam Prep: NEC",
+  "package": "com.roidnet.electricianexam",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "az104prep",
+  "ar": "تحضير AZ-104: مدير أزور",
+  "name": "AZ-104 Prep: Azure Admin",
+  "package": "com.roidnet.az104prep",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "ccnaprep",
+  "ar": "تحضير CCNA: مختبر الشبكات",
+  "name": "CCNA Prep: Network Lab",
+  "package": "com.roidnet.ccnaprep",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "insuranceexamprep",
+  "ar": "تحضير امتحان التأمين",
+  "name": "Insurance Exam Prep",
+  "package": "com.roidnet.insuranceexamprep",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "aseprep",
+  "ar": "تحضير ASE: فني السيارات",
+  "name": "ASE Prep: Auto Technician",
+  "package": "com.roidnet.aseprep",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "aclsprep",
+  "ar": "تحضير ACLS: تدريب الحالات",
+  "name": "ACLS Prep: Megacode Drills",
+  "package": "com.roidnet.aclsprep",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "arrtprep",
+  "ar": "تحضير ARRT: الأشعة",
+  "name": "ARRT Prep: Radiography",
+  "package": "com.roidnet.arrtprep",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "plumberexam",
+  "ar": "تحضير امتحان السباك",
+  "name": "Plumber Exam Prep",
+  "package": "com.roidnet.plumberexam",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "englishforarabic",
+  "ar": "الإنجليزية للعرب",
+  "name": "English for Arabic Speakers",
+  "package": "com.roidnet.englishforarabic",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "germanforarabic",
+  "ar": "الألمانية للعرب",
+  "name": "German for Arabic Speakers",
+  "package": "com.roidnet.germanforarabic",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "spokenenglish",
+  "ar": "تحدث الإنجليزية للعرب",
+  "name": "Spoken English for Arabs",
+  "package": "com.roidnet.spokenenglish",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "frenchforarabic",
+  "ar": "الفرنسية للعرب",
+  "name": "French for Arabic Speakers",
+  "package": "com.roidnet.frenchforarabic",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "medicalenglish",
+  "ar": "الإنجليزية الطبية للعرب",
+  "name": "Medical English for Arabs",
+  "package": "com.roidnet.medicalenglish",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "spanishforarabic",
+  "ar": "الإسبانية للعرب",
+  "name": "Spanish for Arabic Speakers",
+  "package": "com.roidnet.spanishforarabic",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "fastingtimer",
+  "ar": "مؤقت الصيام اليومي",
+  "name": "Fasting Timer: Daily Window",
+  "package": "com.roidnet.fastingtimer",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "airfryerrecipes",
+  "ar": "وصفات القلاية الهوائية",
+  "name": "Air Fryer Recipes & Timer",
+  "package": "com.roidnet.airfryerrecipes",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "bloodpressurelog",
+  "ar": "سجل ضغط الدم",
+  "name": "Blood Pressure Log",
+  "package": "com.roidnet.bloodpressurelog",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "prediabetesdiet",
+  "ar": "خطة غذاء ما قبل السكري",
+  "name": "Prediabetes Diet Planner",
+  "package": "com.roidnet.prediabetesdiet",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "debtpayoffplanner",
+  "ar": "خطة سداد الديون",
+  "name": "Debt Payoff Planner",
+  "package": "com.roidnet.debtpayoffplanner",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
+  "id": "acidrefluxdiet",
+  "ar": "مذكرة غذاء الارتجاع",
+  "name": "Acid Reflux Diet Diary",
+  "package": "com.roidnet.acidrefluxdiet",
+  "version": "1.0.0+1",
+  "icon": "",
+  "current": true
+ },
+ {
   "id": "migrainediary",
   "ar": "مذكرة الصداع النصفي والنوبات",
   "name": "Migraine Log: Daily Tracker",
