@@ -55,6 +55,10 @@
    "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
   },
   {
+   "key": "financialFeatures",
+   "value": "No — my app doesn't provide any financial features"
+  },
+  {
    "key": "access",
    "value": "All functionality is available without restrictions"
   },
@@ -76,5 +80,6 @@
    "key": "chinaCompliance",
    "value": "No / No — SECURITYASF395E: No, AIGENERATEFD1DE: No"
   }
- ]
+ ],
+ "financeDeclaration": "No — my app doesn't provide any financial features"
 }

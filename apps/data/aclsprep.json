@@ -55,8 +55,8 @@
    "value": "Yes — Advertising or marketing, Analytics, App functionality, Fraud prevention, security, and compliance"
   },
   {
-   "key": "health",
-   "value": "Health apps declaration required — log/education only, no diagnosis, no measuring by phone"
+   "key": "healthApps",
+   "value": "Medical reference and education"
   },
   {
    "key": "access",
@@ -79,7 +79,11 @@
   {
    "key": "chinaCompliance",
    "value": "No / No — SECURITYASF395E: No, AIGENERATEFD1DE: No"
+  },
+  {
+   "key": "medicalDevice",
+   "value": "No"
   }
  ],
- "healthDeclaration": "Log and education only. No diagnosis. No measuring by phone sensors."
+ "healthDeclaration": "Medical reference and education"
 }

@@ -203,10 +203,10 @@ function playSec(a){
   if(tags.length){
     h+=`<div class="l" data-i="${vals.push(tags.join("\n"))-1}" title="اضغط لنسخ كل الوسوم" style="cursor:pointer">الوسوم (Tags)</div><div class="tags">${tags.map(t=>`<button class="tag cp" data-i="${vals.push(t)-1}">${esc(t)}</button>`).join("")}</div>`;
   }
-  if(/health/i.test(cat))h+=ynField("إقرار التطبيقات الصحية (Health apps declaration)",a.healthDeclaration||"No — ليس تطبيقًا صحيًا/طبيًا");
-  if(/finance/i.test(cat))h+=ynField("إقرار الميزات المالية (Financial features declaration)",a.financeDeclaration||"No — لا بنك ولا قروض ولا دفع ولا استثمار");
+  if(/health|medical/i.test(cat)||a.healthDeclaration)h+=ynField("إقرار التطبيقات الصحية (Health apps declaration)",a.healthDeclaration||"No — ليس تطبيقًا صحيًا/طبيًا");
+  if(/finance/i.test(cat)||a.financeDeclaration)h+=ynField("إقرار الميزات المالية (Financial features declaration)",a.financeDeclaration||"No — لا بنك ولا قروض ولا دفع ولا استثمار");
   h+=ageRatingSec(a);
-  const ans=(Array.isArray(a.playAnswers)?a.playAnswers:[]).filter(x=>PLAY_MANUAL_KEYS.includes(x.key)&&x.key!=="contentRating");
+  const ans=(Array.isArray(a.playAnswers)?a.playAnswers:[]).filter(x=>PLAY_MANUAL_KEYS.includes(x.key)&&x.key!=="contentRating"&&!(x.key==="healthApps"&&a.healthDeclaration)&&!(x.key==="financialFeatures"&&a.financeDeclaration));
   h+=ans.map(x=>ynField(PLAY_LABELS[x.key]||x.key,x.value)).join("");
   return h;
 }
